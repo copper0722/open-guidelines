@@ -1,0 +1,22 @@
+[
+{"id":"nephrology","zh":"腎臟","query":"kidney diseases[mh] OR renal replacement therapy[mh] OR kidney transplantation[mh] OR (kidney[ti] OR renal[ti] OR dialysis[ti] OR hemodialysis[ti] OR nephr*[ti] OR glomerul*[ti])"},
+{"id":"cardiology","zh":"心臟血管","query":"cardiovascular diseases[mh] OR cardiovascular surgical procedures[mh] OR hypertension[ti] OR cardi*[ti]"},
+{"id":"endocrine","zh":"內分泌與代謝","query":"endocrine system diseases[mh] OR metabolic diseases[mh] OR obesity[mh] OR diabetes[ti] OR thyroid*[ti]"},
+{"id":"oncology","zh":"癌症","query":"neoplasms[mh] OR cancer[ti] OR carcinoma[ti] OR lymphoma[ti]"},
+{"id":"infection","zh":"感染","query":"infections[mh] OR anti-infective agents[mh] OR vaccination[mh] OR infection*[ti] OR vaccin*[ti]"},
+{"id":"pulmonary","zh":"胸腔","query":"respiratory tract diseases[mh] OR asthma[ti] OR COPD[ti] OR pulmonary[ti]"},
+{"id":"gastro","zh":"消化與肝膽","query":"digestive system diseases[mh] OR endoscopy, gastrointestinal[mh] OR hepat*[ti] OR gastro*[ti]"},
+{"id":"neurology","zh":"神經","query":"nervous system diseases[mh] OR stroke[ti] OR epilep*[ti] OR migraine[ti]"},
+{"id":"psychiatry","zh":"精神","query":"mental disorders[mh] OR psychiatr*[ti] OR depressi*[ti]"},
+{"id":"rheumatology","zh":"風濕與骨骼肌肉","query":"musculoskeletal diseases[mh] OR connective tissue diseases[mh] OR arthritis[ti] OR lupus[ti]"},
+{"id":"hematology","zh":"血液","query":"hematologic diseases[mh] OR blood transfusion[mh] OR anemia[ti] OR thrombo*[ti]"},
+{"id":"obgyn","zh":"婦產","query":"pregnancy[mh] OR pregnancy complications[mh] OR genital diseases, female[mh] OR obstetric*[ti] OR pregnan*[ti]"},
+{"id":"pediatrics","zh":"兒科","query":"child[mh] OR infant[mh] OR adolescent[mh:noexp] OR pediatric*[ti] OR paediatric*[ti] OR children[ti]"},
+{"id":"critical","zh":"急重症","query":"critical care[mh] OR critical illness[mh] OR emergency medicine[mh] OR emergency treatment[mh] OR sepsis[mh] OR shock[mh]"},
+{"id":"surgery","zh":"外科與麻醉","query":"surgical procedures, operative[mh] OR anesthesia and analgesia[mh] OR perioperative care[mh] OR surg*[ti]"},
+{"id":"urology","zh":"泌尿","query":"urologic diseases[mh] OR urogenital surgical procedures[mh] OR genital diseases, male[mh] OR urolog*[ti] OR prostat*[ti]"},
+{"id":"derm","zh":"皮膚","query":"skin diseases[mh] OR dermat*[ti]"},
+{"id":"eye_ent","zh":"眼科與耳鼻喉","query":"eye diseases[mh] OR otorhinolaryngologic diseases[mh] OR ophthalm*[ti]"},
+{"id":"imaging","zh":"影像與檢驗","query":"diagnostic imaging[mh] OR clinical laboratory techniques[mh] OR imaging[ti] OR ultraso*[ti]"},
+{"id":"prevention","zh":"預防與公共衛生","query":"preventive health services[mh] OR public health practice[mh] OR screening[ti]"}
+]

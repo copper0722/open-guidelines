@@ -1,0 +1,54 @@
+name: site
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 20 * * 0"   # Monday 04:17 in Taipei
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - run: python3 tools/build.py --check
+      - run: python3 -m unittest discover tests
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - name: Update from PubMed
+        if: github.event_name != 'push'
+        run: python3 tools/update.py --days 35
+      - run: python3 tools/build.py
+      - run: python3 -m unittest discover tests
+      - name: Save new data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || { git commit -m "data: weekly PubMed update"; git push; }
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with: {path: dist}
+      - id: deploy
+        uses: actions/deploy-pages@v5

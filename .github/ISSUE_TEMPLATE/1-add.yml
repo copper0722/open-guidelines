@@ -1,0 +1,15 @@
+name: 新增指引 Add a guideline
+description: 目錄裡沒有的指引 A guideline missing from the catalogue
+labels: [add]
+body:
+  - type: input
+    attributes: {label: 標題 Title}
+    validations: {required: true}
+  - type: input
+    attributes: {label: 發布單位與年份 Issuer and year}
+    validations: {required: true}
+  - type: input
+    attributes: {label: 官方網址、DOI 或 PMID Official link, DOI or PMID}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: 補充 Notes, description: 請不要貼指引原文 Please do not paste guideline text}

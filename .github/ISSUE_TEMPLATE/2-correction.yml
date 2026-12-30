@@ -1,0 +1,9 @@
+name: 更正資料 Correct an entry
+description: 不是指引、單位或科別錯了、連結失效 Not a guideline, wrong issuer or specialty, dead link
+labels: [correction]
+body:
+  - type: input
+    attributes: {label: 哪一筆 Which entry, description: PMID、網址或標題 PMID, link or title}
+  - type: textarea
+    attributes: {label: 哪裡錯 What is wrong}
+    validations: {required: true}

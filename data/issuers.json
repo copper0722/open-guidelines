@@ -1,0 +1,582 @@
+[
+ {
+  "id": "mohw",
+  "zh": "衛生福利部",
+  "en": "Ministry of Health and Welfare, Taiwan",
+  "region": "TW",
+  "url": "https://www.mohw.gov.tw",
+  "match": "(?i:Ministry of Health and Welfare.{0,20}Taiwan)",
+  "full_text": "open",
+  "terms": "https://www.mohw.gov.tw/www/cp-81-155-1.html",
+  "checked": "2026-12-30",
+  "note_zh": "網站資料採政府資料開放授權，須註明出處；另有標示或第三方著作除外。",
+  "note_en": "Open government data licence with attribution, except items marked otherwise."
+ },
+ {
+  "id": "tcdc",
+  "zh": "疾病管制署",
+  "en": "Taiwan Centers for Disease Control",
+  "region": "TW",
+  "url": "https://www.cdc.gov.tw",
+  "match": "(?i:Taiwan Centers for Disease Control)",
+  "full_text": "marked",
+  "terms": "https://www.cdc.gov.tw/Category/Page/ATYruCvLZU0V3xWHNbZexA",
+  "checked": "2026-12-30",
+  "note_zh": "標有創用 CC BY-NC-ND 3.0 台灣的宣導品可原樣轉載；其他用途須來文申請。",
+  "note_en": "Items marked CC BY-NC-ND 3.0 TW may be shared unchanged; other uses need written permission."
+ },
+ {
+  "id": "hpa",
+  "zh": "國民健康署",
+  "en": "Health Promotion Administration, Taiwan",
+  "region": "TW",
+  "url": "https://www.hpa.gov.tw",
+  "match": "(?i:Health Promotion Administration)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "tsn",
+  "zh": "台灣腎臟醫學會",
+  "en": "Taiwan Society of Nephrology",
+  "region": "TW",
+  "url": "https://www.tsn.org.tw/guide.html",
+  "match": "(?i:Taiwan Society of Nephrology)|(?i:Taiwan AKI)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "tsoc",
+  "zh": "中華民國心臟學會",
+  "en": "Taiwan Society of Cardiology",
+  "region": "TW",
+  "url": "https://www.tsoc.org.tw",
+  "match": "(?i:Taiwan Society of Cardiology)|TSOC",
+  "full_text": "unknown"
+ },
+ {
+  "id": "ths",
+  "zh": "台灣高血壓學會",
+  "en": "Taiwan Hypertension Society",
+  "region": "TW",
+  "url": "https://www.ths.org.tw",
+  "match": "(?i:Taiwan Hypertension Society)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "tsla",
+  "zh": "中華民國血脂及動脈硬化學會",
+  "en": "Taiwan Society of Lipids and Atherosclerosis",
+  "region": "TW",
+  "url": "https://www.tas.org.tw",
+  "match": "(?i:Taiwan Society of Lipids? (and|&) Atherosclerosis)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "daroc",
+  "zh": "中華民國糖尿病學會",
+  "en": "Diabetes Association of the Republic of China (Taiwan)",
+  "region": "TW",
+  "url": "https://www.endo-dm.org.tw/dia/direct/",
+  "match": "(?i:Diabetes Association of (the )?(Republic of China|R\\.?O\\.?C))|DAROC",
+  "full_text": "link",
+  "note_zh": "指引載明未經書面授權不得轉載。",
+  "note_en": "The guidelines state no reproduction without written permission."
+ },
+ {
+  "id": "tss",
+  "zh": "台灣腦中風學會",
+  "en": "Taiwan Stroke Society",
+  "region": "TW",
+  "url": "https://www.stroke.org.tw",
+  "match": "(?i:Taiwan Stroke Society)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "ths-headache",
+  "zh": "台灣頭痛學會",
+  "en": "Taiwan Headache Society",
+  "region": "TW",
+  "url": "",
+  "match": "(?i:Taiwan Headache Society)|(?i:Taiwan Guidelines for .*(Migraine|Headache))",
+  "full_text": "unknown"
+ },
+ {
+  "id": "tspccm",
+  "zh": "台灣胸腔暨重症加護醫學會",
+  "en": "Taiwan Society of Pulmonary and Critical Care Medicine",
+  "region": "TW",
+  "url": "https://www.tspccm.org.tw",
+  "match": "(?i:Taiwan Society of Pulmonary and Critical Care)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "idst",
+  "zh": "台灣感染症醫學會",
+  "en": "Infectious Diseases Society of Taiwan",
+  "region": "TW",
+  "url": "https://www.idsroc.org.tw",
+  "match": "(?i:Infectious Diseases Society of Taiwan)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "gest",
+  "zh": "台灣消化系醫學會",
+  "en": "Gastroenterological Society of Taiwan",
+  "region": "TW",
+  "url": "https://www.gest.org.tw",
+  "match": "(?i:Gastroenterological Society of Taiwan)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "tcr",
+  "zh": "中華民國風濕病醫學會",
+  "en": "Taiwan College of Rheumatology",
+  "region": "TW",
+  "url": "https://www.rheumatology.org.tw",
+  "match": "(?i:Taiwan (College of Rheumatology|Rheumatology Association))",
+  "full_text": "unknown"
+ },
+ {
+  "id": "hst",
+  "zh": "中華民國血液病學會",
+  "en": "Hematology Society of Taiwan",
+  "region": "TW",
+  "url": "https://www.hematology.org.tw",
+  "match": "(?i:Hematology Society of Taiwan)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "tmaso",
+  "zh": "台灣肥胖醫學會",
+  "en": "Taiwan Medical Association for the Study of Obesity",
+  "region": "TW",
+  "url": "https://www.obesity.org.tw",
+  "match": "(?i:Taiwan Medical Association for the Study of Obesity)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "kdigo",
+  "zh": "KDIGO",
+  "en": "Kidney Disease: Improving Global Outcomes",
+  "region": "INTL",
+  "url": "https://kdigo.org/guidelines/",
+  "match": "KDIGO|(?i:Kidney Disease: Improving Global)",
+  "full_text": "link",
+  "terms": "https://kdigo.org/ufaq-category/rights-permissions/",
+  "checked": "2026-12-30",
+  "note_zh": "重製須逐案申請。",
+  "note_en": "Reproduction needs case-by-case permission."
+ },
+ {
+  "id": "kdoqi",
+  "zh": "KDOQI",
+  "en": "National Kidney Foundation KDOQI",
+  "region": "US",
+  "url": "https://www.kidney.org/professionals/kdoqi",
+  "match": "KDOQI",
+  "full_text": "unknown"
+ },
+ {
+  "id": "ispd",
+  "zh": "國際腹膜透析學會",
+  "en": "International Society for Peritoneal Dialysis",
+  "region": "INTL",
+  "url": "https://ispd.org",
+  "match": "\\bISPD\\b|(?i:International Society for Peritoneal Dialysis)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "era",
+  "zh": "歐洲腎臟學會",
+  "en": "European Renal Association",
+  "region": "EU",
+  "url": "https://www.era-online.org",
+  "match": "(?i:European Renal Association)|(?i:European Renal Best Practice)|\\bERBP\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "ukka",
+  "zh": "英國腎臟學會",
+  "en": "UK Kidney Association",
+  "region": "UK",
+  "url": "https://guidelines.ukkidney.org",
+  "match": "(?i:UK Kidney Association)|\\bUKKA\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "nice",
+  "zh": "NICE",
+  "en": "National Institute for Health and Care Excellence",
+  "region": "UK",
+  "url": "https://www.nice.org.uk/guidance/published",
+  "match": "\\bNICE\\b (guideline|guidance|clinical)|(?i:National Institute for Health and (Care|Clinical) Excellence)",
+  "full_text": "link",
+  "terms": "https://www.nice.org.uk/reusing-our-content/use-of-our-content-internationally",
+  "checked": "2026-12-30",
+  "note_zh": "英國以外除個人研究學習外，重製須付費授權；用 AI 處理其內容須另行授權。",
+  "note_en": "Outside the UK, reuse beyond private study needs a paid licence; AI use needs its own licence."
+ },
+ {
+  "id": "who",
+  "zh": "世界衛生組織",
+  "en": "World Health Organization",
+  "region": "INTL",
+  "url": "https://www.who.int/publications/who-guidelines",
+  "match": "(?i:World Health Organization)|\\bWHO\\b (guideline|consolidated|recommendation)",
+  "full_text": "translate",
+  "terms": "https://www.who.int/about/who-we-are/publishing-policies/copyright",
+  "checked": "2026-12-30",
+  "note_zh": "多數出版品為 CC BY-NC-SA 3.0 IGO，非商業可轉載與翻譯，須附免責聲明並以相同條款分享；仍以各文件標示為準。",
+  "note_en": "Most titles are CC BY-NC-SA 3.0 IGO: non-commercial sharing and translation allowed with the WHO disclaimer and under the same licence. Check each title."
+ },
+ {
+  "id": "uspstf",
+  "zh": "美國預防服務工作小組",
+  "en": "US Preventive Services Task Force",
+  "region": "US",
+  "url": "https://uspstf.ahrq.gov/uspstf/",
+  "match": "(?i:Preventive Services Task Force)|USPSTF",
+  "full_text": "verbatim",
+  "terms": "https://uspstf.ahrq.gov/uspstf/recommendation-topics/copyright-notice",
+  "checked": "2026-12-30",
+  "note_zh": "可免費原樣轉載並註明出處，不得收費；改作須附免責聲明。",
+  "note_en": "May be reproduced unchanged with citation and without charge; adaptations need a disclaimer."
+ },
+ {
+  "id": "vadod",
+  "zh": "美國退伍軍人事務部與國防部",
+  "en": "VA/DoD Clinical Practice Guidelines",
+  "region": "US",
+  "url": "https://www.healthquality.va.gov/",
+  "match": "VA/DoD|(?i:Department of Veterans Affairs and)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "uscdc",
+  "zh": "美國疾病管制與預防中心",
+  "en": "US Centers for Disease Control and Prevention",
+  "region": "US",
+  "url": "https://www.cdc.gov/mmwr/",
+  "match": "(?i:^(?!.*(Taiwan|Korea|China|Chinese|African|European)).*Centers for Disease Control and Prevention)|Advisory Committee on Immunization Practices|\\bMMWR\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "esc",
+  "zh": "歐洲心臟學會",
+  "en": "European Society of Cardiology",
+  "region": "EU",
+  "url": "https://www.escardio.org/Guidelines",
+  "match": "(?i:European Society of Cardiology)|\\bESC\\b.{0,30}[Gg]uidelines",
+  "full_text": "link",
+  "terms": "https://www.escardio.org/guidelines/clinical-practice-guidelines/ESC-Guidelines-Copyright/",
+  "checked": "2026-12-30",
+  "note_zh": "僅供個人與教育使用；翻譯或重製須書面同意。",
+  "note_en": "Personal and educational use only; translation or reproduction needs written permission."
+ },
+ {
+  "id": "ahaacc",
+  "zh": "美國心臟協會、美國心臟病學會",
+  "en": "American Heart Association / American College of Cardiology",
+  "region": "US",
+  "url": "https://professional.heart.org/en/guidelines-and-statements",
+  "match": "(?i:American Heart Association)|(?i:American College of Cardiology)|\\bAHA/|\\bACC/AHA",
+  "full_text": "link",
+  "terms": "https://heart.org/en/about-us/statements-and-policies/guidelines-for-use-of-guidelines-and-statements-material",
+  "checked": "2026-12-30",
+  "note_zh": "摘錄、圖表與翻譯均須申請，依項目收費。",
+  "note_en": "Excerpts, figures and translations need permission and carry fees."
+ },
+ {
+  "id": "ada",
+  "zh": "美國糖尿病學會",
+  "en": "American Diabetes Association",
+  "region": "US",
+  "url": "https://diabetesjournals.org/care",
+  "match": "(?i:American Diabetes Association)|(?i:Standards of Care in Diabetes)",
+  "full_text": "link",
+  "terms": "https://diabetesjournals.org/journals/pages/license",
+  "checked": "2026-12-30",
+  "note_zh": "散布、文字探勘與機器學習須書面許可。",
+  "note_en": "Distribution, text mining and machine learning need written permission."
+ },
+ {
+  "id": "idsa",
+  "zh": "美國感染症醫學會",
+  "en": "Infectious Diseases Society of America",
+  "region": "US",
+  "url": "https://www.idsociety.org/practice-guideline/all-practice-guidelines",
+  "match": "(?i:Infectious Diseases Society of America)|\\bIDSA\\b",
+  "full_text": "link",
+  "terms": "https://www.idsociety.org/termsofuse/",
+  "checked": "2026-12-30",
+  "note_zh": "限個人非商業使用，不得製作衍生著作。",
+  "note_en": "Personal non-commercial use only; no derivative works."
+ },
+ {
+  "id": "nccn",
+  "zh": "NCCN",
+  "en": "National Comprehensive Cancer Network",
+  "region": "US",
+  "url": "https://www.nccn.org/guidelines/category_1",
+  "match": "NCCN|(?i:National Comprehensive Cancer Network)",
+  "full_text": "link",
+  "terms": "https://nccn.org/guidelines/submissions-licensing-and-permissions/permission-to-cite-or-use-nccn-content-faq",
+  "checked": "2026-12-30",
+  "note_zh": "引用或使用內容須申請；本站只連到指引首頁。",
+  "note_en": "Content use needs permission; we link to the landing page only."
+ },
+ {
+  "id": "asco",
+  "zh": "美國臨床腫瘤學會",
+  "en": "American Society of Clinical Oncology",
+  "region": "US",
+  "url": "https://www.asco.org/guidelines",
+  "match": "(?i:American Society of Clinical Oncology)|\\bASCO\\b",
+  "full_text": "link",
+  "terms": "https://ascopubs.org/about/permissions",
+  "checked": "2026-12-30",
+  "note_zh": "重製依用途申請與計費。",
+  "note_en": "Reproduction by request; fees depend on use."
+ },
+ {
+  "id": "esmo",
+  "zh": "歐洲腫瘤內科學會",
+  "en": "European Society for Medical Oncology",
+  "region": "EU",
+  "url": "https://www.esmo.org/guidelines",
+  "match": "(?i:European Society for Medical Oncology)|\\bESMO\\b",
+  "full_text": "link",
+  "terms": "https://www.esmo.org/terms-of-use/Website-Terms-Conditions",
+  "checked": "2026-12-30",
+  "note_zh": "限個人非商業使用。",
+  "note_en": "Personal non-commercial use only."
+ },
+ {
+  "id": "sign",
+  "zh": "蘇格蘭校際指引網絡",
+  "en": "Scottish Intercollegiate Guidelines Network",
+  "region": "UK",
+  "url": "https://www.sign.ac.uk/guidelines/",
+  "match": "(?i:Scottish Intercollegiate Guidelines)",
+  "full_text": "verbatim",
+  "terms": "https://www.sign.ac.uk/copyright-statement/",
+  "checked": "2026-12-30",
+  "note_zh": "CC BY-NC-ND 4.0：非商業可原樣轉載，不可翻譯或改作。",
+  "note_en": "CC BY-NC-ND 4.0: share unchanged, no translation or adaptation."
+ },
+ {
+  "id": "gold",
+  "zh": "GOLD",
+  "en": "Global Initiative for Chronic Obstructive Lung Disease",
+  "region": "INTL",
+  "url": "https://goldcopd.org",
+  "match": "(?i:Global Initiative for (the Diagnosis.*)?Chronic Obstructive)|(?i:GOLD (report|Report))",
+  "full_text": "unknown"
+ },
+ {
+  "id": "gina",
+  "zh": "GINA",
+  "en": "Global Initiative for Asthma",
+  "region": "INTL",
+  "url": "https://ginasthma.org",
+  "match": "(?i:Global Initiative for Asthma)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "acog",
+  "zh": "美國婦產科醫學會",
+  "en": "American College of Obstetricians and Gynecologists",
+  "region": "US",
+  "url": "https://www.acog.org/clinical/",
+  "match": "(?i:American College of Obstetricians)|\\bACOG\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "rcog",
+  "zh": "英國皇家婦產科學院",
+  "en": "Royal College of Obstetricians and Gynaecologists",
+  "region": "UK",
+  "url": "https://www.rcog.org.uk",
+  "match": "(?i:Royal College of Obstetricians)|(?i:Green-top Guideline)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "aap",
+  "zh": "美國兒科學會",
+  "en": "American Academy of Pediatrics",
+  "region": "US",
+  "url": "https://www.aap.org",
+  "match": "(?i:American Academy of Pediatrics)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "acr",
+  "zh": "美國風濕病學會",
+  "en": "American College of Rheumatology",
+  "region": "US",
+  "url": "https://rheumatology.org/clinical-practice-guidelines",
+  "match": "(?i:American College of Rheumatology)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "eular",
+  "zh": "歐洲風濕病聯盟",
+  "en": "EULAR",
+  "region": "EU",
+  "url": "https://www.eular.org/recommendations-home",
+  "match": "\\bEULAR\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "easl",
+  "zh": "歐洲肝臟研究學會",
+  "en": "European Association for the Study of the Liver",
+  "region": "EU",
+  "url": "https://easl.eu",
+  "match": "(?i:European Association for the Study of the Liver)|\\bEASL\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "aasld",
+  "zh": "美國肝病研究學會",
+  "en": "American Association for the Study of Liver Diseases",
+  "region": "US",
+  "url": "https://www.aasld.org",
+  "match": "(?i:American Association for the Study of Liver)|\\bAASLD\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "apasl",
+  "zh": "亞太肝臟研究學會",
+  "en": "Asian Pacific Association for the Study of the Liver",
+  "region": "INTL",
+  "url": "https://www.apasl.info",
+  "match": "\\bAPASL\\b|(?i:Asian[- ]Pacific Association for the Study of the Liver)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "acg",
+  "zh": "美國胃腸科學院",
+  "en": "American College of Gastroenterology",
+  "region": "US",
+  "url": "https://gi.org/clinical-guidelines/",
+  "match": "(?i:American College of Gastroenterology)|\\bACG\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "aga",
+  "zh": "美國胃腸病學會",
+  "en": "American Gastroenterological Association",
+  "region": "US",
+  "url": "https://gastro.org/clinical-guidance/",
+  "match": "(?i:American Gastroenterological Association)|\\bAGA\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "ats",
+  "zh": "美國胸腔學會",
+  "en": "American Thoracic Society",
+  "region": "US",
+  "url": "https://site.thoracic.org/about-us/news/official-ats-documents",
+  "match": "(?i:American Thoracic Society)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "ers",
+  "zh": "歐洲呼吸學會",
+  "en": "European Respiratory Society",
+  "region": "EU",
+  "url": "https://www.ersnet.org",
+  "match": "(?i:European Respiratory Society)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "bts",
+  "zh": "英國胸腔學會",
+  "en": "British Thoracic Society",
+  "region": "UK",
+  "url": "https://www.brit-thoracic.org.uk",
+  "match": "(?i:British Thoracic Society)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "sccm",
+  "zh": "美國重症醫學會",
+  "en": "Society of Critical Care Medicine",
+  "region": "US",
+  "url": "https://www.sccm.org",
+  "match": "(?i:(?<!Korean )(?<!Spanish )(?<!Chinese )(?<!Indian )(?<!Turkish )Society of Critical Care Medicine(?! and Coronary))|(?i:Surviving Sepsis)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "endo",
+  "zh": "美國內分泌學會",
+  "en": "Endocrine Society",
+  "region": "US",
+  "url": "https://www.endocrine.org/clinical-practice-guidelines",
+  "match": "(?i:^(?!.*(European|British|Korean|Brazilian|Indian|Italian|Japan|French|Turkish|Chinese) Endocrine Society).*\\bEndocrine Society\\b(?! of (Australia|India)))",
+  "full_text": "unknown"
+ },
+ {
+  "id": "aua",
+  "zh": "美國泌尿科醫學會",
+  "en": "American Urological Association",
+  "region": "US",
+  "url": "https://www.auanet.org/guidelines-and-quality/guidelines",
+  "match": "\\bAUA\\b|(?i:American Urological Association)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "eau",
+  "zh": "歐洲泌尿科學會",
+  "en": "European Association of Urology",
+  "region": "EU",
+  "url": "https://uroweb.org/guidelines",
+  "match": "(?i:European Association of Urology)|\\bEAU\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "ash",
+  "zh": "美國血液學會",
+  "en": "American Society of Hematology",
+  "region": "US",
+  "url": "https://www.hematology.org",
+  "match": "(?i:American Society of Hematology)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "bsh",
+  "zh": "英國血液學會",
+  "en": "British Society for Haematology",
+  "region": "UK",
+  "url": "https://b-s-h.org.uk/guidelines",
+  "match": "(?i:British Society for Haematology)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "aan",
+  "zh": "美國神經學學會",
+  "en": "American Academy of Neurology",
+  "region": "US",
+  "url": "https://www.aan.com",
+  "match": "(?i:American Academy of Neurology)",
+  "full_text": "unknown"
+ },
+ {
+  "id": "espen",
+  "zh": "歐洲臨床營養與代謝學會",
+  "en": "ESPEN",
+  "region": "EU",
+  "url": "https://www.espen.org",
+  "match": "\\bESPEN\\b",
+  "full_text": "unknown"
+ },
+ {
+  "id": "ctfphc",
+  "zh": "加拿大預防保健工作小組",
+  "en": "Canadian Task Force on Preventive Health Care",
+  "region": "CA",
+  "url": "https://canadiantaskforce.ca",
+  "match": "(?i:Canadian Task Force on Preventive)",
+  "full_text": "unknown"
+ }
+]

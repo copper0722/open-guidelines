@@ -1,0 +1,12 @@
+name: 補授權規則 Reuse terms
+description: 發布單位准不准轉載、翻譯 Whether an issuer allows sharing or translation
+labels: [licence]
+body:
+  - type: input
+    attributes: {label: 發布單位 Issuer}
+    validations: {required: true}
+  - type: input
+    attributes: {label: 官方條款網址 Official terms URL}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: 條款怎麼說 What the terms say}

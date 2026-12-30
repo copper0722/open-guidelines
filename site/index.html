@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>臨床指引公開目錄</title>
+<meta name="description" content="免費、非商業的臨床指引目錄：每週更新，查得到書目、官方連結與各單位的轉載規則。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="alternate" type="application/rss+xml" title="最近更新" href="feed.xml">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<header>
+  <div class="wrap bar">
+    <a class="name" href="#/" data-i="name">臨床指引公開目錄</a>
+    <nav aria-label="主選單">
+      <a href="#/" data-nav="list" data-i="nav_list">查指引</a>
+      <a href="#/issuers" data-nav="issuers" data-i="nav_issuers">發布單位</a>
+      <a href="#/about" data-nav="about" data-i="nav_about">關於與參與</a>
+      <button id="lang" type="button" lang="en">English</button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1"><p class="muted" id="loading">載入中</p></main>
+<footer><div class="wrap" id="foot"></div></footer>
+<noscript><p class="wrap">這個網站需要 JavaScript。也可以直接<a href="data/guidelines.jsonl">下載完整資料</a>。</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
