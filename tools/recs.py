@@ -12,7 +12,7 @@ import argparse, datetime, json, pathlib, re, sys, time, unicodedata
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from update import ROOT, call
+from update import ROOT, VET, call
 
 SKIPSEC=re.compile(r'(?i)method|search strateg|grading|grade system|strength of|level of evidence|disclos|conflict|acknowledg|abbreviat|fund|author|future|research|limitation|dissemin|introduction|background|copyright|supplement|scope|implementation|how to use')
 ACT=r'(?:(?:strongly|conditionally|therefore|also|weakly)\s+)*(?:recommends?|suggests?|advises?)'
@@ -122,7 +122,7 @@ def main():
     for f in (ROOT / "data/pubmed").glob("*.jsonl"):
         for l in f.read_text(encoding="utf-8").splitlines():
             r = json.loads(l)
-            if r.get("pmcid") and not (r.get("retracted") or r.get("retracted_by")) and not (out / f"{r['pmid']}.json").exists() \
+            if r.get("pmcid") and not VET.search(r["journal"]) and not (r.get("retracted") or r.get("retracted_by")) and not (out / f"{r['pmid']}.json").exists() \
                     and (r["pmid"] in o.pmid if o.pmid else r.get("added", "") >= since):
                 want[r["pmcid"]] = r
     ids, n = sorted(want), 0

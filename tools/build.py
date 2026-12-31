@@ -6,6 +6,9 @@
 """
 import datetime, html, json, pathlib, re, shutil, sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from update import VET
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, DIST = ROOT / "data", ROOT / "dist"
 REPO = "https://github.com/copper0722/open-guidelines"
@@ -13,7 +16,6 @@ SITE = "https://copper0722.github.io/open-guidelines/"
 # Bibliographic fields only. Adding a field that could carry guideline text must be a deliberate change here.
 PUBMED_KEYS = {"pmid", "title", "title_orig", "journal", "year", "added", "lang", "groups", "doi", "pmcid", "nbk", "book_title", "specialties",
                "erratum", "retracted_by", "retracted", "updated_by", "updates", "concern", "republished_in"}
-VET = re.compile(r"(?i)\bvet\b|feline|\banim (hosp|pract)|tierarztl|poult sci")  # veterinary journals: animal doses must not turn up here
 REC_KEYS = {"pmid", "licence", "licence_url", "source", "checked", "items"}
 CC = r"https://creativecommons\.org/(licenses/by(-nc)?(-nd|-sa)?/[234]\.\d(/igo)?|publicdomain/zero/1\.0)/"
 MANUAL_KEYS = {"id", "title", "title_en", "issuers", "year", "url", "specialties", "checked", "added"}

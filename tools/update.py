@@ -13,6 +13,8 @@ import urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import xml.etree.ElementTree as ET
 
+VET = re.compile(r"(?i)\bvet\b|feline|\banim (hosp|pract)|tierarztl|poult sci")  # veterinary journals: animal doses must not turn up here
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "pubmed"
 API = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
