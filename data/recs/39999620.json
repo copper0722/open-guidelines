@@ -6,7 +6,7 @@
  "checked": "2026-12-31",
  "items": [
   {
-   "text": "12) It is recommended to maintain primary antifungal prophylaxis for the duration of intense immunosuppression (strong recommendation, high-quality evidence, GRADE)., The decision to discontinue antifungal prophylaxis should be individualized, taking into account neutrophil recovery (> 0.5 × 10⁹/L) and tapering of the dose of immunosuppressive drugs used in graft-versus-host disease.,"
+   "text": "12) It is recommended to maintain primary antifungal prophylaxis for the duration of intense immunosuppression (strong recommendation, high-quality evidence, GRADE)., The decision to discontinue antifungal prophylaxis should be individualized, taking into account neutrophil recovery (> 0.5 × 10⁹/L) and tapering of the dose of immunosuppressive drugs used in graft-versus-host disease."
   },
   {
    "text": "13) For patients at high-risk for invasive lung aspergillosis who do not receive primary antifungal prophylaxis against filamentous fungi, serum-based galactomannan antigen testing, within a serial measurement protocol (two or three times per week), is recommended for early detection and/or diagnosis of invasive lung aspergillosis",
@@ -21,7 +21,23 @@
    "grade": "strong recommendation, moderate-quality evidence, GRADE"
   },
   {
+   "text": "17) High-resolution/thin-slice Computed Tomography (CT) of the chest is recommended whenever there is clinical suspicion of invasive lung aspergillosis, regardless of the results of chest radiography",
+   "grade": "strong recommendation, high-quality evidence, GRADE"
+  },
+  {
+   "text": "18) Routine use of contrast-enhanced chest CT is not recommended for suspected invasive lung aspergillosis",
+   "grade": "strong recommendation, high-quality evidence, GRADE"
+  },
+  {
    "text": "20) For patients at high-risk for invasive lung aspergillosis with clinical findings of hemoptysis, it is recommended to perform arterial phase CT angiography to identify the possible site of vessel erosion",
+   "grade": "strong recommendation, moderate-quality evidence, GRADE"
+  },
+  {
+   "text": "22. For suspected invasive lung aspergillosis, bronchoscopy with bronchoalveolar lavage* is recommended",
+   "grade": "strong recommendation, moderate-quality evidence, GRADE"
+  },
+  {
+   "text": "25. For patients at high-risk for invasive lung aspergillosis, it is recommended to routinely perform direct microscopic examination and mycological culture of respiratory tract samples (like induced sputum, tracheal aspirates, bronchoalveolar lavage) to recover the possible etiological agent involved in the infectious process",
    "grade": "strong recommendation, moderate-quality evidence, GRADE"
   },
   {

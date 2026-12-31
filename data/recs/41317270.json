@@ -87,6 +87,10 @@
    "grade": "I, A"
   },
   {
+   "text": "Oncotype DX®, MammaPrint®, and EndoPredict® can be useful to guide adjuvant treatment in postmenopausal patients or those > 50 years old with node-negative tumors or who have 1–3 positive nodes",
+   "grade": "I, A; I, A; II, B"
+  },
+  {
    "text": "In addition, Prosigna® may be used as a standard option in postmenopausal patients with node-negative tumors",
    "grade": "II, A"
   },
@@ -214,6 +218,10 @@
   {
    "text": "For those with pCR, adjuvant anti-HER2 therapy with trastuzumab should be administered until a full year of total anti-HER2 therapy has been completed",
    "grade": "I, A"
+  },
+  {
+   "text": "Patients with node-positive disease at diagnosis may receive adjuvant pertuzumab added to trastuzumab, as suggested by the results of the APHINITY trial",
+   "grade": "II, B"
   },
   {
    "text": "Nevertheless, when upfront surgery and adjuvant CT is the preferred option, the regimen should include an anthracycline and a taxane (I, B), although a taxane/cyclophosphamide or taxane/platinum combination can represent a good alternative in patients with potential cardiac toxicity (I, B)."

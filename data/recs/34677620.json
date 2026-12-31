@@ -46,6 +46,9 @@
    "grade": "No recommendation, low certainty of evidence"
   },
   {
+   "text": "In cardiac surgery, the point estimate for mortality favours the use of fibrinogen, however, the number of events is small, resulting in very serious imprecision (RR 0.44, 95% CI 0.17–1.19; RD − 2.9% 95% CI − 4.3 to 1, low certainty)."
+  },
+  {
    "text": "We make no recommendation for a restrictive plasma versus a liberal plasma transfusion strategy for non-massively bleeding patients with or without coagulopathy",
    "grade": "No recommendation, low certainty evidence"
   },
@@ -74,6 +77,9 @@
   {
    "text": "We make no recommendation regarding the use of TXA in critically ill patients non-traumatic intracranial hemorrhage",
    "grade": "No recommendation, moderate certainty"
+  },
+  {
+   "text": "Two RCTs evaluating the use of TXA for postpartum hemorrhage found a small reduction in risk of death from hemorrhage (RR 0.81, 95% CI 0.65–1; RD − 0.4%, 95% CI − 0.7 to 0, high certainty) with no effect on overall mortality (RR 0.88, 95% CI 0.54–1.05; RD − 0.3%, 95% CI − 0.7 to 0.1; high certainty) or hysterectomy (RR 0.93, 95% CI 0.46–1.89; RD − 0.2%, 95% CI − 1.9 to 3.1; high certainty)."
   }
  ]
 }

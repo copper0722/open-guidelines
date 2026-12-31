@@ -73,11 +73,35 @@
    "grade": "Class: I, Level of Evidence: A"
   },
   {
-   "text": "Recommendation 17: Oral testosterone formulations, subcutaneous testosterone pellets (compounded implants and manipulated gel formulations are not recommended for the treatment of male hypogonadism in Brazil, given the absence of approved formulations with validated and consistent pharmacokinetics.",
-   "grade": "Class: III, Level of Evidence: B"
+   "text": "Alternatives such as clomiphene citrate, aromatase inhibitors, or gonadotropins should be considered",
+   "grade": "Class: I; Level of Evidence: B"
+  },
+  {
+   "text": "Men with elevated hematocrit should undergo further evaluation before considering TRT",
+   "grade": "Class: IIa; Level of Evidence: B"
+  },
+  {
+   "text": "In patients with mild to moderate, or treated, OSA, TRT may be considered with close monitoring",
+   "grade": "Class: IIa; Level of Evidence: B"
+  },
+  {
+   "text": "Urological evaluation is recommended before initiation, along with ongoing symptom monitoring",
+   "grade": "Class: IIb; Level of Evidence: C"
   },
   {
    "text": "TRT should be avoided or used with extreme caution in patients with decompensation or severe heart failure (NYHA Class III or IV)."
+  },
+  {
+   "text": "Although some studies suggest that TRT benefits men with stable heart failure, its safety in decompensated cases has not been established",
+   "grade": "Class: IIa; Level of Evidence: C"
+  },
+  {
+   "text": "Venous Thromboembolism and Thrombophilia: Despite recent studies not showing a significantly increased risk, caution is advised in patients with a history of venous thromboembolism or known thrombophilic disorders, with individualized assessment",
+   "grade": "Class: IIb; Level of Evidence: C"
+  },
+  {
+   "text": "The decision should be multidisciplinary, with informed consent and rigorous PSA monitoring.",
+   "grade": "Class: IIb; Level of Evidence: C"
   },
   {
    "text": "Recommendation 21: Men with testosterone deficiency who are interested in fertility should have a reproductive health evaluation performed prior to treatment",

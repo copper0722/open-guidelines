@@ -6,40 +6,16 @@
  "checked": "2026-12-31",
  "items": [
   {
-   "text": "Any IRP should consider the comorbidities that could hinder a patient’s progress or participation, apply the concept of a multi-speciality integrated service model with multiprofessional/interdisciplinary teams and provide individualized care, taking activity limitations and participation restrictions into account at all stages of COVID-19 illness.,",
-   "grade": "SoR: A, SoE: IV"
-  },
-  {
    "text": "It is recommended that the PRM physician working in rehabilitation settings has the skills and knowledge to promptly diagnose COVID-19 in their patients receiving rehabilitation for other conditions through constant surveillance.",
    "grade": "SoR: A, SoE: IV"
-  },
-  {
-   "text": "It is recommended that the PRM physician has the knowledge and skills to identify and make the preliminary diagnosis of all the medical complications of COVID-19 in an acute hospital and community setting, and provide the proper diagnosis of PCC.,",
-   "grade": "SoR: A, SoE: IV"
-  },
-  {
-   "text": "It is recommended that the PRM physician has specific expertise in undertaking prompt baseline investigations and ruling out life-threatening conditions in patients with PCC.,",
-   "grade": "SoR: B, SoE: IV"
   },
   {
    "text": "It is recommended that the PRM physician joins the community care programmes for PCC patients and is involved in a closer follow-up for these patients to suspect, diagnose and manage any body function (e.g. either mental, sensory, autonomic or neuromuscular and movement-related) impairment or delayed return to vocational activity arising from PCC.",
    "grade": "SoR: A, SoE: IV"
   },
   {
-   "text": "It is recommended that the PRM physician ensures adequate activities and interventions in the acute setting to prevent complications during the acute phase of COVID-19 by supporting/leading the existing acute interdisciplinary/multi-professional team caring for the patients.,",
-   "grade": "SoR: A, SoE: IV"
-  },
-  {
-   "text": "It is recommended that the PRM physician uses the International Classification of Functioning, Disability, and Health (ICF) framework developed by the WHO to measure the effects of PCC on patients’ physical, cognitive, emotional, and general well-being.,",
-   "grade": "SoR: A, SoE: IV"
-  },
-  {
    "text": "It is recommended that the PRM physician establishes a multi-specialty integrated service model for the care of PCC patients (including specialties such as internal medicine, pulmonology, cardiology, neurology, and neuropsychiatry) in inpatient and outpatient settings., ⁻",
    "grade": "SoR: A, SoE:IV"
-  },
-  {
-   "text": "It is recommended that the PRM physician, within the multi-specialty integrated service model, specifies the aims and procedures for rehabilitation intervention to provide holistic, long-term care with monitoring of rehabilitation interventions and evaluating outcome measures of PCC patients.,",
-   "grade": "SoR: A, SoE: IV"
   },
   {
    "text": "It is recommended that the PRM physician consider using self-management tools such as leaflets, information videos, workshops, lectures and webinars to promote positive physical and mental well-being in patients with PCC.⁻",
@@ -52,6 +28,26 @@
   {
    "text": "It is recommended that the PRM physician, together with the multi-professional team, have adequate theoretical knowledge, clinical skills, and therapeutic equipment for clinical and functional assessment to provide a base for planning and early performing a patient-tailored rehabilitation intervention through all stages of COVID-19.⁻",
    "grade": "SoR: A, SoE: IV"
+  },
+  {
+   "text": "It is recommended that the PRM physician provides Individual rehabilitation projects for COVID-19 patients, starting as early as possible, considering exercise tolerance, with the aim of preventing the vicious cycle of asthenia, respiratory muscle weakness and progressive respiratory failure.",
+   "grade": "SoR: A; SoE: II"
+  },
+  {
+   "text": "It is recommended that the PRM physician prescribes telerehabilitation programs for persons with COVID-19, not only in the outpatient but also in the inpatient setting, to maximize rehabilitation professionals’ safety while ensuring healthcare delivery.",
+   "grade": "SoR: B; SoE: IV"
+  },
+  {
+   "text": "It is recommended that the PRM physician carefully plans the amount and intensity of rehabilitation in the COVID-19 acute phase, keeping in mind that the greater the frequency and duration of intervention, the higher the mobility improvement at hospital discharge and the probability of discharge home.",
+   "grade": "SoR: B; SoE: IV"
+  },
+  {
+   "text": "It is recommended that the PRM physician prescribes exercise protocols comprehensive of a home program to maintain the physical functional performance of patients with COVID-19 throughout the hospital stay and after discharge.",
+   "grade": "SoR: B; SoE: IV"
+  },
+  {
+   "text": "It is recommended that the PRM physician provides a comprehensive clinical and functional monitoring of adults with moderate-severe COVID-19 for a minimum of 12 months to develop specific rehabilitation strategies for patients who exhibit a low functional status and pre-admission frailty, comorbidity, female gender, advanced age, active smoking, severe infection at onset, PaO2/FiO2 ratio <324, BMI ≥33 Kg/m2 at admission to the emergency department, or post-intensive care syndrome.⁻",
+   "grade": "SoR: A; SoE: IV"
   }
  ]
 }

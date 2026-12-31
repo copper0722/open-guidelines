@@ -38,106 +38,171 @@
    "grade": "Strong; Low"
   },
   {
-   "text": "We recommend that any patient with persistently elevated cholestatic liver biochemistry (raised ALP or GGT) without an alternative cause should have autoantibodies checked for anti-mitochondrial (AMA) and anti-nuclear (ANA) reactivity. (Strong;"
+   "text": "We recommend that any patient with persistently elevated cholestatic liver biochemistry (raised ALP or GGT) without an alternative cause should have autoantibodies checked for anti-mitochondrial (AMA) and anti-nuclear (ANA) reactivity.",
+   "grade": "Strong; High"
   },
   {
-   "text": "We recommend that the presence of AMA (>1 in 40) or highly PBC-specific ANA, in the appropriate context of cholestatic liver biochemistry, without alternative explanation, is usually sufficient for confidently reaching the diagnosis of PBC. (Strong;"
+   "text": "We recommend that the presence of AMA (>1 in 40) or highly PBC-specific ANA, in the appropriate context of cholestatic liver biochemistry, without alternative explanation, is usually sufficient for confidently reaching the diagnosis of PBC.",
+   "grade": "Strong; High"
   },
   {
-   "text": "We recommend all patients with suspected PBC should have a baseline abdominal ultrasound as part of their assessment. (Strong;"
+   "text": "We recommend all patients with suspected PBC should have a baseline abdominal ultrasound as part of their assessment.",
+   "grade": "Strong; High"
   },
   {
-   "text": "We recommend liver biopsy is not usually required in the diagnosis of PBC or for monitoring of disease progression unless its use is within the context of clinical trials. (Strong;"
+   "text": "We recommend liver biopsy is not usually required in the diagnosis of PBC or for monitoring of disease progression unless its use is within the context of clinical trials.",
+   "grade": "Strong; High"
   },
   {
    "text": "We recommend there are a range of non-invasive tools to stage and monitor disease progression."
   },
   {
-   "text": "We recommend that, in the presence of cholestatic serum liver tests but an absence of diagnostic autoantibodies, the confirmation of PBC requires a liver biopsy. (Strong;"
+   "text": "There is no consensus as to what is the optimal strategy, but clinicians should be aware of an evolving likely clinical utility.",
+   "grade": "Strong; Moderate"
   },
   {
-   "text": "We recommend that liver biopsy can be considered if there is a clinical suspicion of co-existing disease (eg, additional injury from non-alcoholic fatty liver disease (NAFLD), viral hepatitis or alcohol use) or the presence of overlapping autoimmune hepatitis, either at diagnosis or during follow-up. (Strong;"
+   "text": "We recommend that, in the presence of cholestatic serum liver tests but an absence of diagnostic autoantibodies, the confirmation of PBC requires a liver biopsy.",
+   "grade": "Strong; Moderate"
+  },
+  {
+   "text": "We recommend that liver biopsy can be considered if there is a clinical suspicion of co-existing disease (eg, additional injury from non-alcoholic fatty liver disease (NAFLD), viral hepatitis or alcohol use) or the presence of overlapping autoimmune hepatitis, either at diagnosis or during follow-up.",
+   "grade": "Strong; Moderate"
+  },
+  {
+   "text": "During follow-up, patients should be monitored clinically, and we suggest testing considered for the development of associated autoimmune conditions including celiac, thyroid disease and Sjögren’s syndrome based on clinical need.",
+   "grade": "Weak; Moderate"
   },
   {
    "text": "We recommend that there is no substantiated evidence that the hyperlipidaemia of PBC is associated with an elevated cardiac risk, and a patient’s need for lipid-lowering therapy should be evaluated using cardiovascular risk assessment, focusing on identification of patients with PBC and metabolic syndrome (with high cholesterol, low HDL cholesterol and high low-density lipoprotein (LDL) cholesterol levels)."
   },
   {
-   "text": "We recommend all patients with PBC should be offered structured life-long follow-up, recognising that different patients have different disease courses and may require different intensity of follow-up. (Strong;"
+   "text": "There is no added contraindication to the use of HMG-CoA reductase inhibitors in patients with PBC.",
+   "grade": "Strong; Low"
+  },
+  {
+   "text": "We recommend all patients with PBC should be offered structured life-long follow-up, recognising that different patients have different disease courses and may require different intensity of follow-up.",
+   "grade": "Strong; Moderate"
+  },
+  {
+   "text": "To identify those at greatest risk of disease progression, we recommend that all patients have individualised risk stratification using biochemical response indices following 1 year of UDCA therapy.",
+   "grade": "Strong; High"
+  },
+  {
+   "text": "Prospective research is required to better evaluate risk stratification tools, but we suggest that UDCA treated patients with an ALP >1.67 x ULN and/or elevated bilirubin <2 x ULN represent a group of high-risk patients in whom there is randomised controlled trial evidence for the addition of second-line therapy.",
+   "grade": "Weak; Moderate"
+  },
+  {
+   "text": "Low-risk patients can be considered to be those without cirrhosis who have an ALP <1.67 x ULN and a normal bilirubin.",
+   "grade": "Weak; Moderate"
   },
   {
    "text": "We suggest that care provision should involve a partnership between patients, primary care and hospital-led specialty medicine."
   },
   {
-   "text": "We suggest that patients with non-cirrhotic, UDCA-responsive disease without high symptom burden may have disease that, in the context of appropriate service configuration and agreed care pathways, can be led from primary care. (Weak;"
+   "text": "Care delivery for an individual patient should encompass patient risk assessment, symptom burden as well as how local services are configured.",
+   "grade": "Weak; Low"
+  },
+  {
+   "text": "We suggest that patients with non-cirrhotic, UDCA-responsive disease without high symptom burden may have disease that, in the context of appropriate service configuration and agreed care pathways, can be led from primary care.",
+   "grade": "Weak; Low"
   },
   {
    "text": "We recommend that oral UDCA at 13–15 mg/kg/day is used as the first-line pharmacotherapy in all patients with PBC."
   },
   {
+   "text": "If tolerated, treatment should usually be life-long.",
+   "grade": "Strong; High"
+  },
+  {
    "text": "We recommend, in keeping with the NICE evaluation of OCA, that the addition of OCA for patients with an inadequate response to UDCA, or intolerant of UDCA, is considered."
   },
   {
-   "text": "We recommend dose adjustment in patients with advanced liver disease as per the drug label, and careful evaluation of potential benefits and risks, as well as monitoring, in patients with very advanced liver disease (Child Pugh A liver disease with portal hypertension;"
+   "text": "We recommend dose adjustment in patients with advanced liver disease as per the drug label, and careful evaluation of potential benefits and risks, as well as monitoring, in patients with very advanced liver disease (Child Pugh A liver disease with portal hypertension; Child Pugh B and C liver disease).",
+   "grade": "Strong; Low"
   },
   {
    "text": "We recommend all patients should be evaluated for the presence of symptoms, particularly fatigue and itch."
   },
   {
-   "text": "We recommend, given the safety profile of bile acid resins, that cholestyramine remains the first-line therapy for pruritus and should be taken separately to UDCA to avoid interaction. (Strong;"
+   "text": "Clinicians should recognise that the severity of symptoms does not correlate with stage of disease.",
+   "grade": "Strong; Moderate"
   },
   {
-   "text": "We recommend that rifampicin can be a safe and effective second-line therapy for pruritus; prescribers must, however, evaluate the risks and benefits of use and ensure appropriate monitoring for side effects. (Strong;"
+   "text": "We recommend, given the safety profile of bile acid resins, that cholestyramine remains the first-line therapy for pruritus and should be taken separately to UDCA to avoid interaction.",
+   "grade": "Strong; Low"
   },
   {
-   "text": "We recommend that alternative causes of fatigue should be sought and treated. (Strong;"
+   "text": "We recommend that rifampicin can be a safe and effective second-line therapy for pruritus; prescribers must, however, evaluate the risks and benefits of use and ensure appropriate monitoring for side effects.",
+   "grade": "Strong; Moderate"
   },
   {
-   "text": "We suggest that patients with symptoms resistant to medical therapy should be referred for specialist management regardless of disease severity. (Weak;"
+   "text": "We recommend that alternative causes of fatigue should be sought and treated.",
+   "grade": "Strong; Moderate"
   },
   {
-   "text": "We recommend that, in patients where cirrhosis is suspected, HCC surveillance should be carried out according to NICE guidelines. (Strong;"
+   "text": "We suggest that patients with symptoms resistant to medical therapy should be referred for specialist management regardless of disease severity.",
+   "grade": "Weak; Moderate"
   },
   {
-   "text": "We recommend that patients with suspected portal hypertension should be screened for gastro-oesophageal varices according to BSG guidelines. (Strong;"
+   "text": "We recommend that, in all patients with bilirubin >50 µmol/L (including those treated with UDCA) or evidence of decompensated liver disease, consideration should be made regarding suitability for liver transplantation through discussion with a hepatologist linked to a liver transplant programme.",
+   "grade": "Strong; High"
   },
   {
-   "text": "We recommend that ascites and hepatic encephalopathy should be treated as in standard practice. (Strong;"
+   "text": "We recommend that, in patients where cirrhosis is suspected, HCC surveillance should be carried out according to NICE guidelines.",
+   "grade": "Strong; Moderate"
   },
   {
-   "text": "We recommend that liver transplantation can be an effective treatment for advanced PBC and eligibility should be assessed in line with national guidelines. (Strong;"
+   "text": "We recommend that patients with suspected portal hypertension should be screened for gastro-oesophageal varices according to BSG guidelines.",
+   "grade": "Strong; Moderate"
   },
   {
-   "text": "We recommend that pruritus refractory to all medical therapy can be an indication for liver transplantation in highly selected patients regardless of disease stage. (Strong;"
+   "text": "We recommend that ascites and hepatic encephalopathy should be treated as in standard practice.",
+   "grade": "Strong; Moderate"
   },
   {
-   "text": "We recommend that fatigue is not an indication for liver transplantation in patients not meeting established UK liver transplant minimal listing criteria. (Strong;"
+   "text": "We recommend that liver transplantation can be an effective treatment for advanced PBC and eligibility should be assessed in line with national guidelines.",
+   "grade": "Strong; Moderate"
+  },
+  {
+   "text": "We recommend that pruritus refractory to all medical therapy can be an indication for liver transplantation in highly selected patients regardless of disease stage.",
+   "grade": "Strong; High"
+  },
+  {
+   "text": "We recommend that fatigue is not an indication for liver transplantation in patients not meeting established UK liver transplant minimal listing criteria.",
+   "grade": "Strong; Moderate"
   },
   {
    "text": "We recommend that all patients with PBC should have a risk assessment for osteoporosis."
   },
   {
-   "text": "We suggest that biochemical evidence of marked hepatitic activity (transaminases >5 x ULN), alongside elevated IgG concentrations, are most relevant in considering who should have a liver biopsy. (Weak;"
+   "text": "Treatment and follow-up should be according to national guidelines.",
+   "grade": "Strong; High"
   },
   {
-   "text": "We suggest that the presence of severe interface hepatitis in the correct context is usually required to initiate immunosuppression after the risks and benefits of treatment, particularly with corticosteroids, have been discussed with the patient. (Weak;"
+   "text": "We suggest that biochemical evidence of marked hepatitic activity (transaminases >5 x ULN), alongside elevated IgG concentrations, are most relevant in considering who should have a liver biopsy.",
+   "grade": "Weak; Moderate"
+  },
+  {
+   "text": "We suggest that the presence of severe interface hepatitis in the correct context is usually required to initiate immunosuppression after the risks and benefits of treatment, particularly with corticosteroids, have been discussed with the patient.",
+   "grade": "Weak; Moderate"
   },
   {
    "text": "We recommend specialist advice as appropriate for pregnant patients with PBC, including guidance over use of UDCA and treatment of pruritus."
   },
   {
-   "text": "We recommend patients with features to suggest advanced liver disease have pre-conception counselling and subsequent interdisciplinary specialist monitoring during pregnancy. (Strong;"
+   "text": "While data regarding UDCA in pregnancy are limited, we recommend that expert practice is to continue use peri-conception, peri-partum and post-partum.",
+   "grade": "Strong; Moderate"
   },
   {
-   "text": "We recommend that the relatives of patients with PBC do not need to be routinely screened for PBC. (Strong;"
+   "text": "We recommend patients with features to suggest advanced liver disease have pre-conception counselling and subsequent interdisciplinary specialist monitoring during pregnancy.",
+   "grade": "Strong; Moderate"
+  },
+  {
+   "text": "We recommend that the relatives of patients with PBC do not need to be routinely screened for PBC.",
+   "grade": "Strong; Moderate"
   },
   {
    "text": "We therefore advise that a patient with profound psychological distress associated with fatigue should be referred to appropriate psychological services for assessment."
-  },
-  {
-   "text": "We recommend that patients with PBC should be offered the chance to seek support from patient support groups. (Strong;"
-  },
-  {
-   "text": "We recommend that clinicians caring for patients with PBC should consider introducing clinical audit tools to document and improve the quality of care delivered to patients. (Strong;"
   }
  ]
 }

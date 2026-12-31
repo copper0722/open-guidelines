@@ -6,6 +6,21 @@
  "checked": "2026-12-31",
  "items": [
   {
+   "text": "To decrease TTT in patients with a positive blood culture, the panel recommends that clinical laboratories implement rapid diagnostics (Evidence quality: Moderate; Recommendation strength: Strong) in combination with a comprehensive plan to actively communicate the actionable test result(s) (Evidence quality: Strong; Recommendation strength: Strong)."
+  },
+  {
+   "text": "To decrease the hospital LOS in hospitalized patients with a positive blood culture, the panel recommends that clinical laboratories implement rapid diagnostic tests (Evidence quality: Low; Recommendation strength: Strong) in combination with a comprehensive plan to actively communicate the test result(s) (Evidence quality: Moderate; Recommendation strength: Strong)."
+  },
+  {
+   "text": "To decrease the LOS in the ICU for patients with a positive blood culture, the panel suggests that clinical laboratories implement rapid diagnostic tests (Evidence quality: Moderate; Recommendation strength: Strong) with OR without the healthcare organization implementing a comprehensive plan to actively communicate the actionable test result(s) (Evidence quality: Moderate; Recommendation strength: Weak)."
+  },
+  {
+   "text": "To decrease the infection-related LOS for patients with a positive blood culture, the panel recommends that clinical laboratories implement rapid diagnostic tests (Evidence quality: Moderate; Recommendation strength: Strong) in combination with a comprehensive plan to actively communicate the test result(s) (Evidence quality: Moderate; Recommendation strength: Strong)."
+  },
+  {
+   "text": "To decrease non-specific mortality of patients with a positive blood culture, the panel suggests that clinical laboratories implement rapid diagnostic tests (Evidence quality: Low; Recommendation strength: Weak) in combination with a comprehensive plan to actively communicate the actionable test result(s) (Evidence quality: Low; Recommendation strength: Weak)."
+  },
+  {
    "text": "As an answer to the PICO question, the expert committee recommended using rapid diagnostic tests combined with active communication to decrease the time to targeted therapy and length of stay",
    "grade": "strong recommendation"
   },

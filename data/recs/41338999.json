@@ -6,37 +6,71 @@
  "checked": "2026-12-31",
  "items": [
   {
-   "text": "Recommendation 1: We suggest that sex assignment is determined shortly after birth, following the completion of necessary medical examinations. (Strength of recommendation: Weak;"
+   "text": "Recommendation 1: We suggest that sex assignment is determined shortly after birth, following the completion of necessary medical examinations.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: expert opinion"
   },
   {
-   "text": "Recommendation 2: We suggest that rapid genetic testing before sex assignment may be useful for identifying the etiology in certain DSD conditions and should be considered in these cases. (Strength of recommendation: Weak;"
+   "text": "Recommendation 2: We suggest that rapid genetic testing before sex assignment may be useful for identifying the etiology in certain DSD conditions and should be considered in these cases.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Expert opinion"
   },
   {
    "text": "Recommendation 3: We recommend that healthcare providers explain the possibility of DSD and the necessity of further evaluation to determine appropriate sex assignment, while refraining from hastily communicating preliminary assigned sex."
   },
   {
-   "text": "Recommendation 4: We suggest deferring sex assignment when the external genitalia differ from typical male/female development in terms of gonadal position, penile/clitoral size, location of the urethral opening, degree of scrotal formation/labial fusion, and presence of vaginal opening. (Strength of recommendation: Weak;"
+   "text": "Information should be provided with sensitivity to the family’s psychological state, and stigmatizing terminology or behavior should be avoided during consultations.",
+   "grade": "Strength of recommendation: Strong; Quality of evidence: Expert opinion"
   },
   {
-   "text": "Recommendation 5a: We recommend endocrinological stimulation tests and genetic testing according to the suspected condition for diagnosing DSD. (Strength of recommendation: Strong;"
+   "text": "Recommendation 4: We suggest deferring sex assignment when the external genitalia differ from typical male/female development in terms of gonadal position, penile/clitoral size, location of the urethral opening, degree of scrotal formation/labial fusion, and presence of vaginal opening.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Expert opinion"
   },
   {
-   "text": "Recommendation 5b: We suggest that the utility of laparoscopy and gonadal biopsy is limited in diagnosing DSD and should be carefully considered according to the suspected condition. (Strength of recommendation: Weak;"
+   "text": "Recommendation 5a: We recommend endocrinological stimulation tests and genetic testing according to the suspected condition for diagnosing DSD.",
+   "grade": "Strength of recommendation: Strong; Quality of evidence: Low"
   },
   {
-   "text": "Recommendation 7: We recommend visual inspection and palpation of the external genitalia, chromosomal analysis, endocrinological tests, imaging studies such as ultrasonography and MRI, and comprehensive evaluation by a multidisciplinary team of specialists. (Strength of recommendation: Strong;"
+   "text": "Recommendation 5b: We suggest that the utility of laparoscopy and gonadal biopsy is limited in diagnosing DSD and should be carefully considered according to the suspected condition.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Expert opinion"
   },
   {
-   "text": "Recommendation 12a: We recommend testosterone replacement therapy for adult males with hypogonadism to maintain sexual function and quality of life (QOL). (Strength of recommendation: Strong;"
+   "text": "Recommendation 7: We recommend visual inspection and palpation of the external genitalia, chromosomal analysis, endocrinological tests, imaging studies such as ultrasonography and MRI, and comprehensive evaluation by a multidisciplinary team of specialists.",
+   "grade": "Strength of recommendation: Strong; Quality of evidence: Expert opinion"
   },
   {
-   "text": "Recommendation 12b: We suggest testosterone replacement therapy for adult males with hypogonadism may improve and maintain bone mineral density (BMD). (Strength of recommendation: Weak;"
+   "text": "Recommendation 8: For males aged 15 years or older and females aged 13 years or older without signs of puberty, we recommend serum gonadotropin and sex hormone measurements, and as needed, GnRH stimulation test, hCG stimulation test, imaging studies of the uterus and ovaries or pituitary, and chromosomal analysis.",
+   "grade": "Strength of recommendation: Strong; Quality of evidence: Expert opinion"
   },
   {
-   "text": "Recommendation 13a: We recommend estrogen replacement therapy for adult females with Turner syndrome or complete androgen insensitivity syndrome (CAIS) following gonadectomy to improve and maintain BMD. (Strength of recommendation: Strong;"
+   "text": "Recommendation 9: For females aged 15 years or older who have not experienced menarche, we strongly recommend a comprehensive evaluation, including assessment of secondary sexual characteristics (breast and pubic hair development), measurement of serum gonadotropin and estradiol levels, imaging of the uterus, ovaries, or pituitary gland, and chromosomal analysis.",
+   "grade": "Strength of recommendation: Strong; Quality of evidence: Expert opinion"
   },
   {
-   "text": "Recommendation 13b: We suggest estrogen replacement therapy for females with other forms of DSD and hypogonadism. (Strength of recommendation: Weak;"
+   "text": "Recommendation 10: For males with hypogonadism, we recommend testosterone replacement therapy for the induction of secondary sexual characteristics.",
+   "grade": "Strength of recommendation: Strong; Quality of evidence: Low"
+  },
+  {
+   "text": "Recommendation 11: For females with hypogonadism, we recommend estrogen replacement therapy for the induction of secondary sexual characteristics.",
+   "grade": "Strength of recommendation: Strong; Quality of evidence: High"
+  },
+  {
+   "text": "Recommendation 12a: We recommend testosterone replacement therapy for adult males with hypogonadism to maintain sexual function and quality of life (QOL).",
+   "grade": "Strength of recommendation: Strong; Quality of evidence: Low"
+  },
+  {
+   "text": "Recommendation 12b: We suggest testosterone replacement therapy for adult males with hypogonadism may improve and maintain bone mineral density (BMD).",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Expert opinion"
+  },
+  {
+   "text": "Recommendation 13a: We recommend estrogen replacement therapy for adult females with Turner syndrome or complete androgen insensitivity syndrome (CAIS) following gonadectomy to improve and maintain BMD.",
+   "grade": "Strength of recommendation: Strong; Quality of evidence: High"
+  },
+  {
+   "text": "Recommendation 13b: We suggest estrogen replacement therapy for females with other forms of DSD and hypogonadism.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Expert opinion"
+  },
+  {
+   "text": "We recommend establishing individualized care plans considering these complications to determine appropriate examinations and treatment strategies.",
+   "grade": "Strength of recommendation: Strong; Quality of evidence: Expert opinion"
   },
   {
    "text": "Recommendation 15: We suggest preoperative testosterone administration for individuals with microphallus undergoing hypospadias repair, as this may increase penile size and potentially facilitate earlier surgery."
@@ -45,25 +79,35 @@
    "text": "Recommendation 16: We recommend considering gonadal biopsy or gonadectomy as additional options alongside regular ultrasound monitoring in individuals with DSD who are at high risk for gonadal tumors."
   },
   {
-   "text": "Recommendation 17a: We suggest an individualized approach, in consultation with an expert team, to determine the optimal timing of female external genital reconstruction or vaginoplasty, following the provision of comprehensive information to both parents and individuals. (Strength of recommendation: Weak;"
+   "text": "Recommendation 17a: We suggest an individualized approach, in consultation with an expert team, to determine the optimal timing of female external genital reconstruction or vaginoplasty, following the provision of comprehensive information to both parents and individuals.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Very low"
   },
   {
-   "text": "Recommendation 17b: We suggest clitoroplasty with preservation of neurovascular bundles, labioplasty utilizing periclitoral skin, urogenital sinus mobilization with perineal skin flaps, and vaginal reconstruction using peritoneum or intestine as the main surgical procedures. (Strength of recommendation: Weak;"
+   "text": "Recommendation 17b: We suggest clitoroplasty with preservation of neurovascular bundles, labioplasty utilizing periclitoral skin, urogenital sinus mobilization with perineal skin flaps, and vaginal reconstruction using peritoneum or intestine as the main surgical procedures.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Very low"
   },
   {
    "text": "Recommendation 18: We suggest performing female genitoplasty and vaginoplasty to improve satisfaction regarding sexual health in adulthood."
   },
   {
-   "text": "We suggest providing continuous support and information through an expert team to address patient preferences regarding dissatisfaction with the appearance or function of external genitalia or vagina after reconstruction surgery. (Strength of recommendation: Weak;"
+   "text": "We suggest providing continuous support and information through an expert team to address patient preferences regarding dissatisfaction with the appearance or function of external genitalia or vagina after reconstruction surgery.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Very low"
   },
   {
-   "text": "We suggest a collaborative shared decision-making approach in consultation with an expert team, incorporating comprehensive risk-benefit analyses comparing early versus delayed surgical interventions. (Strength of recommendation: Weak;"
+   "text": "We suggest a collaborative shared decision-making approach in consultation with an expert team, incorporating comprehensive risk-benefit analyses comparing early versus delayed surgical interventions.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Expert opinion"
   },
   {
-   "text": "Recommendation 21: We suggest providing psychological support through a multidisciplinary expert team and considering peer support, as these may resolve various issues related to mental health and sexuality and improve QOL. (Strength of recommendation: Weak;"
+   "text": "Recommendation 21: We suggest providing psychological support through a multidisciplinary expert team and considering peer support, as these may resolve various issues related to mental health and sexuality and improve QOL.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Expert opinion"
   },
   {
-   "text": "Recommendation 26: We suggest regular surveillance using ultrasound (US), magnetic resonance imaging (MRI), and tumor-specific biomarkers for high-risk groups under observation. (Strength of recommendation: Weak;"
+   "text": "Recommendation 24: While gonadal biopsy may be useful for assessing the risk of gonadal tumors in individuals with DSD who possess Y-chromosome material, clear evidence supporting routine use of gonadal biopsy is currently lacking.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Expert opinion"
+  },
+  {
+   "text": "Recommendation 26: We suggest regular surveillance using ultrasound (US), magnetic resonance imaging (MRI), and tumor-specific biomarkers for high-risk groups under observation.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Very low"
   },
   {
    "text": "Recommendation 27: We suggest artificial insemination and assisted reproductive technologies using ejaculated and testicular sperms for individuals desiring children."
@@ -72,7 +116,8 @@
    "text": "Recommendation 28: We suggest assisted reproductive technologies and fertility preservation methods, including ovarian tissue cryopreservation, oocyte freezing, embryo freezing, for individuals with premature ovarian insufficiency who desire children currently or in the future, provided they have residual follicles."
   },
   {
-   "text": "Recommendation 31: We suggest implementing transition from pediatric to adult care with multidisciplinary medical care and psychological support by an expert team, as this may improve reproductive outcomes, life prognosis, and QOL. (Strength of recommendation: Weak;"
+   "text": "Recommendation 31: We suggest implementing transition from pediatric to adult care with multidisciplinary medical care and psychological support by an expert team, as this may improve reproductive outcomes, life prognosis, and QOL.",
+   "grade": "Strength of recommendation: Weak; Quality of evidence: Expert opinion"
   }
  ]
 }

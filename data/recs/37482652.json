@@ -6,64 +6,91 @@
  "checked": "2026-12-31",
  "items": [
   {
-   "text": "We recommend that the treatment of axSpA should be tailored for each patient using regular assessments of their clinical state and disease activity (GoE, very low;"
+   "text": "We recommend that the treatment of axSpA should be tailored for each patient using regular assessments of their clinical state and disease activity",
+   "grade": "GoE, very low; SoR, strong; LoA, 100%"
   },
   {
-   "text": "We recommend collaboration with a relevant specialist for the diagnosis and treatment of extra-articular symptoms (GoE, very low;"
+   "text": "We recommend collaboration with a relevant specialist for the diagnosis and treatment of extra-articular symptoms",
+   "grade": "GoE, very low; SoR, strong; LoA, 100%"
   },
   {
-   "text": "We recommend that education about axSpA should be provided to all patients (GoE, moderate;"
+   "text": "We recommend that education about axSpA should be provided to all patients",
+   "grade": "GoE, moderate; SoR, strong; LoA, 100%"
   },
   {
-   "text": "We recommend smoking cessation and regular exercise (GoE, low;"
+   "text": "We recommend smoking cessation and regular exercise",
+   "grade": "GoE, low; SoR, strong; LoA, 96.8%"
+  },
+  {
+   "text": "In patients with active axSpA, we recommend that treatment with a full-dose nonsteroidal anti-inflammatory drug (NSAID) should be initiated",
+   "grade": "GoE, high; SoR, strong; LoA, 96.8%"
   },
   {
    "text": "We strongly recommend a full-dose NSAID as the first-line therapy in patients with active axSpA."
   },
   {
-   "text": "We suggest the addition of analgesics to control residual pain (GoE, low;"
+   "text": "In patients with active axSpA resistant to NSAIDs therapy, we suggest that systemic glucocorticoids not be used, but local glucocorticoid injections be considered for active peripheral arthritis or isolated sacroiliitis",
+   "grade": "GoE, very low; SoR, weak; LoA, 90.3%"
   },
   {
-   "text": "We suggest that spa and acupuncture not be provided to patients with axSpA as therapies (GoE, low;"
+   "text": "In axSpA patients with active peripheral arthritis resistant to NSAIDs therapy, we suggest that an additional sulfasalazine (SSZ) be considered when biologic therapy is restricted by regulatory guidelines or not preferred by the patient",
+   "grade": "GoE, moderate; SoR, weak; LoA, 96.8%"
   },
   {
-   "text": "We recommend that total hip arthroplasty should be considered for patients with refractory pain or disability caused by radiographic hip destruction (GoE, very low;"
+   "text": "In patients with active axSpA resistant to NSAID therapy, we recommend treating with TNF inhibitors",
+   "grade": "GoE, high; SoR, strong; LoA, 100%"
   },
   {
-   "text": "We suggest consideration of spinal surgery for acute spinal fracture in patients with axSpA (GoE, very low;"
+   "text": "In patients with active axSpA resistant to NSAID therapy who have uveitis or IBD, we suggest treatment with monoclonal TNF inhibitors as initial biological agents",
+   "grade": "GoE, low; SoR, weak; LoA 100%"
   },
   {
-   "text": "We recommend that drug toxicities should be monitored in patients with axSpA on pharmacological therapy (GoE, very low;"
+   "text": "In patients with active axSpA resistant to NSAID therapy who have significant psoriasis, we suggest consideration of IL-17 inhibitors as an alternative biologic therapy",
+   "grade": "GoE, high; SoR, weak; LoA, 96.8%"
   },
   {
-   "text": "1. We recommend that the treatment of axSpA should be tailored for each patient using regular assessments of their clinical state and disease activity."
+   "text": "In patients with active axSpA resistant to a TNF inhibitor, we recommend switching to a different TNF inhibitor or to an IL-17 inhibitor",
+   "grade": "GoE, low; SoR, strong; LoA, 100%"
   },
   {
-   "text": "2. We recommend collaboration with a relevant specialist for the diagnosis and treatment of extraarticular symptoms."
+   "text": "In patients with active axSpA despite biologic therapy, JAK inhibitor use can be considered",
+   "grade": "GoE, very low; SoR, weak; LoA 80.6%"
   },
   {
-   "text": "3. We recommend that education about axSpA should be provided to all patients."
+   "text": "In patients with stable axSpA, we suggest treatment with on-demand NSAIDs rather than continuous NSAIDs",
+   "grade": "GoE, low; SoR, weak; LoA, 83.9%"
   },
   {
-   "text": "4. We recommend smoking cessation and regular exercise."
+   "text": "In patients with stable axSpA, we suggest that biologic originators be replaced with biosimilars",
+   "grade": "GoE, moderate; SoR, weak; LoA, 83.9%"
   },
   {
-   "text": "16. We suggest the addition of analgesics to control residual pain."
+   "text": "In patients with axSpA in long-term remission, we suggest consideration of tapering of biologic therapy",
+   "grade": "GoE, moderate; SoR, weak; LoA, 96.8%"
   },
   {
-   "text": "17. We suggest that spa and acupuncture not be provided to patients with axSpA as therapies."
+   "text": "We suggest the addition of analgesics to control residual pain",
+   "grade": "GoE, low; SoR, weak; LoA, 87.1%"
   },
   {
-   "text": "18. We recommend that total hip arthroplasty should be considered for patients with refractory pain or disability caused by radiographic hip destruction."
+   "text": "We suggest that spa and acupuncture not be provided to patients with axSpA as therapies",
+   "grade": "GoE, low; SoR, weak; LoA, 80.6%"
   },
   {
-   "text": "19. We suggest consideration of spinal surgery for acute spinal fracture in patients with axSpA."
+   "text": "We recommend that total hip arthroplasty should be considered for patients with refractory pain or disability caused by radiographic hip destruction",
+   "grade": "GoE, very low; SoR, strong; LoA, 96.8%"
   },
   {
-   "text": "20. We suggest monitoring and treating comorbidities such as cardiovascular disease and osteoporosis in patients with axSpA."
+   "text": "We suggest consideration of spinal surgery for acute spinal fracture in patients with axSpA",
+   "grade": "GoE, very low; SoR, weak; LoA, 83.9%"
   },
   {
-   "text": "21. We recommend that drug toxicities should be monitored in patients with axSpA on pharmacological therapy."
+   "text": "We suggest monitoring and treating comorbidities such as cardiovascular disease and osteoporosis in patients with axSpA",
+   "grade": "GoE, very low; SoR, weak; LoA, 100%"
+  },
+  {
+   "text": "We recommend that drug toxicities should be monitored in patients with axSpA on pharmacological therapy",
+   "grade": "GoE, very low; SoR, strong; LoA, 90.3%"
   }
  ]
 }

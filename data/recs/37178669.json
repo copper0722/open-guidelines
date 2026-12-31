@@ -14,6 +14,10 @@
    "grade": "V, B"
   },
   {
+   "text": "[¹⁸F]2-fluoro-2-deoxy-d-glucose (¹⁸F-FDG) positron emission tomography (PET)–CT may be used instead of CT and bone scans",
+   "grade": "II, B"
+  },
+  {
    "text": "The imaging modality chosen at baseline should be applied for disease monitoring to ensure comparability",
    "grade": "III, B"
   },
@@ -70,6 +74,10 @@
    "grade": "I, A"
   },
   {
+   "text": "Standard first-line treatment of HER2-positive MBC should be pertuzumab–trastuzumab–docetaxel regardless of HR status",
+   "grade": "I, A; ESMO-MCBS v1.1 score: 4; ESCAT score: I-A"
+  },
+  {
    "text": "Docetaxel should be given for at least six cycles, if tolerated, followed by maintenance pertuzumab–trastuzumab until progression",
    "grade": "I, A"
   },
@@ -98,24 +106,12 @@
    "grade": "II, A"
   },
   {
-   "text": "Continued anti-HER2-based therapy is the current clinical standard for patients with HER2-positive tumours. If other anti-HER2 therapies have been exhausted, are not considered suitable or are not available, trastuzumab beyond progression should be considered,",
-   "grade": "III, A"
-  },
-  {
    "text": "In the case of PD-L1 immune cell positivity (Ventana SP142), atezolizumab plus nab-paclitaxel should be the treatment of choice where the DFI is ≥12 months in countries where this indication is approved",
    "grade": "II, A; ESMO-MCBS v1.1 score: 3; ESCAT score: I-A; EMA approved, not FDA approved"
   },
   {
    "text": "In the case of a combined positive score (CPS) ≥10, pembrolizumab plus paclitaxel or nab-paclitaxel should be the treatment of choice, or carboplatin–gemcitabine where the DFI is ≥6 months",
    "grade": "I, A; ESMO-MCBS v1.1 score: 3; ESCAT score: I-A; FDA approved, not EMA approved"
-  },
-  {
-   "text": "Sacituzumab govitecan (if available) may be considered as the preferred treatment after taxanes,",
-   "grade": "I, B; ESMO-MCBS v1.1 score: 4; FDA and EMA approved; consensus = 100%"
-  },
-  {
-   "text": "Patients with HER2-negative MBC and germline pathogenic or likely pathogenic variants in BRCA1 or BRCA2 should be offered treatment with a PARP inhibitor (olaparib or talazoparib), independent of HR status, as an alternative to chemotherapy,",
-   "grade": "I, A; ESMO-MCBS v1.1 score: 4; ESCAT score: I-A"
   },
   {
    "text": "Prior treatment with anthracyclines–taxanes should not be required before offering patients with MBC and a gBRCAm treatment with a PARP inhibitor; nor should HR-positive patients be required to demonstrate complete endocrine resistance",

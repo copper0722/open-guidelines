@@ -6,9 +6,6 @@
  "checked": "2026-12-31",
  "items": [
   {
-   "text": "In children with COVID-19 infection and hypoxemia, begin supplemental oxygen therapy by low-flow nasal cannula when oxygen saturations (SpO2) are <90%. If the patient continues with hypoxemia, oxygen delivery via a face mask with reservoir bag should be initiated"
-  },
-  {
    "text": "Children with COVID-19 that remain with increased work of breathing and hypoxemia should be escalated to High Flow Nasal Cannula (HFNC) if available. Patients with progressive respiratory distress, or where HFNC is unavailable, can be escalated to noninvasive positive pressure ventilation (NIPPV), bubble continuous positive airway pressure (bCPAP) or bi-level positive airway pressure (BiPAP)",
    "grade": "Strong recommendation"
   },

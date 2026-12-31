@@ -6,13 +6,16 @@
  "checked": "2026-12-31",
  "items": [
   {
-   "text": "The panel suggests the use of TENS in combination with other interventions in patients with fibromyalgia (conditional recommendation in favor, moderate certainty of evidence);"
+   "text": "The panel suggests the use of TENS in combination with other interventions in patients with fibromyalgia",
+   "grade": "conditional recommendation in favor, moderate certainty of evidence"
   },
   {
-   "text": "the panel suggests the use of low-level laser therapy (LLLT) in combination with other interventions in patients with fibromyalgia (conditional recommendation in favor, low certainty of evidence);"
+   "text": "the panel suggests the use of low-level laser therapy (LLLT) in combination with other interventions in patients with fibromyalgia",
+   "grade": "conditional recommendation in favor, low certainty of evidence"
   },
   {
-   "text": "the panel suggests the use of pulsed electromagnetic field therapy (PEMF) in combination with other interventions in patients with CRPS (conditional recommendation in favor, moderate certainty of evidence);"
+   "text": "the panel suggests the use of pulsed electromagnetic field therapy (PEMF) in combination with other interventions in patients with CRPS",
+   "grade": "conditional recommendation in favor, moderate certainty of evidence"
   },
   {
    "text": "the panel suggests the use of TENS in combination with other interventions in patients with CRPS",

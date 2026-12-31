@@ -96,16 +96,8 @@
    "text": "When nephrectomy is not contemplated or possible, a renal biopsy is recommended to confirm malignancy and histopathological subtype [V, C; consensus = 100%, Table 1]."
   },
   {
-   "text": "CN is recommended in patients with good PS, low metastatic burden and/or symptomatic primary tumours either as up-front surgery or delayed nephrectomy,",
-   "grade": "III, B; consensus = 100%"
-  },
-  {
    "text": "For mRCC patients with brain metastases, the use of corticosteroids can provide temporary relief of cerebral symptoms. Whole-brain RT (WBRT) between 20 and 30 Gy in 4-10 fractions is recommended for effective symptom control",
    "grade": "II, B"
-  },
-  {
-   "text": "For mRCC patients with a limited number of brain metastasis, surgery and/or stereotactic radiosurgery with or without WBRT should be considered,",
-   "grade": "II, A; consensus = 100%"
   },
   {
    "text": "Active surveillance is an alternative approach in a small subset of patients. This requires careful consideration in patients with good prognostic features",
@@ -132,6 +124,10 @@
   },
   {
    "text": "Alternative options include sunitinib [II, B] and pembrolizumab [III, B], while in MET-driven tumours, savolitinib can be considered (where available), [III, C]."
+  },
+  {
+   "text": "Immune checkpoint inhibitor-based therapy is particularly active in sarcomatoid renal tumours and should be recommended ahead of single-agent VEGFR-targeted therapy",
+   "grade": "II, A"
   },
   {
    "text": "Second-line therapy should focus on those first-line agents that have not been used previously",

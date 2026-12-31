@@ -6,6 +6,29 @@
  "checked": "2026-12-31",
  "items": [
   {
+   "text": "Excisional biopsy with a 2 mm lateral margin and deep subcutaneous margin is indicated for any suspicious lesion",
+   "grade": "Grade recommendation A; Level of Evidence 1a"
+  },
+  {
+   "text": "The deep margin should extend to the fascia (Grade recommendation B; Level of Evidence 2b), whereas lateral margins will be determined by Breslow thickness: 1 cm if Breslow up to 1 mm; 1–2 cm for Breslow 1–2 mm; and 2 cm if Breslow > 2 mm (Grade recommendation A; Level of Evidence 1a)."
+  },
+  {
+   "text": "Sentinel lymph node biopsy is recommended in melanomas over 1 mm depth",
+   "grade": "Grade recommendation A; Level of Evidence 1a"
+  },
+  {
+   "text": "It can also be considered for melanomas with Breslow 0.75–1 mm of Breslow and any risk factor such as ulceration, Clark level IV, regression, increased mitotic rate or age less than 40",
+   "grade": "Grade recommendation B; Level of Evidence 1a"
+  },
+  {
+   "text": "Complete lymph node dissection of the involved nodal basin must be performed if sentinel node is positive or there are clinically positive nodes (stages IIB or IIIC)",
+   "grade": "Grade recommendation A; Level of Evidence 2a"
+  },
+  {
+   "text": "Given these results, high-risk melanoma patients could be offered interferon adjuvant therapy unless there is a better treatment",
+   "grade": "Grade recommendation A; Level of Evidence 1a"
+  },
+  {
    "text": "Adjuvant radiotherapy is rarely necessary for excised local melanoma and can be considered in the case of inadequate resection margins in lentigo maligno, desmoplastic neurotropic melanommma and also in the case of R1 resections of metastases when wide margins cannot be obtained",
    "grade": "Grade of recommendation B; level of evidence 2b"
   },

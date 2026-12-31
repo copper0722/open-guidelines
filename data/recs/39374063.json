@@ -14,7 +14,7 @@
    "grade": "1B"
   },
   {
-   "text": "Alternatively, clinical samples with low antibody indexes can be retested using a different assay, ideally with a higher specificity,",
+   "text": "Alternatively, clinical samples with low antibody indexes can be retested using a different assay, ideally with a higher specificity",
    "grade": "2B"
   },
   {
@@ -32,6 +32,10 @@
   {
    "text": "If these options do not adequately control disease then the first option should be to double the dose. If control is still not achieved, then famciclovir 500 mg orally twice a day can be tried",
    "grade": "2C"
+  },
+  {
+   "text": "There is limited evidence to support the use of topical trifluorothymidine alone or in combination with interferon-alpha",
+   "grade": "2D"
   }
  ]
 }

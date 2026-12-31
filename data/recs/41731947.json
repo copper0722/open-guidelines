@@ -30,8 +30,24 @@
    "grade": "Level B"
   },
   {
+   "text": "There is some evidence that gabapentin use is increasing in emergency department (ED) settings (IIa), and it may have an adjunctive role in the management of alcohol withdrawal (Ib), but insufficient evidence for monotherapy",
+   "grade": "Ia, IIa; Level A"
+  },
+  {
+   "text": "Its use is increasing in Intensive Care Units (ICU) and ED settings, but there remains limited evidence for its effectiveness",
+   "grade": "Ia; Level A"
+  },
+  {
+   "text": "Clomethiazole (a short-acting hypnotic with anticonvulsant effects) has good evidence of effectiveness and may be considered for closely monitored inpatient settings after consideration of its safety",
+   "grade": "Ia; Level A"
+  },
+  {
    "text": "Wernicke encephalopathy and Korsakoff syndrome (see section below) are medical emergencies and should immediately be treated with parenteral thiamine",
    "grade": "Level D"
+  },
+  {
+   "text": "There is some evidence of benefit with antipsychotics, but no clear evidence as to which may be most effective (Ib; III)",
+   "grade": "Level C"
   },
   {
    "text": "Benzodiazepines (often at high doses) are recommended as first-line treatment of AWS for the management of symptoms and prevention of complications",
@@ -64,8 +80,16 @@
    "grade": "Level D"
   },
   {
+   "text": "As baclofen undergoes minimal liver metabolism, it has been conditionally recommended by clinical consensus as a potential off-label treatment for AD in people with alcohol-related liver disease",
+   "grade": "IV; Level D"
+  },
+  {
    "text": "Baclofen should be started at a low dose (5 mg t.i.d.) and slowly titrated upwards (e.g. 5–10 mg/day, every 3 days) to minimise possible side-effects, including sedation and overdose, and slowly discontinued to avoid withdrawal symptoms",
    "grade": "Level D"
+  },
+  {
+   "text": "Current evidence favours the use of baclofen as a second-line relapse prevention agent with doses tailored against its effectiveness in reducing craving, with careful monitoring of side effects, for example, sedation, confusion, and affective instability (; de Beaurepaire and Jaury, 2024;)",
+   "grade": "Ia; Ib; Ib; Level B"
   },
   {
    "text": "In those with psychiatric co-morbidity, baclofen should be used with caution in patients with affective disorders due to the concerns regarding overdose; in patients with bipolar disorder, naltrexone (given its effectiveness for preventing relapse back to heavy drinking rather than maintaining abstinence) has been recommended as first line treatment",
@@ -94,6 +118,26 @@
   {
    "text": "There is a suggestion that people suffering toxicity from high-potency synthetic opioids may need higher initial and/or cumulative doses of naloxone for reversal",
    "grade": "III,1b"
+  },
+  {
+   "text": "However, switching from MMT to BMT in pregnancy is not recommended because of the risk of withdrawal",
+   "grade": "IV; Level D"
+  },
+  {
+   "text": "In people who use cannabis but not tobacco, nicotine should not be provided as it increases nausea",
+   "grade": "Ib; Level A"
+  },
+  {
+   "text": "Higher potency cannabis is associated with an increased risk of psychosis and cannabis use disorder compared to lower potency use; therefore, use of lower potency cannabis can be recommended for minimising harm, as well as using cannabis less frequently, and less cannabis overall",
+   "grade": "IV; Level D"
+  },
+  {
+   "text": "However, ongoing cannabis use should not exclude people with schizophrenia from receiving clozapine",
+   "grade": "IIa; Level C"
+  },
+  {
+   "text": "Evidence from retrospective healthcare records and case reports supports the use of benzodiazepines to manage withdrawal symptoms, as well as antipsychotics for the management of acute psychosis and agitation",
+   "grade": "III; Level C"
   }
  ]
 }

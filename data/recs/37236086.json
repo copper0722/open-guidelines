@@ -14,15 +14,7 @@
    "grade": "I, A"
   },
   {
-   "text": "RAS testing is mandatory before treatment with anti-EGFR mAbs and can be carried out on either the primary tumour or other metastatic sites,,",
-   "grade": "III, A"
-  },
-  {
    "text": "BRAF mutation status should be assessed simultaneously with the evaluation of RAS, for prognostic assessment [I, B] and for the option of treatment with cetuximab–encorafenib [I, A]."
-  },
-  {
-   "text": "dMMR/MSI status is also recommended in the initial molecular workup in metastatic disease for its predictive value for the use of ICIs,",
-   "grade": "I, A"
   },
   {
    "text": "Identification of HER2 amplification by IHC or FISH is recommended in RAS wt patients to detect those who may benefit from HER2 blockade",
@@ -31,10 +23,6 @@
   {
    "text": "Testing of other biomarkers including ALK and ROS1 gene fusions, mutations of PIK3CA and HER2 activating mutations are not recommended outside clinical trials",
    "grade": "IV, D"
-  },
-  {
-   "text": "In the rare event that an NTRK fusion is detected by IHC and/or comprehensive genomic analysis, treatment with larotrectinib or entrectinib is recommended,,,",
-   "grade": "III, A"
   },
   {
    "text": "UGT1A1 genotyping remains an option and it is recommended that it is carried out in patients with a suspicion of UGT1A1 deficiency as reflected by low conjugated bilirubin or in patients where an irinotecan dose of >180 mg/m ² per administration is planned",
@@ -47,10 +35,6 @@
   {
    "text": "An FDG-PET scan can be useful, particularly in patients with increased tumour markers without evidence of metastatic disease, or to define the extent of metastatic disease on potentially resectable metastases",
    "grade": "IV, B"
-  },
-  {
-   "text": "Resection of an asymptomatic primary tumour in patients with unresectable metastatic disease cannot be recommended as standard of care,",
-   "grade": "I, D"
   },
   {
    "text": "In patients with resectable metastases, the use of perioperative oxaliplatin-based chemotherapy is recommended where the prognostic situation is unclear",
@@ -84,16 +68,8 @@
    "grade": "III, B"
   },
   {
-   "text": "In patients with lung-only metastases or OMD including lung lesions, TA may be considered along with resection, according to tumour size, number, location, the extent of lung parenchyma loss, comorbidity or other factors,,,",
-   "grade": "III, B"
-  },
-  {
    "text": "SIRT, HAIC and chemoembolisation of CRLMs in earlier treatment lines may be interesting as ‘consolidation treatment’ but should be limited to clinical trials",
    "grade": "V, D"
-  },
-  {
-   "text": "Delivering a biological therapy in combination with chemotherapy in the first-line setting is recommended, unless contraindicated,,,,,,,,",
-   "grade": "I, A"
   },
   {
    "text": "In RAS wt and BRAF wt left-sided tumours, doublet chemotherapy plus an anti-EGFR mAb is the preferred option, [I, A]. Due to increased side-effects and lack of efficacy, combination of cetuximab with capecitabine or bolus 5-FU-based chemotherapy is not recommended [I, E]."
@@ -140,10 +116,6 @@
    "grade": "I, B"
   },
   {
-   "text": "After first-line therapy with chemotherapy based on oxaliplatin plus anti-EGFR mAbs, maintenance therapy with a fluoropyrimidine plus anti-EGFR mAbs could be considered in non-progressive patients,",
-   "grade": "II, B"
-  },
-  {
    "text": "When FOLFIRI is used in first-line treatment, it can be continued until disease progression if well tolerated",
    "grade": "V, B"
   },
@@ -178,28 +150,12 @@
    "grade": "III, B"
   },
   {
-   "text": "Regorafenib is recommended in patients pre-treated with fluoropyrimidines, oxaliplatin, irinotecan and biologics, if available, or in earlier lines of therapy following oxaliplatin and irinotecan regimen failure, depending on local approvals,",
-   "grade": "I, A, ESMO-MCBS v1.1 score: 1"
-  },
-  {
-   "text": "Trifluridine–tipiracil plus or minus bevacizumab is recommended in patients pre-treated with fluoropyrimidines, oxaliplatin, irinotecan and biologics, if available, or in earlier lines of therapy following oxaliplatin and irinotecan regimen failure, depending on local approvals,,",
-   "grade": "I, A"
-  },
-  {
-   "text": "In RAS wt and BRAF wt patients not previously treated with anti-EGFR antibodies, cetuximab or panitumumab are recommended as single agents,,",
-   "grade": "I, A; panitumumab ESMO-MCBS v1.1 score: 3"
-  },
-  {
    "text": "In irinotecan-refractory patients, cetuximab–irinotecan is recommended over cetuximab alone",
    "grade": "II, B"
   },
   {
    "text": "Administering an alternative anti-EGFR antibody, if a patient is refractory to one of the other anti-EGFR antibodies, is not recommended",
    "grade": "I, E"
-  },
-  {
-   "text": "In patients maintaining RAS wt status, rechallenge with anti-EGFR mAbs may be an option in selected patients,",
-   "grade": "III, C"
   },
   {
    "text": "In HER2-positive patients with mCRC, treatment with HER2 dual blockade is optionally recommended, especially in RAS wt tumours",
@@ -220,6 +176,14 @@
   {
    "text": "Local treatment can be used as a primary or metastasis-specific treatment to halt further dissemination, and/or following systemic therapy as a consolidation treatment, to delay or pause further treatment",
    "grade": "III, C"
+  },
+  {
+   "text": "TACE, TARE/SIRT and HAIC may be also considered as treatment options with non-curative intent",
+   "grade": "III, B"
+  },
+  {
+   "text": "In patients presenting with cardiotoxicity and/or hand-foot syndrome on 5-FU or capecitabine-based chemotherapy, S-1 may be used as an alternative",
+   "grade": "III, B"
   },
   {
    "text": "For dMMR/MSI-H tumours progressing after first-line chemotherapy, ipilimumab–nivolumab is recommended [III, B; ESMO-MCBS v1.1 score 3]. Nivolumab [III, C; ESMO-MCBS v1.1 score: 3; consensus = 100%] or pembrolizumab monotherapy is an option [III, C; ESMO-MCBS v1.1 score: 3; consensus = 100%]."

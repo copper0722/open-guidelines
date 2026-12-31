@@ -6,6 +6,14 @@
  "checked": "2026-12-31",
  "items": [
   {
+   "text": "1.0 All individuals with acute stroke should be assessed to determine the severity of stroke and early rehabilitation needs",
+   "grade": "Strong recommendation; Moderate quality of evidence"
+  },
+  {
+   "text": "All individuals admitted to hospital with acute stroke should have an initial assessment, conducted by rehabilitation professionals, as soon as possible after admission",
+   "grade": "Strong recommendation; High quality of evidence"
+  },
+  {
    "text": "The core rehabilitation professional team should include physicians (i.e., physiatrist, neurologist, or other physicians with training in stroke rehabilitation), nurses, physiotherapists, occupational therapists, speech-language pathologists, social workers, and dietitians [Strong recommendation; High quality of evidence]. The individual with stroke, their family, and caregivers should also be included as part of the core team [Strong recommendation; Moderate quality of evidence]."
   },
   {
@@ -17,7 +25,15 @@
    "grade": "Strong recommendation; Moderate quality of evidence"
   },
   {
+   "text": "Initial screening and assessment should ideally be commenced within 48 hrs of admission by rehabilitation professionals in direct contact with the individual with stroke",
+   "grade": "Strong recommendation; Moderate quality of evidence"
+  },
+  {
    "text": "Transition planning should be considered during the initial rehabilitation assessment",
+   "grade": "Strong recommendation; Moderate quality of evidence"
+  },
+  {
+   "text": "Assessment of impairments, functional activity limitations, role participation restrictions and environmental factors should be conducted using standardized, valid assessment tools",
    "grade": "Strong recommendation; Moderate quality of evidence"
   },
   {
@@ -29,7 +45,15 @@
    "grade": "Strong recommendation; Low quality of evidence"
   },
   {
+   "text": "All individuals with stroke who present with acute stroke or TIA who are not admitted to hospital should be screened for the need to undergo a comprehensive rehabilitation assessment to determine the scope of deficits from index stroke event and any potential rehabilitation requirements",
+   "grade": "Strong recommendation; Low quality of evidence"
+  },
+  {
    "text": "Additional screening of impairments, including onset of depression, cognitive changes, visual and other perceptual impairment, functional activity limitations, role participation restrictions, social and environmental factors, and the presence of modifiable stroke risk factors (such as lifestyle behaviors) should be considered as soon as possible, and at least within 2 wks of stroke onset",
+   "grade": "Strong recommendation; Low quality of evidence"
+  },
+  {
+   "text": "Once an individual with stroke has undergone assessment, a standardized approach is recommended to determine the appropriate setting for rehabilitation (including inpatient rehabilitation, outpatient and community-based rehabilitation, and home-based rehabilitation.)",
    "grade": "Strong recommendation; Low quality of evidence"
   },
   {
@@ -60,8 +84,16 @@
    "grade": "Strong recommendation; High quality of evidence"
   },
   {
+   "text": "Where admission to a dedicated stroke rehabilitation unit is not possible, inpatient rehabilitation provided on a general rehabilitation unit should be considered as an alternative (i.e., where interdisciplinary care is provided to individuals with stroke disabled by a range of disorders including stroke)",
+   "grade": "Strong recommendation; Low quality of evidence"
+  },
+  {
    "text": "Individuals with stroke treated on general rehabilitation units should receive equivalent rehabilitation intensity and principles as individuals treated on dedicated stroke rehabilitation units, as described in section 3",
    "grade": "Strong recommendation; Moderate quality of evidence"
+  },
+  {
+   "text": "Very early high-intensity mobilization of individuals with stroke within the first 24 hrs is not recommended",
+   "grade": "Strong recommendation; High quality of evidence"
   },
   {
    "text": "Mobilization of individuals with stroke should begin when the person is medically stable and ideally between 24 and 48 hrs post-stroke, but caution is advised, and clinical judgment should be used",
@@ -87,8 +119,15 @@
    "grade": "Strong Recommendation; Moderate quality of evidence"
   },
   {
+   "text": "Individuals with stroke who have ongoing rehabilitation goals should continue to have access to specialized stroke services after leaving hospital",
+   "grade": "Strong recommendation; High quality of evidence"
+  },
+  {
    "text": "This should include healthcare facility-based outpatient services and/or in-home rehabilitation services, and virtual stroke rehabilitation",
    "grade": "Strong recommendation; High quality of evidence"
+  },
+  {
+   "text": "Outpatient and/or in-home rehabilitation services should be provided by interdisciplinary team members with appropriate training and expertise [Strong recommendation; High quality of evidence], based on the individual needs and in consultation with the individual with stroke, their family, and caregivers [Strong recommendation; Moderate quality of evidence]."
   },
   {
    "text": "Services should ideally begin within 48 hrs of discharge from an acute hospital (emergency department or inpatient) or within 72 hrs of discharge from inpatient rehabilitation",
@@ -97,6 +136,10 @@
   {
    "text": "Outpatient and/or in-home rehabilitation service delivery should be delivered in a setting that best meets the needs of the individual, and consider functional rehabilitation needs, participation-related goals, availability of family/social support, individual, and family preferences where appropriate",
    "grade": "Strong recommendation; Low quality of evidence"
+  },
+  {
+   "text": "Outpatient and/or in-home rehabilitation services should include the same elements as coordinated inpatient rehabilitation services",
+   "grade": "Strong recommendation; Moderate quality of evidence"
   },
   {
    "text": "Therapy provided for 60 mins per session per required discipline [Strong recommendation; Moderate quality of evidence], for 2–5 days per week, [Strong Recommendation; Moderate quality of evidence]."
@@ -110,12 +153,20 @@
    "grade": "Strong recommendation; Moderate quality of evidence"
   },
   {
+   "text": "Services should be provided five days per week at the same level of intensity as they would have received in the inpatient setting to meet individual with stroke needs",
+   "grade": "Strong recommendation; Moderate quality of evidence"
+  },
+  {
    "text": "Where possible, ESD should be provided by the same team that provided inpatient rehabilitation to ensure a smooth transition",
    "grade": "Strong recommendation; Moderate quality of evidence"
   },
   {
    "text": "Where different therapists are providing ESD services, communication with the hospital-based rehabilitation team is important during the transition. Processes to facilitate clear and timely communication should be implemented and appropriate meetings scheduled to ensure continuity of care",
    "grade": "Strong recommendation; Low quality of evidence"
+  },
+  {
+   "text": "All individuals who transition to a long-term or complex continuing care setting following a stroke should have an initial medical and functional assessment as soon as possible after admission",
+   "grade": "Strong recommendation; High quality of evidence"
   },
   {
    "text": "The initial assessment of functional, physical, emotional, cognitive, communication and perceptual status should align with existing assessment processes where possible",
@@ -131,6 +182,10 @@
   },
   {
    "text": "Individuals with stroke living in long-term or complex continuing care setting should be referred to appropriate healthcare professionals for further consultation when changes in functional status are identified during the initial assessment or subsequent existing assessment processes where possible",
+   "grade": "Strong recommendation; Moderate quality of evidence"
+  },
+  {
+   "text": "Individuals with stroke living in long-term care, complex continuing care and similar settings should receive care from individuals who are knowledgeable in stroke care, maintenance and recovery goals, and therapies aligned to stroke best practice recommendations",
    "grade": "Strong recommendation; Moderate quality of evidence"
   },
   {
@@ -170,6 +225,10 @@
    "grade": "Strong recommendation; Low quality of evidence"
   },
   {
+   "text": "Where available, tools selected for assessment of impairments, activity limitations, participation restrictions, and environmental factors relevant to stroke rehabilitation should have evidence of validity for the method of virtual administration and be administered by trained personnel",
+   "grade": "Strong recommendation; Low quality of evidence"
+  },
+  {
    "text": "Assessment tools selected for use via videoconferencing should have evidence of validity for this administration method",
    "grade": "Conditional recommendation; Low quality of evidence"
   },
@@ -183,6 +242,10 @@
   },
   {
    "text": "For individuals with stroke who have cognitive, sensory or communication impairments (such as aphasia or vision loss), assessment tools should be adapted for use through virtual modalities, as required",
+   "grade": "Strong recommendation; Low quality of evidence"
+  },
+  {
+   "text": "7.0 Interprofessional care planning and effective communication among all team members and individuals with stroke are essential and should be part of all stroke rehabilitation care planning and delivery to ensure continuity of care, safety, and to reduce risk of complications and adverse events during stroke care particularly at transition points",
    "grade": "Strong recommendation; Low quality of evidence"
   },
   {

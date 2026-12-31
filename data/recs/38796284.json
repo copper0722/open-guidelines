@@ -129,7 +129,7 @@
    "grade": "I, A"
   },
   {
-   "text": "The use of dose-dense schedules of ChT, with granulocyte colony-stimulating factor (G-CSF) support, should be considered given their documented benefit over non-dose-dense schedules",
+   "text": ". The use of dose-dense schedules of ChT, with granulocyte colony-stimulating factor (G-CSF) support, should be considered given their documented benefit over non-dose-dense schedules",
    "grade": "I, B"
   },
   {
@@ -337,6 +337,9 @@
   },
   {
    "text": "Bisphosphonates are recommended in women without ovarian function (postmenopausal or undergoing OFS), especially if at high risk of relapse [I, B; consensus = 100%] or treatment-related bone loss [I, A; consensus = 100%]."
+  },
+  {
+   "text": "Pembrolizumab should be administered every 3 weeks throughout the neoadjuvant phase [I, A] and for nine 3-week cycles during the adjuvant phase, regardless of pCR status or administration of RT [I, A; ESMO-MCBS v1.1 score: A]"
   },
   {
    "text": "6i.1 The combination of ICIs and olaparib may be considered on an individual basis",

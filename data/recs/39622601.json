@@ -6,11 +6,60 @@
  "checked": "2026-12-31",
  "items": [
   {
+   "text": "When performing fluid resuscitation in patients with sepsis or septic shock, the use of lactate clearance is suggested as an indicator rather than ScvO2",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Certainty of evidence: moderate"
+  },
+  {
+   "text": "In adult patients with sepsis or septic shock accompanied by hypotension or hypoperfusion, administration of 30 ml/kg of crystalloid fluids within the first 3 hours is suggested",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Certainty of evidence: low"
+  },
+  {
+   "text": "Balanced crystalloids or saline (0.9% saline) can be used during fluid resuscitation in patients with sepsis",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Certainty of evidence: moderate"
+  },
+  {
+   "text": "In adult patients with septic shock, we suggest a target MAP ≥65 mm Hg over higher MAP targets",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Certainty of evidence: moderate"
+  },
+  {
+   "text": "If additional fluids are required after initial fluid resuscitation in adult patients with sepsis or septic shock, fluid therapy using dynamic parameters is suggested",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Certainty of evidence: moderate"
+  },
+  {
+   "text": "In adult patients with septic shock, we suggest administering antibiotics within 1 hour of septic shock recognition",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Certainty of evidence: low"
+  },
+  {
+   "text": "Therefore, in adult patients with septic shock, we recommend administering antibiotics within 1 hour of recognizing septic shock",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Certainty of evidence: low"
+  },
+  {
+   "text": "In adult patients with septic shock, early administration of vasopressors is suggested if necessary to ensure hemodynamic stability during initial fluid therapy",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Certainty of evidence: moderate"
+  },
+  {
    "text": "We suggest that norepinephrine be used in preference to other vasopressors in adult patients with septic shock",
    "grade": "Recommendation strength A, strong recommendation for intervention"
   },
   {
-   "text": "We suggest echocardiography to assess cardiac function and hemodynamics in adult patients with sepsis (Recommendation strength B, conditional recommendation for intervention;"
+   "text": "In adult patients with septic shock, when appropriate MAP is not maintained despite the usual dose of norepinephrine, we suggest adding vasopressin rather than increasing norepinephrine dose",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Quality of evidence: moderate"
+  },
+  {
+   "text": "In adult septic shock patients with decreased cardiac function and hypoperfusion, the use of dobutamine may be considered",
+   "grade": "Recommendation strength E, expert opinion; Quality of evidence: very low"
+  },
+  {
+   "text": "In patients with acute respiratory distress syndrome due to sepsis who do not respond to existing standard treatments, we suggest performing venovenous (VV) ECMO",
+   "grade": "Recommendation strength E, expert opinion; Quality of evidence: none"
+  },
+  {
+   "text": "In patients with septic shock and decreased cardiac function who do not respond to existing standard treatments, venous arterial (VA) ECMO can be applied",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Quality of evidence: low"
+  },
+  {
+   "text": "We suggest echocardiography to assess cardiac function and hemodynamics in adult patients with sepsis",
+   "grade": "Recommendation strength B, conditional recommendation for intervention; Quality of evidence: very low"
   },
   {
    "text": "We recommend that norepinephrine be used in preference to other vasopressors in adult patients with septic shock."

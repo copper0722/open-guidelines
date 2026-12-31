@@ -6,6 +6,22 @@
  "checked": "2026-12-31",
  "items": [
   {
+   "text": "R1: It is recommended that the following individuals be screened for osteoporosis: all postmenopausal women (PMW), men aged ≥50 years with clinical risk factors, and other adults with clinical risk factors",
+   "grade": "Strong recommendation, moderate to high quality of evidence"
+  },
+  {
+   "text": "R6: Among at-risk PMW, it is recommended that a bone mineral densitometry (BMD) test using dual-energy x-ray absorptiometry (DXA) and WHO classification criteria be used for the diagnosis of osteoporosis (Figure 2)",
+   "grade": "Strong recommendation, high quality of evidence"
+  },
+  {
+   "text": "R7: Among at-risk PMW, it is recommended that the following criteria be used to diagnose osteoporosis: low bone mass (BMD T-score between <-1.0 and >-2.5) with a fragility fracture, or those at high fracture risk according to country-specific FRAX®",
+   "grade": "Strong recommendation, high quality of evidence"
+  },
+  {
+   "text": "R8: Among at-risk PMW of vertebral fracture, it is recommended that vertebral fracture assessment (VFA) using DXA or lateral spine radiograph be done",
+   "grade": "Strong recommendation, high quality of evidence"
+  },
+  {
    "text": "R10: Among PMW with osteoporosis, it is recommended that alendronate, denosumab, risedronate, and zoledronate be used as initial therapy to reduce vertebral, non-vertebral and hip fractures",
    "grade": "Strong recommendation, high quality of evidence"
   },
@@ -14,12 +30,24 @@
    "grade": "Strong recommendation, moderate quality of evidence"
   },
   {
+   "text": "Teriparatide, abaloparatide and romosozumab are highly special drugs which should be dispensed by bone specialists because of local availability and cost concerns",
+   "grade": "Strong recommendation, high quality of evidence"
+  },
+  {
    "text": "R13: Among PMW with osteoporosis, it is recommended that calcium insufficiency/deficiency be treated prior to initiation of anti-osteoporosis drugs",
    "grade": "Strong recommendation, moderate quality of evidence"
   },
   {
    "text": "R14: It is also recommended that vitamin D insufficiency/ deficiency should be addressed alongside the initiation of anti-osteoporosis drugs",
    "grade": "Strong recommendation, high quality of evidence"
+  },
+  {
+   "text": "The recommended dose for calcium is 700 to 1200 mg per day, and vitamin D at least 800 IU per day",
+   "grade": "Strong recommendation, high quality of evidence"
+  },
+  {
+   "text": "R16: Among patients with previous or prevalent fragility fractures (regardless if BMD is available or not), pharmacologic therapy, such as bisphosphonates and teriparatide, is recommended to reduce the risk of subsequent fractures",
+   "grade": "Moderate quality of evidence, strong recommendation"
   },
   {
    "text": "R17: Among patients 65 years old and older with acute displaced fragility fractures of the distal radius, it is not recommended to proceed with surgery to improve long-term patient functional outcomes (Figure 3)",
@@ -34,7 +62,27 @@
    "grade": "Strong recommendation, moderate quality of evidence"
   },
   {
+   "text": "R20: Among patients who have experienced fragility fracture, it is recommended that they be managed within a formal integrated system of care that incorporates a fracture liaison service to prevent re-fractures and improve adherence to osteoporosis treatment (Figure 3)",
+   "grade": "Strong recommendation, high quality of evidence"
+  },
+  {
+   "text": "R21: Among patients who have fragility fracture/s, it is recommended that appropriate interventions, including both pharmacologic and non-pharmacological approaches, be started",
+   "grade": "High quality of evidence, strong recommendation"
+  },
+  {
+   "text": "R22: Among adults receiving osteoporosis treatment, it is recommended that a central DXA test should be done every one to two years, especially in patients at high risk of fracture, then at longer intervals thereafter once a definite satisfactory treatment response is achieved",
+   "grade": "Strong recommendation, moderate quality of evidence"
+  },
+  {
    "text": "R23: It is recommended that patients with the following risk factors/conditions be referred to an osteoporosis specialist: patients with fragility fracture and/or subsequent fragility fractures, BMD T-score ≤-3.5, treatment with highdose glucocorticoids (≥7.5 mg/day of prednisolone or equivalent over three months), patients with comorbidities such as CKD, endocrine and rheumatic diseases",
+   "grade": "Strong recommendation, high quality of evidence"
+  },
+  {
+   "text": "R25: Among at-risk adults with normal FRAX® and BMD scores who do not meet country-specific reference standards, supplementation with vitamin D at 400 to 600 IU per day and calcium at 700 to 800 mg per day is recommended",
+   "grade": "Strong recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "Community-based programs may be sought through the respective Office of the Senior Citizens Affairs in each locality or community",
    "grade": "Strong recommendation, high quality of evidence"
   },
   {

@@ -35,6 +35,10 @@
    "text": "Patients should be treated in the first-line setting with alectinib, brigatinib, ensartinibor lorlatinib [I, A; ESMO-MCBS v1.1 score: 4; ESCAT: I-A]. These options are preferred over crizotinib or ceritinib [I, B; ESMO-MCBS v1.1 score: 4; ESCAT: I-A; consensus = 100%]."
   },
   {
+   "text": "Following progression on lorlatinib, atezolizumab-bevacizumab-paclitaxel-carboplatin can be considered",
+   "grade": "III, B; ESMO-MCBS v1.1 score: 3"
+  },
+  {
    "text": "Genomic analysis by plasma- or tissue-based NGS might be considered for a patient who develops resistance to a second- or third-generation ALK TKI",
    "grade": "III, C; consensus = 100%"
   },
