@@ -1,0 +1,73 @@
+{
+ "pmid": "42826360",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13913685/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Consider antibacterial prophylaxis in patients with AML receiving treatment expected to result in prolonged severe neutropenia",
+   "grade": "conditional recommendation, high-quality evidence"
+  },
+  {
+   "text": "Consider antibacterial prophylaxis in patients with relapsed ALL receiving treatment expected to result in prolonged severe neutropenia",
+   "grade": "conditional recommendation, high-quality evidence"
+  },
+  {
+   "text": "AB3: We suggest that antibacterial prophylaxis not be used routinely in patients receiving induction chemotherapy for newly diagnosed ALL",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "AB4: Do not routinely use antibacterial prophylaxis in patients whose therapy is not expected to result in severe neutropenia",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "AB5: We suggest that antibacterial prophylaxis not be used routinely in patients undergoing autologous HCT",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "AB6: We suggest that antibacterial prophylaxis not be used routinely in patients undergoing allogeneic HCT",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Use antifungal prophylaxis in patients with AML receiving treatment expected to result in prolonged severe neutropenia",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "Consider antifungal prophylaxis in patients with newly diagnosed and relapsed ALL at high risk for IFD",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "Do not routinely use antifungal prophylaxis in patients with ALL at low risk for IFD",
+   "grade": "strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "Do not routinely use antifungal prophylaxis in patients at low risk for IFD, such as most pediatric patients with lymphomas and solid tumors",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "We suggest that antifungal prophylaxis not be used routinely in patients undergoing autologous HCT",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "Use antifungal prophylaxis in patients undergoing allogeneic HCT pre-engraftment or receiving systemic immunosuppression for the treatment of graft-versus-host disease",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "AB8: When patients are unable to receive levofloxacin, consider using no antibacterial prophylaxis",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "AF7: Use an echinocandin or a mold-active azole",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "AB9: If antibacterial prophylaxis is planned, we suggest administration be restricted to periods of severe neutropenia",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "AF9: If antifungal prophylaxis is planned, we suggest administration be restricted to periods of severe neutropenia and, for allogeneic HCT recipients, during systemic immunosuppression for graft-versus-host disease treatment",
+   "grade": "conditional recommendation, low-quality evidence"
+  }
+ ]
+}
