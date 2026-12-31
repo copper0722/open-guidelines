@@ -37,7 +37,9 @@ jobs:
         with: {python-version: "3.12"}
       - name: Update from PubMed
         if: github.event_name != 'push'
-        run: python3 tools/update.py --days 35
+        run: |
+          python3 tools/update.py --days 35
+          python3 tools/recs.py --days 120
       - run: python3 tools/build.py
       - run: python3 -m unittest discover tests
       - name: Save new data
