@@ -1,0 +1,12 @@
+{
+ "pmid": "38713253",
+ "by": "claude",
+ "checked_by": "",
+ "complete": false,
+ "links": {
+  "38713253-68322f33": "ckd-esa-hb-target",
+  "38713253-4bee3997": "ckd-esa-hb-target",
+  "38713253-57b23ec5": "ckd-sglt2i-start-egfr",
+  "38713253-ac341fc2": "ckd-phosphate-binder-choice"
+ }
+}

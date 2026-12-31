@@ -1,0 +1,15 @@
+{
+ "pmid": "43199910",
+ "by": "claude",
+ "checked_by": "",
+ "complete": false,
+ "links": {
+  "43199910-5d666151": "ckd-anticoag-dose-renal-function",
+  "43199910-b2541e85": "ckd-warfarin-monitoring",
+  "43199910-6e7b94f6": "ckd-warfarin-monitoring",
+  "43199910-b6c3d37d": "ckd-warfarin-monitoring",
+  "43199910-9ffcbdff": "ckd-warfarin-monitoring",
+  "43199910-6f713d9c": "ckd-doac-level-monitoring",
+  "43199910-d25074d0": "hd-circuit-anticoag-on-therapy"
+ }
+}

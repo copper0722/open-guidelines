@@ -10,7 +10,7 @@ import build, update
 class Catalogue(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.spec, cls.issuers, cls.rows, cls.manual, cls.recs, cls.errors = build.load()
+        cls.spec, cls.issuers, cls.rows, cls.manual, cls.recs, _, _, cls.errors = build.load()
 
     def test_data_is_valid(self):
         self.assertEqual(self.errors, [])

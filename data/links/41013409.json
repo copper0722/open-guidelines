@@ -1,0 +1,12 @@
+{
+ "pmid": "41013409",
+ "by": "claude",
+ "checked_by": "",
+ "complete": false,
+ "links": {
+  "41013409-8b551bae": "hd-bp-target",
+  "41013409-6a7f00fc": "hd-bp-target",
+  "41013409-86f6e3af": "hd-bp-target",
+  "41013409-72e3298a": "pd-bp-target"
+ }
+}

@@ -12,7 +12,7 @@ A free, non-commercial catalogue of clinical practice guidelines: citations, off
 - PubMed 沒標記的共識與指引，寫在 `data/include.txt`。目前以台灣為主。
 - 沒登上期刊、只在官方網站的指引，寫在 `data/manual.jsonl`。
 
-條文原文在 `data/recs/`，一份指引一個檔。只收文件本身標明創用 CC 授權的，由 `tools/recs.py` 從原文摘出，`tools/verify.py` 逐字比對，對不上的不放；標示「禁止改作」的不翻譯也不改寫。其他指引只有書目與連結，不放摘要或圖表。查到的單位規則在 `data/issuers.json`。
+首頁以臨床問題為條目，每題並列各指引的條文，規則與範例在 [QUESTIONS.md](QUESTIONS.md)。條文原文在 `data/recs/`，一份指引一個檔。只收文件本身標明創用 CC 授權的，由 `tools/recs.py` 從原文摘出，`tools/verify.py` 逐字比對，對不上的不放；標示「禁止改作」的不翻譯也不改寫。其他指引只有書目與連結，不放摘要或圖表。查到的單位規則在 `data/issuers.json`。
 
 ## 已知限制
 

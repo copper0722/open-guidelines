@@ -7,6 +7,7 @@
 import datetime, html, json, pathlib, re, shutil, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import questions as qs
 from update import VET
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -80,7 +81,8 @@ def load():
             errors.append(f"recs {f.name}: bad source or items")
         else:
             recs.append(g)
-    return spec, issuers, rows, manual, recs, errors
+    questions, link, bad = qs.load(recs, set(sids))
+    return spec, issuers, rows, manual, recs, questions, link, errors + bad
 
 
 def feed(title, items, path):
@@ -96,7 +98,7 @@ def feed(title, items, path):
 
 
 def main():
-    spec, issuers, rows, manual, recs, errors = load()
+    spec, issuers, rows, manual, recs, questions, link, errors = load()
     if errors:
         print("\n".join(errors[:50]), f"\n{len(errors)} error(s)", file=sys.stderr)
         sys.exit(1)
@@ -141,10 +143,20 @@ def main():
     recs = sorted((g for g in recs if g["pmid"] in byid), key=lambda g: (byid[g["pmid"]][4], g["pmid"]), reverse=True)
     (DIST / "data/recs.json").write_text(dump({"sources": [[byid[g["pmid"]], g["licence"], g["licence_url"], g["source"]] for g in recs],
         "rows": [[n, i["text"], i.get("grade", "")] for n, g in enumerate(recs) for i in g["items"]]}), encoding="utf-8")
+    under, n = {q: [] for q in questions}, 0
+    for g in recs:
+        for i in g["items"]:
+            q = link.get(qs.rec_id(g["pmid"], i["text"]))
+            if q in under and all(n - k > len(g["items"]) or i["text"] != t for k, t in under[q]):
+                under[q].append((n, i["text"]))
+            n += 1
+    (DIST / "data/questions.json").write_text(dump({"sorted": len(link), "questions": [
+        [q["id"], q["zh"], q["en"], q["topic_zh"], q["topic_en"], sidx[q["specialty"]], [k for k, _ in under[i]]] for i, q in questions.items() if under[i]]}), encoding="utf-8")
     with (DIST / "data/recommendations.jsonl").open("w", encoding="utf-8") as f:
         for g in recs:
             for i in g["items"]:
-                f.write(json.dumps({"pmid": g["pmid"], "title": byid[g["pmid"]][1], "licence": g["licence"], "source": g["source"], **i}, ensure_ascii=False) + "\n")
+                r = qs.rec_id(g["pmid"], i["text"])
+                f.write(json.dumps({"id": r, "question": questions[link[r]]["en"] if link.get(r) in questions else None, "pmid": g["pmid"], "title": byid[g["pmid"]][1], "licence": g["licence"], "source": g["source"], **i}, ensure_ascii=False) + "\n")
     with (DIST / "data/guidelines.jsonl").open("w", encoding="utf-8") as f:
         for r in rows + manual:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")

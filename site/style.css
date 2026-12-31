@@ -48,3 +48,4 @@ footer p{margin:0 0 6px;max-width:none}
 @media(max-width:560px){.wrap{padding:0 16px}h1{font-size:24px}.list li{grid-template-columns:1fr}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}.filters{grid-template-columns:1fr 1fr}}
 .rec>div{grid-column:1/-1}.rtext{margin:0;white-space:pre-line;max-width:48em}.grade{margin:6px 0 0;font-weight:600;font-size:15px}.rec .meta{margin-top:8px}mark{background:#ffe58a;color:#1a1a1a;border-radius:2px}
 @media(max-width:560px){.bar{position:relative}#lang{position:absolute;top:8px;right:16px;padding:4px 10px;min-height:36px}}
+.list li.q{display:block}.topic h2{margin-top:28px}.guide h2{font-size:17px;margin-bottom:4px}.guide .meta{margin:0 0 4px}

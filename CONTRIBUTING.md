@@ -14,6 +14,7 @@
 | 移除不是指引的文章 | `data/exclude.txt`，PMID 後面用 `#` 寫原因 |
 | 加一份只在官方網站的指引 | `data/manual.jsonl` |
 | 補發布單位、官方網址或轉載規則 | `data/issuers.json` |
+| 訂臨床問題、把條文歸到問題 | `data/questions/`、`data/links/`，先看 [QUESTIONS.md](QUESTIONS.md) |
 
 `data/pubmed/` 由程式產生，請不要手改。
 

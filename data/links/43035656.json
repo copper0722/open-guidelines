@@ -1,0 +1,24 @@
+{
+ "pmid": "43035656",
+ "by": "claude",
+ "checked_by": "",
+ "complete": true,
+ "links": {
+  "43035656-861f3664": "ckd-af-anticoag-start",
+  "43035656-8aca0387": "ckd-af-anticoag-start",
+  "43035656-69c46b1b": "ckd-af-anticoag-start",
+  "43035656-cc0d79c4": "ckd-af-anticoag-choice",
+  "43035656-2b3c44f6": "ckd-af-anticoag-choice",
+  "43035656-ab8b22c0": "ckd-af-anticoag-choice",
+  "43035656-e894f9db": "ckd-af-risk-score",
+  "43035656-717aaf46": "ckd-af-risk-score",
+  "43035656-b80f51c3": "ckd-af-risk-score",
+  "43035656-eb904ad2": "ckd-af-laa-occlusion",
+  "43035656-feeaaa97": "ckd-anticoag-dose-renal-function",
+  "43035656-64e755f6": "ckd-warfarin-monitoring",
+  "43035656-b70af12e": "ckd-warfarin-monitoring",
+  "43035656-7d056fcc": "ckd-warfarin-monitoring",
+  "43035656-c171b15e": "ckd-doac-level-monitoring",
+  "43035656-a97ddb8a": "hd-circuit-anticoag-on-therapy"
+ }
+}
