@@ -83,7 +83,7 @@ def cut(text):
     t = text.strip()
     if re.search(r"(?i)(\b(or|and|with|of|the|to|in|for|by|than|either|a|as)|[:,;(\[–])$", t) and not re.search(r"(?i)(vitamin|type|group|class|grade|hepatitis|influenza|toxin) a$", t):
         return True
-    if any(t.count(a) > t.count(b) for a, b in ("()", "[]")):
+    if max(t.rfind("("), t.rfind("[")) > max(t.rfind(")"), t.rfind("]")):
         return True
     m = re.search(r"(?i)\beither\b[^\n]{0,3}\n(.*)", t, re.S)
     return bool(m) and "\n" not in m.group(1) and not re.search(r"(?i)\bor\b", m.group(1))
@@ -118,7 +118,7 @@ def check(art):
         text, grade = squash(item["text"]), squash(item.get("grade", ""))
         if not text or not find(src, loose, text):
             return "text"
-        if cut(item["text"] ):
+        if cut(item["text"]):
             return "cut"
         if not grade or any(find(src, loose, text + a + grade + b) for a, b in (("(", ")"), ("[", "]"))):
             return "same"
