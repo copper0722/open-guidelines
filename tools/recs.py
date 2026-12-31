@@ -38,6 +38,7 @@ def flat(e):
     if e.tag in('inline-formula','tex-math','inline-graphic','graphic','math') or e.tag.endswith('}math'): return '\ue000'
     if e.tag=='sup':
         x=''.join(flat(c)+(c.tail or '') for c in e); x=(e.text or '')+x
+        if e.find('.//xref') is not None and not re.search(r'\w',x): return ''  # the dash of a range of reference numbers
         return x.translate(str.maketrans('0123456789+-−–','⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁻')) if re.fullmatch(r'[\d+\-−–,\s]+',x) and not re.search(r'\d\s*[,–]',x) else x if not re.fullmatch(r'[\d,–\-\s]*',x) else ''
     return (e.text or '')+''.join(('\ue001' if c.tag in('break','p','list-item','title','label') else '')+flat(c)+('\ue001' if c.tag in('p','list-item','title') else '')+(c.tail or '') for c in e)
 def clean(s):

@@ -38,6 +38,9 @@ def stream(art):
         elif tag == "sup" and not free:
             words = "".join(e.itertext()).strip()
             free = bool(re.fullmatch(r"[\d,–\-\s]+", words)) and not UNIT.search(tail)
+            if not free and not e.findall(".//xref"):
+                put(re.sub("[-–−]", "−", "".join(e.itertext())), False)  # a raised minus is set with any dash; it is shown as ⁻
+                return
         elif tag in ("tex-math", "inline-graphic", "graphic") or tag.endswith("}math"):
             put(FORMULA, False)
             return
