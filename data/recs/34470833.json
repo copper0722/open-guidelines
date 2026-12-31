@@ -22,10 +22,6 @@
    "grade": "Grade II-3"
   },
   {
-   "text": "The cholangiocarcinoma risk rises approximately 10-15% post a 10-year PSC course, and this bile duct cancer should be left out using pre-LT radiological and biological markers",
-   "grade": "Grade III"
-  },
-  {
    "text": "Colon cancer should be monitored by annual colonoscopy in patients with PSC and ulcerative colitis",
    "grade": "Grade II-3"
   },
@@ -107,10 +103,6 @@
    "grade": "Grade III"
   },
   {
-   "text": "It can be performed orthotopically or heterotopically and is used in 2 types of situations: 1) patients with acute hepatic failure with the partial graft supporting the unhealthy liver while recovering, the graft is removed, and immunosuppression is reserved, and 2) patients with functional congenital or metabolic disorders disturbing the otherwise healthy liver",
-   "grade": "Grade II-3"
-  },
-  {
    "text": "Graft/recipient weight ratio must be of at least 0.8% to ensure viability",
    "grade": "Grade III"
   },
@@ -165,6 +157,13 @@
    "grade": "Grade II-2"
   },
   {
+   "text": "Post-LT alcohol relapse in ALD patients varies a lot (10%-90%), and patients with an earlier disease detection of ALD must be advised to avoid alcohol at all (Grade II-2) and undergo psychiatric treatment or consultation if they start back alcohol consumption in the post-LT period (Grade II-3)."
+  },
+  {
+   "text": "Avoiding extreme weight gains and keeping hypertension, dyslipidemia, and T2DM in control are recommended",
+   "grade": "Grade III"
+  },
+  {
    "text": "Autoimmune hepatitis, PBC, and PSC recurrence differ from 10% to 50% and must be confirmed by liver biopsy and/or cholangiography (PSC)",
    "grade": "Grade II-3"
   },
@@ -172,8 +171,12 @@
    "text": "Currently, there is no supporting data suggesting that long-term (>5 years) recurrence-free survival is achieved using SRL (Grade I); however, it seems to be effective in 3-5 years, time in HCC patients within Milan criteria (Grade I)."
   },
   {
-   "text": "Several studies have attempted to demonstrate that sorafenib, a multikinase inhibitor, might be associated with benefits in survival and safety profiles; however, based on the current data, a recommendation for its use cannot be established.,⁻ Thus, it is recommended that therapy for HCC recurrence post-LT be personalized, and there is no evidence to utilize sorafenib in patients with disseminated recurrence",
+   "text": "Thus, it is recommended that therapy for HCC recurrence post-LT be personalized, and there is no evidence to utilize sorafenib in patients with disseminated recurrence",
    "grade": "Grade III"
+  },
+  {
+   "text": "Kidney transplantation is helpful in improving survival and can be regarded as the ideal therapeutic option for LT patients with ESRD",
+   "grade": "Grade II-3"
   },
   {
    "text": "For at least 3 months post-LT, CMV prophylaxis should be given to patients who have high CMV infection risk",
@@ -252,11 +255,19 @@
    "grade": "Grade II-3"
   },
   {
+   "text": "Bisphosphonate must be used in LT recipients with osteoporosis or recent fractures",
+   "grade": "Grade II-2"
+  },
+  {
    "text": "After surgery, LT recipients must attain dermatology consultation to evaluate cutaneous lesions with yearly assessments after five years or more post-LT",
    "grade": "Grade I-1"
   },
   {
    "text": "These recipients should be subjected to a comprehensive surveillance strategy for identifying these malignancies",
+   "grade": "Grade II-3"
+  },
+  {
+   "text": "Patients who underwent LT for PSC with related bowel disease must take colonoscopy with biopsies every year to check and detect colorectal cancer",
    "grade": "Grade II-3"
   },
   {

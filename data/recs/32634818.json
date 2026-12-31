@@ -6,15 +6,14 @@
  "checked": "2026-12-31",
  "items": [
   {
-   "text": "In children with COVID-19 infection and hypoxemia, begin supplemental oxygen therapy by low-flow nasal cannula when oxygen saturations (SpO2) are <90%. If the patient continues with hypoxemia, oxygen delivery via a face mask with reservoir bag should be initiated",
-   "grade": "Strong recommendation"
+   "text": "In children with COVID-19 infection and hypoxemia, begin supplemental oxygen therapy by low-flow nasal cannula when oxygen saturations (SpO2) are <90%. If the patient continues with hypoxemia, oxygen delivery via a face mask with reservoir bag should be initiated"
   },
   {
    "text": "Children with COVID-19 that remain with increased work of breathing and hypoxemia should be escalated to High Flow Nasal Cannula (HFNC) if available. Patients with progressive respiratory distress, or where HFNC is unavailable, can be escalated to noninvasive positive pressure ventilation (NIPPV), bubble continuous positive airway pressure (bCPAP) or bi-level positive airway pressure (BiPAP)",
    "grade": "Strong recommendation"
   },
   {
-   "text": "WHO recommends the use of bubble CPAP for treatment of COVID-19-infected children with hypoxemia, severe pneumonia and/or ARDS based on trials in Bangladesh and Ghana.⁻ These studies demonstrate improved outcomes in pediatric patients treated with locally developed bCPAP devices."
+   "text": "WHO recommends the use of bubble CPAP for treatment of COVID-19-infected children with hypoxemia, severe pneumonia and/or ARDS based on trials in Bangladesh and Ghana."
   },
   {
    "text": "Children with COVID-19 failing NIPPV should be escalated to invasive mechanical ventilation",
@@ -69,7 +68,7 @@
    "grade": "Strong recommendation"
   },
   {
-   "text": "In critically ill children with COVID-19, thrombocytopenia-associated multiple organ failure (TAMOF: platelet counts of less than 100 × 10⁹/l and two or more failing organs), and acquired ADAMTS-13 deficiency could indicate a thrombotic microangiopathic process. For such patients, therapeutic plasma exchange may be beneficial in controlling the hyperinflammatory and thrombotic state and reversing organ dysfunction,",
+   "text": "In critically ill children with COVID-19, thrombocytopenia-associated multiple organ failure (TAMOF: platelet counts of less than 100 × 10⁹/l and two or more failing organs), and acquired ADAMTS-13 deficiency could indicate a thrombotic microangiopathic process. For such patients, therapeutic plasma exchange may be beneficial in controlling the hyperinflammatory and thrombotic state and reversing organ dysfunction",
    "grade": "Weak recommendation"
   },
   {

@@ -14,7 +14,7 @@
    "grade": "1A"
   },
   {
-   "text": "We suggest that CKD should be considered as a possible cause of anaemia when the glomerular filtration rate (GFR) is < 60 ml/min/1.73m2. It is more likely to be the cause if the GFR is < 30 ml/min/1.73m2 (< 45 ml/min/1.73m2 in people with diabetes) and no other cause, e.g., blood loss, folic acid or vitamin B12 deficiency, is identified.",
+   "text": "We suggest that CKD should be considered as a possible cause of anaemia when the glomerular filtration rate (GFR) is < 60 ml/min/1.73m². It is more likely to be the cause if the GFR is < 30 ml/min/1.73m² (< 45 ml/min/1.73m² in people with diabetes) and no other cause, e.g., blood loss, folic acid or vitamin B12 deficiency, is identified.",
    "grade": "2B"
   },
   {
@@ -26,14 +26,13 @@
    "grade": "1A"
   },
   {
-   "text": "Based on initial assessment, we recommend the following tests to diagnose the cause of anaemia in selected cases:\n• Serum B12 and serum folate concentrations\n• Tests for haemolysis (plasma/serum levels of haptoglobin, lactate dehydrogenase, bilirubin, Coombs’ test)\n• Plasma/serum and/or urine protein electrophoresis\n• Hb electrophoresis\n• Free light chains and bone marrow examination",
-   "grade": "1B"
+   "text": "Based on initial assessment, we recommend the following tests to diagnose the cause of anaemia in selected cases:\n• Serum B12 and serum folate concentrations\n• Tests for haemolysis (plasma/serum levels of haptoglobin, lactate dehydrogenase, bilirubin, Coombs’ test)\n• Plasma/serum and/or urine protein electrophoresis\n• Hb electrophoresis\n• Free light chains and bone marrow examination"
   },
   {
    "text": "We recommend that people should be iron replete to achieve and aim to maintain target Hb range, whether receiving ESA or HIF-PHI or not"
   },
   {
-   "text": "Iron repletion is usually defined as:\n%HRC < 6% / CHr or RET-He > 31 pg / ferritin and TSAT (> 100 µg/L and > 20%) in people with non-dialysis dependent CKD (NDD-CKD) or on PD and > 200 µg/L in people on HD.",
+   "text": "Iron repletion is usually defined as:\n• %HRC < 6% / CHr or RET-He > 31 pg / ferritin and TSAT (> 100 μg/L and > 20%) in people with non-dialysis dependent CKD (NDD-CKD) or on PD and > 200 μg/L in people on HD.",
    "grade": "2B"
   },
   {
@@ -216,7 +215,7 @@
    "grade": "1A"
   },
   {
-   "text": "We recommend that treatment with HIF-PHI agents should be offered after iron repletion, to people with symptomatic anaemia (Hb < 105 g/L) of CKD (stages 3–5 (eGFR < 60 ml/min/1.73m2)) who are not receiving dialysis at the start of therapy and who are likely to benefit in terms of quality of life and physical function and to avoid blood transfusion; especially in people considered suitable for transplantation.",
+   "text": "We recommend that treatment with HIF-PHI agents should be offered after iron repletion, to people with symptomatic anaemia (Hb < 105 g/L) of CKD (stages 3–5 (eGFR < 60 ml/min/1.73m²)) who are not receiving dialysis at the start of therapy and who are likely to benefit in terms of quality of life and physical function and to avoid blood transfusion; especially in people considered suitable for transplantation.",
    "grade": "1B"
   },
   {

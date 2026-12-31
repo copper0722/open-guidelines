@@ -38,8 +38,20 @@
    "grade": "level of evidence A"
   },
   {
+   "text": "In such cases, excision should also be considered as a potentially beneficial alternative to follow-up",
+   "grade": "level of evidence B"
+  },
+  {
    "text": "Iatrogenic risk factors, such as immunosuppression or use of vemurafenib, should also be considered when indicating follow-up with BM",
    "grade": "level of evidence B"
+  },
+  {
+   "text": "Patients undergoing short term follow-up with BM where no suspicious lesion was detected should be re-assessed every 6-12 months",
+   "grade": "level of evidence A"
+  },
+  {
+   "text": "The combination of short and long term follow-up with BM is indicated because it allows deteciont of a higher proportion of thin and in situ melanomas than that expected in the general population",
+   "grade": "level of evidence A"
   },
   {
    "text": "High-risk patients followed with BM should also be examined completely periodically by the dermatologist",
@@ -60,6 +72,10 @@
   {
    "text": "Recommendation for preventive resection of AMN on the genitalia and perianal region should follow the same approach of melanoma cases located in other sites, i.e., removal of lesions with clinical or dermatoscopic suspicion",
    "grade": "grade of recommendation C"
+  },
+  {
+   "text": "Management of CMN should be individualized and discussed with the patient and family, considering, in addition to melanoma risk, other aspects such as age, location of the nevus, size and depth, clinical appearence (especially color and surface), personal and family risk of melanoma, aesthetic impact and patient's desire or not to remove the nevus",
+   "grade": "level of evidence B"
   },
   {
    "text": "There is no dogmatic approach. As well as melanoma risk, factors such as age, location (especially in difficult self-examination areas), size, clinical and dermoscopic appearance of the nevus, history of modification, presence of other risk factors for melanoma, aesthetic impact and patient desire must be taken into consideration",
@@ -94,10 +110,24 @@
    "grade": "level of evidence A"
   },
   {
-   "text": "Patients in stage 0 apparently do not require periodic clinical examination, since disease progression is unlikely (level of evidence C)., The possibility of MPM must be taken into consideration for such patients, therefore stage 0 PCM patients should receive information and perform self-examination of the skin and general examination of skin annually (level of evidence D)."
+   "text": "Appropriate orientation regarding the possibility of relapse or appearance of new primary lesions, social issues and primary preventive care for individuals and their families should also be given.",
+   "grade": "level of evidence D"
   },
   {
-   "text": "Thus, its use may be indicated for this group of patients, especially those with Ib or thicker tumors, always considering the cost-effectiveness and availability of the method, as well as the ability of professionals to perform it (level of evidence C).,,⁻ CT scan also presents little benefit for patients with thin CM, adding significant rates of radiation exposure (level of evidence C)."
+   "text": "In more than half of patients with relapses, lesions are detected by the patients themselves, thus they should be taught to perform self-examination of the skin and lymphatic chains in search of suspicious lesions",
+   "grade": "level of evidence C"
+  },
+  {
+   "text": "The possibility of MPM must be taken into consideration for such patients, therefore stage 0 PCM patients should receive information and perform self-examination of the skin and general examination of skin annually",
+   "grade": "level of evidence D"
+  },
+  {
+   "text": "Although some authors indicate laboratory tests (especially serum lactate dehydrogenase and alkaline phosphatase), the majority suggests that such exams should not be performed routinely in patients in stage I",
+   "grade": "level of evidence C"
+  },
+  {
+   "text": "Thus, its use may be indicated for this group of patients, especially those with Ib or thicker tumors, always considering the cost-effectiveness and availability of the method, as well as the ability of professionals to perform it",
+   "grade": "level of evidence C"
   },
   {
    "text": "It's use should be restricted for patients with suspicion of recurrence based on clinical and/or imaging examination conducted with a less accurate method",
@@ -106,6 +136,10 @@
   {
    "text": "PET scan seems to have higher resolution to detect suspicious lesions, but given the low probability of disease progression in stages 0 and I, the vast majority of tests conducted in patients with early CM are normal, and false positives may occur; thus this examination is not recommended on a routine basis",
    "grade": "level of evidence C"
+  },
+  {
+   "text": "Finally, most authors suggest that complementary and imaging tests should be performed only in patients with stage I PCM who are symptomatic and present suspicion of tumor recurrence on physical examination",
+   "grade": "level of evidence D"
   },
   {
    "text": "All patients diagnosed with melanoma should be evaluated clinically and staged according to the AJCC TNM system",

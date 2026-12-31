@@ -22,7 +22,7 @@
    "grade": "2C"
   },
   {
-   "text": "Kidney biopsy is not routinely performed to diagnose diabetic kidney disease. However, kidney biopsy should be considered in individuals with diabetes mellitus if there is evidence suggesting the presence of non-diabetic kidney disease (Table PP1.3).",
+   "text": "Kidney biopsy is not routinely performed to diagnose diabetic kidney disease. However, kidney biopsy should be considered in individuals with diabetes mellitus if there is evidence suggesting the presence of non‐diabetic kidney disease (Table PP1.3).",
    "grade": "Practice Point"
   },
   {
@@ -34,11 +34,11 @@
    "grade": "Practice Point"
   },
   {
-   "text": "Lifestyle modification, treating blood pressure and HbA1c to target, and the use of organ-protective medications, including aspirin, statins, ACEi or ARB, and SGLT-2 inhibitors should form the basic tier of care for all people with diabetes mellitus and diabetic kidney disease (Figure PP2.1).",
+   "text": "Lifestyle modification, treating blood pressure and HbA1c to target, and the use of organ‐protective medications, including aspirin, statins, ACEi or ARB, and SGLT‐2 inhibitors should form the basic tier of care for all people with diabetes mellitus and diabetic kidney disease (Figure PP2.1).",
    "grade": "Practice Point"
   },
   {
-   "text": "In people with diabetic kidney disease who are receiving and optimised on all components of the basic tier of care, a long acting GLP-1 receptor agonist and/or non-steroidal mineralocorticoid receptor antagonist can be added where clinically indicated. The choice of these additional medication(s) will depend on the cost, availability, tolerability and therapeutic goal.",
+   "text": "In people with diabetic kidney disease who are receiving and optimised on all components of the basic tier of care, a long acting GLP‐1 receptor agonist and/or non‐steroidal mineralocorticoid receptor antagonist can be added where clinically indicated. The choice of these additional medication(s) will depend on the cost, availability, tolerability and therapeutic goal.",
    "grade": "Practice Point"
   },
   {
@@ -46,7 +46,7 @@
    "grade": "1C"
   },
   {
-   "text": "The use of electronic cigarettes (e-cigarettes) as a strategy to conventional tobacco abstinence should be undertaken with caution in people with chronic kidney disease and avoided in those who have underlying lung or cardiovascular diseases.",
+   "text": "The use of electronic cigarettes (e‐cigarettes) as a strategy to conventional tobacco abstinence should be undertaken with caution in people with chronic kidney disease and avoided in those who have underlying lung or cardiovascular diseases.",
    "grade": "Practice Point"
   },
   {
@@ -62,7 +62,7 @@
    "grade": "Practice Point"
   },
   {
-   "text": "In people with diabetes mellitus who are overweight or obese, consider the preferential use of anti-hyperglycemic agents with weight reduction benefits such as metformin, SGLT-2 inhibitors or GLP-1 receptor agonists (See Chapter 5).",
+   "text": "In people with diabetes mellitus who are overweight or obese, consider the preferential use of anti‐hyperglycemic agents with weight reduction benefits such as metformin, SGLT‐2 inhibitors or GLP‐1 receptor agonists (See Chapter 5).",
    "grade": "Practice Point"
   },
   {
@@ -74,11 +74,11 @@
    "grade": "2C"
   },
   {
-   "text": "The dietary plan should be individualised. In general, a diet rich in fruits and vegetables, nuts, legumes, unsaturated fats and plant-based protein should be advocated. Processed foods that are high in salt, potassium and phosphate content as well as refined carbohydrates and sweetened beverages should be avoided.",
+   "text": "The dietary plan should be individualised. In general, a diet rich in fruits and vegetables, nuts, legumes, unsaturated fats and plant‐based protein should be advocated. Processed foods that are high in salt, potassium and phosphate content as well as refined carbohydrates and sweetened beverages should be avoided.",
    "grade": "Practice Point"
   },
   {
-   "text": "We recommend that people with diabetes and CKD be given individualised advice to accumulate 150 min of moderate-intensity physical activity per week or an appropriate level for their cardiovascular and physical tolerance.",
+   "text": "We recommend that people with diabetes and CKD be given individualised advice to accumulate 150 min of moderate‐intensity physical activity per week or an appropriate level for their cardiovascular and physical tolerance.",
    "grade": "1D"
   },
   {
@@ -86,7 +86,7 @@
    "grade": "1B"
   },
   {
-   "text": "The choice between an ACEi or ARB, or which ACEi or ARB to use for treatment in people with diabetes mellitus and hypertension, should be dependent on availability, side-effects and cost of the medication.",
+   "text": "The choice between an ACEi or ARB, or which ACEi or ARB to use for treatment in people with diabetes mellitus and hypertension, should be dependent on availability, side‐effects and cost of the medication.",
    "grade": "Practice Point"
   },
   {
@@ -94,20 +94,16 @@
    "grade": "Practice Point"
   },
   {
-   "text": "Figure PP4.3 suggests an approach to monitoring for side-effects after initiating or after an increase in the dose of an ACEi or ARB.",
+   "text": "Figure PP4.3 suggests an approach to monitoring for side‐effects after initiating or after an increase in the dose of an ACEi or ARB.",
    "grade": "Practice Point"
   },
   {
-   "text": "We recommend that dual Renin-Angiotensin System blockade with renin inhibitors, ACEi or ARB not be used in adults with diabetes mellitus and chronic kidney disease.",
+   "text": "We recommend that dual Renin‐Angiotensin System blockade with renin inhibitors, ACEi or ARB not be used in adults with diabetes mellitus and chronic kidney disease.",
    "grade": "1B"
   },
   {
-   "text": "We suggest that in people with type 2 diabetes mellitus, serum potassium < 4.8 mmol/L, eGFR ≥ 25 mL/min/1.73 m2 and albuminuria, who are on the maximum tolerated dose of ACEi or ARB and not able to receive a SGLT-2 inhibitor, be started on a nonsteroidal mineralocorticoid receptor antagonist with proven kidney or cardiovascular benefits.",
+   "text": "We suggest that in people with type 2 diabetes mellitus, serum potassium < 4.8 mmol/L, eGFR ≥ 25 mL/min/1.73 m² and albuminuria, who are on the maximum tolerated dose of ACEi or ARB and not able to receive a SGLT‐2 inhibitor, be started on a nonsteroidal mineralocorticoid receptor antagonist with proven kidney or cardiovascular benefits.",
    "grade": "2A"
-  },
-  {
-   "text": "In people with type 2 diabetes mellitus, serum potassium < 4.8 mmol/L and eGFR ≥ 25 mL/min/1.73 m2 who have persistent albuminuria despite taking maximum tolerated dose of ACEi or ARB and SGLT-2 inhibitors, the addition of a nonsteroidal mineralocorticoid receptor antagonist with proven kidney benefit can be considered.",
-   "grade": "Practice Point"
   },
   {
    "text": "Figure PP4.5 suggests an approach to initiating and monitoring for side effects with the use of finerenone.",
@@ -126,15 +122,15 @@
    "grade": "2C"
   },
   {
-   "text": "Blood pressure targets should be individualised in people who are older and frail, with multiple comorbidities and lower life-expectancy.",
+   "text": "Blood pressure targets should be individualised in people who are older and frail, with multiple comorbidities and lower life‐expectancy.",
    "grade": "Practice Point"
   },
   {
-   "text": "We recommend that low-dose aspirin by used for the prevention of recurrent atherosclerotic cardiovascular disease (ASCVD) events in people with DKD and established ASCVD.",
+   "text": "We recommend that low‐dose aspirin by used for the prevention of recurrent atherosclerotic cardiovascular disease (ASCVD) events in people with DKD and established ASCVD.",
    "grade": "1C"
   },
   {
-   "text": "Low-dose aspirin should not be used routinely for primary prevention of ASCVD events in individuals with DKD.",
+   "text": "Low‐dose aspirin should not be used routinely for primary prevention of ASCVD events in individuals with DKD.",
    "grade": "Practice Point"
   },
   {
@@ -150,59 +146,59 @@
    "grade": "Practice Point"
   },
   {
-   "text": "We recommend that HbA1c and self-monitoring of blood glucose (SMBG) be used to assess glycaemic control in adults with diabetic kidney disease.",
+   "text": "We recommend that HbA1c and self‐monitoring of blood glucose (SMBG) be used to assess glycaemic control in adults with diabetic kidney disease.",
    "grade": "1C"
   },
   {
-   "text": "We suggest that HbA1c be targeted towards and not lower than 7.0% in adults with diabetic kidney disease, balancing the risks of micro- and macrovascular complications and the development of hypoglycaemia.",
+   "text": "We suggest that HbA1c be targeted towards and not lower than 7.0% in adults with diabetic kidney disease, balancing the risks of micro‐ and macrovascular complications and the development of hypoglycaemia.",
    "grade": "2C"
   },
   {
-   "text": "We recommend that metformin be used as the first-line therapeutic agent for hyperglycaemia in adults with type 2 diabetes mellitus and eGFR ≥ 30 mL/min/1.73 m2.",
+   "text": "We recommend that metformin be used as the first‐line therapeutic agent for hyperglycaemia in adults with type 2 diabetes mellitus and eGFR ≥ 30 mL/min/1.73 m².",
    "grade": "1B"
   },
   {
-   "text": "Avoid metformin in people who have conditions predisposing them to the development of lactic acidosis, including (Figure PP5.1):\n• Active or progressive liver disease;\n• Active alcohol abuse;\n• Unstable or acute congestive cardiac failure;\n• Previous history of lactic acidosis with metformin treatment;\n• Decreased tissue perfusion or hemodynamic instability due to sepsis or other causes.",
+   "text": "Avoid metformin in people who have conditions predisposing them to the development of lactic acidosis, including (Figure PP5.1):\nActive or progressive liver disease;\nActive alcohol abuse;\nUnstable or acute congestive cardiac failure;\nPrevious history of lactic acidosis with metformin treatment;\nDecreased tissue perfusion or hemodynamic instability due to sepsis or other causes.",
    "grade": "Practice Point"
   },
   {
-   "text": "Start metformin at a low dose and titrate doses incrementally with glycaemic control to improve tolerability. Extended-release formulation of metformin can be considered in people who have developed gastrointestinal side-effects (Figure PP5.1).",
+   "text": "Start metformin at a low dose and titrate doses incrementally with glycaemic control to improve tolerability. Extended‐release formulation of metformin can be considered in people who have developed gastrointestinal side‐effects (Figure PP5.1).",
    "grade": "Practice Point"
   },
   {
-   "text": "Monitor kidney function 3–6 monthly in people with chronic kidney disease on metformin treatment. Adjust the dose when eGFR falls to < 60 mL/min/1.73 m2 and discontinue metformin when eGFR is < 30 mL/min/1.73 m2 (Figure PP5.1).",
+   "text": "Monitor kidney function 3–6 monthly in people with chronic kidney disease on metformin treatment. Adjust the dose when eGFR falls to < 60 mL/min/1.73 m² and discontinue metformin when eGFR is < 30 mL/min/1.73 m² (Figure PP5.1).",
    "grade": "Practice Point"
   },
   {
-   "text": "Temporarily discontinue metformin during a significant intercurrent illness where there is a risk of volume depletion or in people with eGFR 30–60 mL/min/1.73 m2 who are going for imaging with intravenous contrast (Figure PP5.1).",
+   "text": "Temporarily discontinue metformin during a significant intercurrent illness where there is a risk of volume depletion or in people with eGFR 30–60 mL/min/1.73 m² who are going for imaging with intravenous contrast (Figure PP5.1).",
    "grade": "Practice Point"
   },
   {
-   "text": "We recommend that SGLT-2 inhibitors be used in adults with type 2 diabetes mellitus and eGFR ≥ 20 mL/min/1.73m2 who have cardiovascular disease or diabetic kidney disease.",
+   "text": "We recommend that SGLT‐2 inhibitors be used in adults with type 2 diabetes mellitus and eGFR ≥ 20 mL/min/1.73m² who have cardiovascular disease or diabetic kidney disease.",
    "grade": "1A"
   },
   {
-   "text": "Table PP5.5 outlines the dosing information for the common SGLT-2 inhibitors.",
+   "text": "Table PP5.5 outlines the dosing information for the common SGLT‐2 inhibitors.",
    "grade": "Practice Point"
   },
   {
-   "text": "Counsel people starting on SGLT-2 inhibitors on the need for adequate hydration, genitourinary hygiene and risk factors for euglycaemic diabetic ketoacidosis.",
+   "text": "Counsel people starting on SGLT‐2 inhibitors on the need for adequate hydration, genitourinary hygiene and risk factors for euglycaemic diabetic ketoacidosis.",
    "grade": "Practice Point"
   },
   {
-   "text": "Perform screening for blood ketone levels in people taking SGLT-2 inhibitors during periods of intercurrent illness or poor oral intake (starvation), with inappropriate insulin dose reduction or excessive alcohol intake.",
+   "text": "Perform screening for blood ketone levels in people taking SGLT‐2 inhibitors during periods of intercurrent illness or poor oral intake (starvation), with inappropriate insulin dose reduction or excessive alcohol intake.",
    "grade": "Practice Point"
   },
   {
-   "text": "Consider not starting SGLT-2 inhibitors when eGFR < 20 mL/min/1.73 m2, in those on dialysis or when dialysis is initiated. People with urinary albumin excretion > 300 mg/day and eGFR < 20 mL/min/1.73 m2 should be referred to specialised centres for consideration of continuing with SGLT-2 inhibitor treatment.",
+   "text": "Consider not starting SGLT‐2 inhibitors when eGFR < 20 mL/min/1.73 m², in those on dialysis or when dialysis is initiated. People with urinary albumin excretion > 300 mg/day and eGFR < 20 mL/min/1.73 m² should be referred to specialised centres for consideration of continuing with SGLT‐2 inhibitor treatment.",
    "grade": "Practice Point"
   },
   {
-   "text": "We suggest that long-acting GLP-1 receptor agonists be used in people with diabetic kidney disease who have persistent albuminuria despite maximum tolerated doses of ACEi/ARB and an SGLT-2 inhibitor or as an alternative to those who cannot take SGLT-2 inhibitors.",
+   "text": "We suggest that long‐acting GLP‐1 receptor agonists be used in people with diabetic kidney disease who have persistent albuminuria despite maximum tolerated doses of ACEi/ARB and an SGLT‐2 inhibitor or as an alternative to those who cannot take SGLT‐2 inhibitors.",
    "grade": "2A"
   },
   {
-   "text": "Table PP5.9 outlines the dosing information for the common non-short-acting GLP-1 receptor agonists.",
+   "text": "Table PP5.9 outlines the dosing information for the common non‐short‐acting GLP‐1 receptor agonists.",
    "grade": "Practice Point"
   },
   {
@@ -210,15 +206,15 @@
    "grade": "Practice Point"
   },
   {
-   "text": "Additional blood glucose lowering agents can be added and personalised to the clinical needs of individuals based on their other non-glucose lowering properties (Figure PP5.11).",
+   "text": "Additional blood glucose lowering agents can be added and personalised to the clinical needs of individuals based on their other non‐glucose lowering properties (Figure PP5.11).",
    "grade": "Practice Point"
   },
   {
-   "text": "We suggest that adults with diabetes mellitus and chronic kidney disease be referred to a nephrology service when the eGFR is < 30 mL/min/1.73 m2 for preparation of kidney replacement therapy.",
+   "text": "We suggest that adults with diabetes mellitus and chronic kidney disease be referred to a nephrology service when the eGFR is < 30 mL/min/1.73 m² for preparation of kidney replacement therapy.",
    "grade": "2C"
   },
   {
-   "text": "In regions where there is a shortage of nephrologists, protocol-driven management of people with diabetic kidney disease and shared care with primary care providers could be considered to mitigate the high workload, with nephrology oversight. (Figure PP6.1).",
+   "text": "In regions where there is a shortage of nephrologists, protocol‐driven management of people with diabetic kidney disease and shared care with primary care providers could be considered to mitigate the high workload, with nephrology oversight. (Figure PP6.1).",
    "grade": "Practice Point"
   },
   {
