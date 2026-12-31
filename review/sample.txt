@@ -1,0 +1,77 @@
+Review packet: 13 questions (Q), 54 linked guideline recommendations (R, PMID in brackets, verbatim).
+Q1 [ckd-af-anticoag-start] 慢性腎臟病第 4 期以上或透析的心房顫動病人，要不要用抗凝血劑預防中風？ | Should patients with atrial fibrillation and CKD stage 4 or worse, or on dialysis, receive anticoagulation to prevent stroke?
+  R1 (43035656): Anticoagulation should be considered as an option for NVAF thromboprophylaxis in patients with - CKD stage 4, CKD stage 5, and those on dialysis
+  R2 (43035656): Not offering any anticoagulation may be considered an option, particularly in those with CKD stage 5 CKD or on dialysis
+  R3 (43035656): We suggest a shared-decision making approach with appropriate counselling on risks and benefits of different treatment options, see appendix 1 of the guidelines
+Q2 [ckd-af-anticoag-choice] 慢性腎臟病合併心房顫動，選哪一種抗凝血劑？ | Which anticoagulant should be used for atrial fibrillation in CKD?
+  R4 (32757171): In patients with CKD G4 DOAC should be used with caution because of lack of strong supporting evidence from RCTs. At present there are not enough data available to recommend the use of DOAC in patients with CKD G5 or on long term dialysis.
+  R5 (32757171): In patients with CKD G4–G5, also on long-term dialysis, DOAC should be used with caution, because of the small sample size of patients investigated and heterogeneity of studies.
+  R6 (32792457): For patients with non-valvular AF and severe renal impairment (Ccr <15 mL/min), certain NOACs (dabigatran and rivaroxaban) should not be used
+  R7 (43035656): For patients on the deceased- donor kidney transplant waiting list who are to be offered anticoagulation we suggest this is with a VKA
+  R8 (43035656): For NVAF thromboprophylaxis in CKD stage 4, we suggest offering either:
+Apixaban 2.5 mg twice daily
+Edoxaban 30 mg daily
+Rivaroxaban 15 mg daily
+VKA
+  R9 (43035656): For NVAF thromboprophylaxis in CKD stage 5 (eGFR < 15 ml/min/1.73 m² not on dialysis), we suggest offering either:
+Apixaban 2.5 mg twice daily
+VKA
+Q3 [ckd-af-risk-score] 慢性腎臟病合併心房顫動，中風與出血風險評分怎麼用？ | How should stroke and bleeding risk scores be used in atrial fibrillation with CKD?
+  R10 (43035656): CHA2DS2VASc may be useful in assessing the risk of stroke in CKD stage 4
+  R11 (43035656): We suggest that bleeding scores are not to be used in isolation, but should be included in the holistic assessment of the patient to facilitate shared decision making regarding thromboprophylaxis in AF, and to identify particularly high bleeding risk patients for early review and follow up in CKD stage 4
+  R12 (43035656): We suggest that stroke and bleeding risk scores are not to be used in isolation, but should be included in the holistic assessment of the patient to facilitate shared decision making regarding thromboprophylaxis in AF in CKD stage 5 and dialysis
+Q4 [ckd-af-laa-occlusion] 慢性腎臟病合併心房顫動，可以考慮左心耳封堵嗎？ | Is left atrial appendage occlusion an option for atrial fibrillation in CKD?
+  R13 (43035656): In selected patients Left Atrial Appendage may be considered
+Q5 [ckd-anticoag-dose-renal-function] 晚期慢性腎臟病用抗凝血劑，依哪個腎功能指標調整劑量？ | Which estimate of kidney function should guide anticoagulant dosing in advanced CKD?
+  R14 (43035656): For dosing of DOACs, we recommend that Cockcroft-Gault creatinine clearance (C-G CrCl) should be used for dosing
+  R15 (43199910): For dosing of DOACs, LMWH and fondaparinux we recommend that Cockcroft-Gault creatinine clearance (C-G CrCl) should be used for dosing
+Q6 [ckd-warfarin-monitoring] 晚期慢性腎臟病用 warfarin，怎麼監測與評估控制品質？ | How should warfarin be monitored in advanced CKD?
+  R16 (43035656): We recommend that warfarin therapy should be monitored using the international normalised ratio (INR). Frequency of monitoring and dose adjustments should be defined in local protocols
+  R17 (43035656): We recommend that anticoagulation control with warfarin should be assessed using Time in Therapeutic range (TTR), aiming for a TTR ≥ 65%
+  R18 (43035656): Anticoagulation with vitamin K antagonists should be reassessed where TTR is less than 65%. This assessment should take into account adherence, cognitive function, illness, interacting medications, and lifestyle factors
+  R19 (43199910): We recommend that warfarin therapy should be monitored using the INR. Frequency of monitoring and dose adjustments should be defined in local protocols
+  R20 (43199910): We recommend that anticoagulation control with warfarin should be assessed using time in therapeutic range (TTR)
+  R21 (43199910): For patients with advanced kidney disease including those on dialysis discuss options of where INR monitoring can take place and allow patient to choose if there are multiple options
+  R22 (43199910): Anticoagulation with VKAs should be reassessed where TTR is less than 65%. This assessment should take into account adherence, cognitive function, comorbidities, interacting medications, and lifestyle factors
+Q7 [ckd-doac-level-monitoring] 晚期慢性腎臟病用直接口服抗凝血劑，要驗血中濃度嗎？ | Should DOAC levels be measured in advanced CKD?
+  R23 (43035656): We suggest that monitoring of peak and trough DOAC levels is not necessary in advanced CKD unless an additional reason to monitor is present i.e. potential interaction
+  R24 (43199910): We suggest that monitoring of peak and trough DOAC levels is not necessary in advanced CKD unless an additional reason to monitor is present i.e. potential drug interaction
+Q8 [hd-circuit-anticoag-on-therapy] 血液透析病人已在用治療劑量抗凝血劑，透析迴路還要加抗凝血劑嗎？ | Do haemodialysis patients on therapeutic anticoagulation also need circuit anticoagulation?
+  R25 (43035656): Patients on haemodialysis who are therapeutically anticoagulated should initially undergo dialysis without additional dialysis circuit anticoagulation
+  R26 (43199910): We suggest that patients on haemodialysis and therapeutic anticoagulation should initially undergo dialysis without dialysis circuit anticoagulation
+Q9 [hd-bp-target] 血液透析病人的血壓目標是多少？ | What is the blood pressure target for patients on haemodialysis?
+  R27 (34923803): There is insufficient evidence to assign an optimal blood pressure target for HD patients.
+  R28 (40009791): It is recommended that BP targets should be pre-HD: ≤ 140/90 mmHg and post-HD ≤ 130/80 mmHg
+  R29 (40009791): It is recommended to prescribe individualized goals for patients on HD and PD, according to age, degree of frailty, tolerance, presence of severe CV disease, and comorbidities
+  R30 (41013409): We suggest, for those on haemodialysis where non-standardised in-centre BP measurements are used, aiming for: pre-dialysis systolic BP between 140 and 165 mmHg
+  R31 (41013409): We suggest aiming for the lower end of the systolic BP ranges in recommendation 5a, unless this results in an increased frequency of intradialytic hypotension (IDH) and/or in those with a prior history of frequent IDH
+  R32 (41013409): We suggest that factors such as age and comorbidities may be used to determine an individual patient’s target BP range. For younger people or those with fewer co-morbidities, a lower systolic BP range than suggested in recommendation 5a can be considered.
+Q10 [pd-bp-target] 腹膜透析病人的血壓目標是多少？ | What is the blood pressure target for patients on peritoneal dialysis?
+  R33 (40009791): Thus, based on data from the general population and the CKD population, it is recommended that the target BP be < 140/90 mmHg in PD patients, in agreement with the International Society of Peritoneal Dialysis (ISPD) and other authors
+  R34 (40009791): It is recommended that the BP target in PD be < 140/90 mmHg
+  R35 (41013409): We suggest that clinic BP should be < 140/90 in people on peritoneal dialysis.
+Q11 [ckd-esa-hb-target] 腎性貧血使用紅血球生成刺激劑，血紅素目標是多少？ | What haemoglobin target should be used with ESAs in anaemia of CKD?
+  R36 (30506489): For patients with a past history or complication of severe CVD or any other medical indications, one should consider reducing or terminating ESA use if Hb level exceeds 12 g/dL
+  R37 (38713253): It is recommended not to aim for an Hb level of 13 g/dL or more when administering ESA for renal anemia in pre-dialysis CKD patients.
+  R38 (38713253): There is insufficient underlying evidence; however, it is suggested that the lower limit of the target Hb level be 10 g/dL as a guideline, and that decisions be made according to QOL, background factors, and pathological condition of individual cases.
+  R39 (40240983): We recommend that people with non-dialysis dependent CKD (NDD-CKD) or those receiving dialysis, who are on ESA therapy, should achieve Hb between:
+• 100 and 120 g/L in adults, young people and children aged 2 years and older.
+• 95 and 115 g/L in children younger than 2 years of age (reflecting the lower normal range in that age).
+  R40 (40240983): We suggest that this Hb target range applies exclusively to people with CKD receiving ESAs and is not intended to apply to the treatment of iron deficiency in people receiving iron therapy without the use of ESAs.
+Q12 [ckd-sglt2i-start-egfr] 慢性腎臟病病人，eGFR 多少可以開始用 SGLT2 抑制劑？ | At what eGFR can an SGLT2 inhibitor be started in CKD?
+  R41 (36338159): Step 2: Patients with CKD with an eGFR ≤60 mL/min/1.73 m² should be next of interest. SGLT2 inhibitors are still the first recommendation and GLP-1RAs the second. When eGFR is <20 mL/min/1.73 m², SGLT2 inhibitors are contraindicated and GLP-1RAs remain as the choice.
+  R42 (37880609): We suggest initiating SGLT-2 inhibition to modify cardiovascular risk and slow rate of kidney function decline in people with an eGFR > 45–60 mL/min/1.73m² and a uACR of < 25 mg/mmol, recognising effects on glycaemic control will be limited
+  R43 (37880609): We suggest clinicians consider initiating SGLT-2 inhibition in people with an eGFR below 20 mL/min/1.73m² to slow progression of kidney disease
+  R44 (38365947): Use of an SGLT2i is recommended in patients with diabetic and in patients with nondiabetic CKD with a moderate or severe increase of albuminuria if eGFR is at least 20 mL/min/1.73 m², with respect to current marketing authorizations of each agent (CoR I, LoE A), while use of finerenone is recommended in patients with CKD associated with T2DM and moderate or severe albuminuria, if eGFR is at least 25 mL/min/1.73 m² and serum potassium is <5.0 mmol/L (CoR I, LoE A).
+  R45 (38713253): There is no evidence for improvement in the condition of patients without proteinuria or those with an eGFR of less than 20 mL/min/1.73 m² by the initiation of SGLT2 inhibitor therapy.
+  R46 (40631380): We recommend that SGLT‐2 inhibitors be used in adults with type 2 diabetes mellitus and eGFR ≥ 20 mL/min/1.73m² who have cardiovascular disease or diabetic kidney disease.
+  R47 (40631380): Consider not starting SGLT‐2 inhibitors when eGFR < 20 mL/min/1.73 m², in those on dialysis or when dialysis is initiated. People with urinary albumin excretion > 300 mg/day and eGFR < 20 mL/min/1.73 m² should be referred to specialised centres for consideration of continuing with SGLT‐2 inhibitor treatment.
+  R48 (41141497): We recommend the consideration of starting SGLT-2 inhibitors in all individuals with T2DM and CKD with an eGFR > 20 ml/min per 1.73 m²
+Q13 [ckd-phosphate-binder-choice] 慢性腎臟病合併高血磷，磷結合劑選哪一類？ | Which type of phosphate binder should be used for hyperphosphataemia in CKD?
+  R49 (30506489): Statement: In non-dialysis CKD patients with hyperphosphatemia, the administration of non-calcium-containing phosphate binders may be considered because they are potentially more effective in preventing progression to mortality and vascular calcification progression compared to calcium-containing phosphate binders
+  R50 (30675420): In adult patients with CKD G3a–G5D receiving phosphate-lowering treatment, we suggest restricting the dose of calcium-based phosphate binders
+  R51 (30675420): In children with CKD G3a–G5D, it is reasonable to base the choice of phosphate-lowering treatment on serum calcium levels (Not Graded).
+  R52 (30675420): In patients with CKD G3a-G5D, we recommend avoiding the long-term use of aluminum-containing phosphate binders and, in patients with CKD G5D, avoiding dialysate aluminum contamination to prevent aluminum intoxication
+  R53 (38713253): The use of Ca-free phosphate binders is suggested for the treatment of hyperphosphatemia in pre-dialysis patients with CKD because it may reduce the risk of death, kidney failure, and progression of vascular calcification compared with Ca-containing phosphate binders.
+Q14 [x:background] (set aside: not a recommendation answering a question) | 
+  R54 (40009791): The Kidney Disease Outcomes Quality Initiative (2005) guideline, which has not been updated, arbitrarily recommends a pre-dialysis BP < 140/80 mmHg and post-dialysis BP < 130/80 mmHg in HD patients, primarily based on expert opinion
