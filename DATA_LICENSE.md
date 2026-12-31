@@ -6,6 +6,8 @@ Our own work (classification, issuer mapping, reuse notes, documentation) is lic
 
 - 書目資料取自美國國家醫學圖書館的 PubMed。美國國家醫學圖書館沒有審查或背書本專案，資料也可能不是最新。
   Citation data are courtesy of the U.S. National Library of Medicine, which does not endorse this project. The data may not reflect the most current version.
+- `data/recs/` 的條文各依原文件的創用 CC 授權，寫在每個檔的 `licence`，不適用上面的授權。原文未改。
+  Recommendations in `data/recs/` stay under the licence of their source document, given in each file, and are unmodified.
 - 標題與指引內容的權利屬於原作者與發布單位，本授權不包含這些。
   Titles and guideline content belong to their authors and issuers and are not covered by this licence.
 - 覺得有內容不該放在這裡，請開 issue，我們會先撤下再查。

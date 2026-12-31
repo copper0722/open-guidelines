@@ -1,0 +1,72 @@
+{
+ "pmid": "41943922",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13064971/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The decision for early initiation should be individualized based on the clinical situation, considering the risk for bleeding, catheter-related infection, and electrolyte imbalance.",
+   "grade": "B (Conditional recommendation) / High"
+  },
+  {
+   "text": "We do not recommend high dose (>40 mL/kg/hr) therapy for patients receiving CKRT for AKI."
+  },
+  {
+   "text": "In patients with AKI, CKRT can be considered a primary modality of RRT along with IHD, and its selective application may be considered in patients with high severity or hemodynamic instability, such as hypotension or arrhythmia."
+  },
+  {
+   "text": "The use of phosphate-containing dialysate may be considered to prevent hypophosphatemia in patients on CKRT.",
+   "grade": "B (Conditional recommendation) / Very low"
+  },
+  {
+   "text": "Non-intensified net ultrafiltration rate to achieve net negative fluid balance may be utilized to avoid positive cumulative fluid balance in critically ill patients with volume overload during the early period after the CKRT initiation. We suggest using an individualized net ultrafiltration rate based on patients’ volume status and ability to tolerate fluid removal.",
+   "grade": "Expert consensus"
+  },
+  {
+   "text": "Ultrafiltration therapy should be carefully considered in selected patients with ADHF who exhibit diuretic resistance."
+  },
+  {
+   "text": "In adult patients undergoing CKRT for AKI, the use of diuretics may be considered at the time of CKRT discontinuation to facilitate urine output recovery.",
+   "grade": "B (Conditional recommendation) / Low"
+  },
+  {
+   "text": "In CKRT patients with a high risk of bleeding who are not receiving systemic anticoagulation and for whom regional citrate anticoagulation is not feasible, anticoagulation with NM may be considered."
+  },
+  {
+   "text": "In patients undergoing CKRT, ultrasound-guided hemodialysis catheter insertion is recommended.",
+   "grade": "A (Strong recommendation) / High"
+  },
+  {
+   "text": "In adult patients with AKI receiving CKRT, it is recommended to provide 20–35 kcal/kg/day of energy (with a minimum of 12 kcal/kg/day), 1.2–2.5 g/kg/day of protein (with a minimum of 0.5 g/kg/day), and to monitor and supplement multivitamins and trace elements (including selenium, zinc, and copper) as needed.",
+   "grade": "B (Conditional recommendation) / Low"
+  },
+  {
+   "text": "The application of CKRT during surgery in patients with AKI before liver transplantation should be individualized based on the patient’s severity and fluid status.",
+   "grade": "Expert consensus"
+  },
+  {
+   "text": "In acute brain injury patients who develop AKI requiring RRT, CKRT may be prioritized based on the patient’s clinical condition and circumstances."
+  },
+  {
+   "text": "We cannot decide whether or not CKRT should be used in patients on ECMO who have not developed AKI due to the very low level of evidence.",
+   "grade": "I (Inconclusive) / Very low"
+  },
+  {
+   "text": "The decision to initiate CKRT early (concurrently) in patients undergoing ECMO treatment is deferred.",
+   "grade": "I (Inconclusive) / Very low"
+  },
+  {
+   "text": "Early initiation of CKRT is recommended for pediatric patients with fluid overload due to AKI.",
+   "grade": "Expert consensus"
+  },
+  {
+   "text": "In adult patients (≥18 years of age) on CKRT, referral to a nephrologist is recommended to improve prognosis.",
+   "grade": "Expert consensus"
+  },
+  {
+   "text": "To improve filter lifespan and to reduce downtime in critically ill patients requiring CKRT, a specialized or multidisciplinary team approach tailored to the situation of institutions can be suggested.",
+   "grade": "Expert consensus"
+  }
+ ]
+}

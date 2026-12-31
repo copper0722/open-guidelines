@@ -45,7 +45,7 @@ python3 -m unittest discover tests
 
 ## 不收
 
-- 指引的原文、譯文、摘要、圖表或 PDF。
+- 沒有創用 CC 授權的指引條文，以及任何摘要、圖表或 PDF。有授權的條文放 `data/recs/<PMID>.json`，照原文一字不改。
 - 需要登入才看得到的內容，或繞過登入的連結。
 - 任何病人資料。
 

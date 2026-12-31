@@ -1,11 +1,12 @@
 "use strict";
 const T = {
-zh: {name:"臨床指引公開目錄",nav_list:"查指引",nav_issuers:"發布單位",nav_about:"關於與參與",other:"English",
+zh: {name:"臨床指引公開目錄",nav_recs:"搜條文",nav_list:"查指引",rh1:"搜尋指引條文",rlead:"跨指引搜尋逐條建議。條文照原文收錄，附等級、出處與授權。",rph:"用英文關鍵字，例如 haemodialysis blood pressure",
+ rn:(n,g)=>`${n} 條，來自 ${g} 份指引`,rnone:"沒有符合的條文。條文目前是英文，請用英文關鍵字；也可以到「查指引」找整份指引。",rcover:(n,g,t)=>`目前收錄 ${n} 條、${g} 份指引。另有 ${t} 份指引只有書目與連結。`,rtext:"條文原文",rnote:"條文照原文摘錄，未改寫。等級只在能和原文核對時標示。",rgo:"到原文",nav_issuers:"發布單位",nav_about:"關於與參與",other:"English",
  h1:"查臨床指引",lead:"各國臨床指引的書目與官方連結，每週更新。免費，不作商業使用。",
  ph:"搜尋標題、期刊、DOI 或 PMID",search:"搜尋",spec:"科別",iss:"發布單位",yr:"年份",sort:"排序",all:"全部",s_new:"最近收錄",s_year:"發表年份",
  n:n=>`${n} 份`,loadingOlder:"正在載入較早的資料，數字還會增加",olderFail:"較早的資料沒有載入成功，目前只列近期。",retry:"重試",more:"再列 50 份",none:"沒有符合的指引。換個英文關鍵字，或清除篩選。",clear:"清除篩選",rss:"用 RSS 追蹤",
  retracted:"已撤回",erratum:"有勘誤",updated:"已有新版",free:"PMC 可免費閱讀",back:"回到清單",
- f_orig:"其他標題",f_iss:"發布單位",f_j:"期刊或出版者",f_y:"年份",f_s:"科別",f_added:"PubMed 收錄日",f_lang:"語言",f_reuse:"發布單位的一般規則",item:"這是單位的一般規則，不是這一份的授權。使用前請看原文件的標示。",notid:"未辨識",unspec:"未分類",
+ f_orig:"其他標題",f_iss:"發布單位",f_j:"期刊或出版者",f_y:"年份",f_s:"科別",f_added:"PubMed 收錄日",f_lang:"語言",f_lic:"這份文件的授權",f_reuse:"發布單位的一般規則",item:"這是單位的一般規則，不是這一份的授權。使用前請看原文件的標示。",notid:"未辨識",unspec:"未分類",
  shelf:"NCBI Bookshelf 免費全文",official:"官方網頁",doi:"出版社原文",pubmed:"PubMed",pmc:"PMC 免費全文",newer:"看新版",report:"回報這一筆有錯",
  notfound:"目錄裡沒有這一筆。",ititle:"發布單位與轉載規則",
  ilead:"多數指引免費可讀，但著作權屬於發布單位。這裡記錄我們查到的規則。沒查清楚的，只列書目與連結。",
@@ -15,16 +16,17 @@ zh: {name:"臨床指引公開目錄",nav_list:"查指引",nav_issuers:"發布單
  foot:(d,t)=>`最後核對 PubMed：${d}。共 ${t} 份。`,disc:"本站是目錄，不是醫療建議。診療請以發布單位的最新原文為準。",nlm:"書目資料來自美國國家醫學圖書館（NLM）的 PubMed，可能不是 NLM 最新、最正確的版本。NLM 未背書本站。",
  about:r=>`<h1>關於與參與</h1><p>這是一個公開、非商業的專案，想把各科臨床指引集中在一個查得到的地方。做法參考已停止服務的美國 National Guideline Clearinghouse。</p>
 <h2>收什麼</h2><p>PubMed 標為臨床指引的文章，從 2015 年起，不分科別、國家與語言。沒登上期刊的指引由人工加入，目前還很少。發布單位由程式從標題與作者判斷，會有漏判。</p>
-<h2>不收什麼</h2><p>不放指引原文、譯文、摘要或圖表。發布單位允許非商業轉載的，之後會逐份確認再加。</p>
+<h2>條文怎麼來</h2><p>只有文件本身標明創用 CC 授權的指引，才放條文原文。每一條都由程式和原文逐字核對，對不上的不放。標示「禁止改作」的不翻譯也不改寫。其他指引只列書目與連結，不放摘要或圖表。</p>
 <h2>怎麼更新</h2><p>程式每週查一次 PubMed，回看 35 天。查詢失敗時不會改動資料，頁尾日期會停在上次成功的那天。</p>
 <h2>一起做</h2><p>最需要的是三件事：補上沒登上期刊的指引、查清發布單位的轉載規則、挑出誤收的文章。不會寫程式也可以，填表就好。</p>
-<div class="links"><a href="${r}/issues/new/choose">填表回報或新增</a><a href="${r}">GitHub 專案</a><a href="data/guidelines.jsonl" download>下載完整資料</a></div>`},
-en: {name:"Open Guidelines Catalogue",nav_list:"Find guidelines",nav_issuers:"Issuers",nav_about:"About & contribute",other:"中文",
+<div class="links"><a href="${r}/issues/new/choose">填表回報或新增</a><a href="${r}">GitHub 專案</a><a href="data/recommendations.jsonl" download>下載條文</a><a href="data/guidelines.jsonl" download>下載書目</a></div>`},
+en: {name:"Open Guidelines Catalogue",nav_recs:"Search recommendations",nav_list:"Find guidelines",rh1:"Search guideline recommendations",rlead:"Search recommendations across guidelines, quoted as published, with grade, source and licence.",rph:"Try haemodialysis blood pressure",
+ rn:(n,g)=>`${n} recommendations from ${g} guidelines`,rnone:"No recommendations match. Try other keywords, or look for the whole guideline under Find guidelines.",rcover:(n,g,t)=>`Covers ${n} recommendations from ${g} guidelines. Another ${t} guidelines have citation and link only.`,rtext:"Recommendations, as published",rnote:"Quoted as published, unmodified. A grade is shown only where it could be matched to the source.",rgo:"Source",nav_issuers:"Issuers",nav_about:"About & contribute",other:"中文",
  h1:"Find a clinical guideline",lead:"Citations and official links for clinical guidelines worldwide, updated weekly. Free and non-commercial.",
  ph:"Search title, journal, DOI or PMID",search:"Search",spec:"Specialty",iss:"Issuer",yr:"Year",sort:"Sort by",all:"All",s_new:"Recently added",s_year:"Publication year",
  n:n=>`${n} guidelines`,loadingOlder:"Loading earlier records; the count will grow",olderFail:"Earlier records did not load. Showing recent ones only.",retry:"Retry",more:"Show 50 more",none:"No guidelines match. Try another keyword or clear the filters.",clear:"Clear filters",rss:"Follow by RSS",
  retracted:"Retracted",erratum:"Has erratum",updated:"Newer version exists",free:"Free in PMC",back:"Back to list",
- f_orig:"Other title",f_iss:"Issuer",f_j:"Journal or publisher",f_y:"Year",f_s:"Specialty",f_added:"Added to PubMed",f_lang:"Language",f_reuse:"Issuer's general rule",item:"This is the issuer's general rule, not a licence for this document. Check the document itself before reuse.",notid:"Not identified",unspec:"Unclassified",
+ f_orig:"Other title",f_iss:"Issuer",f_j:"Journal or publisher",f_y:"Year",f_s:"Specialty",f_added:"Added to PubMed",f_lang:"Language",f_lic:"Licence of this document",f_reuse:"Issuer's general rule",item:"This is the issuer's general rule, not a licence for this document. Check the document itself before reuse.",notid:"Not identified",unspec:"Unclassified",
  shelf:"Free full text (NCBI Bookshelf)",official:"Official page",doi:"Publisher",pubmed:"PubMed",pmc:"Free full text (PMC)",newer:"See newer version",report:"Report an error in this entry",
  notfound:"This entry is not in the catalogue.",ititle:"Issuers and reuse rules",
  ilead:"Most guidelines are free to read, but the issuer keeps the copyright. These are the rules we found. Where a rule is unclear, we list the citation and link only.",
@@ -34,17 +36,17 @@ en: {name:"Open Guidelines Catalogue",nav_list:"Find guidelines",nav_issuers:"Is
  foot:(d,t)=>`PubMed last checked: ${d}. ${t} guidelines.`,disc:"This is a catalogue, not medical advice. Rely on the issuer's current original text for care.",nlm:"Bibliographic data courtesy of PubMed, US National Library of Medicine (NLM). They may not reflect the most current or accurate data available from NLM. NLM does not endorse this site.",
  about:r=>`<h1>About & contribute</h1><p>A public, non-commercial project to make clinical guidelines from every specialty findable in one place, inspired by the discontinued US National Guideline Clearinghouse.</p>
 <h2>What is included</h2><p>Articles PubMed tags as guidelines, from 2015 on, in any specialty, country or language. Guidelines not published in journals are added by hand; there are few so far. Issuers are detected from titles and authors by a program, which misses some.</p>
-<h2>What is not</h2><p>No guideline text, translations, abstracts or figures. Where an issuer allows non-commercial reuse, documents will be added one by one after checking.</p>
+<h2>Where the recommendations come from</h2><p>We quote recommendations only from documents that carry a Creative Commons licence themselves. A program checks each one word for word against the source and leaves out any that do not match. NoDerivatives documents are never translated or reworded. For all other guidelines we list citation and link only, with no abstracts or figures.</p>
 <h2>Updates</h2><p>A program queries PubMed weekly and looks back 35 days. If a query fails, the data stay unchanged and the date in the footer stays at the last success.</p>
 <h2>Contribute</h2><p>Most needed: guidelines not published in journals, issuers' reuse rules, and entries that are not guidelines. No coding required; there are forms.</p>
-<div class="links"><a href="${r}/issues/new/choose">Report or add</a><a href="${r}">GitHub project</a><a href="data/guidelines.jsonl" download>Download all data</a></div>`}
+<div class="links"><a href="${r}/issues/new/choose">Report or add</a><a href="${r}">GitHub project</a><a href="data/recommendations.jsonl" download>Download recommendations</a><a href="data/guidelines.jsonl" download>Download citations</a></div>`}
 };
 const EN_SPEC = {nephrology:"Nephrology",cardiology:"Cardiovascular",endocrine:"Endocrine & metabolism",oncology:"Oncology",infection:"Infection",pulmonary:"Respiratory",gastro:"Gastroenterology & liver",neurology:"Neurology",psychiatry:"Psychiatry",rheumatology:"Rheumatology & musculoskeletal",hematology:"Haematology",obgyn:"Obstetrics & gynaecology",pediatrics:"Paediatrics",critical:"Emergency & critical care",surgery:"Surgery & anaesthesia",urology:"Urology",derm:"Dermatology",eye_ent:"Eye & ENT",imaging:"Imaging & laboratory",prevention:"Prevention & public health"};
 // row columns
 const ID=0,TI=1,TO=2,J=3,Y=4,AD=5,DOI=6,PMC=7,SP=8,IS=9,FL=10,LA=11,UP=12,URL_=13;
 const $ = s => document.querySelector(s), main = $("#main");
 const esc = s => String(s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
-let D, rows = [], olderState = "loading", shown = 50, listScroll = 0;
+let C = { sources: [], rows: [] }, mode = "/", D, rows = [], olderState = "loading", shown = 50, listScroll = 0;
 let lang = "zh"; try { lang = localStorage.getItem("lang") || (/^zh/i.test(navigator.language) ? "zh" : "en"); } catch {}
 if (!T[lang]) lang = "zh";
 const t = k => T[lang][k];
@@ -60,32 +62,65 @@ function parse() {
 function listHash() {
   const p = new URLSearchParams();
   for (const k in state) if (state[k]) p.set(k, state[k]);
-  return "#/" + (p.size ? "?" + p : "");
+  return "#" + mode + (p.size ? "?" + p : "");
 }
 const sIndex = id => D.specialties.findIndex(s => s[0] === id);
 const iIndex = id => D.issuers.findIndex(s => s.id === id);
 function filtered() {
-  const words = state.q.toLowerCase().split(/\s+/).filter(Boolean), s = sIndex(state.s), i = iIndex(state.i), y = +state.y;
+  const words = fold(state.q).split(/\s+/).filter(Boolean), s = sIndex(state.s), i = iIndex(state.i), y = +state.y;
   const r = rows.filter(r => (s < 0 || r[SP].includes(s)) && (i < 0 || r[IS].includes(i)) && (!y || r[Y] === y) && (!words.length || words.every(w => hay(r).includes(w))));
   return state.o === "year" ? r.sort((a, b) => b[Y] - a[Y] || (a[AD] < b[AD] ? 1 : -1)) : r;
 }
 function hay(r) {
-  return r.h || (r.h = [r[TI], r[TO], r[J], r[DOI], r[ID], r[PMC], ...r[IS].map(n => D.issuers[n].zh + " " + D.issuers[n].en), ...r[SP].map(n => D.specialties[n][1])].join(" ").toLowerCase());
+  return r.h || (r.h = fold([r[TI], r[TO], r[J], r[DOI], r[ID], r[PMC], ...r[IS].map(n => D.issuers[n].zh + " " + D.issuers[n].en), ...r[SP].map(n => D.specialties[n][1])].join(" ")));
 }
 const flags = r => [["R", "retracted"], ["U", "updated"], ["E", "erratum"]].filter(f => r[FL].includes(f[0])).map(f => `<span class="flag">${t(f[1])}</span>`);
 function item(r) {
   const m = [...flags(r), ...r[IS].map(n => esc(issName(D.issuers[n]))), r[J] && esc(r[J]) + " " + r[Y], ...r[SP].slice(0, 3).map(specName), r[PMC] && t("free"), /\/books\//.test(r[URL_]) && t("shelf")].filter(Boolean);
   return `<li><span class="date">${r[AD] || r[Y]}</span><div><a class="title" href="#/g/${encodeURIComponent(r[ID])}">${esc(r[TI])}</a><div class="meta">${m.join("、").replaceAll("、", lang === "zh" ? "・" : " · ")}</div></div></li>`;
 }
+// "SGLT-2" = "sglt2", "haemodialysis" = "hemodialysis", "< 30" = "<30"
+const fold = s => s.toLowerCase().replace(/[-\u2010-\u2015]/g, "").replace(/[ao]e/g, "e").replace(/([<>≤≥=])\s+/g, "$1");
+const loose = w => [...w].map(c => c === "e" ? "[ao]?e" : c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + (/[<>≤≥=]/.test(c) ? "\\s*" : "")).join("[-\\u2010-\\u2015]?");
+const hl = (s, words) => { // mark matches on the plain text, then escape every piece
+  const re = words.length && new RegExp("(" + words.map(loose).join("|") + ")", "gi");
+  return re ? s.split(re).map((x, i) => i % 2 ? `<mark>${esc(x)}</mark>` : esc(x)).join("") : esc(s);
+};
+function recItem(c, words, inDetail) {
+  const [g, lic, url, src] = C.sources[c[0]];
+  return `<li class="rec"><div><p class="rtext">${hl(c[1], words)}</p>${c[2] ? `<p class="grade">${esc(c[2])}</p>` : ""}${inDetail ? "" :
+    `<div class="meta"><a href="#/g/${g[ID]}">${esc(g[TI])}</a><br>${[...g[IS].map(n => esc(issName(D.issuers[n]))), esc(g[J]) + " " + g[Y]].join(lang === "zh" ? "・" : " · ")}　<a href="${esc(src)}" rel="noopener">${t("rgo")}</a>　<a href="${esc(url)}" rel="noopener license">${esc(lic)}</a></div>`}</div></li>`;
+}
+function recResults() {
+  const words = fold(state.q).split(/\s+/).filter(Boolean), s = sIndex(state.s), i = iIndex(state.i), y = +state.y;
+  const src = C.sources.map(([g]) => (s < 0 || g[SP].includes(s)) && (i < 0 || g[IS].includes(i)) && (!y || g[Y] === y));
+  const low = C.low || (C.low = C.rows.map(c => fold(c[1] + " " + c[2])));
+  const hit = []; // words found in the recommendation itself rank before words found only in the guideline's title or issuer
+  C.rows.forEach((c, n) => {
+    if (!src[c[0]]) return;
+    const own = words.filter(w => low[n].includes(w)).length;
+    if (own === words.length || words.every(w => low[n].includes(w) || hay(C.sources[c[0]][0]).includes(w))) hit.push([own, c]);
+  });
+  hit.sort((a, b) => b[0] - a[0]);
+  $("#results").innerHTML = `<div class="count"><strong role="status">${t("rn")(num(hit.length), num(new Set(hit.map(h => h[1][0])).size))}</strong></div>` +
+    (hit.length ? `<ol class="list">${hit.slice(0, shown).map(h => recItem(h[1], words)).join("")}</ol>` : `<p class="more">${t("rnone")}</p>`) + pager(hit.length) +
+    `<p class="muted">${t("rcover")(num(C.rows.length), num(C.sources.length), num(D.total - C.sources.length))} ${t("rnote")}</p>`;
+  buttons();
+}
+const pager = n => `<p class="more">${n > shown ? `<button id="more" type="button">${t("more")}</button> ` : ""}${Object.values(state).some(Boolean) ? `<button id="clear" type="button">${t("clear")}</button>` : ""}</p>`;
+function buttons() {
+  $("#more") && ($("#more").onclick = () => { const n = shown; shown += 50; results(); document.querySelectorAll(".list > li")[n]?.querySelector("a")?.focus({ preventScroll: true }); });
+  $("#clear") && ($("#clear").onclick = () => { for (const k in state) state[k] = ""; shown = 50; history.replaceState(null, "", "#" + mode); render(); });
+}
 function results() {
+  if (mode === "/") return recResults();
   const r = filtered();
   const note = olderState === "loading" ? t("loadingOlder") : olderState === "failed" ? `${t("olderFail")} <button id="retry" type="button">${t("retry")}</button>` : "";
   const rss = state.s ? `feeds/${state.s}.xml` : "feed.xml";
   $("#results").innerHTML = `<div class="count"><strong role="status">${t("n")(num(r.length))}</strong><span class="muted">${note}</span><a href="${rss}">${t("rss")}</a></div>` +
     (r.length ? `<ol class="list">${r.slice(0, shown).map(item).join("")}</ol>` : `<p class="more">${t("none")}</p>`) +
-    `<p class="more">${r.length > shown ? `<button id="more" type="button">${t("more")}</button> ` : ""}${Object.values(state).some(Boolean) ? `<button id="clear" type="button">${t("clear")}</button>` : ""}</p>`;
-  $("#more") && ($("#more").onclick = () => { const n = shown; shown += 50; results(); document.querySelectorAll(".title")[n]?.focus({ preventScroll: true }); });
-  $("#clear") && ($("#clear").onclick = () => { for (const k in state) state[k] = ""; shown = 50; history.replaceState(null, "", "#/"); render(); });
+    pager(r.length);
+  buttons();
   $("#retry") && ($("#retry").onclick = loadOlder);
 }
 function list(p) {
@@ -93,23 +128,25 @@ function list(p) {
   const opt = (v, l, c) => `<option value="${esc(v)}"${v === c ? " selected" : ""}>${esc(l)}</option>`;
   const years = []; for (let y = D.years[1]; y >= D.years[0]; y--) years.push(String(y));
   const iss = D.issuers.filter(i => i.count).sort((a, b) => (b.region === "TW") - (a.region === "TW") || issName(a).localeCompare(issName(b), lang === "zh" ? "zh-Hant-TW" : "en"));
-  main.innerHTML = `<h1>${t("h1")}</h1><p class="muted">${t("lead")}</p>
-<input class="search" id="q" type="search" aria-label="${t("search")}" placeholder="${t("ph")}" value="${esc(state.q)}">
+  const R = mode === "/", used = new Set(C.sources.flatMap(x => x[0][IS]));
+  main.innerHTML = `<h1>${t(R ? "rh1" : "h1")}</h1><p class="muted">${t(R ? "rlead" : "lead")}</p>
+<input class="search" id="q" type="search" aria-label="${t("search")}" placeholder="${t(R ? "rph" : "ph")}" value="${esc(state.q)}">
 <div class="filters">
 <label>${t("spec")}<select id="s">${opt("", t("all"), state.s)}${D.specialties.map((s, n) => opt(s[0], specName(n), state.s)).join("")}</select></label>
-<label>${t("iss")}<select id="i">${opt("", t("all"), state.i)}${iss.map(i => opt(i.id, `${issName(i)} (${i.count})`, state.i)).join("")}</select></label>
+<label>${t("iss")}<select id="i">${opt("", t("all"), state.i)}${iss.filter(i => !R || used.has(D.issuers.indexOf(i))).map(i => opt(i.id, R ? issName(i) : `${issName(i)} (${i.count})`, state.i)).join("")}</select></label>
 <label>${t("yr")}<select id="y">${opt("", t("all"), state.y)}${years.map(y => opt(y, y, state.y)).join("")}</select></label>
-<label>${t("sort")}<select id="o">${opt("", t("s_new"), state.o)}${opt("year", t("s_year"), state.o)}</select></label>
+${R ? "" : `<label>${t("sort")}<select id="o">${opt("", t("s_new"), state.o)}${opt("year", t("s_year"), state.o)}</select></label>`}
 </div><div id="results"></div>`;
   let timer;
   for (const k in state) {
+    if (!$("#" + k)) continue;
     const go = () => { state[k] = $("#" + k).value.trim(); shown = 50; history.replaceState(null, "", listHash()); results(); };
     $("#" + k).addEventListener(k === "q" ? "input" : "change", () => { clearTimeout(timer); k === "q" ? timer = setTimeout(go, 150) : go(); });
   }
   results();
 }
 function detail(id) {
-  const r = rows.find(r => r[ID] === id);
+  const c = C.sources.findIndex(x => x[0][ID] === id), r = rows.find(r => r[ID] === id) || C.sources[c]?.[0];
   if (!r) { main.innerHTML = olderState === "loading" ? `<p class="muted">${t("loadingOlder")}</p>` : `<p>${t("notfound")}</p><p><a href="${listHash()}">${t("back")}</a></p>`; return; }
   const links = [];
   if (r[URL_]) links.push([r[URL_], t(/\/books\//.test(r[URL_]) ? "shelf" : "official")]);
@@ -120,21 +157,22 @@ function detail(id) {
   const iss = r[IS].map(n => D.issuers[n]), row = (k, v) => v ? `<dt>${t(k)}</dt><dd>${v}</dd>` : "";
   main.innerHTML = `<p><a href="${listHash()}">${t("back")}</a></p><h1>${esc(r[TI])}</h1>${flags(r).length ? `<p>${flags(r).join(" ")}</p>` : ""}
 <div class="links">${links.map(l => `<a href="${esc(l[0])}" rel="noopener">${l[1]}</a>`).join("")}</div>
-<dl>${row("f_orig", esc(r[TO]))}${row("f_iss", iss.map(i => `<a href="#/?i=${i.id}">${esc(issName(i))}</a>`).join("<br>") || t("notid"))}${row("f_j", esc(r[J]))}${row("f_y", r[Y])}${row("f_s", r[SP].map(specName).join(lang === "zh" ? "、" : ", ") || t("unspec"))}${row("f_added", r[AD])}${row("f_lang", esc(r[LA]))}${row("f_reuse", iss.map(i => (iss.length > 1 ? esc(issName(i)) + (lang === "zh" ? "：" : ": ") : "") + t("ft")[i.full_text] + (i.terms ? ` (<a href="${esc(i.terms)}" rel="noopener">${t("terms")}</a>)` : "")).join("<br>") + (iss.length ? `<br><span class="muted">${t("item")}</span>` : t("ft").unknown))}</dl>
-<p><a href="${D.repo}/issues/new?template=2-correction.yml&title=${encodeURIComponent("[" + r[ID] + "] ")}">${t("report")}</a></p>`;
+<dl>${row("f_orig", esc(r[TO]))}${row("f_iss", iss.map(i => `<a href="#/guidelines?i=${i.id}">${esc(issName(i))}</a>`).join("<br>") || t("notid"))}${row("f_j", esc(r[J]))}${row("f_y", r[Y])}${row("f_s", r[SP].map(specName).join(lang === "zh" ? "、" : ", ") || t("unspec"))}${row("f_added", r[AD])}${row("f_lang", esc(r[LA]))}${c >= 0 ? row("f_lic", `<a href="${esc(C.sources[c][2])}" rel="noopener license">${esc(C.sources[c][1])}</a>`) : row("f_reuse", iss.map(i => (iss.length > 1 ? esc(issName(i)) + (lang === "zh" ? "：" : ": ") : "") + t("ft")[i.full_text] + (i.terms ? ` (<a href="${esc(i.terms)}" rel="noopener">${t("terms")}</a>)` : "")).join("<br>") + (iss.length ? `<br><span class="muted">${t("item")}</span>` : t("ft").unknown))}</dl>
+<p><a href="${D.repo}/issues/new?template=2-correction.yml&title=${encodeURIComponent("[" + r[ID] + "] ")}">${t("report")}</a></p>` + (c < 0 ? "" : `<h2>${t("rtext")}</h2><p class="muted">${t("rnote")} <a href="${esc(C.sources[c][2])}" rel="noopener license">${esc(C.sources[c][1])}</a></p><ol class="list">${C.rows.filter(x => x[0] === c).map(x => recItem(x, [], true)).join("")}</ol>`);
 }
 function issuers() {
   const rank = i => ({ TW: 0, INTL: 1 })[i.region] ?? 2, sorted = [...D.issuers].sort((a, b) => rank(a) - rank(b) || (a.full_text === "unknown") - (b.full_text === "unknown"));
   main.innerHTML = `<h1>${t("ititle")}</h1><p>${t("ilead")}</p>` + sorted.map(i => `<section class="issuer"><h3>${esc(issName(i))}</h3>
 <p class="${["open", "translate", "verbatim"].includes(i.full_text) ? "yes" : ""}">${t("ft")[i.full_text]}</p>${i.note_zh ? `<p class="muted">${esc(lang === "zh" ? i.note_zh : i.note_en)}</p>` : ""}
-<p>${[i.url && `<a href="${esc(i.url)}" rel="noopener">${t("site")}</a>`, i.terms && `<a href="${esc(i.terms)}" rel="noopener">${t("terms")}</a>`, i.count && `<a href="#/?i=${i.id}">${t("cat")(num(i.count))}</a>`, i.checked && `<span class="muted">${t("checked")} ${i.checked}</span>`].filter(Boolean).join("　")}</p></section>`).join("");
+<p>${[i.url && `<a href="${esc(i.url)}" rel="noopener">${t("site")}</a>`, i.terms && `<a href="${esc(i.terms)}" rel="noopener">${t("terms")}</a>`, i.count && `<a href="#/guidelines?i=${i.id}">${t("cat")(num(i.count))}</a>`, i.checked && `<span class="muted">${t("checked")} ${i.checked}</span>`].filter(Boolean).join("　")}</p></section>`).join("");
 }
 function render() {
   const { path, p } = parse();
   document.documentElement.lang = lang === "zh" ? "zh-Hant-TW" : "en";
   document.querySelectorAll("[data-i]").forEach(e => e.textContent = t(e.dataset.i));
   const b = $("#lang"); b.textContent = t("other"); b.lang = lang === "zh" ? "en" : "zh-Hant-TW";
-  const cur = path === "/issuers" ? "issuers" : path === "/about" ? "about" : "list";
+  if (path === "/" || path === "/guidelines") mode = path;
+  const cur = path === "/issuers" ? "issuers" : path === "/about" ? "about" : path === "/" ? "recs" : "list";
   document.querySelectorAll("[data-nav]").forEach(a => a.dataset.nav === cur ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   if (path.startsWith("/g/")) detail(decodeURIComponent(path.slice(3)));
   else if (path === "/issuers") issuers();
@@ -158,11 +196,11 @@ let wasList = true;
 addEventListener("hashchange", () => {
   if (location.hash === "#main") { main.focus(); return; }
   if (!D) return;
-  const isList = !/^#\/(g|issuers|about)/.test(location.hash);
+  const isList = !/^#\/(g\/|issuers|about)/.test(location.hash);
   if (wasList && !isList) listScroll = lastY;
   render(); scrollTo(0, isList ? listScroll : 0); if (!isList) main.focus({ preventScroll: true });
   wasList = isList;
 });
 let lastY = 0; addEventListener("click", () => lastY = scrollY, true);
-fetch("data/recent.json").then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { D = d; rows = d.rows; wasList = !/^#\/(g|issuers|about)/.test(location.hash); render(); loadOlder(); })
+Promise.all(["data/recent.json", "data/recs.json"].map(u => fetch(u).then(r => { if (!r.ok) throw 0; return r.json(); }))).then(([d, c]) => { D = d; C = c; rows = d.rows; wasList = !/^#\/(g\/|issuers|about)/.test(location.hash); render(); loadOlder(); })
   .catch(() => { main.innerHTML = `<p>${t("fail")}</p>`; });

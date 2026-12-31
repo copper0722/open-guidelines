@@ -1,0 +1,141 @@
+{
+ "pmid": "43199910",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13878855/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For dosing of DOACs, LMWH and fondaparinux we recommend that Cockcroft-Gault creatinine clearance (C-G CrCl) should be used for dosing",
+   "grade": "1A"
+  },
+  {
+   "text": "In CKD stage 4 (eGFR 15-29 ml/min/1.73m2) for treatment of acute VTE we suggest offering either:\n• Apixaban 10 mg twice daily for one week followed by 5 mg twice daily or",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest considering an initial LMWH dose reduction for treatment of acute VTE\n• for dalteparin a dose reduction by one third (to 133 units/kg daily)",
+   "grade": "2D"
+  },
+  {
+   "text": "There should be a shared decision-making approach with appropriate counselling on risks and benefits of different anticoagulant treatment options for acute VTE",
+   "grade": "2C"
+  },
+  {
+   "text": "For CKD stage 5 (eGFR < 15 ml/min/1.73m2 not on dialysis) treatment of acute VTE we suggest offering either:\n• LMWH (dalteparin, enoxaparin or tinzaparin)",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest considering an initial LMWH dose reduction for treatment of acute VTE\n• for dalteparin a dose reduction by one third (to 133 units/kg daily)",
+   "grade": "2D"
+  },
+  {
+   "text": "For treatment of acute VTE in dialysis: haemodialysis (HD)/peritoneal dialysis (PD) we suggest offering either\n• LMWH (dalteparin, enoxaparin or tinzaparin)",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest considering an initial LMWH dose reduction for treatment of acute VTE in dialysis\n• for dalteparin a dose reduction by one third (to 133 units/kg daily)",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that patients on haemodialysis and therapeutic anticoagulation should initially undergo dialysis without dialysis circuit anticoagulation",
+   "grade": "2D"
+  },
+  {
+   "text": "For treatment of acute VTE in kidney transplant recipients with eGFR 15–29 we suggest offering either.\n• Apixaban 10 mg twice daily for one week followed by 5 mg twice daily or",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest a shared decision-making approach with appropriate counselling on risks and benefits of different anticoagulant treatment options for acute VTE, see supplementary appendix 1",
+   "grade": "2C"
+  },
+  {
+   "text": "There should be a shared decision-making approach with appropriate counselling on risks and benefits of different anticoagulant treatment options for acute VTE",
+   "grade": "2C"
+  },
+  {
+   "text": "There should be a shared decision- making approach with appropriate counselling on risks and benefits of different anticoagulant treatment options for acute VTE, see appendix 1",
+   "grade": "2C"
+  },
+  {
+   "text": "An individualised decision regarding extended anticoagulation should be made in discussion with the patient in view of the high recurrent VTE and bleeding rates seen in the acute treatment phase",
+   "grade": "2D"
+  },
+  {
+   "text": "For patients on the deceased- donor kidney transplant waiting list, we suggest this is with a VKA",
+   "grade": "2D"
+  },
+  {
+   "text": "For patients already established on warfarin with a good time in therapeutic range (TTR) > 65%, it would be reasonable to continue extended warfarin (target INR 2.5)",
+   "grade": "2B"
+  },
+  {
+   "text": "For patients on warfarin with a TTR < 65%, consider a switch to low dose DOAC. In CKD stage 4, this could be apixaban 2.5 mg twice daily, rivaroxaban 10 mg once daily or edoxaban 30 mg once daily",
+   "grade": "2C"
+  },
+  {
+   "text": "For CKD stage 5 or dialysis, we suggest apixaban 2.5 mg twice daily",
+   "grade": "2D"
+  },
+  {
+   "text": "For patients with CKD stage 4 already on DOAC, a lower secondary prevention dose should be used. This could be:\n• Apixaban 2.5 mg twice daily\n• Rivaroxaban 10 mg once daily\n• Edoxaban 30 mg once daily",
+   "grade": "2C"
+  },
+  {
+   "text": "For thromboprophylaxis in acute medical patients with CKD stage 4 (eGFR 15-29 ml/min/1.73m2) we recommend offering either\n• LMWH (dalteparin, enoxaparin or tinzaparin) or UFH\n• Fondaparinux if C-G CrCl > 20 ml/min",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest offering either\n• Dalteparin 2500 units SC once daily\n• Tinzaparin 2500–3500 units SC once daily\n• Enoxaparin 20 mg SC once daily\n• UFH 5000units SC two to three times daily\n• Fondaparinux 1.5 mg daily (If C-G CrCl > 20 ml/min)",
+   "grade": "2D"
+  },
+  {
+   "text": "For thromboprophylaxis in acute medical patients with CKD stage 5 (eGFR < 15 ml/min/1.73m2 not on dialysis) and Dialysis We recommend offering either\n• LMWH (dalteparin, enoxaparin or tinzaparin) or UFH",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest offering either\n• Dalteparin 2500 units SC once daily\n• Tinzaparin 2500-3500units SC once daily\n• Enoxaparin 20 mg SC once daily\n• UFH 5000units SC two to three times daily",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that for patients receiving VTE thromboprophylaxis, dialysis circuit anticoagulation should be administered as per usual protocol",
+   "grade": "2D"
+  },
+  {
+   "text": "Trough anti-Xa measurements may be considered when using therapeutic doses of LMWH in advanced CKD",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that a trough (pre-dose) anti-Xa measurement is taken within five doses after commencement of therapeutic dose LMWH and after any dose changes. Once stable weekly anti-Xa trough levels should be considered",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that the trough anti-Xa should be < 0.3 IU/ml for therapeutic dose LMWH",
+   "grade": "2D"
+  },
+  {
+   "text": "We do not recommend the use of anti-Xa level monitoring for VTE thromboprophylaxis",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend that warfarin therapy should be monitored using the INR. Frequency of monitoring and dose adjustments should be defined in local protocols",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend that anticoagulation control with warfarin should be assessed using time in therapeutic range (TTR)",
+   "grade": "1B"
+  },
+  {
+   "text": "For patients with advanced kidney disease including those on dialysis discuss options of where INR monitoring can take place and allow patient to choose if there are multiple options",
+   "grade": "2D"
+  },
+  {
+   "text": "Anticoagulation with VKAs should be reassessed where TTR is less than 65%. This assessment should take into account adherence, cognitive function, comorbidities, interacting medications, and lifestyle factors",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that monitoring of peak and trough DOAC levels is not necessary in advanced CKD unless an additional reason to monitor is present i.e. potential drug interaction",
+   "grade": "2C"
+  }
+ ]
+}

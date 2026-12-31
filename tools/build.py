@@ -13,6 +13,8 @@ SITE = "https://copper0722.github.io/open-guidelines/"
 # Bibliographic fields only. Adding a field that could carry guideline text must be a deliberate change here.
 PUBMED_KEYS = {"pmid", "title", "title_orig", "journal", "year", "added", "lang", "groups", "doi", "pmcid", "nbk", "book_title", "specialties",
                "erratum", "retracted_by", "retracted", "updated_by", "updates", "concern", "republished_in"}
+REC_KEYS = {"pmid", "licence", "licence_url", "source", "checked", "items"}
+CC = r"https://creativecommons\.org/(licenses/by(-nc)?(-nd|-sa)?/[34]\.0(/igo)?|publicdomain/zero/1\.0)/"
 MANUAL_KEYS = {"id", "title", "title_en", "issuers", "year", "url", "specialties", "checked", "added"}
 FULL_TEXT = {"open", "translate", "verbatim", "marked", "link", "unknown"}
 
@@ -22,7 +24,7 @@ def lines(path):
 
 
 def load():
-    errors = []
+    errors, recs = [], []
     spec = json.loads((DATA / "specialties.json").read_text(encoding="utf-8"))
     issuers = json.loads((DATA / "issuers.json").read_text(encoding="utf-8"))
     sids, iids = [s["id"] for s in spec], [i["id"] for i in issuers]
@@ -64,7 +66,17 @@ def load():
         if set(r["specialties"]) - set(sids) or set(r["issuers"]) - set(iids):
             errors.append(f"{where}: unknown specialty or issuer")
         seen.add(r["id"])
-    return spec, issuers, rows, manual, errors
+    for f in sorted((DATA / "recs").glob("*.json")):
+        g = json.loads(f.read_text(encoding="utf-8"))
+        if set(g) != REC_KEYS or g["pmid"] != f.stem or g["pmid"] not in seen:
+            errors.append(f"recs {f.name}: wrong fields, or its PMID is not in the catalogue")
+        elif not re.fullmatch(CC, g["licence_url"]):
+            errors.append(f"recs {f.name}: text needs a Creative Commons licence on the document itself")
+        elif not g["source"].startswith("https://") or not g["items"] or any(set(i) - {"text", "grade"} or not i.get("text") for i in g["items"]):
+            errors.append(f"recs {f.name}: bad source or items")
+        else:
+            recs.append(g)
+    return spec, issuers, rows, manual, recs, errors
 
 
 def feed(title, items, path):
@@ -80,7 +92,7 @@ def feed(title, items, path):
 
 
 def main():
-    spec, issuers, rows, manual, errors = load()
+    spec, issuers, rows, manual, recs, errors = load()
     if errors:
         print("\n".join(errors[:50]), f"\n{len(errors)} error(s)", file=sys.stderr)
         sys.exit(1)
@@ -121,6 +133,14 @@ def main():
     (DIST / "data/recent.json").write_text(dump({"repo": REPO, "status": status, "total": len(out), "older": len(older),
         "years": [min(r[4] for r in out), this], "specialties": [[s["id"], s["zh"], s["id"]] for s in spec], "issuers": pub, "rows": recent}), encoding="utf-8")
     (DIST / "data/older.json").write_text(dump(older), encoding="utf-8")
+    byid = {r[0]: r for r in out}
+    recs = sorted((g for g in recs if g["pmid"] in byid), key=lambda g: (byid[g["pmid"]][4], g["pmid"]), reverse=True)
+    (DIST / "data/recs.json").write_text(dump({"sources": [[byid[g["pmid"]], g["licence"], g["licence_url"], g["source"]] for g in recs],
+        "rows": [[n, i["text"], i.get("grade", "")] for n, g in enumerate(recs) for i in g["items"]]}), encoding="utf-8")
+    with (DIST / "data/recommendations.jsonl").open("w", encoding="utf-8") as f:
+        for g in recs:
+            for i in g["items"]:
+                f.write(json.dumps({"pmid": g["pmid"], "title": byid[g["pmid"]][1], "licence": g["licence"], "source": g["source"], **i}, ensure_ascii=False) + "\n")
     with (DIST / "data/guidelines.jsonl").open("w", encoding="utf-8") as f:
         for r in rows + manual:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
@@ -128,7 +148,7 @@ def main():
     feed("臨床指引公開目錄：最近更新", items(out), DIST / "feed.xml")
     for n, s in enumerate(spec):
         feed(f"臨床指引公開目錄：{s['zh']}", items([r for r in out if n in r[8]]), DIST / "feeds" / f"{s['id']}.xml")
-    print(f"built {len(out)} guidelines ({len(recent)} recent, {len(older)} older)")
+    print(f"built {sum(len(g['items']) for g in recs)} recommendations from {len(recs)} guidelines; {len(out)} guidelines ({len(recent)} recent, {len(older)} older)")
 
 
 if __name__ == "__main__":

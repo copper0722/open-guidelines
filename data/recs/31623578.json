@@ -1,0 +1,237 @@
+{
+ "pmid": "31623578",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6798406/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend eKt/V as the most clinically valid small-solute measure of dialysis dose, and recommend monitoring of dialysis dose on a monthly basis for the majority of centre-based dialysis patients.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend targeting dialysis dose to achieve consistently a minimum eKt/V over 1.2 for thrice weekly patients, in the absence of a measured contribution from residual function.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend a minimum of 12 hours per week for the majority of thrice weekly patients with minimal residual function. This may lead to higher than minimum eKt/V in smaller adult patients which is appropriate.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest offering an augmented schedule to patients who are unable to achieve adequacy targets or fluid control on a standard thrice weekly schedule.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that relative contraindications to augmented schedules should be considered, such as significant residual function or problematic fistula access.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that lower haemodialysis dose targets may be optimal in patients with significant residual renal function.",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend that residual renal function should be quantified intermittently in patients on incremental dialysis schedules.",
+   "grade": "1D"
+  },
+  {
+   "text": "We suggest that lower haemodialysis dose targets may be optimal when quality of life is the primary goal of treatment, rather than longevity.",
+   "grade": "2D"
+  },
+  {
+   "text": "In children and adolescents we recommend an approach to the assessment of dialysis adequacy which goes beyond biochemical targets, incorporating clinical goals such as growth, bone health, cardiac function and quality of life.",
+   "grade": "1C"
+  },
+  {
+   "text": "We recommend targeting dialysis dose to achieve a minimum eKt/V of 1.2 for thrice weekly patients, or a standardized Kt/V of 2.2 for those on augmented schedules.",
+   "grade": "1C"
+  },
+  {
+   "text": "We suggest an augmented schedule for children on predominantly liquid nutrition, and those with ventricular systolic dysfunction.",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend a blood flow rate of 5-7ml/kg/min for the majority of patients, using consumables appropriate to body size, with extracorporeal volume less than 10% of the patient’s blood volume.",
+   "grade": "1C"
+  },
+  {
+   "text": "We recommend counselling women of reproductive age who are receiving or anticipating dialysis, so that they are aware of the interactions between renal replacement therapies and pregnancy which may impact on family planning and modality decisions.",
+   "grade": "1D"
+  },
+  {
+   "text": "For dialysis patients wishing to continue their pregnancy, we recommend changing as early as possible to an individualised, augmented haemodialysis schedule. For those with minimal residual function this should be at least 20 hours per week, delivered over at least 6 sessions.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend an individualised dialysate prescription appropriate to the dialysis schedule and biochemistry results, anticipating the frequent need for a high potassium / low bicarbonate dialysate, supplemented with phosphate.",
+   "grade": "1C"
+  },
+  {
+   "text": "We suggest an individualised fluid management protocol, with low ultrafiltration rates and regular clinical assessment, anticipating the typical change in weight during pregnancy.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend that patients with minimal residual function should be treated with high-flux dialysers.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest that haemodiafiltration may be considered as a treatment for intra-dialytic hypotension refractory to other measures, and for dialysis patients with favourable prognosis who are unable or unlikely to be transplanted.",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend assessment of fluid status when prompted by clinical circumstances, and on a quarterly basis for stable patients.",
+   "grade": "1C"
+  },
+  {
+   "text": "We suggest a multidisciplinary approach to fluid assessment, with patient involvement and the adoption of patient-friendly terminology such as \"target weight\", \"fluid gain\" and \"over-hydration\".",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend clinical assessment of fluid status on a monthly basis for the majority of patients.",
+   "grade": "1C"
+  },
+  {
+   "text": "We suggest supplementing clinical assessment of fluid status with a validated objective measurement, such as bioimpedance, at regular intervals, when clinical assessment is unclear, and following an intercurrent illness.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend a dialysate temperature not greater than 36'C if standardised.",
+   "grade": "1C"
+  },
+  {
+   "text": "We recommend avoiding excessive ultrafiltration rates by addressing fluid gains, accepting staged achievement of target weight, or using an augmented schedule, as necessary.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend prompt nursing intervention to restore haemodynamic stability in symptomatic / severe intradialytic hypotension, with such interventions leading to clinical review.",
+   "grade": "1C"
+  },
+  {
+   "text": "In growing children we recommend clinical assessment of fluid status and target weight, and dietetic assessment, at least monthly.",
+   "grade": "1C"
+  },
+  {
+   "text": "We suggest supplementing clinical assessment with a validated objective measure of fluid status such as bioimpedance, on a monthly basis or more frequently during periods of rapid growth or illness.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend regular assessment of ultrafiltration tolerance, using extended times to avoid excessive ultrafiltration rates.",
+   "grade": "1D"
+  },
+  {
+   "text": "We recommend an optimal pre-dialysis serum potassium in the range 4.0–6.0mmol/L, remembering to consider measurement errors (e.g. due to haemolysis) when interpreting levels.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest choosing dialysate potassium between 1.0 and 3.0mmol/L for the majority of patients, using an individualised approach, in general using the highest dialysate potassium that is sufficient to control pre-dialysis hyperkalaemia.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest a combined approach to managing hyperkalaemia, which may include decreasing dialysate potassium and/or other measures, including dietary advice, medication review and increased dialysis frequency.",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend an optimal pre-dialysis serum bicarbonate in the range 18.0-26.0mmo/L, remembering to consider measurement errors (e.g. due to exposure to air) when interpreting levels.",
+   "grade": "1C"
+  },
+  {
+   "text": "We suggest the term ‘dialysate buffer’ rather than ‘dialysate bicarbonate’ to avoid confusion arising from differences in manufacturers’ terminology.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest choosing dialysate buffer below or equal to 37.0mEq/L for the majority of patients, using a standardised or individualised approach.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest a combined approach to abnormal pre-dialysis serum bicarbonate, which may include increasing dialysis dose, oral bicarbonate, nutritional support, or individualising dialysate buffer.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest considering supplementation of the dialysate with phosphate in patients on augmented dialysis schedules.",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend individualisation of dialysate electrolyte concentrations, including potassium, buffer and calcium.",
+   "grade": "1C"
+  },
+  {
+   "text": "We suggest an individualised dialysate temperature, between core temperature and 0.5°C below, with monitoring of intradialytic core temperature for neonates and smaller children.",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend that patients without increased bleeding risk should be given unfractionated or low-molecular-weight heparin during dialysis to reduce clotting of the extracorporeal system.",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend that systemic anticoagulation should be omitted or minimised in patients with increased bleeding risk.",
+   "grade": "1C"
+  },
+  {
+   "text": "We recommend that patients with heparin allergies should be prescribed a non-heparin form of anticoagulation.",
+   "grade": "1A"
+  },
+  {
+   "text": "We suggest that during washback, dialysis lines and dialyser are observed to ensure residual blood loss is kept to a minimum.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend maintaining awareness of the risk of disconnection, the limitations of pressure alarms, and importance of direct observation, through a program of education, including patients and carers.",
+   "grade": "1D"
+  },
+  {
+   "text": "We suggest regular assessment of individual risk, so that high risk patients can have enhanced monitoring, which could include specific devices.",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend that dialysis staff should be aware of the features and management of dialysis reactions, and should have access to a range of dialyser types.",
+   "grade": "1C"
+  },
+  {
+   "text": "We recommend that home haemodialysis should be available in all units as part of a comprehensive renal replacement therapy programme.",
+   "grade": "1A"
+  },
+  {
+   "text": "We suggest training patients and/or care partners to achieve a defined set of competencies, using an individualised approach to training method and speed.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest units form a contract with patients outlining responsibilities, including an agreement to dialyse as per prescription and trained technique, and including a policy for re-imbursement of directly arising patient costs.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest supporting patients with a specific team including nephrologists, technicians, and nurses, with rapid access to dialysis in-centre when required.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest an agreed individualised prescription for home haemodialysis, taking into account lifestyle goals, with the same dose and time target considerations as centre-based patients.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend enhanced safety measures for patients who dialyse alone or overnight, and an enhanced risk assessment for patients with blood-borne viruses.",
+   "grade": "1C"
+  },
+  {
+   "text": "We suggest that all centre-based haemodialysis patients should have opportunity and encouragement to learn aspects of their dialysis treatment, and take an active role in their care.",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend that intradialytic exercise should be available in all units, as a treatment for enhancing physical functioning, in patients without contraindications.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest that intradialytic exercise be considered as a method of enhancing quality of life.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that exercise regimes be devised by appropriately trained staff.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend that haemodialysis for children and adolescents should be delivered in a dedicated paediatric dialysis centre or at home, with the involvement of a paediatric multidisciplinary team.",
+   "grade": "1C"
+  },
+  {
+   "text": "We recommend that adolescents should commence an active transition programme by 14 years, or at the time of presentation in those already over 14.",
+   "grade": "1D"
+  }
+ ]
+}

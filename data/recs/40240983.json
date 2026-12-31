@@ -1,0 +1,358 @@
+{
+ "pmid": "40240983",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12004666/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest that haemoglobin (Hb) levels should be routinely measured to screen for anaemia:\n• At least annually in people with CKD G3\n• At least twice a year in people with CKD G4-5 not on kidney replacement therapy",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend that all people with anaemia associated with chronic kidney disease should be investigated for the cause and possible treatment, irrespective of the grade of kidney disease or requirement for kidney replacement therapy if:\n• Their haemoglobin (Hb) levels are less than 110 g/L (less than 105 g/L if younger than 2 years), or they develop symptoms attributable to anaemia. This is to ensure the correct diagnosis and management of anaemia.",
+   "grade": "1A"
+  },
+  {
+   "text": "We suggest that CKD should be considered as a possible cause of anaemia when the glomerular filtration rate (GFR) is < 60 ml/min/1.73m2. It is more likely to be the cause if the GFR is < 30 ml/min/1.73m2 (< 45 ml/min/1.73m2 in people with diabetes) and no other cause, e.g., blood loss, folic acid or vitamin B12 deficiency, is identified.",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend that measurement of erythropoietin levels should NOT routinely be considered for the diagnosis or management of anaemia for people with CKD.",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend that initial clinical and laboratory evaluation of anaemia should be performed prior to initiation of treatment for anaemia in people with CKD",
+   "grade": "1A"
+  },
+  {
+   "text": "Based on initial assessment, we recommend the following tests to diagnose the cause of anaemia in selected cases:\n• Serum B12 and serum folate concentrations\n• Tests for haemolysis (plasma/serum levels of haptoglobin, lactate dehydrogenase, bilirubin, Coombs’ test)\n• Plasma/serum and/or urine protein electrophoresis\n• Hb electrophoresis\n• Free light chains and bone marrow examination",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that people should be iron replete to achieve and aim to maintain target Hb range, whether receiving ESA or HIF-PHI or not"
+  },
+  {
+   "text": "Iron repletion is usually defined as:\n%HRC < 6% / CHr or RET-He > 31 pg / ferritin and TSAT (> 100 µg/L and > 20%) in people with non-dialysis dependent CKD (NDD-CKD) or on PD and > 200 µg/L in people on HD.",
+   "grade": "2B"
+  },
+  {
+   "text": "A target ferritin level greater than 100 µg/L for children with CKD on dialysis as well as children with CKD not on ESA or HIF-PHI therapy.",
+   "grade": "Not graded"
+  },
+  {
+   "text": "In ensuring iron repletion, iron should be considered when ferritin is < 500 mcg/L and/or the TSAT < 30%."
+  },
+  {
+   "text": "We recommend that people on ESA or HIF-PHI therapy should remain iron replete before and during therapy either with oral iron or intravenous iron.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that ESA or HIF-PHI therapy should not be initiated in the presence of absolute iron deficiency (ferritin < 100 mcg/L in NDD-CKD and < 200 mcg/L in DD-CKD) or functional Iron deficiency (TSAT < 20% with normal or elevated ferritin levels) until this is corrected and anaemia persists. Iron supplements should be given prior to or when initiating ESA or HIF-PHI therapy.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest that to define functional iron deficiency (FID) (“iron restricted erythropoiesis”), a TSAT < 20% and a normal or elevated ferritin in people with NDD-CKD or maintained on PD and in those receiving HD be used. Normal or high serum ferritin values do not exclude iron deficiency, as it could be due to other causes such as infection or inflammation",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that for people with CKD not requiring HD, or people currently receiving PD who are being considered for ESA therapy, intravenous iron should be considered to reduce ESA dose requirements",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest for people with NDD-CKD or maintained on PD (i.e. not requiring HD), the choice between oral vs. parenteral iron depends on a shared decision and should include the impact of the severity of iron deficiency, the previous response and side effects, the availability of venous access and the need to initiate ESA or HIF-PHI therapy.",
+   "grade": "2A"
+  },
+  {
+   "text": "We recommend that most people receiving haemodialysis will require IV iron.",
+   "grade": "1A"
+  },
+  {
+   "text": "We suggest when offering IV iron therapy to people not receiving in-centre HD, consider high dose, low frequency (HiD/LF) IV iron as the treatment of choice for adults and young people when trying to achieve iron repletion, considering all the following\n• Availability of venous access\n• Preferences of the person with anaemia of CKD or, where appropriate, their family or carers\n• Nursing and administration costs\n• Cost of local drug supply\n• Provision of resuscitation facilities",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest the frequency of administration of HiD/LF IV iron for people with CKD not requiring HD and for people receiving PD needs to be tailored for each person as there are no clear data.",
+   "grade": "Not graded"
+  },
+  {
+   "text": "For people not on HD, we recommend that serum ferritin should not exceed 600 mcg/L in those treated with iron. To achieve this, iron management should be reviewed when ferritin is > 500 mcg/L, recognising that a level of > 800 mcg/L may reflect iron toxicity.",
+   "grade": "1B"
+  },
+  {
+   "text": "For people receiving HD, we recommend that proactive high-dose IV iron, initially 600 mg in divided doses in the first month and then 400 mg every month (or equivalent), should be given unless ferritin > 700 mcg/L or TSAT > 40%.",
+   "grade": "1A"
+  },
+  {
+   "text": "We suggest a tailored approach by clinicians to assess the risk and benefit of starting a proactive IV iron protocol in people who have been established on HD for > 12 months.",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend for people with CKD with iron deficiency without anaemia and concomitant heart failure, administration of IV iron to improve well-being, physical function and to reduce heart failure admissions.",
+   "grade": "1A"
+  },
+  {
+   "text": "We suggest for people with CKD with iron deficiency but without anaemia and no concomitant heart failure, a trial of oral or IV iron for improvement in clinical symptoms such as restless legs",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend that resuscitative medication and personnel trained to evaluate and resuscitate be present in the event of anaphylaxis at each administration of intravenous iron.",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend avoiding parenteral iron therapy in people with active infection.",
+   "grade": "1C"
+  },
+  {
+   "text": "We suggest avoiding iron therapy in people with the following conditions.\n• Hepatitis C virus infection (Positive PCR test)\n• Hepatitis B\n• Haemochromatosis both Primary and secondary",
+   "grade": "Not graded"
+  },
+  {
+   "text": "We suggest caution in prescribing parenteral iron in people with\n• Chronic liver disease\n• Heterozygous for any of the haemochromatosis genes (C282Y (c.845G > A), H63D (c.187 C > G) and S65C (c.193 A > T).",
+   "grade": "Not graded"
+  },
+  {
+   "text": "We suggest choice of parenteral iron be tailored, considering the benefits and risks associated with available iron preparations.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend regular monitoring of iron status (every 1–3 months) in people receiving intravenous iron to avoid toxicity (defined as a serum ferritin of > 800 mcg/L or TSAT > 40%).",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that a serum ferritin consistently > 800 mcg/L with no evidence of inflammation (normal CRP) is suggestive of iron overload or potential toxicity.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that all correctable causes of anaemia should be ruled out before considering treatment with ESAs.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that ESA therapy should NOT be initiated in the presence of absolute iron deficiency, (ferritin < 100 mcg/L in people with non-dialysis dependent CKD (NDD-CKD) and < 200 mcg/L in people who are dialysis dependent) until this is corrected and it is determined that anaemia persists, in conjunction with a shared decision of the advantages and risks of ESA therapy. In people with functional iron deficiency, iron supplements should be given prior to or when initiating ESA therapy",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that treatment with ESAs should be offered to people with anaemia of CKD, in conjunction to a shared decision of the advantages and risks, who are likely to benefit in terms of quality of life and physical function and to avoid blood transfusion; especially in people considered suitable for transplantation.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that people with non-dialysis dependent CKD (NDD-CKD) or those receiving dialysis, who are on ESA therapy, should achieve Hb between:\n• 100 and 120 g/L in adults, young people and children aged 2 years and older.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest that this Hb target range applies exclusively to people with CKD receiving ESAs and is not intended to apply to the treatment of iron deficiency in people receiving iron therapy without the use of ESAs.",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend that the choice of ESA is based on local availability and cost of ESAs",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest that the initial ESA dose (whether short acting - epoetin alpha or beta, or long acting -darbepoetin alfa and methoxy polyethylene glycol-epoetin beta) should be determined by the individual’s Hb level, the desired target Hb range, the observed rate of increase in Hb level and clinical circumstances.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that the route of ESA administration should be determined by the CKD grade, individual recipient preference, treatment setting, efficacy, safety, and class of ESA used. Subcutaneous (SC) use is preferable in people who are not receiving HD to avoid puncture of peripheral veins. In some circumstances – such as individuals requiring high doses of IV ESA – use of subcutaneous ESA can be considered for patients on haemodialysis due to evidence suggesting greater efficacy with this route.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that the frequency of administration should be determined by the CKD grade, person preference, treatment setting and class of ESA. Less frequent administration using long-acting ESAs may be the treatment of choice in people with CKD not on haemodialysis.",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend that adjustments to ESA doses should be considered when Hb is < 105 or > 115 g/L in adults, young people and children aged 2 years and older",
+   "grade": "1A"
+  },
+  {
+   "text": "We suggest these thresholds for intervention should achieve a population distribution centered on a mean of 110 g/L with a range of 100–120 g/L.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest in children younger than 2 years to keep the Hb level within the aspirational range, do not wait until Hb levels are outside the aspirational range before adjusting treatment (for example, act when Hb levels are within 5 g/L of the range’s limits).",
+   "grade": "Not graded"
+  },
+  {
+   "text": "We suggest that ESA doses should ideally be decreased rather than withheld when a downward adjustment of Hb level is desirable",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that ESA administration in ESA-dependent people should continue during acute illness, surgical procedure, or any other cause of hospitalisation, unless there is a clear contra-indication (for example, acute stroke or vascular access thrombosis).",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest exerting caution while prescribing ESA therapy in people with CKD with a history of stroke, or malignancy, particularly in those with active malignancy when cure is the anticipated outcome.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that Hb concentration should be monitored every 2–4 weeks in the correction phase or after a dose adjustment and every 1–3 months for stable individuals in the maintenance phase of ESA treatment. More frequent monitoring will depend on clinical circumstances",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend that inadequate response (‘resistance’) to ESA therapy is defined as failure to reach the target Hb range despite SC epoetin dose > 300 IU/kg/week (450 IU/kg/week IV epoetin), or darbepoetin dose > 1.5 mcg/kg/week, or equivalent dose of methoxy ethylene glycol epoetin beta following investigation and treatment of other causes",
+   "grade": "1A"
+  },
+  {
+   "text": "We suggest that clinicians consider accepting lower aspirational haemoglobin target ranges in those on high, escalating ESA doses with inadequate response, or consider alternative therapy such as a trial use of HIF-PHI.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend that a diagnosis of ESA induced pure red cell aplasia (PRCA) should be considered whenever a person receiving long term ESA therapy (> 8 weeks) develops all the following A sudden decrease in Hb concentration at the rate of 5 to 10 g/L per week or requirement of transfusions at the rate of approximately 1 to 2 per week\n• Normal platelet and white cell count.\n• Absolute reticulocytes count less than 10,000/µl\n• High serum ferritin level",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend that all ESA therapy should be stopped in people who develop ESA-induced PRCA.",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend that individuals who remain transfusion dependent after withdrawing ESA therapy should be treated with immunosuppressant medications guided by the level of anti EPO antibodies",
+   "grade": "1B"
+  },
+  {
+   "text": "We do not recommend routine screening for anti-erythropoietin antibodies among people with CKD regularly treated with ESAs.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that blood pressure should be monitored in all people receiving ESAs and, if present, hypertension be treated by volume removal and/or antihypertensive drugs",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend that treatment with HIF-PHI agents should be offered after iron repletion, to people with symptomatic anaemia (Hb < 105 g/L) of CKD (stages 3–5 (eGFR < 60 ml/min/1.73m2)) who are not receiving dialysis at the start of therapy and who are likely to benefit in terms of quality of life and physical function and to avoid blood transfusion; especially in people considered suitable for transplantation.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest that that treatment with HIF-PHI agents should be considered after iron repletion, to people with DD-CKD and symptomatic anaemia (Hb < 105 g/L) who are likely to benefit in terms of quality of life and physical function and to avoid blood transfusion; especially in people considered suitable for transplantation",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that that treatment with HIF-PHI agents should be considered, after iron repletion, to people who are intolerant to ESA therapy.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest, when deciding between ESA and HIF-PHI therapy for people with non-dialysis dependent CKD or DD-CKD, considerations include the preference of the person with anaemia of CKD, or, where appropriate, their family or carers, the cost of local drug supply, nursing and administration costs and previous treatment with ESA or HIF-PHI.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that HIF-PHI administration in HIF-PHI-dependent people should continue during acute illness, surgical procedures or any other cause of hospitalisation, unless there is a clear contra-indication such as accelerated hypertension or thrombosis.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that people over the age of 18 years with NDD-CKD on HIF-PHI therapy should achieve a Hb between:\n• 100 and 120 g/L in adults and young people, like ESA therapy"
+  },
+  {
+   "text": "We suggest that people over the age of 18 years with DD-CKD on HIF-PHI therapy should achieve a Hb between:\n• 100 and 120 g/L in adults and young people like ESA therapy but this may depend on the choice of HIF-PHI where a Hb of 100–110 g/|L is recommended.\n• In children and those younger than 2 years of age no data is currently available",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend that the initial HIF-PHI dose should be based on the person’s weight, Hb level and the observed rate of increase in Hb level, and clinical circumstances. The appropriate dose should follow label recommendations until further data is available.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest that the starting HIF PHI dose should be lower for those who are ESA-naïve versus those who are not.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that the frequency of administration should be determined by the response to therapy to maintain the desired Hb target range of 100–120 g/L.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that adjustments to HIF-PHI doses should be considered when Hb is < 105 or > 115 g/L in adults to balance the benefit and safety to people given the current evidence base",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend that HIF-PHI should be avoided or used cautiously in people with active malignancy.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that HIF-PHI should be avoided or used cautiously in people with autosomal dominant polycystic kidney disease until further data are available.",
+   "grade": "1D"
+  },
+  {
+   "text": "We recommend that HIF-PHI should be avoided or used cautiously in people with a history of seizures.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend caution in using HIF-PHI in people with uncontrolled hypertension.",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend caution in using HIF-PHI therapy in people with diabetic retinopathy.",
+   "grade": "1D"
+  },
+  {
+   "text": "We recommend caution in people with a history of thrombotic events following the SmPC for contra-indications",
+   "grade": "1A"
+  },
+  {
+   "text": "We suggest that HIF-PHI may be considered in people with hyporesponsiveness to ESA therapy or underlying inflammation, but further high-quality randomised trials are needed to confirm its effectiveness",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest the cautious use of HIF-PHI in people with CKD and either known CVD or thrombotic events and consideration of lower dose regimes to reduce rapid rises in Hb.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend that Hb levels should be monitored every two weeks until the desired Hb target range of 100 to 120 g/L is achieved and stabilised, and every 4 weeks thereafter, or as clinically indicated",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that in people with anaemia of CKD, especially those in whom kidney transplantation is an option, red blood cell transfusion should be avoided, if possible, to minimise the risk of allosensitisation",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend that if red blood cell transfusion becomes essential (usually in the setting of acute blood loss, acute haemolysis or severe sepsis), transfusion should be based on policies set by local transfusion guidelines rather than Hb target range for ESA therapy in anaemia of CKD.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest using single unit transfusion, where possible, for stable non-bleeding people with CKD who clinically require transfusion",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that kidney transplant recipients, those on the transplant waiting list or people on immunosuppressive therapy should receive only hepatitis E negative blood components (all UK blood components are tested), but neither CMV negative nor irradiated blood is required.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that anaemia management should be optimal pre-transplant in all people with CKD on the transplant wait-list, to minimise the risk of a post-transplant transfusion.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that for people with CKD undergoing kidney transplantation, ESA therapy may be continued, after a shared decision with the patient taking account of risks and benefits, until endogenous EPO production is sufficient to maintain Hb concentrations. For HIF-PHI therapy we make no recommendation until further data are available.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest for stable non-bleeding individuals who clinically require a red cell transfusion, use single unit transfusion, where possible.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that consideration is given to identify (and correct) reversible transplant-specific causes of anaemia",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend that the treatment guidelines for anaemia in kidney transplant recipients should be like those for people with CKD not on dialysis (NDD-CKD).",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest for stable non-bleeding individuals who clinically require a red cell transfusion, use single unit transfusion, where possible",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest the use of HIF-PHI therapy in transplant recipients should be as in people with NDD-CKD.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest treating symptomatic anaemia in people with CKD and cancer when Hb < 100 g/L",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest ESA therapy be considered in people with myelodysplastic syndrome (MDS), myeloma and others with CKD and haematological disease. We make no recommendations on HIF-PHI therapy.",
+   "grade": "Not graded"
+  },
+  {
+   "text": "We recommend that pregnant and post-partum women with CKD are given parenteral iron, if indicated, from the second trimester onwards, if the benefit is judged to outweigh the potential risk for the mother and fetus and according to SmPC guidance.",
+   "grade": "1C"
+  },
+  {
+   "text": "We recommend that ESA therapy during pregnancy be continued unless there is a major contra-indication (e.g., hypertension or thrombosis risk).",
+   "grade": "2C"
+  }
+ ]
+}

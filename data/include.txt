@@ -150,3 +150,10 @@
 43101023
 43101033
 43103880
+40631380 # Asian Pacific Society of Nephrology Clinical Practice Guideline on Dia
+40379436 # Weight stigma and bias: standards of care in overweight and obesity—20
+30675420 # KDIGO 2017 Clinical Practice Guideline Update for the Diagnosis, Evalu
+37793641 # Taiwan Association for the Study of the Liver-Taiwan Society of Cardio
+41943922 # Korean Society of Nephrology 2025 evidence-based clinical practice gui
+41141497 # Association of British Clinical Diabetologists and UK Kidney Associati
+32757171 # Position paper on the safety/efficacy profile of Direct Oral Anticoagu

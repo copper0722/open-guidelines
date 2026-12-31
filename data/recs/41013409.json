@@ -1,0 +1,185 @@
+{
+ "pmid": "41013409",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12465931/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend interdialytic ambulatory blood pressure monitoring (ABPM) as the gold standard to diagnose hypertension in people on haemodialysis.",
+   "grade": "1C"
+  },
+  {
+   "text": "We suggest using either home blood pressure measurement (HBPM) or standardised out-of-dialysis unit clinic BP measurement to monitor BP and guide treatment for in-centre haemodialysis.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest clinicians use routine dialysis unit BP measurements to inform safety of delivering haemodialysis rather than to inform hypertension management decisions, because of the imprecision of routine dialysis unit BP measurement compared to standardised out-of-dialysis-unit BP measurement and interdialytic ABPM.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest using either HBPM or standardised clinic BP measurements to monitor BP and guide treatment in patients receiving home-based dialysis (home haemodialysis and peritoneal dialysis).",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest, for those on haemodialysis where non-standardised in-centre BP measurements are used, aiming for: pre-dialysis systolic BP between 140 and 165 mmHg",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest aiming for the lower end of the systolic BP ranges in recommendation 5a, unless this results in an increased frequency of intradialytic hypotension (IDH) and/or in those with a prior history of frequent IDH",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that factors such as age and comorbidities may be used to determine an individual patient’s target BP range. For younger people or those with fewer co-morbidities, a lower systolic BP range than suggested in recommendation 5a can be considered.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that clinic BP should be < 140/90 in people on peritoneal dialysis.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend salt reduction to a maximum intake of 5 g daily.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest that fluid restriction, together with salt reduction, should be advised. Fluid restriction should be individualized considering urine output, fluid gains between dialysis and ultrafiltration.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that exercise should be considered as a strategy to reduce BP in those receiving haemodialysis.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that a combination of aerobic and resistance exercise at least 3 times per week of moderate to vigorous intensity, either during or in between dialysis, would be most likely to reduce BP in haemodialysis patients.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that haemodialysis units consider adoption of strategies to support patient adherence to lifestyle changes.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that extended dialysis hours should be considered for individuals who fail to achieve adequate BP control or experience IDH during the standard thrice weekly dialysis if the resources are available.",
+   "grade": "2A"
+  },
+  {
+   "text": "We suggest that lowering dialysate temperature can reduce incidence of IDH in patients prone to this condition.",
+   "grade": "2A"
+  },
+  {
+   "text": "We suggest that online haemodiafiltration (HDF) could be trialled in patients experiencing symptomatic IDH to improve CV tolerance of treatment.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that HDF should only be considered once alternative causes for IDH have been addressed and where patients have failed to respond to other methods.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that HDF should not be used as a treatment strategy to control BP in patients who are hypertensive.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend that bicarbonate-based dialysate should be used rather than acetate-based solutions to reduce IDH risk.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest that low magnesium dialysate concentrations (≤ 0.25mmol/L) be avoided, particularly if dialysate calcium is 1.25mmol/L, in patients at risk of IDH.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest the use of Icodextrin can be useful to control BP when used in conjunction with effective setting and probing of target weight in people who are on peritoneal dialysis.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that patients on dialysis (both haemo- and peritoneal dialysis) should avoid significant over or underhydration.",
+   "grade": "2A"
+  },
+  {
+   "text": "We suggest that dialysis patients should be assessed regularly in a systematic manner for fluid volume status to guide alterations to their dry/target weight and ultrafiltration volume.",
+   "grade": "2C"
+  },
+  {
+   "text": "Multiple technologies are available to aid fluid volume management in dialysis patients including continuous blood volume monitoring, inferior venacaval diameter measurement, lung ultrasound and bioimpedance spectroscopy. There is inadequate evidence to recommend one method as superior to another or clinical assessment of fluid volume status.",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend BP lowering medication to reduce all-cause and CV mortality in adult dialysis patients.",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest β-blockers (βBs) as first line and calcium channel blockers (CCBs) as second line BP lowering medication in adults on haemodialysis, based upon BP lowering efficacy.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest ACE inhibitors (ACEi) as third line BP lowering medication in adults on haemodialysis, based upon BP lowering efficacy and enhanced risk of hypotension and discontinuation compared to βBs and CCBs.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest ACEis or angiotensin receptor blockers (ARBs) as first line BP lowering medication in people on peritoneal dialysis, based upon evidence that these classes of antihypertensive may slow loss of residual kidney function.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest mineralocorticoid receptor antagonists (MRAs), combined with careful monitoring of plasma potassium levels, may be considered in those with difficult to control BP.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest advising people on haemodialysis against the practice of omitting BP lowering medications prior to dialysis sessions. For those in whom BP lowering medication is implicated as contributing to IDH we suggest advising consistent evening dosing instead.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that, where β-blockers are used, those with low dialysability are generally preferred in those receiving haemodialysis.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that use of BP lowering medication with prolonged half-lives (e.g. atenolol, amlodipine, lisinopril or enalapril) in people on haemodialysis could be considered in those who are non-adherent to medication when combined with dosing at the end of the dialysis session.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that L-carnitine and/or oral midodrine may be considered as part of a multi-faceted approach to management of IDH although data supporting usage is limited.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that when measuring BP in CYP on dialysis, the clinical setting and assessment method should be standardised.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that the best accepted practice for diagnosing hypertension in CYP on dialysis is with 24-hour ABPM. This should be performed at least annually once children reach a height of 120 cm.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest if ABPM is not feasible, standardised in-centre BP measurements and/or home BP monitoring (HBPM), should be used to assess BP control.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest for CYP receiving in-centre haemodialysis, BP should be monitored at every dialysis session (including pre-, intra- and post-dialysis measurements), to aid with assessment of required fluid removal. This should be done in conjunction with weight measurement and clinical evaluation of fluid status.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest for CYP on dialysis, BP should be targeted to < 90th percentile for age, height and sex on non-dialysis days.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest there is inadequate evidence to provide target BP ranges for HBPM in CYP on dialysis although this method may be used as an adjunct to in-centre measurements.",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest for CYP on dialysis, baseline and annual echocardiography should be performed to assess for morphological left ventricular changes that may indicate hypertension-mediated organ damage.",
+   "grade": "2C"
+  },
+  {
+   "text": "WE suggest for CYP with elevated BP on dialysis, salt intake should not exceed the age-related upper limit of recommended daily intake (RDI) although nutritional requirements should be regularly reviewed by dietetic colleagues.",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest antihypertensive medications should be considered if BP remains uncontrolled despite lifestyle interventions (e.g. fluid and salt restriction) and optimised fluid removal, particularly in the context of underlying target organ damage.",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest when prescribing antihypertensive medications for CYP on dialysis, there is insufficient evidence to support the first-line use of any specific single agent or drug class. Both patient-specific factors, including the pharmacokinetics and dialysability of a drug (Appendix D), should be considered with the support of pharmacist colleagues.",
+   "grade": "2D"
+  },
+  {
+   "text": "We recognise that in adult dialysis patients there may be circumstances in which a clinician and/or patient prefers to base BP management decisions on out-of-office (HBPM or ABPM) or standardized clinic BP readings. Whilst we have not suggested a target BP range based on HBPM due to a paucity of evidence, we note that observational studies utilising HBPM or standardised clinic BP readings generally demonstrate a linear relationship between BP and adverse outcomes, and that a systolic BP approximately ≤ 130 mmHg appears to be associated with lowest risk of all-cause and/or CV mortality.",
+   "grade": "Practice Point"
+  }
+ ]
+}

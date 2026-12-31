@@ -1,0 +1,73 @@
+{
+ "pmid": "43035656",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13772389/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For dosing of DOACs, we recommend that Cockcroft-Gault creatinine clearance (C-G CrCl) should be used for dosing",
+   "grade": "1A"
+  },
+  {
+   "text": "CHA2DS2VASc may be useful in assessing the risk of stroke in CKD stage 4",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest that bleeding scores are not to be used in isolation, but should be included in the holistic assessment of the patient to facilitate shared decision making regarding thromboprophylaxis in AF, and to identify particularly high bleeding risk patients for early review and follow up in CKD stage 4",
+   "grade": "2D"
+  },
+  {
+   "text": "We suggest that stroke and bleeding risk scores are not to be used in isolation, but should be included in the holistic assessment of the patient to facilitate shared decision making regarding thromboprophylaxis in AF in CKD stage 5 and dialysis",
+   "grade": "2D"
+  },
+  {
+   "text": "Anticoagulation should be considered as an option for NVAF thromboprophylaxis in patients with - CKD stage 4, CKD stage 5, and those on dialysis",
+   "grade": "2C"
+  },
+  {
+   "text": "Not offering any anticoagulation may be considered an option, particularly in those with CKD stage 5 CKD or on dialysis",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest a shared-decision making approach with appropriate counselling on risks and benefits of different treatment options, see appendix 1 of the guidelines",
+   "grade": "2C"
+  },
+  {
+   "text": "For patients on the deceased- donor kidney transplant waiting list who are to be offered anticoagulation we suggest this is with a VKA",
+   "grade": "2D"
+  },
+  {
+   "text": "For NVAF thromboprophylaxis in CKD stage 4, we suggest offering either:\n• Apixaban 2.5 mg twice daily\n• Edoxaban 30 mg daily\n• Rivaroxaban 15 mg daily\n• VKA",
+   "grade": "2B"
+  },
+  {
+   "text": "For NVAF thromboprophylaxis in CKD stage 5 (eGFR < 15 ml/min/1.73 m2 not on dialysis), we suggest offering either:\n• Apixaban 2.5 mg twice daily\n• VKA",
+   "grade": "2C"
+  },
+  {
+   "text": "Patients on haemodialysis who are therapeutically anticoagulated should initially undergo dialysis without additional dialysis circuit anticoagulation",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend that warfarin therapy should be monitored using the international normalised ratio (INR). Frequency of monitoring and dose adjustments should be defined in local protocols",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend that anticoagulation control with warfarin should be assessed using Time in Therapeutic range (TTR), aiming for a TTR ≥ 65%",
+   "grade": "1B"
+  },
+  {
+   "text": "Anticoagulation with vitamin K antagonists should be reassessed where TTR is less than 65%. This assessment should take into account adherence, cognitive function, illness, interacting medications, and lifestyle factors",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest that monitoring of peak and trough DOAC levels is not necessary in advanced CKD unless an additional reason to monitor is present i.e. potential interaction",
+   "grade": "2C"
+  },
+  {
+   "text": "In selected patients Left Atrial Appendage may be considered",
+   "grade": "2B"
+  }
+ ]
+}

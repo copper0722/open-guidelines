@@ -1,0 +1,105 @@
+{
+ "pmid": "34923803",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8694695/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that whether and when to start HD be decided through a careful discussion between the patient and the healthcare provider about the benefits/harms of the treatment and the patient’s values and preferences about HD initiation because an early start of HD, as determined by the GFR, in patients with CKD stage G5 does not produce any differences in clinical outcomes from a late start.",
+   "grade": "strong recommendation (A) / moderate"
+  },
+  {
+   "text": "We recommend the preparation of an arteriovenous access prior to HD initiation to avoid central venous catheter insertion.",
+   "grade": "strong recommendation (A) / low"
+  },
+  {
+   "text": "We consider it reasonable that the timing of an arteriovenous access preparation be individualized according to patient comorbidities and GFR decline.",
+   "grade": "expert consensus"
+  },
+  {
+   "text": "We recommend maintaining a dialysis at a frequency of at least three sessions per week and for 4 hours or more for patients with minimal residual renal function.",
+   "grade": "strong recommendation (A) / moderate"
+  },
+  {
+   "text": "We recommend a target dose of 1.4 single-pool Kt/V for patients receiving thrice-weekly HD.",
+   "grade": "strong recommendation (A) / moderate"
+  },
+  {
+   "text": "We recommend the use of high-flux dialysis membranes in adult HD patients. However, the cost and availability of high-flux membrane need to be considered.",
+   "grade": "strong recommendation (A) / high"
+  },
+  {
+   "text": "There was no difference in all-cause mortality, CV mortality, hospitalization rate and quality of life in online hemodiafiltration (HDF) compared with high-flux HD."
+  },
+  {
+   "text": "We consider it reasonable to apply high-volume online HDF after considering the cost-effectiveness in some cases.",
+   "grade": "expert consensus"
+  },
+  {
+   "text": "We recommend using UFH as the standard for systemic anticoagulation in HD patients without an increased bleeding risk because no differences could be found in the bleeding outcomes or circuit thrombosis between UFH and LMWH.",
+   "grade": "strong recommendation (A) / low"
+  },
+  {
+   "text": "We recommend not to use heparin for anticoagulation in HD patients with a high risk of bleeding.",
+   "grade": "against recommendation (C) / low"
+  },
+  {
+   "text": "We suggest the use of nafamostat mesylate, instead of heparin, for anticoagulation in HD patients with a high risk of bleeding.",
+   "grade": "conditional recommendation (B) / low"
+  },
+  {
+   "text": "We suggest that the weight-gain ratio between dialysis sessions not exceed 4% compared with the dry weight before dialysis.",
+   "grade": "strong recommendation (A) / moderate"
+  },
+  {
+   "text": "We consider it reasonable that patients whose body weight before dialysis exceeds 4% compared with the dry weight require an assessment of excess body fluids, dietary compliance, and nutritional status along with the provision of dietary education.",
+   "grade": "expert consensus"
+  },
+  {
+   "text": "We suggest that the change of conventional dialysate sodium (138–140 mEq/L) to low dialysate sodium (<138 mEq/L) to maintain adequate volume status. Attention should be paid to the possibility of developing intradialytic hypotension and muscle cramps while using low sodium dialysis."
+  },
+  {
+   "text": "There is insufficient evidence to assign an optimal blood pressure target for HD patients.",
+   "grade": "inconclusive (I) / very low"
+  },
+  {
+   "text": "We consider it reasonable that antihypertensive medications should be prescribed for hypertensive HD patients considering multi-factors.",
+   "grade": "expert consensus"
+  },
+  {
+   "text": "We suggest lowering the dialysate temperature to reduce intradialytic hypotension."
+  },
+  {
+   "text": "We consider it reasonable to test dialysis adequacy at least every 3 months in patients on MHD.",
+   "grade": "expert consensus"
+  },
+  {
+   "text": "We consider it reasonable to perform CBC tests, liver function tests, and routine chemistry tests at least monthly in patients on MHD.",
+   "grade": "expert consensus"
+  },
+  {
+   "text": "We consider it reasonable to test iron status, PTH, and HbA1C (in diabetic patients) and perform a chest radiograph at least every 3 months in patients on MHD.",
+   "grade": "expert consensus"
+  },
+  {
+   "text": "We consider it reasonable to test hepatitis viral markers and perform electrocardiography at least every 6 months in patients on MHD.",
+   "grade": "expert consensus"
+  },
+  {
+   "text": "We suggest that preparation for appropriate renal replacement therapy be considered for elderly patients who progress to ESKD."
+  },
+  {
+   "text": "We consider it reasonable that in elderly patients with ESKD, the optimal treatment should find an individualized balance between appropriate renal replacement therapy and conservative treatment.",
+   "grade": "expert consensus"
+  },
+  {
+   "text": "For HD of children younger than 5 years old, we consider it reasonable that the minimal nurse-to-patient ratio be 1:1.",
+   "grade": "expert consensus"
+  },
+  {
+   "text": "For HD of older children, we consider it reasonable that the minimal nurse-to-patient ratio be 1:2.",
+   "grade": "expert consensus"
+  }
+ ]
+}

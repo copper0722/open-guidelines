@@ -1,0 +1,24 @@
+{
+ "pmid": "36338159",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9627904/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Step 1: Patients with HF with reduced ejection fraction (<40%) should be identified. SGLT2 inhibitors are recommended first and GLP-1RAs second."
+  },
+  {
+   "text": "Step 2: Patients with CKD with an eGFR ≤60 mL/min/1.73 m² should be next of interest. SGLT2 inhibitors are still the first recommendation and GLP-1RAs the second. When eGFR is <20 mL/min/1.73 m², SGLT2 inhibitors are contraindicated and GLP-1RAs remain as the choice."
+  },
+  {
+   "text": "Step 3: Patients with a history of stroke should be the next group of interest, because only GLP-1RAs are effective in reducing stroke."
+  },
+  {
+   "text": "Step 4: Patients with other types of ASCVD, excluding stroke, should be recognized. Either SGLT2 inhibitors or GLP-1RAs can be used, because both are equally effective in reducing MACE in patients with preexisting ASCVD."
+  },
+  {
+   "text": "Step 5: Patients with multiple risk factors are the final group of interest. Ten-year risk of HF and ASCVD should be calculated with the use of the Pooled Cohort Equations. SGLT2 inhibitors are preferred if the 10-year risk of HF is greater than or equal to that of ASCVD, and GLP-1RAs remain as the second choice. The opposite leading role of GLP-1RAs emerges when the 10-year risk of ASCVD is greater than that of HF, and SGLT2 inhibitors step down."
+  }
+ ]
+}

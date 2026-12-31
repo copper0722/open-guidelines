@@ -1,0 +1,27 @@
+{
+ "pmid": "40813129",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12355350/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For adults at lower risk of cardiovascular and kidney complications, we suggest against using SGLT-2 inhibitors or GLP-1 receptor agonists (weak recommendation against)"
+  },
+  {
+   "text": "For adults at moderate risk of cardiovascular and kidney complications, we suggest in favour of using SGLT-2 inhibitors or GLP-1 receptor agonists (weak recommendation in favour)"
+  },
+  {
+   "text": "For adults with CKD at moderate risk of cardiovascular and kidney complications, we suggest against using finerenone (weak recommendation against)"
+  },
+  {
+   "text": "For adults at higher risk of cardiovascular and kidney complications, we recommend in favour of using SGLT-2 inhibitors or GLP-1 receptor agonists (strong recommendation in favour)"
+  },
+  {
+   "text": "For adults with CKD at higher risk of cardiovascular and kidney complications, we suggest in favour of using finerenone (weak recommendation in favour)"
+  },
+  {
+   "text": "For adults with obesity, we suggest in favour of using tirzepatide (weak recommendation in favour)"
+  }
+ ]
+}
