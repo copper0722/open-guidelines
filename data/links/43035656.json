@@ -7,7 +7,7 @@
   "43035656-861f3664": "ckd-af-anticoag-start",
   "43035656-8aca0387": "ckd-af-anticoag-start",
   "43035656-69c46b1b": "ckd-af-anticoag-start",
-  "43035656-cc0d79c4": "ckd-af-anticoag-choice",
+  "43035656-cc0d79c4": "ktx-waitlist-af-anticoag-choice",
   "43035656-2b3c44f6": "ckd-af-anticoag-choice",
   "43035656-ab8b22c0": "ckd-af-anticoag-choice",
   "43035656-e894f9db": "ckd-af-risk-score",
@@ -17,8 +17,18 @@
   "43035656-feeaaa97": "ckd-anticoag-dose-renal-function",
   "43035656-64e755f6": "ckd-warfarin-monitoring",
   "43035656-b70af12e": "ckd-warfarin-monitoring",
-  "43035656-7d056fcc": "ckd-warfarin-monitoring",
+  "43035656-7d056fcc": "ckd-warfarin-low-ttr",
   "43035656-c171b15e": "ckd-doac-level-monitoring",
   "43035656-a97ddb8a": "hd-circuit-anticoag-on-therapy"
+ },
+ "context": {
+  "43035656-69c46b1b": {
+   "zh": "原文範圍：非瓣膜性心房顫動的血栓預防",
+   "en": "Scope in the source: thromboprophylaxis in non-valvular atrial fibrillation"
+  },
+  "43035656-eb904ad2": {
+   "zh": "原文標題：左心耳封堵（原句漏字，照錄）",
+   "en": "Heading in the source: left atrial appendage occlusion (word missing in the original sentence)"
+  }
  }
 }

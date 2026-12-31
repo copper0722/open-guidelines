@@ -4,9 +4,19 @@
  "checked_by": "",
  "complete": false,
  "links": {
-  "41013409-8b551bae": "hd-bp-target",
   "41013409-6a7f00fc": "hd-bp-target",
   "41013409-86f6e3af": "hd-bp-target",
-  "41013409-72e3298a": "pd-bp-target"
+  "41013409-72e3298a": "pd-bp-target",
+  "41013409-a025dba9": "hd-bp-target"
+ },
+ "context": {
+  "41013409-6a7f00fc": {
+   "zh": "原文「建議 5a」指透析前收縮壓 140–165 mmHg，對象為血液透析",
+   "en": "“5a” in the source: pre-dialysis systolic BP 140–165 mmHg, haemodialysis"
+  },
+  "41013409-86f6e3af": {
+   "zh": "原文「建議 5a」指透析前收縮壓 140–165 mmHg，對象為血液透析",
+   "en": "“5a” in the source: pre-dialysis systolic BP 140–165 mmHg, haemodialysis"
+  }
  }
 }

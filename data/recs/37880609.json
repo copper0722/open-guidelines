@@ -6,11 +6,16 @@
  "checked": "2026-12-31",
  "items": [
   {
-   "text": "We suggest initiating SGLT-2 inhibition to modify cardiovascular risk and slow rate of kidney function decline in people with an eGFR > 45–60 mL/min/1.73m² and a uACR of < 25 mg/mmol, recognising effects on glycaemic control will be limited",
-   "grade": "2B"
+   "text": "We recommend initiating SGLT-2 inhibition in people with chronic kidney disease and type 2 diabetes, irrespective of primary kidney disease,* for any of the following 4 clinical scenarios (Grade 1A):\neGFR of 20–45 mL/min/1.73 m²\neGFR of > 45 mL/min/1.73m² and a urinary albumin-to-creatinine ratio (uACR) of ≥ 25 mg/mmol†\nSymptomatic heart failure, irrespective of ejection fraction\nEstablished coronary disease\n* excludes people with polycystic kidney disease, type 1 diabetes, or a kidney transplant\n† urinary protein-to-creatinine ratio of 35 mg/mmol can be considered equivalent"
   },
   {
-   "text": "We suggest clinicians consider initiating SGLT-2 inhibition in people with an eGFR below 20 mL/min/1.73m² to slow progression of kidney disease",
+   "text": "We recommend initiating SGLT-2 inhibition in people with chronic kidney disease, irrespective of primary kidney disease,* for any of the following clinical scenarios (Grade 1A):\neGFR of ≥ 20 mL/min/1.73m² and a urinary albumin-to-creatinine ratio (uACR) of ≥ 25 mg/mmol†\nSymptomatic heart failure, irrespective of ejection fraction\n* excludes people with polycystic kidney disease, type 1 diabetes, or a kidney transplant\n† urinary protein-to-creatinine ratio of 35 mg/mmol can be considered equivalent"
+  },
+  {
+   "text": "We recommend initiating SGLT-2 inhibition to slow rate of kidney function decline in people with an eGFR of 20–45 mL/min/1.73 m² and a uACR of < 25 mg/mmol* (Grade 1B)\n* urinary protein-to-creatinine ratio of 35 mg/mmol can be considered equivalent."
+  },
+  {
+   "text": "We suggest initiating SGLT-2 inhibition to modify cardiovascular risk and slow rate of kidney function decline in people with an eGFR > 45–60 mL/min/1.73m² and a uACR of < 25 mg/mmol, recognising effects on glycaemic control will be limited",
    "grade": "2B"
   },
   {

@@ -6,5 +6,11 @@
  "links": {
   "40240983-9625e603": "ckd-esa-hb-target",
   "40240983-e5110f67": "ckd-esa-hb-target"
+ },
+ "context": {
+  "40240983-e5110f67": {
+   "zh": "「此範圍」指同份指引的前一條：成人 100–120 g/L",
+   "en": "“This range” is the previous item: 100–120 g/L in adults"
+  }
  }
 }

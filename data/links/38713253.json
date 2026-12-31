@@ -8,5 +8,11 @@
   "38713253-4bee3997": "ckd-esa-hb-target",
   "38713253-57b23ec5": "ckd-sglt2i-start-egfr",
   "38713253-ac341fc2": "ckd-phosphate-binder-choice"
+ },
+ "context": {
+  "38713253-57b23ec5": {
+   "zh": "原文問題：沒有糖尿病的慢性腎臟病",
+   "en": "Question in the source: CKD without diabetes"
+  }
  }
 }

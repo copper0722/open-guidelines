@@ -6,5 +6,15 @@
  "links": {
   "32757171-401714dd": "ckd-af-anticoag-choice",
   "32757171-1e09234d": "ckd-af-anticoag-choice"
+ },
+ "context": {
+  "32757171-401714dd": {
+   "zh": "原文章節：隨機對照試驗的證據",
+   "en": "Section in the source: evidence from randomised trials"
+  },
+  "32757171-1e09234d": {
+   "zh": "原文章節：真實世界研究的證據",
+   "en": "Section in the source: evidence from real-life studies"
+  }
  }
 }

@@ -4,7 +4,13 @@
  "checked_by": "",
  "complete": false,
  "links": {
-  "40631380-a76161e7": "ckd-sglt2i-start-egfr",
-  "40631380-ddfe0967": "ckd-sglt2i-start-egfr"
+  "40631380-a76161e7": "ckd-t2dm-sglt2i-start-egfr",
+  "40631380-ddfe0967": "ckd-t2dm-sglt2i-start-egfr"
+ },
+ "context": {
+  "40631380-ddfe0967": {
+   "zh": "原文範圍：糖尿病腎病變",
+   "en": "Scope in the source: diabetic kidney disease"
+  }
  }
 }

@@ -6,7 +6,8 @@
   python3 tools/questions.py status               how much is sorted, by specialty
 
 data/questions/<specialty>.jsonl   one question per line: id, zh, en, topic_zh, topic_en
-data/links/<pmid>.json             {"pmid", "by", "checked_by", "complete", "links": {recommendation id: question id}}
+data/links/<pmid>.json             {"pmid", "by", "checked_by", "complete", "links": {recommendation id: question id},
+                                   "context": {recommendation id: {"zh", "en"}}}   optional: what the source says around it
 Rules and a worked example: QUESTIONS.md
 """
 import collections, hashlib, json, pathlib, re, sys
@@ -23,8 +24,8 @@ def rec_id(pmid, text):
 
 
 def load(recs, specialties):
-    """recs: the parsed data/recs files. Returns questions, {recommendation id: question id}, errors."""
-    questions, link, errors = {}, {}, []
+    """recs: the parsed data/recs files. Returns questions, {recommendation id: question id}, {recommendation id: context}, errors."""
+    questions, link, context, errors = {}, {}, {}, []
     for f in sorted((DATA / "questions").glob("*.jsonl")):
         if f.stem not in specialties:
             errors.append(f"questions {f.name}: unknown specialty")
@@ -44,6 +45,7 @@ def load(recs, specialties):
     ids = {g["pmid"]: {rec_id(g["pmid"], i["text"]) for i in g["items"]} for g in recs}
     for f in sorted((DATA / "links").glob("*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
+        ctx = d.pop("context", {})
         if set(d) != LINK_KEYS or d["pmid"] != f.stem or f.stem not in ids:
             errors.append(f"links {f.name}: wrong fields, or no recommendations are held for this PMID")
             continue
@@ -56,16 +58,20 @@ def load(recs, specialties):
                 errors.append(f"links {f.name}: no question {q}")
         if d["complete"] and ids[f.stem] - set(d["links"]):
             errors.append(f"links {f.name}: marked complete, but {len(ids[f.stem] - set(d['links']))} recommendations have no question")
+        for r, c in ctx.items():
+            if r not in d["links"] or set(c) != {"zh", "en"} or not all(isinstance(v, str) and 0 < len(v) <= 160 for v in c.values()):
+                errors.append(f"links {f.name}: context of {r} needs a linked recommendation and a zh and en note within 160 characters")
+        context.update(ctx)
         link.update(d["links"])
     for q in sorted(set(questions) - set(link.values())):
         errors.append(f"question {q}: no recommendation answers it")
-    return questions, link, errors
+    return questions, link, context, errors
 
 
 def main():
     recs = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((DATA / "recs").glob("*.json"))]
     specs = [s["id"] for s in json.loads((DATA / "specialties.json").read_text(encoding="utf-8"))]
-    questions, link, _ = load(recs, specs)
+    questions, link, _, _ = load(recs, specs)
     cmd, args = (sys.argv + ["status"])[1], sys.argv[2:]
     if cmd == "sheet":
         for g in recs:

@@ -4,7 +4,28 @@
  "checked_by": "",
  "complete": false,
  "links": {
-  "37880609-d3deb8d4": "ckd-sglt2i-start-egfr",
-  "37880609-55c26f49": "ckd-sglt2i-start-egfr"
+  "37880609-d3deb8d4": "ckd-t2dm-sglt2i-start-egfr",
+  "37880609-55c26f49": "ckd-sglt2i-start-egfr",
+  "37880609-e82c06b0": "ckd-t2dm-sglt2i-start-egfr",
+  "37880609-aa3e374c": "ckd-sglt2i-start-egfr",
+  "37880609-f88abc8e": "ckd-sglt2i-start-egfr"
+ },
+ "context": {
+  "37880609-d3deb8d4": {
+   "zh": "原文章節：第 2 型糖尿病",
+   "en": "Section in the source: people with type 2 diabetes"
+  },
+  "37880609-f88abc8e": {
+   "zh": "原文章節：沒有糖尿病",
+   "en": "Section in the source: people without diabetes"
+  },
+  "37880609-aa3e374c": {
+   "zh": "原文章節：沒有糖尿病",
+   "en": "Section in the source: people without diabetes"
+  },
+  "37880609-55c26f49": {
+   "zh": "原文在第 2 型糖尿病與沒有糖尿病兩節都列了這一條",
+   "en": "Listed in the source both for type 2 diabetes and for no diabetes"
+  }
  }
 }

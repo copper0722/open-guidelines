@@ -1,6 +1,6 @@
 "use strict";
 const T = {
-zh: {name:"臨床指引公開目錄",nav_recs:"臨床問題",nav_list:"查指引",rh1:"臨床問題",rlead:"從問題出發，看各份指引怎麼說。同一題底下並列各指引的條文原文，附等級、出處與授權。",rph:"搜尋問題或條文，例如 血壓、SGLT2、haemodialysis",qn:(n,r)=>`${n} 題，連到 ${r} 條條文`,qnone:"還沒有這個主題的問題。",qm:(r,g)=>`${r} 條・${g} 份指引`,qcover:(d,n)=>`臨床問題陸續整理中，已歸類 ${d} 條，共 ${n} 條。還沒歸類的條文也搜得到，條文是英文，請用英文關鍵字。`,rsec:"條文搜尋結果",qnote:"問題由本站擬定，用來歸類，不代表指引原題。條文依年份排列，沒有排名也沒有綜合結論。各指引的對象、國家與年代不同，建議可能不一致，請看原文。",qnf:"沒有這一題。",qother:"同主題的問題",
+zh: {ctx:"本站補註：",name:"臨床指引公開目錄",nav_recs:"臨床問題",nav_list:"查指引",rh1:"臨床問題",rlead:"從問題出發，看各份指引怎麼說。同一題底下並列各指引的條文原文，附等級、出處與授權。",rph:"搜尋問題或條文，例如 血壓、SGLT2、haemodialysis",qn:(n,r)=>`${n} 題，連到 ${r} 條條文`,qnone:"還沒有這個主題的問題。",qm:(r,g)=>`${r} 條・${g} 份指引`,qcover:(d,n)=>`臨床問題陸續整理中，已歸類 ${d} 條，共 ${n} 條。還沒歸類的條文也搜得到，條文是英文，請用英文關鍵字。`,rsec:"條文搜尋結果",qnote:"問題由本站擬定，用來歸類，不代表指引原題。條文依年份排列，沒有排名也沒有綜合結論。各指引的對象、國家與年代不同，建議可能不一致，請看原文。",qnf:"沒有這一題。",qother:"同主題的問題",
  rn:(n,g)=>`${n} 條，來自 ${g} 份指引`,rnone:"沒有符合的條文。條文目前是英文，請用英文關鍵字；也可以到「查指引」找整份指引。",rcover:(n,g,t)=>`目前收錄 ${n} 條、${g} 份指引。另有 ${t} 份指引只有書目與連結。`,rtext:"條文原文",rnote:"條文由程式從原文摘出，逐字比對過，只省略文獻與註解編號；可能漏收，也可能少了上下文。用之前請看原文。",rgo:"到原文",nav_issuers:"發布單位",nav_about:"關於與參與",other:"English",
  h1:"查臨床指引",lead:"各國臨床指引的書目與官方連結，每週更新。免費，不作商業使用。",
  ph:"搜尋標題、期刊、DOI 或 PMID",search:"搜尋",spec:"科別",iss:"發布單位",yr:"年份",sort:"排序",all:"全部",s_new:"最近收錄",s_year:"發表年份",
@@ -21,7 +21,7 @@ zh: {name:"臨床指引公開目錄",nav_recs:"臨床問題",nav_list:"查指引
 <h2>怎麼更新</h2><p>程式每週查一次 PubMed，回看 35 天。查詢失敗時不會改動資料，頁尾日期會停在上次成功的那天。</p>
 <h2>一起做</h2><p>最需要的是三件事：補上沒登上期刊的指引、查清發布單位的轉載規則、挑出誤收的文章。不會寫程式也可以，填表就好。</p>
 <div class="links"><a href="${r}/issues/new/choose">填表回報或新增</a><a href="${r}">GitHub 專案</a><a href="data/recommendations.jsonl" download>下載條文</a><a href="data/guidelines.jsonl" download>下載書目</a></div>`},
-en: {name:"Open Guidelines Catalogue",nav_recs:"Clinical questions",nav_list:"Find guidelines",rh1:"Clinical questions",rlead:"Start from a question and see what each guideline says, quoted as published, with grade, source and licence.",rph:"Search questions or recommendations, e.g. blood pressure, SGLT2",qn:(n,r)=>`${n} questions, ${r} recommendations`,qnone:"No question on this topic yet.",qm:(r,g)=>`${r} recommendations · ${g} guidelines`,qcover:(d,n)=>`Questions are being added: ${d} of ${n} recommendations sorted so far. The rest can still be found by search.`,rsec:"Recommendations found",qnote:"Questions are written by this site to group recommendations; they are not the guidelines' own. Items are listed by year, without ranking or synthesis. Populations, countries and dates differ, so guidelines may disagree. Check the source.",qnf:"This question does not exist.",qother:"More on this topic",
+en: {ctx:"Added by this site: ",name:"Open Guidelines Catalogue",nav_recs:"Clinical questions",nav_list:"Find guidelines",rh1:"Clinical questions",rlead:"Start from a question and see what each guideline says, quoted as published, with grade, source and licence.",rph:"Search questions or recommendations, e.g. blood pressure, SGLT2",qn:(n,r)=>`${n} questions, ${r} recommendations`,qnone:"No question on this topic yet.",qm:(r,g)=>`${r} recommendations · ${g} guidelines`,qcover:(d,n)=>`Questions are being added: ${d} of ${n} recommendations sorted so far. The rest can still be found by search.`,rsec:"Recommendations found",qnote:"Questions are written by this site to group recommendations; they are not the guidelines' own. Items are listed by year, without ranking or synthesis. Populations, countries and dates differ, so guidelines may disagree. Check the source.",qnf:"This question does not exist.",qother:"More on this topic",
  rn:(n,g)=>`${n} recommendations from ${g} guidelines`,rnone:"No recommendations match. Try other keywords, or look for the whole guideline under Find guidelines.",rcover:(n,g,t)=>`Covers ${n} recommendations from ${g} guidelines. Another ${t} guidelines have citation and link only.`,rtext:"Recommendations, as published",rnote:"Quoted by a program and compared word for word with the source; only reference and footnote numbers are dropped. Some recommendations are missed and context can be lost, so check the source before use.",rgo:"Source",nav_issuers:"Issuers",nav_about:"About & contribute",other:"中文",
  h1:"Find a clinical guideline",lead:"Citations and official links for clinical guidelines worldwide, updated weekly. Free and non-commercial.",
  ph:"Search title, journal, DOI or PMID",search:"Search",spec:"Specialty",iss:"Issuer",yr:"Year",sort:"Sort by",all:"All",s_new:"Recently added",s_year:"Publication year",
@@ -88,9 +88,9 @@ const hl = (s, words) => { // mark matches on the plain text, then escape every 
   const re = words.length && new RegExp("(" + words.map(loose).join("|") + ")", "gi");
   return re ? s.split(re).map((x, i) => i % 2 ? `<mark>${esc(x)}</mark>` : esc(x)).join("") : esc(s);
 };
-function recItem(c, words, inDetail) {
+function recItem(c, words, inDetail, note) {
   const [g, lic, url, src] = C.sources[c[0]];
-  return `<li class="rec"><div><p class="rtext">${hl(c[1], words)}</p>${c[2] ? `<p class="grade">${esc(c[2])}</p>` : ""}${inDetail ? "" :
+  return `<li class="rec"><div><p class="rtext">${hl(c[1], words)}</p>${c[2] ? `<p class="grade">${esc(c[2])}</p>` : ""}${note ? `<p class="ctx">${t("ctx")}${esc(note[lang === "zh" ? 0 : 1])}</p>` : ""}${inDetail ? "" :
     `<div class="meta"><a href="#/g/${g[ID]}">${esc(g[TI])}</a><br>${[...g[IS].map(n => esc(issName(D.issuers[n]))), esc(g[J]) + " " + g[Y]].join(lang === "zh" ? "・" : " · ")}　<a href="${esc(src)}" rel="noopener">${t("rgo")}</a>　<a href="${esc(url)}" rel="noopener license">${esc(lic)}</a></div>`}</div></li>`;
 }
 const zhq = q => lang === "zh" ? [q[1], q[3]] : [q[2], q[4]];
@@ -109,11 +109,11 @@ function question(id) {
   const q = Q.questions.find(q => q[0] === id);
   if (!q) { main.innerHTML = `<p>${t("qnf")}</p><p><a href="#/">${t("back")}</a></p>`; return; }
   const by = new Map();
-  q[6].forEach(n => { const c = C.rows[n]; by.has(c[0]) ? by.get(c[0]).push(c) : by.set(c[0], [c]); });
+  q[6].forEach(n => { const c = [...C.rows[n], n]; by.has(c[0]) ? by.get(c[0]).push(c) : by.set(c[0], [c]); });
   const more = Q.questions.filter(o => o !== q && o[3] === q[3]);
   main.innerHTML = `<p><a href="${listHash()}">${t("back")}</a></p><h1>${esc(zhq(q)[0])}</h1><p class="muted">${lang === "zh" ? `<span lang="en">${esc(q[2])}</span><br>` : ""}${t("qm")(q[6].length, by.size)}</p>` +
     [...by].map(([n, cs]) => { const [g, lic, url, src] = C.sources[n];
-      return `<section class="guide"><h2><a href="#/g/${g[ID]}">${esc(g[TI])}</a></h2><p class="meta">${[...g[IS].map(i => esc(issName(D.issuers[i]))), esc(g[J]) + " " + g[Y]].join(lang === "zh" ? "・" : " · ")}　<a href="${esc(src)}" rel="noopener">${t("rgo")}</a>　<a href="${esc(url)}" rel="noopener license">${esc(lic)}</a></p>${flags(g).length ? `<p>${flags(g).join(" ")}</p>` : ""}<ul class="list">${cs.map(c => recItem(c, [], true)).join("")}</ul></section>`; }).join("") +
+      return `<section class="guide"><h2><a href="#/g/${g[ID]}">${esc(g[TI])}</a></h2><p class="meta">${[...g[IS].map(i => esc(issName(D.issuers[i]))), esc(g[J]) + " " + g[Y]].join(lang === "zh" ? "・" : " · ")}　<a href="${esc(src)}" rel="noopener">${t("rgo")}</a>　<a href="${esc(url)}" rel="noopener license">${esc(lic)}</a></p>${flags(g).length ? `<p>${flags(g).join(" ")}</p>` : ""}<ul class="list">${cs.map(c => recItem(c, [], true, (Q.context || {})[c[3]])).join("")}</ul></section>`; }).join("") +
     `<p class="muted">${t("qnote")} ${t("rnote")}</p><p><a href="${D.repo}/issues/new?template=2-correction.yml&title=${encodeURIComponent("[" + q[0] + "] ")}">${t("report")}</a></p>` +
     (more.length ? `<h2>${t("qother")}</h2><ul class="list">${more.map(o => qItem(o, [])).join("")}</ul>` : "");
 }
