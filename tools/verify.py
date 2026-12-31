@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Compare every published recommendation, character by character, with a fresh copy of its source in PubMed Central.
+
+  python3 tools/verify.py                 compare all, list what differs, change nothing
+  python3 tools/verify.py --fix           also remove what differs
+  python3 tools/verify.py --pmid 1 2      only these
+
+Shares no text handling with recs.py. Letters, digits, signs and punctuation must all be there, in order and without gaps.
+The only things a quotation may leave out are citation and footnote markers, and the punctuation that joins them.
+"""
+import argparse, collections, json, pathlib, re, sys, unicodedata
+import xml.etree.ElementTree as ET
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from update import ROOT, call
+
+JOIN = set(",;–-‐‑—()[].")
+UNIT = re.compile(r"(?:\b(?:m|cm|mm|km|kg|s|10)|\d)$")
+FORMULA = "\ue000"
+
+
+def stream(art):
+    """Text of the article as [character, may be left out]; whitespace is ignored."""
+    out, tail = [], ""
+
+    def put(s, free):
+        nonlocal tail
+        s = unicodedata.normalize("NFKC", s or "").replace("\u200b", "")
+        tail = (tail + s)[-12:]
+        out.extend((c, free) for c in s if not c.isspace())
+
+    def walk(e, free):
+        tag = e.tag if isinstance(e.tag, str) else ""
+        if tag == "xref" and e.get("ref-type") in ("bibr", "fn", "table-fn"):
+            words = "".join(e.itertext())
+            # author-year citations count as markers only inside brackets
+            free = free or not re.search(r"[^\W\d_]{2}", words) or tail.rstrip()[-1:] in ("(", "[", ";", ",")
+        elif tag == "sup" and not free:
+            words = "".join(e.itertext()).strip()
+            free = bool(re.fullmatch(r"[\d,–\-\s]+", words)) and not UNIT.search(tail)
+        elif tag in ("tex-math", "inline-graphic", "graphic") or tag.endswith("}math"):
+            put(FORMULA, False)
+            return
+        put(e.text, free)
+        for c in e:
+            walk(c, free)
+            put(c.tail, free)
+
+    for part in ("front", "body", "floats-group", "back"):
+        p = art.find(part)
+        if p is not None:
+            walk(p, False)
+            put(FORMULA, False)
+    # punctuation that touches a marker, or an emptied pair of brackets, may go with it
+    n = len(out)
+    loose = [f for _, f in out]
+    for order in (range(n), range(n - 1, -1, -1)):
+        step = -1 if order.step == 1 else 1
+        for i in order:
+            j = i + step
+            if not loose[i] and out[i][0] in JOIN and 0 <= j < n and loose[j]:
+                loose[i] = True
+    return "".join(c for c, _ in out), loose
+
+
+def squash(s):
+    return re.sub(r"\s", "", unicodedata.normalize("NFKC", s).replace("\u200b", ""))
+
+
+def find(src, loose, want):
+    """True if want is in src with nothing but loose characters left out."""
+    n, m = len(src), len(want)
+    at = src.find(want[0])
+    while at >= 0:
+        todo, seen = [(at, 0)], set()
+        while todo:
+            i, k = todo.pop()
+            if k == m:
+                return True
+            if i >= n or (i, k) in seen:
+                continue
+            seen.add((i, k))
+            if loose[i] and k:
+                todo.append((i + 1, k))
+            if src[i] == want[k]:
+                todo.append((i + 1, k + 1))
+        at = src.find(want[0], at + 1)
+    return False
+
+
+def check(art):
+    """A function that says whether one item is a true quotation from this article."""
+    src, loose = stream(art)
+
+    def ok(item):
+        text, grade = squash(item["text"]), squash(item.get("grade", ""))
+        if not grade:
+            return find(src, loose, text)
+        return any(find(src, loose, text + a + grade + b) for a, b in (("(", ")"), ("[", "]")))
+    return ok
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--pmid", nargs="+")
+    ap.add_argument("--fix", action="store_true")
+    ap.add_argument("--report")
+    o = ap.parse_args()
+    docs = {}
+    for f in sorted((ROOT / "data/recs").glob("*.json")):
+        if not o.pmid or f.stem in o.pmid:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            m = re.search(r"PMC\d+", d["source"])
+            docs[m.group() if m else "none:" + f.stem] = (f, d)
+    ids, n, bad = [k for k in docs if k.startswith("PMC")], collections.Counter(), []
+    left = set(docs)
+    for i in range(0, len(ids), 10):
+        for art in call("efetch.fcgi", db="pmc", id=",".join(p[3:] for p in ids[i:i + 10])).iter("article"):
+            aid = {e.get("pub-id-type"): e.text for e in art.findall("front/article-meta/article-id")}
+            p = aid.get("pmcid") or "PMC" + str(aid.get("pmc") or "")
+            if p not in left or art.find("body") is None:
+                continue
+            left.discard(p)
+            f, d = docs[p]
+            ok = check(art)
+            keep = [x for x in d["items"] if ok(x)]
+            n["guidelines"] += 1; n["same"] += len(keep); n["differ"] += len(d["items"]) - len(keep)
+            bad += [{"pmid": d["pmid"], **x} for x in d["items"] if x not in keep]
+            if o.fix and len(keep) < len(d["items"]):
+                if keep:
+                    d["items"] = keep
+                    f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+                else:
+                    f.unlink()
+    print(json.dumps({**n, "no source text": sorted(left)}))
+    if o.report:
+        pathlib.Path(o.report).write_text("".join(json.dumps(b, ensure_ascii=False) + "\n" for b in bad), encoding="utf-8")
+    return 1 if (bad or left) and not o.fix else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
