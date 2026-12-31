@@ -13,6 +13,7 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from update import ROOT, VET, call
+from verify import check
 
 SKIPSEC=re.compile(r'(?i)method|search strateg|grading|grade system|strength of|level of evidence|disclos|conflict|acknowledg|abbreviat|fund|author|future|research|limitation|dissemin|introduction|background|copyright|supplement|scope|implementation|how to use')
 ACT=r'(?:(?:strongly|conditionally|therefore|also|weakly)\s+)*(?:recommends?|suggests?|advises?)'
@@ -104,6 +105,8 @@ def document(art, row):
         return None
     lic = found.pop()
     items = [{"text": t, "grade": g} if g else {"text": t} for t, g, _ in extract(art)]
+    verdict = check(art)
+    items = [x for x in items if verdict(x) == "same"]  # only what matches the source word for word is published
     if len(items) < 3:
         return None
     name = "CC0 1.0" if "zero" in lic else "CC " + lic.split("/")[1].upper() + " " + lic.split("/")[2]

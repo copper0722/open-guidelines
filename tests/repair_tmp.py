@@ -17,9 +17,10 @@ def align(src,loose,rec):
             if k==len(want):
                 if best is None or cost<best[0]: best=(cost,path)
                 break
-            if cost>14 or cnt>9000 or (best and cost>=best[0]): break
+            if cost>24 or cnt>9000 or (best and cost>=best[0]): break
             c,sp=want[k]
             if i<n and src[i]==c: heapq.heappush(heap,(cost,i+1,k+1,(path,sp+c)))
+            elif i<n and src[i] in '⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻' and __import__('unicodedata').normalize('NFKC',src[i])==c.replace('-','−'): heapq.heappush(heap,(cost+1,i+1,k+1,(path,sp+src[i])))
             elif i<n and src[i] in P and c in P: heapq.heappush(heap,(cost+1,i+1,k+1,(path,sp+src[i])))
             if c in P: heapq.heappush(heap,(cost+1,i,k+1,(path,sp if '\n' in sp else '')))
             if i<n and loose[i]: heapq.heappush(heap,(cost,i+1,k,path))
@@ -34,7 +35,7 @@ def units(t):
     out=[];sp=''
     for c in t:
         if c.isspace(): sp+=c; continue
-        for j,x in enumerate(unicodedata.normalize('NFKC',c)): out.append((x,sp if j==0 else '')); sp=''
+        for j,x in enumerate(v.norm(c)): out.append((x,sp if j==0 else '')); sp=''
     return out
 first=open('tests/first.txt').read().split(); docs={}
 for p in first:
@@ -54,7 +55,7 @@ for i in range(0,len(ids),11):
                 if y and v.find(src,loose,v.squash(g)):
                     log.write(f"R {pm} {x['text']!r}\n    -> {g!r}\n"); x=y; m['repaired']+=1; r=f(x)
                 else: log.write(f"X {pm} {x['text']!r}\n"); m['removed']+=1; continue
-            if r=='grade':
+            if x.get('grade') and not any(v.find(src,loose,v.squash(x['text'])+o+v.squash(x['grade'])+c) for o,c in ('()','[]')):
                 a,b=v.find(src,loose,v.squash(x['text'])); G=[v.squash(q).lower() for q in x['grade'].split(' / ')]
                 aft=src[b:b+110].lower(); bef=src[max(0,a-45):a].lower()
                 k=('after' if all(q in aft for q in G) else '')+('before' if all(q in bef for q in G) else '') or 'none'

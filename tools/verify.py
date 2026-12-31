@@ -2,7 +2,7 @@
 """Compare every published recommendation, character by character, with a fresh copy of its source in PubMed Central.
 
   python3 tools/verify.py                 compare all, list what differs, change nothing
-  python3 tools/verify.py --fix           also remove what differs
+  python3 tools/verify.py --fix           also remove what differs (the item, or only its grade)
   python3 tools/verify.py --pmid 1 2      only these
 
 Shares no text handling with recs.py. Letters, digits, signs and punctuation must all be there, in order and without gaps.
@@ -17,6 +17,13 @@ from update import ROOT, call
 JOIN = set(",;–-‐‑—()[].")
 UNIT = re.compile(r"(?:\b(?:m|cm|mm|km|kg|s|10)|\d)$")
 FORMULA = "\ue000"
+RAISED = str.maketrans("0123456789+-–−", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁻")  # 10⁹ must never pass as 109
+
+
+def norm(s):
+    """Same letters under any Unicode spelling; raised digits stay raised."""
+    s = (s or "").replace("\u200b", "")
+    return "".join(x if x[:1] in "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻" else unicodedata.normalize("NFKC", x) for x in re.split("([⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻])", s) if x)
 
 
 def stream(art):
@@ -25,7 +32,7 @@ def stream(art):
 
     def put(s, free):
         nonlocal tail
-        s = unicodedata.normalize("NFKC", s or "").replace("\u200b", "")
+        s = norm(s)
         tail = (tail + s)[-12:]
         out.extend((c, free) for c in s if not c.isspace())
 
@@ -38,8 +45,8 @@ def stream(art):
         elif tag == "sup" and not free:
             words = "".join(e.itertext()).strip()
             free = bool(re.fullmatch(r"[\d,–\-\s]+", words)) and not UNIT.search(tail)
-            if not free and not e.findall(".//xref"):
-                put(re.sub("[-–−]", "−", "".join(e.itertext())), False)  # a raised minus is set with any dash; it is shown as ⁻
+            if not free and re.fullmatch(r"[\d+–−-]+", words):
+                put(words.translate(RAISED), False)
                 return
         elif tag in ("tex-math", "inline-graphic", "graphic") or tag.endswith("}math"):
             put(FORMULA, False)
@@ -67,7 +74,7 @@ def stream(art):
 
 
 def squash(s):
-    return re.sub(r"\s", "", unicodedata.normalize("NFKC", s).replace("\u200b", ""))
+    return re.sub(r"\s", "", norm(s))
 
 
 def find(src, loose, want):
@@ -101,7 +108,9 @@ def check(art):
             return "text"
         if not grade or any(find(src, loose, text + a + grade + b) for a, b in (("(", ")"), ("[", "]"))):
             return "same"
-        return "grade"
+        # a grade set in a table cell or label beside the text; every part of it must be there
+        near = [(src[max(0, a - 45):a] + "|" + src[b:b + 110]).lower() for a, b in [find(src, loose, text)]][0]
+        return "same" if all(squash(g).lower() in near for g in item["grade"].split(" / ")) else "grade"
     return verdict
 
 
@@ -127,11 +136,16 @@ def main():
                 continue
             left.discard(p)
             f, d = docs[p]
-            ok = check(art)
-            keep = [x for x in d["items"] if ok(x)]
-            n["guidelines"] += 1; n["same"] += len(keep); n["differ"] += len(d["items"]) - len(keep)
-            bad += [{"pmid": d["pmid"], **x} for x in d["items"] if x not in keep]
-            if o.fix and len(keep) < len(d["items"]):
+            verdict, keep = check(art), []
+            for x in d["items"]:
+                v = verdict(x)
+                n[v] += 1
+                if v != "same":
+                    bad.append({"pmid": d["pmid"], "differs": v, **x})
+                if v != "text":
+                    keep.append(x if v == "same" else {"text": x["text"]})
+            n["guidelines"] += 1
+            if o.fix and keep != d["items"]:
                 if keep:
                     d["items"] = keep
                     f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
