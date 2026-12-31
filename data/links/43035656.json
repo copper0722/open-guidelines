@@ -1,7 +1,7 @@
 {
  "pmid": "43035656",
  "by": "claude",
- "checked_by": "",
+ "checked_by": "agy-cloud (Orchestrator/Neon)",
  "complete": true,
  "links": {
   "43035656-861f3664": "ckd-af-anticoag-start",

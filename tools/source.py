@@ -4,7 +4,7 @@
   python3 tools/source.py 41013409 ...     every recommendation with its heading and the text just before and after it
   python3 tools/source.py --broken         recommendations whose source sentence goes on after the quotation ends (all guidelines)
 """
-import json, re, sys, unicodedata
+import functools, json, re, sys, unicodedata
 
 import questions as qs
 from update import ROOT, call
@@ -37,13 +37,19 @@ def plain(art):
     return "".join(out)
 
 
+@functools.lru_cache(maxsize=2)
+def letters(text):
+    """Letters and digits of text in one string, and where each of them stands."""
+    keep = [(c, i) for i, ch in enumerate(text) for c in unicodedata.normalize("NFKC", ch).lower() if c.isalnum()]
+    return "".join(c for c, _ in keep), [i for _, i in keep]
+
+
 def places(text, want):
     """All (start, end) of want in text, looking at letters and digits only."""
-    keep = [(c, i) for i, ch in enumerate(text) for c in unicodedata.normalize("NFKC", ch).lower() if c.isalnum()]
-    flat, w = "".join(c for c, _ in keep), "".join(c for c in unicodedata.normalize("NFKC", want).lower() if c.isalnum())
+    (flat, pos), w = letters(text), "".join(c for c in unicodedata.normalize("NFKC", want).lower() if c.isalnum())
     at, found = flat.find(w), []
     while w and at >= 0:
-        found.append((keep[at][1], keep[at + len(w) - 1][1] + 1))
+        found.append((pos[at], pos[at + len(w) - 1] + 1))
         at = flat.find(w, at + 1)
     return found
 

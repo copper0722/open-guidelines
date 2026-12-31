@@ -12,7 +12,7 @@
 {"id": "hd-bp-target", "zh": "血液透析病人的血壓目標是多少？", "en": "What is the blood pressure target for patients on haemodialysis?", "topic_zh": "透析病人的血壓", "topic_en": "Blood pressure on dialysis"}
 {"id": "pd-bp-target", "zh": "腹膜透析病人的血壓目標是多少？", "en": "What is the blood pressure target for patients on peritoneal dialysis?", "topic_zh": "透析病人的血壓", "topic_en": "Blood pressure on dialysis"}
 {"id": "ckd-esa-hb-target", "zh": "腎性貧血使用紅血球生成刺激劑（ESA），血紅素目標是多少？", "en": "What haemoglobin target should be used with ESAs in anaemia of CKD?", "topic_zh": "腎性貧血", "topic_en": "Anaemia of CKD"}
-{"id": "ckd-anaemia-iron-only-hb-target", "zh": "腎性貧血只補鐵、不用 ESA，要不要設血紅素目標？", "en": "Should a haemoglobin target be set in anaemia of CKD treated with iron but no ESA?", "topic_zh": "腎性貧血", "topic_en": "Anaemia of CKD"}
+{"id": "ckd-anaemia-iron-only-hb-target", "zh": "腎性貧血只補鐵、不用 ESA，ESA 的血紅素目標適用嗎？", "en": "Does the ESA haemoglobin target apply to anaemia of CKD treated with iron but no ESA?", "topic_zh": "腎性貧血", "topic_en": "Anaemia of CKD"}
 {"id": "ckd-sglt2i-start-egfr", "zh": "哪些慢性腎臟病病人可以開始用 SGLT2 抑制劑？", "en": "Which patients with CKD can start an SGLT2 inhibitor?", "topic_zh": "SGLT2 抑制劑", "topic_en": "SGLT2 inhibitors"}
 {"id": "ckd-t2dm-sglt2i-start", "zh": "慢性腎臟病合併第 2 型糖尿病，哪些病人可以開始用 SGLT2 抑制劑？", "en": "Which patients with CKD and type 2 diabetes can start an SGLT2 inhibitor?", "topic_zh": "SGLT2 抑制劑", "topic_en": "SGLT2 inhibitors"}
 {"id": "ckd-phosphate-binder-choice", "zh": "慢性腎臟病合併高血磷，磷結合劑選哪一類？", "en": "Which type of phosphate binder should be used for hyperphosphataemia in CKD?", "topic_zh": "骨骼與礦物質異常", "topic_en": "CKD-MBD"}
