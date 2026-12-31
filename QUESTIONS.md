@@ -9,7 +9,7 @@ English summary at the end.
 |---|---|
 | `data/questions/<科別>.jsonl` | 一行一題：`id`、`zh`、`en`、`topic_zh`、`topic_en` |
 | `data/links/<PMID>.json` | 這份指引的每一條歸到哪一題：`{"條文 id": "問題 id"}`，另記 `by`（誰歸的）、`checked_by`（誰檢查的）、`complete`（整份是否歸完）。需要時加 `context`（補註，見下） |
-| `data/recs/<PMID>.json` | 條文原文。歸題時不改這裡 |
+| `data/recs/<PMID>.json` | 條文原文。只准照原文補完整，不准改寫；補完要通過 `tools/verify.py` |
 
 條文 id 由 PMID 和條文原文算出，原文改了 id 就跟著改，舊連結會被檢查程式擋下。
 
@@ -36,7 +36,7 @@ English summary at the end.
 | 自己擬題，不翻譯條文 | 磷結合劑選哪一類？ | 把某一條的中文翻譯加上問號 |
 
 - 中文用台灣醫學用語，50 字以內，以「？」結尾。英文與中文同義，以 `?` 結尾。藥名用英文學名或通用縮寫。
-- 這些對象各自開題：兒童、懷孕、移植（含等候移植）、有糖尿病。條文只講其中一種，就不放進一般的題。條文同時講兩種，或原文沒有限定，歸到一般的題。
+- 這些對象各自開題：兒童、懷孕、移植（含等候移植）、有糖尿病。條文只講其中一種，就不放進一般的題。條文同時講兩種、只講沒有糖尿病的，或原文沒有限定，歸到一般的題，並補註對象。同一個 `topic` 的題會互相列出，讀者找得到。
 - 慢性腎臟病期別不拆題，因為條文本身會寫第幾期。例外是透析和未透析的目標值不同時。
 - 藥物類別第一次出現時附縮寫，例如「直接口服抗凝血劑（DOAC）」。
 - 只有一份指引回答的題也可以開。先找過已有的題再開。
@@ -56,7 +56,7 @@ English summary at the end.
 
 改過的條文跑 `python3 tools/verify.py --pmid <PMID>`，結果要全部是 `same`。
 
-`context` 的寫法：`{"條文 id": {"zh": "原文章節：第 2 型糖尿病", "en": "Section in the source: people with type 2 diabetes"}}`。只寫原文的標題、範圍或所指的數值，不寫解釋，各 160 字以內。網頁會標明是本站補註，不是指引原文。原文裡也找不到對象的，標 `x:fragment`。
+`context` 的寫法：`{"條文 id": {"zh": "原文章節：第 2 型糖尿病", "en": "Section in the source: people with type 2 diabetes"}}`。只寫原文的標題、範圍或所指的數值，不寫解釋。範圍要寫全，所指的那一條有幾個數值就寫幾個，各 160 字以內。網頁會標明是本站補註，不是指引原文。原文裡也找不到對象的，標 `x:fragment`。
 
 ## 條文怎麼歸
 
@@ -84,7 +84,7 @@ English summary at the end.
 
 ## 範例
 
-[`data/questions/nephrology.jsonl`](data/questions/nephrology.jsonl) 有 18 題。
+[`data/questions/nephrology.jsonl`](data/questions/nephrology.jsonl) 有 19 題。
 
 **一份指引從頭做到尾**：[`data/links/43035656.json`](data/links/43035656.json)，英國腎臟學會心房顫動抗凝血指引，16 條全部歸完。
 
