@@ -44,7 +44,8 @@ def stream(art):
             free = free or not re.search(r"[^\W\d_]{2}", words) or tail.rstrip()[-1:] in ("(", "[", ";", ",")
         elif tag == "sup" and not free:
             words = "".join(e.itertext()).strip()
-            free = bool(re.fullmatch(r"[\d,–\-\s]+", words)) and not UNIT.search(tail)
+            # a raised list such as 3–5 or 2,7 is a citation; a single raised number may be a power or an isotope and must stay
+            free = bool(re.fullmatch(r"\d+(\s*[,–-]\s*\d+)+", words)) and not UNIT.search(tail)
             if not free and re.fullmatch(r"[\d+–−-]+", words):
                 put(words.translate(RAISED), False)
                 return
