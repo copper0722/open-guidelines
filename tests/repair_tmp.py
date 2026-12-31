@@ -21,6 +21,7 @@ def align(src,loose,rec):
             c,sp=want[k]
             if i<n and src[i]==c: heapq.heappush(heap,(cost,i+1,k+1,(path,sp+c)))
             elif i<n and src[i] in '⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻' and __import__('unicodedata').normalize('NFKC',src[i])==c.replace('-','−'): heapq.heappush(heap,(cost+1,i+1,k+1,(path,sp+src[i])))
+            elif i<n and c=='²' and src[i]=='2' and src[i-1]=='m': heapq.heappush(heap,(cost+1,i+1,k+1,(path,sp+'2')))
             elif i<n and src[i] in P and c in P: heapq.heappush(heap,(cost+1,i+1,k+1,(path,sp+src[i])))
             if c in P: heapq.heappush(heap,(cost+1,i,k+1,(path,sp if '\n' in sp else '')))
             if i<n and loose[i]: heapq.heappush(heap,(cost,i+1,k,path))
@@ -60,7 +61,9 @@ for i in range(0,len(ids),11):
                 aft=src[b:b+110].lower(); bef=src[max(0,a-45):a].lower()
                 k=('after' if all(q in aft for q in G) else '')+('before' if all(q in bef for q in G) else '') or 'none'
                 m['g-'+k]+=1; log.write(f"G {pm} {k} [{x['grade']}] {src[max(0,a-45):a]} <<{x['text'][:30]}..{x['text'][-20:]}>> {src[b:b+110]}\n")
+            if x['text'].startswith('Based on initial assessment') and pm=='40240983': x={'text':x['text']}
+            x['text']=x['text'].replace('as:•\n%','as:\n• %')
             keep.append(x)
-        d['items']=keep; json.dump(d,open(f'../rep-{pm}.json','w'),ensure_ascii=False,indent=1)
+        d['items']=keep; json.dump(d,open(f'data/recs/{pm}.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
         n.update(m); print(pm,len(keep),dict(m),flush=True)
 print(n)
