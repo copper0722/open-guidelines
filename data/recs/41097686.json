@@ -1,0 +1,180 @@
+{
+ "pmid": "41097686",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12523295/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Magnetic resonance imaging (MRI) is the modality of choice for the diagnosis and local staging of soft tissue sarcomas of extremities, trunk wall, pelvis, and head/neck (IV,A). MRI should be performed with intravenous contrast administration, and it is mandatory to obtain images in at least two planes (IV,A)."
+  },
+  {
+   "text": "When MRI is contraindicated, computed tomography (CT) with intravenous contrast should be performed, preferably with sagittal and coronal reconstructions (IV,A). CT can also be appropriate as a modality of choice in retroperitoneal/intra-abdominal and pleuropulmonary sarcomas (IV,A)."
+  },
+  {
+   "text": "Ultrasound (US) may be used as first-line imaging in cases of superficial, small lesions, but if the lesion is considered indeterminate, additional MRI or CT should be performed",
+   "grade": "III,A"
+  },
+  {
+   "text": "MRI signs that suggest the diagnosis of a sarcoma include a size larger than 5 cm, a deep location relative to the fascia, and heterogeneous signal intensity/contrast enhancement. Since there is some overlap in the MRI characteristics between STSs and some benign soft tissue tumours, it is important to note that any lesion that cannot be unequivocally characterized by MRI as benign should be considered “indeterminate” and requires biopsy. The approach to such indeterminate lesions is that they are sarcomas until proven otherwise",
+   "grade": "IV,B"
+  },
+  {
+   "text": "Excisional biopsy is possible when dealing with small (<3 cm) superficial lesions. Incisional biopsies (IBs) must be relegated to exceptional cases. Fine needle aspiration (FNA) is not generally recommended",
+   "grade": "IV,A"
+  },
+  {
+   "text": "A chest CT scan is indicated in all cases of STS to rule out pulmonary metastases",
+   "grade": "IV,A"
+  },
+  {
+   "text": "In cases of myxoid liposarcomas, a whole-body MRI study is recommended [IV,B]. If whole-body MRI is not available, thoracoabdominal CT and spine and pelvic MRI are recommended (IV,B)."
+  },
+  {
+   "text": "The clinical benefit of performing an abdominal CT scan in cases of epithelioid sarcomas, synovial sarcomas, angiosarcomas, and leiomyosarcomas should be assessed individually",
+   "grade": "IV,B"
+  },
+  {
+   "text": "Brain MRI should be considered in patients with clear cell sarcomas, angiosarcomas, and alveolar soft tissue part sarcomas",
+   "grade": "IV,B"
+  },
+  {
+   "text": "FDG PET-CT is recommended for the detection of malignant transformation of neurofibromas in patients with neurofibromatosis type 1 and for distant staging in cases of local recurrence of STSs in which aggressive salvage surgery is considered",
+   "grade": "III,A"
+  },
+  {
+   "text": "An en bloc surgery free of tumour margins, causing the least possible functional impairment, is the recommended treatment",
+   "grade": "II,A"
+  },
+  {
+   "text": "In patients with a prior STS resection with positive margins for the tumour, re-intervention, if feasible, must be considered to expand margins",
+   "grade": "III,A"
+  },
+  {
+   "text": "Pre- and postoperative RT are considered standard approaches for most intermediate or high-grade STSs (usually G2–3, deep tumours, >5 cm) if there is no resection of the entire compartment",
+   "grade": "II,A"
+  },
+  {
+   "text": "RT is never a substitute for an R0 resection, and re-resection should be considered to achieve negative margins in patients with prior suboptimal surgery, if feasible",
+   "grade": "IV,A"
+  },
+  {
+   "text": "Histotype also has to be considered for selecting patients for NACT, being indicated, but not restricted, in the following tumours: high-grade myxoid liposarcomas, leiomyosarcomas, synovial sarcomas, malignant peripheral nerve sheath tumours, and undifferentiated pleomorphic sarcomas (I,A). STS histotypes that are considered chemo-resistant (such as alveolar STSs or clear cell sarcomas) should not be treated with NACT (IV,A)."
+  },
+  {
+   "text": "A regimen including anthracycline and ifosfamide is recommended. The highest level of evidence supports 3 cycles of epirrubicin 60 mg/m² on days 1–2 and ifosfamide 3 g/m² on days 1–3",
+   "grade": "I,A"
+  },
+  {
+   "text": "The use of an alternative neoadjuvant histotype-driven therapy was not associated with a better DFS or OS (I,A). Only in high-grade myxoid liposarcomas could trabectedin be an alternative to the standard scheme in case of contraindication for anthracycline (II,B)."
+  },
+  {
+   "text": "The addition of radiation therapy to NACT could be considered, based upon institutional preference and expertise. The optimal approach has not been established, but concurrent epirrubicin–ifosfamide and RT at a total dose of 50 Gy is feasible",
+   "grade": "III,B"
+  },
+  {
+   "text": "Adjuvant chemotherapy constitutes a standard option of treatment for patients with high-grade, deep, and >5 cm localized STSs (I,A), especially if they are located in the extremities and trunk wall (II,A). Adjuvant therapy is not recommended for retroperitoneal and visceral sarcomas (II,B)."
+  },
+  {
+   "text": "However, close observation without chemotherapy could also be an option, especially in patients with a high risk of associated toxicity. The decision of whether to treat or not should be made in each individual case, after a discussion of potential benefits and risks with the patient",
+   "grade": "V,B"
+  },
+  {
+   "text": "Limb-sparing surgery is the treatment of choice when achieving adequate margins, if possible; otherwise, amputation should be recommended",
+   "grade": "III,B"
+  },
+  {
+   "text": "Perioperative radiotherapy must be considered if not previously administrated (II,A). In selected cases, re-irradiation can be considered (IV,B)."
+  },
+  {
+   "text": "A follow-up after primary treatment should be performed at 3- to 6-month intervals for the first 2 years and at 6-month intervals until the 5th year (III,B), tailoring according to tumour grade and other tumour- and patient-related factors (IV,B). The role of follow-ups after five years is unclear (V,C)."
+  },
+  {
+   "text": "For local control, history-taking and physical examinations should be a part of every follow-up visit (III,B). MRI scans are the imaging test for local control. Ultrasonography can be an alternative in superficial or palpable tumours (IV,C)."
+  },
+  {
+   "text": "Thoracic imaging should be conducted at every follow-up visit; a chest X-ray or a thoracic CT are the imaging tests of choice",
+   "grade": "III,B"
+  },
+  {
+   "text": "Routine brain or extra-thoracic imaging is not recommended, except if there is a clinical suspicion of metastatic disease in these locations (V,C). Spine or whole-body MRI may be considered in myxoid liposarcomas. FDG-PET is not recommended as the 1st choice for the detection of local relapses and pulmonary metastases, although it can be useful in selected cases for the detection of extrapulmonary visceral spread (V,C)."
+  },
+  {
+   "text": "In rare histologies, without evidence of any benefit of systemic treatment, surgery should be considered the preferred option",
+   "grade": "IV,C"
+  },
+  {
+   "text": "There is no evidence of the benefit of systemic therapy after a complete resection of metastasis; thus, it is not routinely recommended",
+   "grade": "IV,C"
+  },
+  {
+   "text": "In oligometastatic patients with both pulmonary and extrapulmonary metastases, SBRT should be considered, particularly for lesions located in sites that are unresectable or where surgery would entail significant morbidity",
+   "grade": "III,B"
+  },
+  {
+   "text": "In oligometastatic disease, imaging-guided percutaneous ablative focal treatments may be indicated in patients with small volume and bilateral pulmonary disease, in which a surgical resection is not an option; in cases of multiorgan involvement where radical treatment is planned for all sites, but there is a desire to avoid multiple major resections (IV,B); and in patients with locally advanced disease, who are unable to tolerate other treatments (IV,B)."
+  },
+  {
+   "text": "Combination therapy with anthracycline plus ifosfamide should be considered for patients who may benefit from tumour reduction for symptom palliation or improving resectability",
+   "grade": "I,B"
+  },
+  {
+   "text": "Doxorubicin plus trabectedin should be considered for fit leiomyosarcoma patients",
+   "grade": "I,A"
+  },
+  {
+   "text": "Other options could be considered for specific subtypes, such as high-dose ifosfamide for synovial sarcomas (III,A) or weekly paclitaxel for angiosarcomas (III,B)."
+  },
+  {
+   "text": "For low-grade or poorly chemotherapy-sensitive sarcomas, especially in asymptomatic patients, active surveillance may be a good option",
+   "grade": "IV,C"
+  },
+  {
+   "text": "Second and further lines in advanced disease have a palliative objective and should mainly be considered in fit and symptomatic patients",
+   "grade": "I,B"
+  },
+  {
+   "text": "Trabectedin should be considered for the treatment of patients diagnosed with all sarcoma subtypes after progression or who are ineligible for doxorubicin and ifosfamide [IIB]. There is more evidence of drug activity in leiomyosarcomas and liposarcomas (L-sarcomas) [I, A]. In myxoid liposarcomas, it achieves a high response rate and should be given as the first choice until progression (IV,A)."
+  },
+  {
+   "text": "Pazopanib is indicated for the treatment of pre-treated patients diagnosed with non-adipocytic sarcomas",
+   "grade": "I,A"
+  },
+  {
+   "text": "Immunotherapy with anti-PD1/PDL1 is not standard in any sarcoma subtype but can be strongly recommended in selected subtypes",
+   "grade": "III,B"
+  },
+  {
+   "text": "Alveolar soft part sarcomas (ASPSs) and malignant rhabdoid tumours represent the most sensitive sarcoma subtypes to anti-PD1/PDL1 compounds. The compassionate use of these compounds is strongly recommended",
+   "grade": "III,A"
+  },
+  {
+   "text": "Other sarcoma subtypes that have demonstrated signs of activity with anti-PD1/PDL1 in prospective studies are undifferentiated pleomorphic sarcomas, dedifferentiated chondrosarcomas, dedifferentiated chordomas, angiosarcomas, and epithelioid sarcomas. The option of clinical trials with anti-PD1/PDL1 is particularly recommended in these patients",
+   "grade": "III,B"
+  },
+  {
+   "text": "Adaptive immunomodulation with TCR-T cell therapy against sarcomas expressing neoantigens (NY-ESO1 and MAGEA4) as synovial sarcomas or myxoid liposarcomas is a promising approach, showing responses in up to 50% of cases. However, this is not a standard treatment, and inclusion in clinical trials is strongly recommended",
+   "grade": "III,B"
+  },
+  {
+   "text": "These patients should be managed by expert surgeons at referral centres with multidisciplinary units and oncology committees [III,A]. Chest–abdominal CT scan and extraperitoneal core needle biopsy are the procedures of choice for primary diagnosis [IV,A]."
+  },
+  {
+   "text": "Postoperative radiotherapy after a complete gross resection should not be used in retroperitoneal sarcomas (RPSs) due to a lack of evidence of benefits [I,B]. Preoperative radiotherapy is not a standard treatment but could be considered in selected patients with low-grade liposarcomas in a multidisciplinary sarcoma tumour board [IV,D]."
+  },
+  {
+   "text": "Adjuvant and neoadjuvant chemotherapy should not be routinely employed in RPSs due to a lack of evidence of benefits [IV,D]. Neoadjuvant chemotherapy may be considered in the case of technically unresectable/borderline resectable RPSs and chemosensitive histologies [IV,B]."
+  },
+  {
+   "text": "Surgery of local recurrences should be considered, especially in cases with a disease-free interval of more than 6 months between an initial resection and recurrence",
+   "grade": "V,B"
+  },
+  {
+   "text": "Adjuvant chemotherapy is not the standard of care in stage I (II,D). It should be considered in stages II and III in a case-by-case multidisciplinary discussion (II,C). Adjuvant radiotherapy is generally not recommended (II,C)."
+  },
+  {
+   "text": "Stage IV low-grade endometrial stromal sarcomas: consider hormonal treatment as a first-line treatment",
+   "grade": "II,A"
+  }
+ ]
+}

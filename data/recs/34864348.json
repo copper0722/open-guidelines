@@ -1,0 +1,141 @@
+{
+ "pmid": "34864348",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8645910/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Laboratory examinations of serum creatinine, haemoglobin, differential leukocyte and platelet counts, and serum-corrected calcium tests should be carried out to confirm a suspicion of RCC (full blood counts and renal profile tests are essential, the remainder of the tests may be carried out to facilitate the diagnosis/prognosis of RCC)",
+   "grade": "IV, B, consensus = 100%"
+  },
+  {
+   "text": "For accurate staging, US and contrast-enhanced chest, abdominal and pelvic CT scans are recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "A renal tumour core biopsy is recommended, before treatment with ablative therapies and in patients with metastatic disease before starting systemic treatment",
+   "grade": "III, B"
+  },
+  {
+   "text": "1a. Laboratory examinations of serum creatinine, haemoglobin, differential leukocyte and platelet counts, and serum-corrected calcium tests should be carried out to confirm a suspicion of RCC (full blood counts, and renal profile tests are essential, the remainder of the tests may be carried out to facilitate the diagnosis/prognosis of RCC)",
+   "grade": "V, B"
+  },
+  {
+   "text": "1b. For accurate staging, US and contrast-enhanced chest, abdominal and pelvic CT scans are recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "1c. A renal tumour core biopsy is recommended before treatment with ablative therapies and in patients with metastatic disease before starting systemic treatment",
+   "grade": "III, B"
+  },
+  {
+   "text": "3a. For organ confined T1 tumours <7 cm, partial nephrectomy is recommended [I, A]. Laparoscopic radical nephrectomy is recommended if partial nephrectomy is not feasible [I, A]."
+  },
+  {
+   "text": "3d. When nephrectomy is not contemplated or possible, a renal biopsy is recommended to confirm malignancy and histopathological subtype",
+   "grade": "V, C"
+  },
+  {
+   "text": "4a. Cytoreductive nephrectomy is recommended in patients with good PS, low metastatic burden and/or symptomatic primary tumours either as up-front surgery or delayed nephrectomy",
+   "grade": "III, B"
+  },
+  {
+   "text": "4d. For mRCC patients with brain metastases, the use of corticosteroids can provide temporary relief of cerebral symptoms. Whole-brain radiotherapy between 20 and 30 Gy in 4-10 fractions is recommended for effective symptom control",
+   "grade": "II, B"
+  },
+  {
+   "text": "4e. For mRCC patients with a limited number of brain metastases, surgery and/or stereotactic radiosurgery with or without whole-brain radiotherapy should be considered",
+   "grade": "II, A"
+  },
+  {
+   "text": "4f. The combination of axitinib and pembrolizumab is recommended as a first-line therapeutic option for patients with advanced disease, irrespective of IMDC prognostic subgroups and PD-L1 biomarker status",
+   "grade": "I, A; ESMO-MCBS v1.1 score: 4"
+  },
+  {
+   "text": "4g. The combination of cabozantinib and nivolumab is recommended as a first-line therapeutic option for advanced disease irrespective of IMDC prognostic subgroup and PD-L1 biomarker status",
+   "grade": "I, A; ESMO-MCBS v1.1 score: 4"
+  },
+  {
+   "text": "4h. Lenvatinib and pembrolizumab join the other VEGFR/PD-1-targeting combinations (axitinib and pembrolizumab or nivolumab and cabozantinib) to be recommended as a first-line treatment option for patients with advanced ccRCC, irrespective of the IMDC subgroup and PD-L1 biomarker status [I, A; ESMO-MCBS v1.1 score: 4]. The combination of ipilimumab and nivolumab should be considered as a first-line option in patients with IMDC intermediate- and poor-risk disease [I, A; ESMO-MCBS v1.1 score: 4]."
+  },
+  {
+   "text": "4k. Active surveillance is an alternative approach in a small subset of patients. This requires careful consideration in patients with good prognostic features",
+   "grade": "III, B"
+  },
+  {
+   "text": "4l. Axitinib and avelumab, and bevacizumab and atezolizumab, are not yet associated with an overall survival advantage and are therefore not recommended",
+   "grade": "I, C"
+  },
+  {
+   "text": "4m. Cessation of immune checkpoint inhibitors can be considered after 2 years of therapy in selected patients with good disease control",
+   "grade": "IV, B"
+  },
+  {
+   "text": "4o. The combination of lenvatinib and everolimus is FDA- and EMA-approved after TKI failure [II, B; ESMO-MCBS v1.1 score: 4] and could be considered following progression after first-line TKI monotherapy or a TKI in combination with an immune checkpoint inhibitor [IV, C]."
+  },
+  {
+   "text": "4q. Sequencing VEGFR TKI therapy after PD-1-based first-line therapy is associated with modest response rates. Thus, patients should receive a VEGFR-targeted agent that they have not received previously",
+   "grade": "III, A"
+  },
+  {
+   "text": "4t. Alternative options include sunitinib [II, B] and pembrolizumab [III, B], while in MET-driven tumours, savolitinib can be considered (where available) [III, C]."
+  },
+  {
+   "text": "4u. Immune checkpoint inhibitor-based therapy is particularly active in sarcomatoid renal tumours and should be recommended ahead of single-agent VEGFR-targeted therapy",
+   "grade": "II, A"
+  },
+  {
+   "text": "4v. Second-line therapy should focus on those first-line agents that have not been used previously",
+   "grade": "IV, C"
+  },
+  {
+   "text": "For organ confined T1 tumours <7 cm, partial nephrectomy (PN) is recommended [I, A]. Laparoscopic RN is recommended if PN is not feasible [I, A]."
+  },
+  {
+   "text": "When nephrectomy is not contemplated or possible, a renal biopsy is recommended to confirm malignancy and histopathological subtype [V, C; consensus = 100%, Table 1]."
+  },
+  {
+   "text": "CN is recommended in patients with good PS, low metastatic burden and/or symptomatic primary tumours either as up-front surgery or delayed nephrectomy,",
+   "grade": "III, B; consensus = 100%"
+  },
+  {
+   "text": "For mRCC patients with brain metastases, the use of corticosteroids can provide temporary relief of cerebral symptoms. Whole-brain RT (WBRT) between 20 and 30 Gy in 4-10 fractions is recommended for effective symptom control",
+   "grade": "II, B"
+  },
+  {
+   "text": "For mRCC patients with a limited number of brain metastasis, surgery and/or stereotactic radiosurgery with or without WBRT should be considered,",
+   "grade": "II, A; consensus = 100%"
+  },
+  {
+   "text": "Active surveillance is an alternative approach in a small subset of patients. This requires careful consideration in patients with good prognostic features",
+   "grade": "III, B"
+  },
+  {
+   "text": "Axitinib and avelumab, and bevacizumab and atezolizumab, are not yet associated with an OS advantage and are therefore not recommended",
+   "grade": "I, C"
+  },
+  {
+   "text": "Cessation of immune checkpoint inhibitors can be considered after 2 years of therapy in selected patients with good disease control.",
+   "grade": "IV, B"
+  },
+  {
+   "text": "There are limited data for treatment after progression or intolerance on AP or IN, and VEGFR TKIs are the recommended treatment for these patients",
+   "grade": "III, B"
+  },
+  {
+   "text": "The combination of lenvatinib and everolimus is FDA- and EMA-approved after TKI failure [II, B; ESMO-MCBS v1.1 score: 4] and could be considered following progression after first-line TKI monotherapy or a TKI in combination with an immune checkpoint inhibitor [IV, C]."
+  },
+  {
+   "text": "Sequencing VEGFR TKI therapy after PD-1-based first-line therapy is associated with modest response rates.,, Thus, patients should receive a VEGFR-targeted agent that they have not received previously",
+   "grade": "III, A"
+  },
+  {
+   "text": "Alternative options include sunitinib [II, B] and pembrolizumab [III, B], while in MET-driven tumours, savolitinib can be considered (where available), [III, C]."
+  },
+  {
+   "text": "Second-line therapy should focus on those first-line agents that have not been used previously",
+   "grade": "IV, C"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "pmid": "32795139",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7427384/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest the use of nocturnal noninvasive ventilation (NIV) in addition to usual care for patients with chronic stable hypercapnic COPD",
+   "grade": "conditional recommendation, moderate certainty"
+  },
+  {
+   "text": "We suggest that patients with chronic stable hypercapnic COPD undergo screening for obstructive sleep apnea before initiation of long-term NIV",
+   "grade": "conditional recommendation, very low certainty"
+  },
+  {
+   "text": "We suggest not initiating long-term NIV during an admission for acute-on-chronic hypercapnic respiratory failure, favoring instead reassessment for NIV at 2–4 weeks after resolution",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "We suggest not using an in-laboratory overnight polysomnogram (PSG) to titrate NIV in patients with chronic stable hypercapnic COPD who are initiating NIV",
+   "grade": "conditional recommendation, very low certainty"
+  },
+  {
+   "text": "We suggest NIV with targeted normalization of PaCO2 in patients with hypercapnic COPD on long-term NIV",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "We suggest the use of nocturnal NIV in addition to usual care for patients with chronic stable hypercapnic COPD",
+   "grade": "conditional recommendation, moderate certainty"
+  },
+  {
+   "text": "We suggest that patients with chronic stable hypercapnic COPD undergo screening for OSA before initiation of long-term NIV",
+   "grade": "conditional recommendation, very low certainty"
+  },
+  {
+   "text": "We suggest not using in-hospital initiation of long-term NIV after an episode of acute-on-chronic hypercapnic respiratory failure, favoring instead reassessment for NIV at 2–4 weeks after resolution",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "We suggest not using an in-laboratory overnight PSG to titrate NIV in patients with chronic stable hypercapnic COPD who are initiating NIV",
+   "grade": "conditional recommendation, very low certainty"
+  }
+ ]
+}

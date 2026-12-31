@@ -1,0 +1,173 @@
+{
+ "pmid": "39232586",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11410730/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "BTC should be classiﬁed according to ICD11 criteria",
+   "grade": "III, A"
+  },
+  {
+   "text": "A core biopsy should be obtained for diagnostic pathology and molecular proﬁling before any nonsurgical treatment",
+   "grade": "III, A"
+  },
+  {
+   "text": "In patients with d/pCCA without extraductal metastasis, PTC- or ERCP-guided biopsies should be carried out to obtain adequate tissue for diagnostic pathology and molecular proﬁling",
+   "grade": "III, A"
+  },
+  {
+   "text": "Depending on location, EUS-guided FNA or FNB may be an option to obtain biopsies of enlarged regional nodes and to obtain a tumour biopsy if ERCP-guided biopsies are negative or inconclusive",
+   "grade": "II, B"
+  },
+  {
+   "text": "Molecular analysis is recommended in advanced disease considered suitable for systemic treatment",
+   "grade": "I, A"
+  },
+  {
+   "text": "Elevated CA 19-9 is associated with poorer prognosis and can be useful for assessing response to treatment",
+   "grade": "III, C"
+  },
+  {
+   "text": "Contrast-enhanced CT and preferably, when available, contrast-enhanced MRI is recommended for local extension of pCCA and dCCA and for the identiﬁcation of hepatic metastases",
+   "grade": "III, A"
+  },
+  {
+   "text": "FDG-PET is not recommended for imaging of the primary tumour. However, it may be considered where there is clinical suspicion of nodal metastases, distant metastases and disease recurrence",
+   "grade": "III, C"
+  },
+  {
+   "text": "Radical surgery, which includes lymphadenectomy, is the only curative-intent treatment for BTC. The exact nature and extent of surgery will depend on tumour subtype and location and should be agreed at a specialist hepatobiliary multidisciplinary tumour board meeting",
+   "grade": "III, A"
+  },
+  {
+   "text": "Radiological imaging should be carried out before ERCP or PTC in patients with jaundice",
+   "grade": "III, A"
+  },
+  {
+   "text": "Consideration of non-tumour-related factors (e.g. PS, comorbidities) is important, as resection carries a significant risk of mortality",
+   "grade": "III, B"
+  },
+  {
+   "text": "Right portal vein embolisation should be considered, if clinically indicated, to induce hypertrophy of the future liver remnant and only be carried out in high-volume centres",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Liver transplantation is not considered a standard treatment for pCCA and participation in clinical trials should be encouraged",
+   "grade": "III, D"
+  },
+  {
+   "text": "In case of incidentally diagnosed GBC (after cholecystectomy), re-operation with radical intent should be offered to sufﬁciently ﬁt patients with stage ≥T1b disease, provided there is no metastatic spread [IV, A]. Resection of some or all of segment IVb/V of the liver is carried out together with a lymphadenectomy of the hepatoduodenal ligament [II, A]"
+  },
+  {
+   "text": "Resection of the port sites during open surgery may be considered if the gallbladder was not removed with a bag or if the gallbladder was perforated",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Following adjuvant S-1 or capecitabine, subsequent RT or CRT may be considered in selected patients (R1 resection and/or N+ GBC or d/pCCA)",
+   "grade": "III, C"
+  },
+  {
+   "text": "Local ablation could be considered as an option for patients with iCCA ≤3 cm who have contraindications or are otherwise unfit for surgery",
+   "grade": "III, B"
+  },
+  {
+   "text": "SBRT can be considered for patients with iCCA in case of contraindication to surgery for liver-limited disease in the palliative setting",
+   "grade": "III, C"
+  },
+  {
+   "text": "Intraarterial therapies, in combination with systemic ChT, can be an option for patients with liver-limited iCCA and discussed by the MDTB according to local availability",
+   "grade": "III, C"
+  },
+  {
+   "text": "External RT or CRT to the primary tumour as deﬁnitive treatment should not be used outside of clinical trials for locally advanced CCA",
+   "grade": "II, D"
+  },
+  {
+   "text": "Photodynamic therapy and intraductal radiofrequency ablation are considered investigational and should not be used outside of clinical trials for pCCA",
+   "grade": "II, D"
+  },
+  {
+   "text": "In case of response following locoregional or systemic treatment of locally advanced tumours, patients should be re-assessed by the MDT to discuss surgery",
+   "grade": "IV, B"
+  },
+  {
+   "text": "The combination of cisplatin-gemcitabine with durvalumab or pembrolizumab should be considered as the standard of care in ﬁrst-line BTC [I, A; ESMO-Magnitude of Clinical Beneﬁt (MCBS) v1.1 score for durvalumab: 4; ESMO-MCBS v1.1 score for pembrolizumab: 1]. Cisplatin-gemcitabine-S-1 is an alternative therapeutic option for fit patients",
+   "grade": "II, B"
+  },
+  {
+   "text": "Oxaliplatin or carboplatin may be substituted for cisplatin when renal or auditory function is of concern, while gemcitabine plus S-1 can be an option for patients who present with or are susceptible to peripheral sensory neuropathy",
+   "grade": "II, B"
+  },
+  {
+   "text": "Gemcitabine monotherapy may be used in patients with a PS of 2",
+   "grade": "IV, B"
+  },
+  {
+   "text": "FOLFOX is the standard of care in the second-line setting after cisplatin-gemcitabine-based treatment [II, B; ESMO-MCBS v1.1 score: 1; no speciﬁc licensed indication in BTC]. Irinotecan monotherapy or irinotecan- or liposomal irinotecan-based combination therapy may be considered [III, B]"
+  },
+  {
+   "text": "Ivosidenib is recommended for the treatment of patients with CCA and IDH1 mutations who have progressed after ≥1 prior line of systemic therapy",
+   "grade": "I, A; ESMO-MCBS v1.1 score: 2; ESCAT score: I-A; FDA approved, not EMA approved"
+  },
+  {
+   "text": "FGFR inhibitors are recommended for the treatment of patients with FGFR2 fusions who have progressed after ≥1 prior line of systemic therapy",
+   "grade": "III, A; ESMO-MCBS v1.1 score: 3; ESCAT score: I-B"
+  },
+  {
+   "text": "Pembrolizumab is recommended in patients with MSI-H/dMMR who have progressed on or are intolerant to prior non-immune checkpoint inhibitor-containing treatment",
+   "grade": "III, A; ESMO-MCBS v1.1 score: 3; ESCAT score: I-C"
+  },
+  {
+   "text": "Dabrafenib-trametinib is recommended for the treatment of patients with BRAFV600E mutations who have progressed after ≥1 prior line of systemic therapy",
+   "grade": "III, A; ESMO-MCBS v1.1 score: 3; ESCAT score: I-B; FDA approved, not EMA approved"
+  },
+  {
+   "text": "Patients with BRCA1/2 or PALB2 mutations responding to platinum-based therapy can be considered for treatment with PARP inhibitors, preferably within clinical trials",
+   "grade": "V, B; ESCAT score: III-A"
+  },
+  {
+   "text": "NTRK inhibitors are recommended in patients with NTRK fusions who have progressed on or are intolerant to prior treatment",
+   "grade": "III, A; ESCAT score: I-C"
+  },
+  {
+   "text": "HER2-directed therapies can be considered in patients with HER2 overexpression/amplification who have progressed on or are intolerant to prior treatment",
+   "grade": "III, A; ESCAT score: I-C"
+  },
+  {
+   "text": "During systemic and locoregional therapy for advanced disease, follow-up should be conducted at a frequency of 8-12 weeks. In addition to imaging with CT or MRI, CA 19-9 or CEA levels may be used to monitor the course of the disease if one or both are known to be secreted",
+   "grade": "IV, A"
+  },
+  {
+   "text": "In patients with biliary obstruction, biliary drainage and subsequent treatment should be carried out; when endoscopic access is not possible, percutaneous transhepatic drainage is recommended [IV, A]. In patients with a life expectancy of >3 months, a metal stent is preferred [IV, B]"
+  },
+  {
+   "text": "Sepsis secondary to biliary obstruction is common and should be treated promptly",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Patients should be advised of the likely duration of stent patency and of symptoms and signs which are indicative of biliary obstruction or infection",
+   "grade": "V, A"
+  },
+  {
+   "text": "There is no universal follow-up schedule, but as patients develop complications related to treatment as well as cancer recurrence, follow-up is indicated. Surveillance may consist of 3- to 6-monthly visits during the ﬁrst 2 years and 6- to 12-monthly visits for up to 5 years or as clinically indicated. A combination of clinical examination, laboratory investigation, tumour markers and CT scan of the thorax, abdomen and pelvis may be appropriate",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Long-term survivors should be followed up using a multidisciplinary approach that is targeted and personalised",
+   "grade": "V, A"
+  },
+  {
+   "text": "For younger patients, speciﬁc aspects should be considered and monitored, including the impact of treatment on fertility, psychological well-being and the development of secondary tumours",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Contrast-enhanced CT and preferably, when available, contrast-enhanced MRI is recommended for local extension of pCCA and dCCA and for identiﬁcation of hepatic metastases",
+   "grade": "III, A; consensus = 100%"
+  },
+  {
+   "text": "The combination of cisplatin-gemcitabine with durvalumab or pembrolizumab should be considered as the standard of care in ﬁrst-line BTC [I, A; ESMO-MCBS v1.1 score for durvalumab: 4; ESMO-MCBS v1.1 score for pembrolizumab: 1]. Cisplatin-gemcitabine-S-1 is an alternative therapeutic option for fit patients [II, B; consensus = 100%]."
+  }
+ ]
+}

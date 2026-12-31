@@ -1,0 +1,177 @@
+{
+ "pmid": "38627031",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11287576/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "National policies should be implemented to prevent transmission of viral hepatitis, reduce alcohol abuse and encourage lifestyle changes to minimise risks of obesity and metabolic syndrome",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "Vaccination against hepatitis B virus (HBV) should be carried out in all infants (as part of the childhood immunisation programme), people at high risk of exposure to the virus or complications of the disease (including those who inject drugs) and individuals already exposed to the virus (including infants born to HBV-positive mothers, people with needle stick injury)",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "Chronic liver diseases should be treated with the aim of preventing inflammation and progression of fibrosis",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "Patients with chronic hepatitis B infection should be treated with antiviral therapy to maintain suppression of viral replication",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "Patients with chronic hepatitis C infection should be treated with the aim of achieving viral eradication",
+   "grade": "evidence high, recommendation strong"
+  },
+  {
+   "text": "In cirrhotic patients with chronic viral hepatitis, effective antiviral treatment reduces (but does not eliminate) the risk of hepatocellular carcinoma (HCC) and is recommended",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "Effective antiviral therapy should be maintained or instituted in patients with hepatitis C and hepatitis B who undergo surgical or ablative treatments for HCC",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "HCC surveillance with 6-monthly US scan and α-fetoprotein (AFP) measurement should be considered in people with cirrhosis, and certain subgroups of patients with chronic HBV infection",
+   "grade": "evidence strong, recommendation strong"
+  },
+  {
+   "text": "The absolute risk of HCC and the potential harms of surveillance should be discussed individually before a person is enrolled in surveillance",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "Surveillance is not recommended in patients who are not fit for cancer-specific therapy. Examples include those with decompensated cirrhosis (Child B8 or worse) who would not be candidates for liver transplant if HCC was diagnosed, and those with very impaired performance status (Eastern Cooperative Oncology Group (ECOG) category 2 or worse)",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "Non-invasive criteria can only be applied to nodules in a cirrhotic liver measuring 1 cm or more in diameter. Radiological assessment of HCC should be with either multiphase CT, multiphase MRI or contrast-enhanced ultrasound scan. A CT or MR scan should be used initially owing to imaging of the whole liver and greater sensitivity compared with contrast-enhanced US",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "The non-invasive diagnosis of HCC is based on the identification of the typical hallmarks of HCC on multiphase CT or MR imaging. For lesions >1 cm in size, these include the combination of hypervascularity in the late arterial phase (arterial phase hyperenhancement) and washout on portal venous and/or delayed phases. Depending on the exact size of a nodule, other hallmarks include threshold growth and capsule appearance. If these criteria are not present but HCC (or other malignancy) is considered probable, then a liver biopsy should be considered for diagnosis",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "The pathological diagnosis, grading and subtyping of HCC and its differential diagnosis from high-grade dysplastic hepatocellular nodules should be carried out using appropriate histological and immunohistochemical methods according to the 2019 WHO classification",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "The diagnosis of combined hepatocellular-cholangiocarcinoma should be based on the presence of both hepatocellular and cholangiocytic differentiation in routinely stained sections",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "In liver resection and explant specimens, pathological staging of HCC should be carried out according to the 2017 TNM classification",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "In cirrhotic patients, lesional biopsy should be considered or the diagnosis of HCC if non-invasive radiological criteria are not fulfilled",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "In non-cirrhotic patients, the diagnosis of HCC should be based on pathology",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "The diagnosis of HCC should be confirmed by pathology if systemic therapy is being considered",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "The Barcelona Clinic Liver Cancer BCLC) staging system has been extensively validated and is the most widely used in Europe and the United States. It is recommended for staging and prognostication",
+   "grade": "evidence high, recommendation strong"
+  },
+  {
+   "text": "The assessment for resection of HCC in a cirrhotic liver is a multiparametric evaluation considering liver function linked to severity of portal hypertension, extent of hepatectomy, volume of future liver remnant, as well as the patient’s comorbidity profile and performance status",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "Surgical resection is considered a first-line treatment for solitary HCC in a cirrhotic liver of any size when liver function is maintained and an adequate remnant liver volume can be preserved",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "Laparoscopic resection of tumours should be recommended in suitable patients",
+   "grade": "evidence moderate; recommendation weak"
+  },
+  {
+   "text": "Clinical scenarios where resection may be considered include: multifocal disease in patients not suitable for liver transplant, tumours associated with vascular invasion (highly selected cases) and after rupture of HCC into the peritoneal cavity",
+   "grade": "evidence weak; recommendation weak"
+  },
+  {
+   "text": "Liver transplant (LT) is the recommended first-line treatment for patients with decompensated cirrhosis and HCC tumour burden within accepted criteria",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "Liver transplant is considered a second-line treatment (to resection or thermal ablation) in the case of a solitary <2 cm HCC complicating compensated cirrhosis. LT may be justified in certain patients if technical and/or anatomical considerations limit the applicability and/or efficacy of first-line treatment",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "On the basis of current data, no definitive recommendation can be made regarding expanded criteria and downstaging. Patients with tumour burden beyond criteria may be considered for LT after downstaging, within protocols clearly defining entry criteria and criteria for successful downstaging",
+   "grade": "evidence low; recommendation weak"
+  },
+  {
+   "text": "Patients listed for transplant should be considered for neoadjuvant locoregional therapy while on the waiting list if this is technically possible. Such treatments aim to reduce waiting list dropout due to disease progression, and might provide valuable information about tumour biology",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "Thermal ablative therapy, with radiofrequency or microwave, is recommended as a first-line treatment for selected patients with solitary <2 cm HCC in compensated cirrhosis. The choice between ablation and resection for patients with this tumour stage is based on evaluation of tumour location, liver function linked to the extent of portal hypertension and performance status",
+   "grade": "evidence strong; recommendation strong"
+  },
+  {
+   "text": "Thermal ablation can be considered as an alternate first-line treatment to surgery (resection or transplant) in patients with solitary tumours 2–3 cm in size; dependent upon tumour location, liver function linked to portal hypertension and patient comorbidity profile/performance status",
+   "grade": "evidence strong; recommendation strong"
+  },
+  {
+   "text": "Percutaneous ethanol injection can be considered in selected patients with solitary HCC <2 cm in whom thermal ablation is not technically feasible",
+   "grade": "evidence strong; recommendation strong"
+  },
+  {
+   "text": "TACE or TAE should not be used in patients with decompensated liver disease, advanced kidney dysfunction, macroscopic vascular invasion or extrahepatic spread",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "There is insufficient evidence to define whether TAE, conventional TACE or TACE with drug-eluting beads represents the optimal intra-arterial therapy. Therefore all these techniques can be considered as standard",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "Patients in whom SIRT may be considered include those with large solitary tumours, and patients with tumours associated with local macrovascular tumour invasion in whom tolerance to systemic therapy is, or is likely to be, a concern",
+   "grade": "evidence low; recommendation weak"
+  },
+  {
+   "text": "Based on superior efficacy, the combination of atezolizumab and bevacizumab is now considered the first-choice standard of care. Patients need to be carefully assessed to identify potential contraindications to either drug, and the risk of variceal bleeding should be assessed and managed accordingly. Patients with portal hypertension should have had upper GI endoscopy within 6 months and adequately treated varices. For those who have contraindications or decline intravenous therapy in favour of oral therapy, sorafenib and lenvatinib are alternative first-line therapies. Given the non-inferiority of overall survival for lenvatinib compared with sorafenib, the decision on which of these to use might be influenced by consideration of secondary endpoints such as response rate and progression-free survival (PFS), and toxicity profile",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "In the absence of data demonstrating overall survival (OS) benefit, the combination of cabozantinib and atezolizumab or lenvatinib and pembrolizumab is not recommended",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "Single-agent durvalumab and tislelizumab have not been approved by NICE but are non-inferior to sorafenib in terms of OS and may be considered a first-line therapy when combination therapy is contraindicated",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "There are no prospective randomised data to support any second-line treatment after atezolizumab and bevacizumab. However, based on the mechanism of action, it is reasonable to suppose that patients might benefit from a tyrosine kinase inhibitor (TKI). NICE has approved the use of both sorafenib and lenvatinib in those whose disease progresses on atezolizumab and bevacizumab provided they remain CP-A and PS 0–1 (PS 0–2 for sorafenib). Regorafenib and carbozantinib have been approved for those whose disease progresses after first- or second-line sorafenib but there is no evidence for further therapy after lenvatinib",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "Ramucirumab has not been approved by NICE but is effective second-line treatment after sorafenib and should be considered if it is approved",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "All patients with advanced stage HCC should have early referral to palliative care services, alongside any active treatment of their cancer",
+   "grade": "evidence high; recommendation strong"
+  },
+  {
+   "text": "Patients with advanced HCC should have holistic assessment of their physical, psychological, social and emotional needs. This should deal with issues related to both their cancer and underlying liver disease",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "Patients should be offered information about prognosis and opportunities to discuss their preferences and priorities for future care, at multiple times during the course of their illness, according to the wishes of the patient",
+   "grade": "evidence moderate; recommendation strong"
+  },
+  {
+   "text": "Patients should be discussed in multidisciplinary team meetings which provide access to the full range of treatment options for HCC",
+   "grade": "evidence low; recommendation strong"
+  }
+ ]
+}

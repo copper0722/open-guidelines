@@ -1,0 +1,21 @@
+{
+ "pmid": "42786382",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820244/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 2–1: we suggest against administering platelet transfusions to patients with spontaneous intraparenchymal hemorrhage taking antiplatelet agents who do not require neurosurgical intervention.",
+   "grade": "Conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 2–2: we suggest administering platelet transfusions to patients with spontaneous intraparenchymal hemorrhage who were on aspirin therapy who require neurosurgical intervention",
+   "grade": "Conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "Recommendation 5–1: we suggest using VHA-guided management in patients with traumatic intracranial hemorrhage, when VHAs are available",
+   "grade": "conditional recommendation, very low quality evidence"
+  }
+ ]
+}

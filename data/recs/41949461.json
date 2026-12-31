@@ -1,0 +1,65 @@
+{
+ "pmid": "41949461",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13276589/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In pediatric patients with leukemia/lymphoblastic lymphoma, the ASH/International Society on Thrombosis and Haemostasis (ISTH) guideline panel suggests either anticoagulant prophylaxis or no anticoagulant prophylaxis, based on the individual assessment for risk of thrombosis and bleeding and the patient’s values and preferences",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "In pediatric patients with leukemia/lymphoblastic lymphoma, the ASH/ISTH guideline panel suggests no antithrombin supplementation rather than antithrombin supplementation",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "In pediatric patients with solid tumors, including Hodgkin lymphoma, the ASH/ISTH guideline panel suggests no anticoagulant prophylaxis rather than anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "In infants, children, and adolescents considered for total parenteral nutrition (TPN) for >60 days (ie, intestinal failure on home TPN), the ASH/ISTH guideline panel suggests using anticoagulant prophylaxis rather than no anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "In pediatric patients with a short-term (≤7 days) CVAD, the ASH/ISTH guideline panel suggests no anticoagulant prophylaxis rather than anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "In children and adolescents who require medium-/long-term (≥8 days) CVAD in the absence of cancer or TPN, the ASH/ISTH guideline panel suggests no anticoagulant prophylaxis rather than anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "In pediatric patients with APS, the ASH/ISTH guideline panel suggests using secondary anticoagulant prophylaxis rather than no secondary anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "In pediatric patients with persistently positive antiphospholipid antibodies (APLA) without a history of thrombosis, the ASH/ISTH guideline panel suggests no primary anticoagulant prophylaxis rather than primary anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "In pediatric patients who have experienced trauma, the ASH/ISTH guideline panel suggests no anticoagulant prophylaxis rather than anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "In hospitalized pediatric patients, the ASH/ISTH guideline panel suggests no anticoagulant prophylaxis rather than anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "In pediatric patients who are critically ill with or without a CVAD, the ASH/ISTH guideline panel suggests no anticoagulant prophylaxis rather than anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "In children undergoing noncardiac surgery, the ASH/ISTH guideline panel suggests no anticoagulant prophylaxis rather than anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "In pediatric patients with leukemia/lymphoblastic lymphoma, the ASH/ISTH guideline panel suggests either anticoagulant prophylaxis or no anticoagulant prophylaxis, based on the individual assessment for risk of thrombosis and bleeding and patients’ values and preferences",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "In infants, children, and adolescents considered for TPN for >60 days (ie, intestinal failure on home TPN), the ASH/ISTH guideline panel suggests using anticoagulant prophylaxis rather than no anticoagulant prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  }
+ ]
+}

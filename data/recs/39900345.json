@@ -1,0 +1,41 @@
+{
+ "pmid": "39900345",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790984/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Adding immune checkpoint inhibitors to chemotherapy +/− bevacizumab is recommended for patients with persistent, recurrent or metastatic cervical cancer",
+   "grade": "Level of evidence: I, Grade of recommendation: A"
+  },
+  {
+   "text": "Immune checkpoint inhibitor monotherapy can be used for patients with recurrent or metastatic cervical cancer that has failed primary treatment",
+   "grade": "Level of evidence: I, Grade of recommendation: B"
+  },
+  {
+   "text": "Considering the clinical environment and situation in Korea, the choice of surgical method can be made after discussing the benefits and risks of each approach with the patient",
+   "grade": "Level of evidence: I, Grade of recommendation: D"
+  },
+  {
+   "text": "Consideration should be given to not administering chemotherapy after concurrent chemoradiotherapy (CCRT) for patients with locally advanced cervical cancer",
+   "grade": "Level of evidence: I, Grade of recommendation: D"
+  },
+  {
+   "text": "Therefore, the choice of surgical method can be made after discussing the benefits and risks of each approach with the patient",
+   "grade": "Level of evidence: I, Grade of recommendation: B"
+  },
+  {
+   "text": "Induction chemotherapy can be administered prior to chemoradiotherapy for patients with locally advanced cervical cancer",
+   "grade": "Level of evidence: I, Grade of recommendation: B"
+  },
+  {
+   "text": "Immune checkpoint inhibitor can be added to chemoradiotherapy for patients with locally advanced cervical cancer",
+   "grade": "Level of evidence: I, Grade of recommendation: B"
+  },
+  {
+   "text": "Antibody-drug conjugate tisotumab vedotin-tftv monotherapy can be used for patients with recurrent or metastatic cervical cancer that has failed primary treatment",
+   "grade": "Level of evidence: I, Grade of recommendation: B"
+  }
+ ]
+}

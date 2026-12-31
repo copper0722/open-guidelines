@@ -1,0 +1,53 @@
+{
+ "pmid": "28943834",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5588623/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Therefore, patients with atypical erythema should be referred to a dermatologist.",
+   "grade": "Strong consensus 19/20"
+  },
+  {
+   "text": "Direct detection by culture should only be used in differential-diagnostically ambiguous cases.",
+   "grade": "Strong consensus: 19/19"
+  },
+  {
+   "text": "The cultivation of Borrelia burgdorferi sensu lato should be limited to specialist laboratories.",
+   "grade": "Strong consensus: 19/19"
+  },
+  {
+   "text": "When the clinical picture is ambiguous, further diagnostic clarification through biopsy and subsequent histological testing should be done. When the findings are unclear, direct detection by culture and molecular biology is recommended.",
+   "grade": "Strong consensus: 19/20"
+  },
+  {
+   "text": "Immunohistochemical detection of Borrelia from tissue is currently not recommended.",
+   "grade": "Strong consensus: 19/19"
+  },
+  {
+   "text": "The lymphocyte transformation test (LTT) and the detection of specific cytokines is currently not recommended.",
+   "grade": "Strong consensus: 18/19"
+  },
+  {
+   "text": "Detection of Borrelia in engorged ticks is not recommended.",
+   "grade": "Strong consensus: 19/19"
+  },
+  {
+   "text": "Detection of Borrelia antigens from patient samples is currently not recommended.",
+   "grade": "Strong consensus: 19/19"
+  },
+  {
+   "text": "Direct detection of Borrelia in patient samples using light microscopy is currently not recommended.",
+   "grade": "Strong consensus: 18/19"
+  },
+  {
+   "text": "The detection of circulating immune complexes is currently not recommended.",
+   "grade": "Strong consensus: 18/19"
+  },
+  {
+   "text": "See the recommendations of other expert medical societies for antibiotic treatment of patients with cutaneous Lyme borreliosis with neurological or cardiological manifestations. Possibilities include ceftriaxone i.v., cefotaxime i.v., penicillin G i.v. or doxycycline p.o.",
+   "grade": "Strong consensus: 18/18"
+  }
+ ]
+}

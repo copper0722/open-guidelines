@@ -1,0 +1,53 @@
+{
+ "pmid": "36689694",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10022858/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "A3. Consider obtaining peripheral blood cultures concurrent with central venous catheter cultures",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "A4. Consider urinalysis and urine culture in patients where a clean-catch, mid-stream specimen is readily available",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "A6a. Use monotherapy with an antipseudomonal β-lactam, a fourth-generation cephalosporin or a carbapenem as empiric antibacterial therapy in pediatric high-risk FN",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "A7a. Consider initial or step-down outpatient management if the infrastructure is in place to ensure careful monitoring and follow-up",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "A7b. Consider oral antibacterial therapy administration if the patient is able to tolerate this route of administration reliably",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "B5. In patients with low-risk FN who have been clinically well and afebrile for at least 24 hours, consider discontinuation of empiric antibacterial therapy if blood cultures remain negative at 48 hours despite no evidence of marrow recovery",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "C2c. Do not use fungal polymerase chain reaction testing in blood",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "C3b. Consider imaging of abdomen such as ultrasound",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "C3c. Consider not routinely performing CT of sinuses in patients without localizing signs or symptoms",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "C5. In non-HCT IFD high-risk patients not receiving anti-mold prophylaxis with prolonged (≥ 96 hours) FN unresponsive to broad-spectrum antibacterial therapy, consider a pre-emptive antifungal therapy approach by deferring empiric antifungal therapy and initiating antifungal therapy only if evaluation suggests or indicates IFD",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "C6. In IFD low-risk patients with prolonged (≥ 96 hours) FN, consider withholding empiric antifungal therapy",
+   "grade": "conditional recommendation, low-quality evidence"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "pmid": "39532476",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11573384/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For people who initiate opioid agonist therapy with buprenorphine, clinicians should be aware of the higher risk of attrition after the first month of initiation and offer alternative opioid agonist medications in these circumstances",
+   "grade": "high certainty"
+  },
+  {
+   "text": "When considering methadone, clinicians should be aware of the higher risk of mortality during the first month compared with the remainder of the treatment period",
+   "grade": "moderate certainty"
+  },
+  {
+   "text": "Buprenorphine and methadone should both be considered as standard first-line treatment options for opioid agonist therapy",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Opioid agonist therapy with slow-release oral morphine should be available and offered as a second-line treatment option",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Psychosocial treatments, interventions, and supports can be offered as adjunct treatments to opioid agonist therapy to increase treatment retention",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Psychosocial treatment should not be a mandatory component of standard treatment for opioid use disorder and should not prevent access to opioid agonist therapy",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Harm reduction strategies should be offered as part of the continuum of care for patients with opioid use disorder",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  }
+ ]
+}

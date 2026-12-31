@@ -1,0 +1,41 @@
+{
+ "pmid": "41655594",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12883282/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In critically ill adults with coagulopathy, shock, or chronic liver disease, the panel suggests SUP over no SUP",
+   "grade": "conditional recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "In critically ill adults who are enterally fed and at high risk for UGIB, the panel suggests using SUP over no SUP",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In critically ill adults who are enterally fed and at low risk for UGIB, the panel suggests not using SUP",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In critically ill adults with UGIB risk factors, the panel suggests using either a PPI or an H2RA over sucralfate for SUP",
+   "grade": "conditional recommendation, low to moderate certainty of evidence"
+  },
+  {
+   "text": "In critically ill adults receiving SUP, the panel suggests either enteral or intravenous administration, depending on clinical context and feasibility",
+   "grade": "conditional recommendation, very low to low certainty of evidence"
+  },
+  {
+   "text": "In critically ill adults receiving stress ulcer prophylaxis, low‐dose PPI or H2RA therapy rather than high‐dose regimens should be used",
+   "grade": "Best Practice Statement—not GRADEd"
+  },
+  {
+   "text": "In critically ill adults with resolved risk factors for UGIB, the panel suggests discontinuing SUP",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In critically ill adults without UGIB risk factors but receiving SUP prior to ICU admission, the panel suggests discontinuing SUP in the absence of an active indication",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  }
+ ]
+}

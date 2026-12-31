@@ -1,0 +1,41 @@
+{
+ "pmid": "36033645",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399356/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "A parameter, which is based on the HLA frequencies of the actual organ donor population, such as vPRA, cPRA or cRF, should be used to estimate the chance that a sensitized patient can be transplanted with a compatible donor without the need for any special treatment",
+   "grade": "1C"
+  },
+  {
+   "text": "When defining unacceptable mismatches in highly sensitized patients on the basis of (weak) antibody reactivities in single antigen bead assays only, one should consider the poorly defined risk of antibody-mediated rejection (ABMR) in the light of a prolonged waiting time and associated mortality and morbidity",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend an active policy of prioritizing highly sensitized patients for organ transplantation, using cPRA/cRF",
+   "grade": "1C"
+  },
+  {
+   "text": "To define the humoral risk in kidney transplantation, the use of the ENGAGE 5 strata system is recommended",
+   "grade": "1C"
+  },
+  {
+   "text": "Prioritization policies should be linked across countries for equity of access",
+   "grade": "1C"
+  },
+  {
+   "text": "The Eurotransplant Acceptable Mismatch program should be expanded to other European countries (that do not have this type of matching) to improve donor/recipient matching",
+   "grade": "1C"
+  },
+  {
+   "text": "All kidney exchange programs should develop calculators to help assess the probability of an organ match",
+   "grade": "1C"
+  },
+  {
+   "text": "Therapeutic options (including HLA- or ABO- incompatible transplantation) should be reconsidered if there are no organ offers for a patient in a kidney exchange program",
+   "grade": "1C"
+  }
+ ]
+}

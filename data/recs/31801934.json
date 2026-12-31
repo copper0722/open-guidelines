@@ -1,0 +1,117 @@
+{
+ "pmid": "31801934",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923159/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "2. In Japan, IV alteplase 0.6 mg/kg should be used",
+   "grade": "GOR A; LOE middle"
+  },
+  {
+   "text": "3. IV rt-PA other than alteplase is not recommended because of insufficient evidence in Japan",
+   "grade": "GOR C2; LOE high"
+  },
+  {
+   "text": "4. IV thrombolysis should be provided to patients with ischemic stroke who can be treated within 4.5 h of symptom onset",
+   "grade": "GOR A; LOE high"
+  },
+  {
+   "text": "7. If the onset time is unknown, IV thrombolysis may be reasonable in patients whose ischemic change of diffusion-weighted brain MRI is not evident on fluid-attenuated inversion recovery (FLAIR) imaging, because the signs or symptoms of the current stroke highly likely occurred within 4.5 h before MRI imaging",
+   "grade": "GOR C1; LOE middle"
+  },
+  {
+   "text": "8. Patients with any clinical category of ischemic stroke should be considered eligible for IV thrombolysis",
+   "grade": "GOR A; LOE high"
+  },
+  {
+   "text": "10. Conditions requiring careful administration refer to those where IV thrombolysis may be considered but where adverse drug reactions are likely to occur, and favorable outcomes may not be always achieved. IV thrombolysis may be initiated in such conditions only if the physician in charge believes that the potential benefits outweigh the possible risks and the patient or their legal representatives provide informed consent",
+   "grade": "GOR C1; LOE middle"
+  },
+  {
+   "text": "12. Eligibility for IV thrombolysis should be carefully considered in patients receiving antithrombotic therapy, especially anticoagulation",
+   "grade": "GOR A; LOE high"
+  },
+  {
+   "text": "13. IV thrombolysis should not be recommended to patients who are taking anticoagulants and meet any of the ineligibility criteria based on anticoagulant marker value and time after the last dose",
+   "grade": "GOR D; LOE high"
+  },
+  {
+   "text": "14. IV thrombolysis may be considered after the use of idarucizumab for patients who are taking dabigatran and considered ineligible for IV thrombolysis based on anticoagulant marker value and time after the last dose",
+   "grade": "GOR C1; LOE low"
+  },
+  {
+   "text": "17. To ensure the proper performance of IV thrombolysis, efforts should be made to raise public enlightenment and improve prehospital life support by ambulance staff, facilitating the rapid arrival of patients at the hospital",
+   "grade": "GOR B; LOE middle"
+  },
+  {
+   "text": "18. When medical personnel inside the hospital receive the initial report on the patient, they should make an effort to proceed with preparations within the hospital so that a prompt response can be made after the patient’s arrival",
+   "grade": "GOR A; LOE middle"
+  },
+  {
+   "text": "19. At the initial presentation, efforts should be made to consider differential diagnoses other than stroke to the extent possible",
+   "grade": "GOR A; LOE low"
+  },
+  {
+   "text": "20. An objective assessment of neurological severity using the National Institutes of Health Stroke Scale (NIHSS) should be performed",
+   "grade": "GOR A; LOE low"
+  },
+  {
+   "text": "21. In laboratory testing, patients should be assessed for bleeding tendencies or risk factors of symptomatic intracranial hemorrhage",
+   "grade": "GOR A; LOE low"
+  },
+  {
+   "text": "22. Intracranial hemorrhage should be ruled out using a non-contrast CT or MRI scan, and the degree of early ischemic change be assessed immediately before IV thrombolysis",
+   "grade": "GOR A; LOE high"
+  },
+  {
+   "text": "23. IV thrombolysis is not recommended to patients with large early ischemic changes for the consequence of high-risk symptomatic intracranial hemorrhage",
+   "grade": "GOR D; LOE high"
+  },
+  {
+   "text": "24. Although cerebrovascular assessment is not mandatory prior to IV thrombolysis, it is strongly recommended to assess large vessel occlusion using CTA or MRA immediately after initiation of IV thrombolysis if mechanical thrombectomy should be considered for such patients",
+   "grade": "GOR A; LOE high"
+  },
+  {
+   "text": "25. Diagnostic imaging should be limited to the minimum necessary to avoid the delay of IV thrombolysis",
+   "grade": "GOR A; LOE low"
+  },
+  {
+   "text": "(5) ≥18 years of age; and (6) treatment can be initiated within 6 h of symptom onset",
+   "grade": "GOR A; LOE high"
+  },
+  {
+   "text": "29. Patients eligible for IV thrombolysis should receive thrombolysis before initiation of mechanical thrombectomy",
+   "grade": "GOR A; LOE high"
+  },
+  {
+   "text": "30. The initiation of mechanical thrombectomy should not be delayed due to confirmation of efficacy for IV thrombolysis",
+   "grade": "GOR D; LOE high"
+  },
+  {
+   "text": "32. The dose of alteplase should be 0.6 mg/kg with 10% of the dose given as an initial bolus, and the remainder infused over 1 h",
+   "grade": "GOR A; LOE middle"
+  },
+  {
+   "text": "33. It is recommended that patients be managed in a stroke care unit or an equivalent ward for at least 24 h after initiation of treatment",
+   "grade": "GOR B; LOE high"
+  },
+  {
+   "text": "34. During the first 24 h of treatment, control of blood pressure and restriction of antithrombotic therapies are important. If symptoms worsen, a prompt diagnosis should be made, and neurosurgical procedures, such as hematoma evacuation by craniotomy, should be performed as soon as possible as needed",
+   "grade": "GOR B; LOE low"
+  },
+  {
+   "text": "1. Alteplase should be used for IV thrombolysis",
+   "grade": "GOR A; LOE high"
+  },
+  {
+   "text": "7. If the onset time is unknown, IV thrombolysis may be reasonable in patients whose ischemic change of diffusion-weighted brain MRI is not evident on FLAIR imaging, because the signs or symptoms of the current stroke highly likely occurred within 4.5 h before MRI imaging",
+   "grade": "GOR C1; LOE middle"
+  },
+  {
+   "text": "20. An objective assessment of neurological severity using the National Institutes of Health Stroke Scale should be performed",
+   "grade": "GOR A; LOE low"
+  }
+ ]
+}

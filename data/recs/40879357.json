@@ -1,0 +1,32 @@
+{
+ "pmid": "40879357",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12432397/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For adolescents 10 to 18 years of age who use nicotine and/or tobacco products, we recommend a counseling-based nicotine use intervention",
+   "grade": "strong recommendation, very low–certainty evidence"
+  },
+  {
+   "text": "For adolescents 10 to 18 years of age who use nicotine and/or tobacco products, we suggest a technology-based nicotine use intervention",
+   "grade": "conditional recommendation, very low–certainty evidence"
+  },
+  {
+   "text": "For adolescents 10 to 18 years of age who use nicotine and/or tobacco products, we suggest a trial of varenicline",
+   "grade": "conditional recommendation, very low–certainty quality evidence"
+  },
+  {
+   "text": "For adolescents 10 to 18 years of age who use nicotine and/or tobacco products, we suggest a trial of bupropion",
+   "grade": "conditional recommendation, very low–certainty quality evidence"
+  },
+  {
+   "text": "The USPSTF recommends, for nonpregnant adults who use tobacco, that clinicians provide behavioral interventions and FDA-approved pharmacotherapy."
+  },
+  {
+   "text": "For adolescents 10 to 18 years of age with use of nicotine and/or tobacco products, we suggest a trial of bupropion",
+   "grade": "conditional recommendation, very low–certainty quality evidence"
+  }
+ ]
+}

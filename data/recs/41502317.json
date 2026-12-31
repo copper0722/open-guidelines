@@ -1,0 +1,52 @@
+{
+ "pmid": "41502317",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887643/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For gastric SELs less than 1 cm in size that are not suspected to be malignant, endoscopic follow‐up without further investigation may be considered",
+   "grade": "level of evidence: expert consensus; strength of recommendation: conditional"
+  },
+  {
+   "text": "Among the lesions suspected of being GISTs, if there are high‐risk findings or if pathological diagnosis is required for treatment decision, a tissue biopsy may be considered",
+   "grade": "level of evidence: expert consensus; strength of recommendation: conditional"
+  },
+  {
+   "text": "EUS‐FNB and MIAB are equally recommended for tissue acquisition from SEL, and MIAB is preferred if the size of the SEL is less than 2 cm",
+   "grade": "level of evidence: moderate; strength of recommendation: conditional"
+  },
+  {
+   "text": "For SELs measuring 1–2 cm identified through endoscopy, if the diagnosis on endoscopic ultrasound is unclear, a follow‐up endoscopy should be performed after 6 months, and if the size remains <2 cm, a follow‐up examination should be conducted after 12 months",
+   "grade": "level of evidence: expert consensus; strength of recommendation: conditional"
+  },
+  {
+   "text": "For SELs measuring 2 cm or larger identified through endoscopy, if there are no high‐risk findings on endoscopic ultrasound, a follow‐up endoscopy should be performed after 6 months, and if there is no significant size increase, another follow‐up examination should be conducted after 12 months",
+   "grade": "level of evidence: expert consensus; strength of recommendation: conditional"
+  },
+  {
+   "text": "Close follow‐up may be considered as an alternative after multidisciplinary discussion",
+   "grade": "level of evidence: very low; strength of recommendation: conditional"
+  },
+  {
+   "text": "However, endoscopic resection may be considered depending on the experience of the endoscopist",
+   "grade": "level of evidence: low; strength of recommendation: conditional"
+  },
+  {
+   "text": "Endoscopic resection or surgery can be considered for gastric neuroendocrine tumors less than 2 cm, depending on the NET type (type 1, 2, or 3), size, invasion depth, and tumor grade",
+   "grade": "level of evidence: very low; strength of recommendation: conditional"
+  },
+  {
+   "text": "We suggest endoscopic resection for type 1 NETs measuring <1 cm."
+  },
+  {
+   "text": "However, regular endoscopic surveillance may also be considered for very small lesions",
+   "grade": "level of evidence: very low; strength of recommendation: conditional"
+  },
+  {
+   "text": "The follow‐up strategy after endoscopic resection of SELs should be determined based on the type of SELs and whether complete resection was achieved",
+   "grade": "level of evidence: expert consensus; strength of recommendation: conditional"
+  }
+ ]
+}

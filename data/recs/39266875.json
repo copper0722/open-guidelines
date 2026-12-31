@@ -1,0 +1,20 @@
+{
+ "pmid": "39266875",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12000182/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "It is recommended to implement the criteria used in the VISION trial (higher uptake compared to the liver) for patient selection purposes, as these criteria produced an OS benefit in the largest cohort of patients."
+  },
+  {
+   "text": "In addition to PSMA PET/CT scan, both the EANM and SNMMI recommend performing conventional imaging modalities (contrast-enhanced CT, MRI, or bone scintigraphy) to identify possible PSMA-negative disease, which is especially important in patients with known liver disease",
+   "grade": "strong recommendation"
+  },
+  {
+   "text": "[¹⁸F]F-FDG PET/CT scan is not necessary as a standard tool for patient selection, although its use may be considered for further disease characterization if a patient exhibits signs of disease aggressiveness or there is suspicion of PSMA-negative disease. A conversion from PSMA-positive to negative phenotype has been described in liver metastases, and especially in this case, an additional [¹⁸F]F-FDG PET scan could be beneficial",
+   "grade": "weak recommendation"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "pmid": "34375441",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298899/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend a stepwise approach that first includes genetic testing of the PTCH1 gene. If no mutation is found, but the clinical suspicion is high, we advise testing for mutations in SUFU. If again no variant is found in the presence of a high clinical suspicion, DNA from at least two different BCCs can be isolated and genetically tested for PTCH1 and SMO with sensitive next‐generation sequencing technologies to examine the possibility of postzygotic mosaicism. If a variation is found, the relevance of the mutation and its consequences for the protein function should be verified"
+  },
+  {
+   "text": "We recommend a stepwise approach that first includes genetic testing of the PTCH1 gene."
+  },
+  {
+   "text": "Treatment with oral HPIs can be considered for the treatment of multiple BCCs.",
+   "grade": "GEC: moderate, GSoR: strong"
+  }
+ ]
+}

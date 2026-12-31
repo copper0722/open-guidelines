@@ -1,0 +1,61 @@
+{
+ "pmid": "39378663",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11492085/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Children with a diagnosis of SSD should receive special attention. In the classroom, they should sit closer to the teacher, with their normal ear facing the teacher. Preferably in a room with good sound insulation.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Speech assessment and therapy (if necessary) should be conducted as early as possible.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Congenital UHL can cause a number of developmental problems in childhood and should be identified as early as possible.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "CND and cCMV are the main causes of congenital UHL and should be prioritized in investigation.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Patients with congenital SSD due to cCMV may develop late-onset bilateral hearing loss. Therefore, these patients should be monitored.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "The diagnosis of cCMV can be made only by collecting samples up to 4 weeks after birth using a PCR assay (blood, saliva, or urine). Samples collected later have low diagnostic value. DBS has been an option, although not yet very sensitive, but it can be used for children with suspected cCMV who have not undergone other tests at the appropriate time.",
+   "grade": "Weak Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "The contralateral ear should always be monitored for the risk of late-onset hearing loss.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Children with congenital SSD should undergo hearing assessment regularly or if there is any evidence of previously established language deterioration.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "There is low-quality evidence to suggest that CI for children with congenital SSD may be hardly beneficial to children older than 3-years. This should be evaluated on a case-by-case basis.",
+   "grade": "Weak Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "The indication of CROS systems for adults is most commonly adopted because this modality can be used promptly, without the need for surgery, and most of these devices can be transformed into BiCROS hearing aids for use in cases of deterioration of an initially normal ear.",
+   "grade": "Weak Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Intraoperative eABR measurements are suggested to help inform decision-making on CI candidacy after VS resection.",
+   "grade": "Weak Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Despite not restoring binaural hearing, CROS systems and BCDs may be indicated in patients with VS-related SSD. It is recommended to perform preoperative tests with BCDs.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "In patients with profound unilateral sensorineural hearing loss and neoplasms that require long-term imaging follow-up, the harm caused by the presence of imaging artifacts during follow-up should be considered when deciding on the use of CIs and transcutaneous bone-anchored hearing aids.",
+   "grade": "Weak Recommendation – Low-quality Evidence"
+  }
+ ]
+}

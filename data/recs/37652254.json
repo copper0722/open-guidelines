@@ -1,0 +1,43 @@
+{
+ "pmid": "37652254",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11523430/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend the use of the revised Venous Clinical Severity Score (VCSS) for patients with chronic venous disorders for grading of clinical severity and for assessment of post treatment outcome."
+  },
+  {
+   "text": "We recommend that evaluation of reflux with DUS be performed in an Intersocietal Accreditation Commission or American College of Radiology accredited vascular laboratory by a credentialed ultrasonographer, with the patient standing whenever possible."
+  },
+  {
+   "text": "We recommend that, for evaluation of reflux with DUS, the sonographer use either a Valsalva maneuver or distal augmentation to assess the common femoral vein and SFJ, and distal augmentation should be used with either manual compression or cuff deflation for evaluation of more distal segments."
+  },
+  {
+   "text": "We recommend that a complete DUS examination for venous reflux in the lower extremities includes transverse grayscale images without and with transducer compression of the common femoral vein, proximal, mid, and distal femoral veins, popliteal veins, the SFJ, and at least two segments along the GSV and SSV."
+  },
+  {
+   "text": "We recommend that a complete DUS examination for venous reflux in the lower extremities includes measurement of the spectral Doppler waveform using calipers."
+  },
+  {
+   "text": "We recommend that a complete DUS examination for venous reflux in the lower extremities includes diameter measurements with the patient’s leg in the dependent position, from the anterior to posterior wall, at the SFJ, in the GSV 1 cm distal to the SFJ, at the proximal thigh and knee, in the AAGSV, and in the SSV at the SPJ or proximal calf."
+  },
+  {
+   "text": "We suggest shared decision-making with the patient regarding timing of the procedure."
+  },
+  {
+   "text": "We recommend that all patients who have undergone a venous intervention for varicose veins have at least one follow-up visit when symptoms related to the procedure are likely to have resolved and interval healing has occurred."
+  },
+  {
+   "text": "Furthermore, routine ultrasound screening is not recommended even in populations at higher risk for VTE, including critically ill patients with coronavirus 2019 (ungraded consensus recommendation); those undergoing orthopedic surgery (Grade 1B against), nonorthopedic surgery (Grade 2C against); and major trauma patients (Grade 2C against)."
+  },
+  {
+   "text": "The European Society for Vascular Surgery recommends VTE risk assessment in all patients with consideration of individualized thromboprophylaxis",
+   "grade": "Class IIa, Level B"
+  },
+  {
+   "text": "We therefore suggest pharmacoprophylaxis in high-risk patients, but with a low certainty of evidence."
+  }
+ ]
+}

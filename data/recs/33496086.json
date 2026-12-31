@@ -1,0 +1,85 @@
+{
+ "pmid": "33496086",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7834900/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation: Pregnant women should be informed of common fetal aneuploidy that can be detected, risks for chromosomal abnormality according to the maternal age, DR, and false-positive rate (FPR) for common fetal aneuploidy with each screening test, limitations, as well as the benefits and risks of invasive diagnostic testing",
+   "grade": "Level 2++, Grade A"
+  },
+  {
+   "text": "Recommendation: It is ideal to give counseling at the first prenatal visit, and counseling is recommended to be given early in pregnancy",
+   "grade": "Level 2++, Grade A"
+  },
+  {
+   "text": "Recommendation: All pregnant women should be informed about maternal serum screening regardless of their age",
+   "grade": "Level 2++, Grade A"
+  },
+  {
+   "text": "Recommendation: If maternal serum screening results are low-risk, performing additional independent serum screening is not recommended, as it may increase false positive result",
+   "grade": "Level 2++, Grade A"
+  },
+  {
+   "text": "Recommendation: Healthcare providers should explain that the result indicating high-risk does not confirm fetal abnormality and offer counseling about cfDNA screening or invasive diagnostic testing",
+   "grade": "Level 2++, Grade A"
+  },
+  {
+   "text": "Recommendation: Clinical information such as gestational age, maternal body weight, race, insulin-dependent diabetes mellitus, number of fetuses, and ultrasonographic fetal size should be provided to the laboratory",
+   "grade": "Level 2++, Grade A"
+  },
+  {
+   "text": "For women above 20 weeks' gestation, ultrasonography should be performed for screening of NTD",
+   "grade": "Level 2++, Grade A"
+  },
+  {
+   "text": "Recommendation: Invasive diagnostic testing for fetal chromosomal abnormality and detailed ultrasonography to examine structural anomalies should be performed",
+   "grade": "Level 2++, Grade A"
+  },
+  {
+   "text": "Recommendation: Detailed ultrasonography for structural abnormality and fetal echocardiography should be performed in the second trimester and women should be informed of the possibility of genetic syndrome undetected through fetal karyotyping and increased risk for poor perinatal outcomes",
+   "grade": "Level 2++, Grade A"
+  },
+  {
+   "text": "If fetal aneuploidy screening was performed in the first or second trimester and the result was low-risk, an additional test is not recommended",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "Recommendation: Pregnant women should be informed that maternal serum screening tests have lower accuracy in twin pregnancies than in singleton pregnancies",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "In such cases, invasive diagnostic testing can be considered to diagnose for fetal chromosomal abnormality",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "Recommendation: All pregnant women can be informed and offered the choice of cfDNA screening, although the first priority for these tests should be the high-risk group",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "It is not recommended for the screening of microdeletion",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "Recommendation: 1) It should be clarified that a ‘low-risk’ result does not mean the absence of chromosomal abnormality. 2) A mother with a result of ‘no call’ should be offered the invasive test, rather than a retest",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "Recommendation: The cfDNA screening cannot be offered as a first-line aneuploidy screening test for all women because it is not cost-effective in low-risk pregnancy",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "Recommendation: The optimal timing for cfDNA screening is 10 weeks of gestation and beyond",
+   "grade": "Level 2++, Grade A"
+  },
+  {
+   "text": "Recommendation: Cell-free DNA screening is not recommended for women with multiple gestations, since the accuracy in multiple pregnancy is not as high as that in singleton pregnancy",
+   "grade": "Level 1+, Grade B"
+  },
+  {
+   "text": "It should be urged that no irreversible obstetric procedures be undertaken without a confirmative diagnostic test",
+   "grade": "Level 2++, Grade B"
+  }
+ ]
+}

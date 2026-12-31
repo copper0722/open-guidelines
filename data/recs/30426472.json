@@ -1,0 +1,137 @@
+{
+ "pmid": "30426472",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6519221/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Patients should be screened for hypertension, hyperlipidaemia, diabetes mellitus and a smoking history.",
+   "grade": "GRADE 1B"
+  },
+  {
+   "text": "Cardiovascular risk should be assessed at baseline and annually using a validated score such as QRISK score.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Indefinite anticoagulation should be initiated for unprovoked venous thromboembolism dependent on bleeding risk.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Patients presenting with splanchnic vein thrombosis (SVT) not associated with local malignancy should be tested for the presence of JAK2 V617F mutation and if negative, CALR mutation.",
+   "grade": "GRADE 1A"
+  },
+  {
+   "text": "Patients with SVT should be treated with long‐term anticoagulation.",
+   "grade": "GRADE 1B"
+  },
+  {
+   "text": "Patients with CVT should be treated with long‐term anticoagulation.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Cytoreduction and control of blood counts should be undertaken in keeping with management of high‐risk polycythaemia vera.",
+   "grade": "GRADE 1A"
+  },
+  {
+   "text": "Patients should be managed in a multidisciplinary setting in conjunction with interventional radiology and hepatology.",
+   "grade": "GRADE 1B"
+  },
+  {
+   "text": "Be cautious with the use of anti‐platelet drugs/anticoagulants in patients with extreme thrombocytosis but balance the thrombotic and bleeding history of the patient.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Pre‐operative planning should involve a haematologist to optimise count control and individualise peri‐operative plan.",
+   "grade": "GRADE 1B"
+  },
+  {
+   "text": "Use standard protocols for managing antithrombotic prophylaxis.",
+   "grade": "GRADE 1B"
+  },
+  {
+   "text": "There should be close collaborative management between obstetrician and haematologist to formulate an individualised plan for the pregnancy, delivery and postpartum period based on the previous history of thrombosis, haemorrhage and previous pregnancies.",
+   "grade": "GRADE 1C"
+  },
+  {
+   "text": "Avoid cytoreductive therapy (such as hydroxycarbamide and anagrelide) for a minimum of 3 months in male and female patients prior to planned conception and in the first trimester. Commence interferon if cytoreduction is required.",
+   "grade": "GRADE 1C"
+  },
+  {
+   "text": "Consider low molecular weight heparin (LMWH) and/or interferon in addition to aspirin for high risk pregnancies (and for 6 weeks postpartum), based on individual patient discussion.",
+   "grade": "GRADE 1C"
+  },
+  {
+   "text": "Assess growth scans regularly and mean pulsatile index with uterine Doppler scans at 20 weeks. Consider escalation of treatment to include LMWH and interferon if scans are abnormal.",
+   "grade": "GRADE 1C"
+  },
+  {
+   "text": "The risk of continuing interferon whilst breastfeeding is permissible and should be individually considered. There are no contraindications to breastfeeding whilst taking aspirin and LMWH.",
+   "grade": "GRADE 1C"
+  },
+  {
+   "text": "Use antihistamines which may require high doses and multiple agents.",
+   "grade": "GRADE 1C"
+  },
+  {
+   "text": "Consider addition of H2 antagonists (such as ranitidine or cimetidine) for dual‐histamine blockade.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Consider additional adjunctive therapies such as tricyclic antidepressants, selective serotonin reuptake inhibitors and anticonvulsants (gabapentin, pregabalin) for resistant pruritus.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Consider cytoreductive therapy if pruritus fails to respond to control of Hct with venesection alone or alternative therapies.",
+   "grade": "GRADE 1C"
+  },
+  {
+   "text": "Ruxolitinib can be effective in controlling pruritus that fails to respond to hydroxycarbamide or interferon.",
+   "grade": "GRADE 1B"
+  },
+  {
+   "text": "Consider referral to a dermatologist for consideration of PUVA if pruritus is refractory to pharmacological agents.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Consider more extensive genetic testing if available.",
+   "grade": "GRADE 1B"
+  },
+  {
+   "text": "Consider venesection, particularly if symptoms for which raised Hct might be contributory or if previous thrombotic episode or in an asymptomatic individual in whom a family member with the same genetic lesion has had thrombotic episode (particularly with high oxygen affinity haemoglobins).",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "An Hct target of 0·52 is suggested (do not attempt to reduce Hct to the normal range).",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Consider screening for pulmonary hypertension and neuroendoocrine tumours in those with specific mutations e.g. EPAS1, VHL.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Ruxolitinib should be considered in Chuvash polycythaemia.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Patients with hypoxic pulmonary disease who develop erythrocytosis should be evaluated by a respiratory physician for consideration of long‐term oxygen therapy or alternative therapy.",
+   "grade": "GRADE 1A"
+  },
+  {
+   "text": "Patients who are symptomatic as a result of hyperviscosity or have a Hct >0·56 should be considered for venesection to reduce this to 0·50–0·52.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Use angiotensin‐converting enzyme inhibitors (e.g. captopril, enalapril) or angiotensin receptor blockers (e.g. losartan).",
+   "grade": "GRADE 2B"
+  },
+  {
+   "text": "No evidence of benefit of venesection in renal transplant but consider for persistent symptoms, target Hct 0·50.",
+   "grade": "GRADE 2C"
+  },
+  {
+   "text": "Consider venesection in post‐ haematopoetic stem cell transplantation, aim for a Hct <0·50.",
+   "grade": "GRADE 2C"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "pmid": "38748192",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11467041/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "As a worldwide public health concern, primary prevention measures are emphasized to reduce UVR exposure from sunbathing and indoor tanning, and to increase the use of sun protection and protective clothing",
+   "grade": "level of evidence 1, grade of recommendation A"
+  },
+  {
+   "text": "Dermatoscopy by an experienced physician is recommended for the diagnosis of pigmented lesions",
+   "grade": "level of evidence 1, grade of recommendation A"
+  },
+  {
+   "text": "The same applies to earlier stages if treatment with targeted therapy is considered",
+   "grade": "level of evidence 1, grade of recommendation A"
+  },
+  {
+   "text": "Serum lactate dehydrogenase (LDH) blood levels must also be obtained in all patients with metastatic melanoma",
+   "grade": "level of evidence 3, grade of recommendation B"
+  },
+  {
+   "text": "Excisional biopsy, preferably with 1–3 mm negative margins, is indicated for any suspicious lesion",
+   "grade": "level of evidence 5, grade of recommendation A"
+  },
+  {
+   "text": "The deep margin should extend to the fascia, whereas lateral margins will depend on Breslow thickness: 0.5 cm for in situ melanomas, 1 cm for tumors with a thickness of up to 2 mm, and 2 cm for a thickness > 2 mm",
+   "grade": "level of evidence 2, grade of recommendation B"
+  },
+  {
+   "text": "Sentinel lymph node biopsy is recommended for melanomas with Breslow thickness > 0.8 mm or < 0.8 mm with ulceration",
+   "grade": "level of evidence 2, grade of recommendation B"
+  },
+  {
+   "text": "However, the procedure could be recommended in case of clinically detected regional lymph nodes or for some selected cases after discussion in a multidisciplinary tumor board",
+   "grade": "level of evidence 4, grade of recommendation C"
+  },
+  {
+   "text": "Resection of satellite or in-transit metastases could be considered in highly selected cases",
+   "grade": "level of evidence 4, grade of recommendation D"
+  },
+  {
+   "text": "Moreover, it increases the risk of regional toxicity, so it is no longer routinely recommended",
+   "grade": "level of evidence 1, grade of recommendation D"
+  },
+  {
+   "text": "Hence, dabrafenib and trametinib are recommended as one standard option for patients with completely resected stage III BRAF-mutated melanoma",
+   "grade": "level of evidence 1, grade of recommendation A"
+  },
+  {
+   "text": "Both nivolumab and pembrolizumab can be considered as options in high risk for relapse resected melanoma—IIIA–IIIC pembrolizumab, IIIB–IV nivolumab—regardless of BRAF status",
+   "grade": "level of evidence 1, grade of recommendation A"
+  },
+  {
+   "text": "Comorbidities, the risk and types of toxicities, and the patient’s preferences should be considered",
+   "grade": "level of evidence 5, grade of recommendation C"
+  },
+  {
+   "text": "Both nivolumab and pembrolizumab can be considered as treatment options for stage IIB–C resected melanoma",
+   "grade": "level of evidence 1, grade of recommendation A"
+  },
+  {
+   "text": "So, for patients with resectable oligometastatic disease, surgical excision or stereotactic radiosurgery (SRS) should be considered whenever feasible, preferentially combined with adjuvant systemic therapies",
+   "grade": "level of evidence 3, grade of recommendation B"
+  },
+  {
+   "text": "Any of these three combinations of BRAF and MEK inhibitors can be the therapy of choice when targeted therapy is considered",
+   "grade": "level of evidence 1, grade of recommendation A"
+  },
+  {
+   "text": "When selecting the combination, patient preferences, drug availability, and efficiency criteria should be considered",
+   "grade": "level of evidence 5, grade of recommendation C"
+  },
+  {
+   "text": "For this reason, it is an option to consider when toxicity is a concern",
+   "grade": "level of evidence 1, grade of recommendation C"
+  },
+  {
+   "text": "It is also important to consider the patient's preference for the oral or intravenous treatment option, and the expected toxicity profile of each therapeutic option",
+   "grade": "level of evidence 4, grade of recommendation C"
+  },
+  {
+   "text": "Inclusion in clinical trial should be strongly considered in this setting",
+   "grade": "level of evidence 5, grade of recommendation A"
+  },
+  {
+   "text": "Safety issues, such as the need of initial metastasectomy for TIL generation, and the use of lymphodepleting chemotherapy regimens or high-dose Interleukin-2 (IL-2) after TIL infusion, require that patients are carefully selected",
+   "grade": "level of evidence 2, grade of recommendation C"
+  },
+  {
+   "text": "Its use should be restricted to institutions with experience and in selected cases",
+   "grade": "level of evidence 3, grade of recommendation D"
+  },
+  {
+   "text": "Both may be usable based on retrospective data in targeted therapy and immunotherapy",
+   "grade": "level of evidence 4, grade of recommendation C"
+  },
+  {
+   "text": "Stereotactic radiosurgery (SRS) on the surgical cavity is recommended after excision of BMs",
+   "grade": "level of evidence 1, grade of recommendation A"
+  },
+  {
+   "text": "SRS can be used as a salvage strategy in cases of local progression of patients treated with BRAF and MEK inhibitors, despite overall disease control",
+   "grade": "level of evidence 5, grade of recommendation B"
+  },
+  {
+   "text": "It is advisable to stop targeted therapy during WBRT, while this does not seem necessary during SRS",
+   "grade": "level of evidence 5, grade of recommendation A"
+  }
+ ]
+}

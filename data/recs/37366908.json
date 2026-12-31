@@ -1,0 +1,133 @@
+{
+ "pmid": "37366908",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10297596/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Reflex liquid-based cytology should be performed on all HPV-positive samples.",
+   "grade": "strong, high"
+  },
+  {
+   "text": "Persons testing positive for HPV 16 or 18 should be referred for colposcopy, regardless of reflex testing result.",
+   "grade": "strong, high"
+  },
+  {
+   "text": "Persons testing positive for other HR types should be referred to colposcopy if their cytology shows AGC, ASC-H, HSIL, or cancer.",
+   "grade": "strong, high"
+  },
+  {
+   "text": "Persons testing positive for other high types with normal, ASCUS, or LSIL cytology should not be referred to colposcopy but retested (HPV and reflex cytology) at 12 and 24 months. If, at 24 months, there is persistent HR–HPV positivity, regardless of cytology, they should be referred to colposcopy.",
+   "grade": "strong, high"
+  },
+  {
+   "text": "There is currently insufficient evidence to support the use of p16 and DNA methylation as triage tools following a positive HPV test.",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Self-sampling may be mailed to identify non-attenders to cervical screening programs, as this has been shown in many studies to increase the uptake of screening.",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "Self-sampling could be offered to Canadian individuals with a cervix.",
+   "grade": "weak, moderate"
+  },
+  {
+   "text": "Individuals should be informed that in case of a positive HPV test, they would require an appointment with a health care provider to undergo a pelvic speculum exam to obtain a Pap test or may be referred for colposcopy assessment if HR-HPV 16/18 positive.",
+   "grade": "weak, moderate"
+  },
+  {
+   "text": "Individuals with immunocompromised status and a positive HR–HPV test should go directly to a colposcopy, regardless of HR–HPV genotype and cytology.",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Management, once in colposcopy, should follow the same guidelines as the immunocompetent population.",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "It is recommended that primary-care providers include a process of asking patients for their identifiers, including gender at birth and their current gender to aid in the identification of patients in need of ongoing cervical screening (e.g., individuals who identify as male who have cervix).",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "HPV self-collected samples should be offered to patients who, despite a respectful and patient-centered environment, are unable to undergo provider-collected cervical samples, or simply prefer self-sampling.",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "All individuals with a cervix who have ever been sexually active should undergo routine cervical screening regardless of their gender or the gender of their sexual partners.",
+   "grade": "Strong, high"
+  },
+  {
+   "text": "Referring providers and colposcopists must be respectful of gender identity and create an environment that is safe and for all individuals with a cervix regardless of gender identity or sexual orientation.",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "It is recommended that primary-care providers and colposcopists increase their understanding and knowledge of their local First Nations, Inuit, and/or Métis communities to work towards building relationships, knowledge translation, and understanding.",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "It is recommended that colposcopy providers increase cultural safety and trauma awareness training to all persons working in the facility.",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "It is recommended that colposcopists champion alternate approaches, including, but not limited to, the creation of a space and workflow that avoid re-traumatization as well as recognize local Indigenous cultures and land, addresses fears of abuse and coercion honestly, supports the patient both in the appointment and at home, and offers Cultural Support and advocacy as needed.",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "For individuals living in rural and remote areas of Canada, HPV self-sampling techniques facilitated by mail programs or obtained from local health facilities should be strongly considered to overcome geographical barriers to cervix screening. Care pathways to obtain pap specimens and colposcopy should be in place.",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "HPV self-sampling should be considered among immigrants and newcomers to Canadian populations as an acceptable alternative to provider-collected cervical screening where cultural barriers may inhibit provider-based screening uptake.",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "HPV vault testing is not recommended for individuals who have undergone hysterectomy for benign diseases with no prior history of abnormal pap smears.",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "Patients with LSIL on hysterectomy specimen should have an HPV test at 6–12 months; if negative, they require no further follow-up.",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "Patients with a previous history of treated HSIL (CIN2/3) who have had no HPV-based test following treatment, have a subsequent hysterectomy for benign indications, and have no cervical pathology should have an HPV test at 12 months; if negative, they require no further follow-up.",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Patients who have a hysterectomy for HSIL (CIN2/3) and have residual cervical pathology (LSIL/HSIL) should have an HPV test at 12 months; if negative, they require no further follow-up.",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Patients who undergo a hysterectomy for AIS should have three consecutive annual HPV tests, followed by HPV testing every 3 years.",
+   "grade": "strong, low"
+  },
+  {
+   "text": "Patients who have a history of AIS and have been discharged from colposcopy and undergo a hysterectomy for another reason should have HPV testing every 3 years.",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Patients who undergo HPV testing post-hysterectomy should have reflex cytology if positive HR–HPV is detected. Referrals to colposcopy should be made for results with HR–HPV 16/18 and any cytology showing HSIL/ASC-H.",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "Screening and colposcopy algorithms should be the same, irrespective of HPV vaccination status.",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Individuals with HR HPV16/18 with any cytology results should be seen within 6 weeks of referral",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Individuals with an HR–HPV “other” positive test and HSIL/ASC-H/AGC should be seen in colposcopy within 6 weeks of referral.",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Individuals with an HR–HPV “other” positive test meeting criteria for referral should be seen in colposcopy within 12 weeks of referral.",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Individuals with an HR–HPV positive test and cytology that is suggested of carcinoma should be seen in colposcopy as soon as possible, ideally within 2 weeks of referral.",
+   "grade": "conditional, low"
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "pmid": "39590114",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11593044/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation E1.1: Before cCRT, all patients should be assessed for risk of developing esophagitis to inform a risk-adapted treatment approach.",
+   "grade": "Level of agreement: 8 agree, 1 abstains"
+  },
+  {
+   "text": "Recommendation E1.2: Radiation exposure to the esophagus is the most critical risk factor contributing to esophagitis during and/or after cCRT.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E2.1: Early education of patients and caregivers/family members is critical to provide information on potential signs and symptoms of esophagitis, hydration requirements, dietary management, and when to seek care.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E2.2: Appropriate planning techniques should be used to minimize exposure to radiation therapy.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E2.3: Dietitian consultation is recommended early in the course of cCRT for patients with high or moderate esophagitis risk.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E2.4: Proton pump inhibitor therapy should be considered for patients with symptoms suggestive of GERD.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E3.1: For symptomatic esophagitis, provide analgesics and consider dietitian support and PPI therapy if not already initiated; outpatient intravenous hydration can be initiated if patient is clinically dehydrated. Consider temporarily holding cCRT if initial measures prove ineffective.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E3.2: For esophagitis requiring hospitalization, consider holding or discontinuing cCRT (if ongoing), provide continuous intravenous hydration, optimize pain management, and increase dietitian support.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E4.1: Multidisciplinary team care is essential for optimizing management of esophagitis and must involve shared responsibilities, clear communication, and collaboration.",
+   "grade": "Level of agreement: 8 agree, 1 disagree"
+  },
+  {
+   "text": "Recommendation E4.2: Patient follow-up frequency and HCP responsibility should be determined by esophagitis severity and timing of presentation.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E4.3: Healthcare professionals should share clear follow-up care instructions, including point-of-care contacts at the cancer center, during cCRT and consolidation treatment phases.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation P1.1: Before initiating cCRT ± durvalumab, all patients should be assessed for risk of developing pneumonitis to inform a risk-adapted treatment approach.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation P1.2: Key factors identified to increase risk of symptomatic pneumonitis include large radiation volume (V20, mean lung dose) and poor lung function or the presence of interstitial lung disease at baseline.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation P2.1: Strategies should be implemented to reduce the volume of radiation delivered to normal structures and to address other modifiable risk factors.",
+   "grade": "Level of agreement: 8 agree, 1 abstains"
+  },
+  {
+   "text": "Recommendation P2.2: For patients at very high risk of pneumonitis, determine whether definitive cCRT ± durvalumab consolidation is appropriate and safe to deliver on a case-by-case basis.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation: P3.1: Presentation of pneumonitis during durvalumab consolidation therapy may reflect RP or IO-related pneumonitis. Patients should be assessed by the treating radiation oncologist to help determine underlying etiology.",
+   "grade": "Level of agreement: 8 agree, 1 disagree"
+  },
+  {
+   "text": "Recommendation P3.2: The radiation oncologist should compare the radiation plan with changes on CT imaging. In RP, lung parenchymal changes generally conform to the radiation treatment field, while IO-related pneumonitis is more likely to present with bilateral or diffuse lung changes.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation P4.1: Asymptomatic (grade 1) RP is common after cCRT and does not warrant investigation or treatment; however, increased monitoring may be warranted for patients presenting with new radiological changes after initiation of durvalumab consolidation therapy. (Level of agreement: unanimous)"
+  },
+  {
+   "text": "Recommendation P4.2: Patients with confirmed grade 2 RP should be followed under close observation. Prompt initiation of corticosteroid therapy should be considered in the event of worsening symptoms, as well as supplemental oxygen as clinically appropriate. Consider holding durvalumab if patient has initiated consolidation therapy.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation P4.3: Patients with confirmed grade 3/4 RP should promptly receive corticosteroid therapy and supplemental oxygen as clinically appropriate. Consider whether referral to respirology and/or hospitalization are warranted. Hold durvalumab if patient has initiated consolidation therapy.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation P4.4: Recommended corticosteroid therapy is oral prednisone 1 mg/kg/day up to 60 mg. Treatment should be tapered slowly over a duration of at least 6 weeks once RP has clinically improved. Simultaneous initiation of PPI therapy is also recommended, as well as consideration of prophylaxis for PJP.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation P5.1: Patients with asymptomatic (grade 1) IO-related pneumonitis should receive more frequent follow-up with oxygen saturation and chest X-ray. Consider holding durvalumab on a case-by-case basis. (Level of agreement: 8 agree, 1 abstains)"
+  },
+  {
+   "text": "Recommendation P5.2: Patients with confirmed grade 2 IO-related pneumonitis should have durvalumab suspended, corticosteroid therapy promptly initiated, and supplemental oxygen provided as clinically appropriate. Monitor closely; if pneumonitis persists or worsens after 48 to 72 h, treat as grade 3 or 4.",
+   "grade": "Level of agreement: 7 agree, 2 abstain"
+  },
+  {
+   "text": "Recommendation P5.3: Patients with confirmed grade 3/4 IO-related pneumonitis should have durvalumab suspended or discontinued and corticosteroid therapy promptly initiated. Supplemental oxygen, hospitalization, and respirology referral are warranted. If pneumonitis persists or worsens after 48 h, consider initiating a non-steroidal immunosuppressive agent.",
+   "grade": "Level of agreement: 8 agree, 1 abstains"
+  },
+  {
+   "text": "Recommendation P5.4: Recommended outpatient corticosteroid therapy is oral prednisone 1–2 mg/kg/day; treatment should be tapered slowly over a duration of at least 6 weeks once pneumonitis has clinically improved. Simultaneous initiation of PPI therapy is recommended, as well as consideration of prophylaxis for PJP.",
+   "grade": "Level of agreement: 8 agree, 1 abstains"
+  },
+  {
+   "text": "Recommendation P6.1: Consider initiating durvalumab for patients with asymptomatic RP after cCRT; more frequent follow-up with chest X-ray may be warranted.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation P7.1: For patients with confirmed RP who have resolution of symptoms and corticosteroids tapered to ≤10 mg/day, consider re-initiating durvalumab.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation P7.2: For patients with IO-related pneumonitis who have symptom resolution and corticosteroids tapered to ≤10 mg/day, the decision to re-initiate durvalumab should be individualized on the basis of patient characteristics and shared decision-making.",
+   "grade": "Level of agreement: 8 agree, 1 disagree"
+  },
+  {
+   "text": "Recommendation P8.1: Multidisciplinary team care is essential for optimizing follow-up of pneumonitis and must involve shared responsibilities, clear communication, and collaboration.",
+   "grade": "Level of agreement: 8 agree, 1 disagree"
+  },
+  {
+   "text": "Recommendation P8.2: Radiation and medical oncologists should communicate regarding patient status and classification of pneumonitis etiology. If RP, the radiation oncologist should be responsible for management and follow-up until resolution; if IO-related, the medical oncologist should be responsible.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E2.2: Appropriate planning techniques should be used to minimize exposure to RT.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E3.1: For symptomatic esophagitis, provide analgesics and consider dietitian support and PPI therapy if not already initiated; outpatient IV hydration can be initiated if patient is clinically dehydrated. Consider temporarily holding cCRT if initial measures prove ineffective.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation E4.3: Healthcare providers should share clear follow-up care instructions, including point-of-care contact(s) at the cancer center, during cCRT and consolidation treatment phases.",
+   "grade": "Level of agreement: unanimous"
+  },
+  {
+   "text": "Recommendation P1.2: Key factors identified to increase the risk of symptomatic pneumonitis include large radiation volume (V20, MLD) and poor lung function or presence of ILD at baseline.",
+   "grade": "Level of agreement: unanimous"
+  }
+ ]
+}

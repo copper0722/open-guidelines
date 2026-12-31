@@ -1,0 +1,32 @@
+{
+ "pmid": "40243526",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261105/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Monitoring Recommendations: Based on an expert clinical practice survey",
+   "grade": "very low-quality evidence"
+  },
+  {
+   "text": "We suggest (weak recommendations, very low certainty evidence)*"
+  },
+  {
+   "text": "In adults with fractures or pseudofractures we recommend burosumab therapy over no therapy",
+   "grade": "strong recommendation, moderate certainty"
+  },
+  {
+   "text": "In adults without fractures or pseudofractures we suggest burosumab therapy over no therapy",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "In adults with fractures or pseudofractures we suggest burosumab therapy over conventional therapy (active vitamin D and phosphate salts)",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "In adults with fractures or pseudofractures burosumab is recommended over no therapy",
+   "grade": "strong recommendation"
+  }
+ ]
+}

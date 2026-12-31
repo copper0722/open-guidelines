@@ -1,0 +1,47 @@
+{
+ "pmid": "42740758",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13568801/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For patients with PAH, we recommend initial combination therapy (based on the study that evaluated the combination of ambrisentan and tadalafil) in comparison with monotherapy",
+   "grade": "strong recommendation, high quality of evidence"
+  },
+  {
+   "text": "For PAH patients using combination therapy and classified as having intermediate risk, we suggest replacing sildenafil/tadalafil with riociguat",
+   "grade": "conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "For patients with PH resulting from left heart disease, we suggest not using sildenafil",
+   "grade": "conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "For patients with PH due to left heart disease, we suggest not using bosentan",
+   "grade": "conditional recommendation, low quality of evidence"
+  },
+  {
+   "text": "For patients with PH due to left heart disease, we recommend against using macitentan",
+   "grade": "strong recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "We recommend against using riociguat in conjunction with clinical management of the underlying disease for patients with IPF and PH (group 3; strong recommendation, moderate quality of evidence);"
+  },
+  {
+   "text": "We suggest not using bosentan in conjunction with clinical management of the underlying disease for patients with fibrosing lung disease and PH",
+   "grade": "group 3; conditional recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "We suggest not using bosentan in conjunction with clinical management of the underlying disease for patients with COPD and PH",
+   "grade": "group 3; conditional recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "We suggest the use of inhaled treprostinil associated with the clinical management of the underlying disease for patients with interstitial lung disease and PH",
+   "grade": "conditional recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "We recommend that patients with group 5 PH be referred to specialized centers."
+  }
+ ]
+}

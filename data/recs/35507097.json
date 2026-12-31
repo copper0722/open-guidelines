@@ -1,0 +1,69 @@
+{
+ "pmid": "35507097",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755435/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The diagnosis of hypertension can be made by using BP values obtained from office, home, and ambulatory BP monitoring",
+   "grade": "COR: I, LOE: B-NR"
+  },
+  {
+   "text": "For the diagnosis of hypertension, BP data can be obtained by using uAOBP values",
+   "grade": "COR: IIa, LOE: B-NR"
+  },
+  {
+   "text": "For the diagnosis of hypertension using office BP measurements, systolic BP of ≥140 mmHg or diastolic BP of ≥90 mmHg is the recommended diagnostic criterion",
+   "grade": "COR: I, LOE: A"
+  },
+  {
+   "text": "For the diagnosis of hypertension using home BP measurements, systolic BP of ≥135 mmHg or diastolic BP of ≥85 mmHg is the recommended diagnostic criterion",
+   "grade": "COR: I, LOE: A"
+  },
+  {
+   "text": "For the diagnosis of hypertension using ambulatory BP measurements, systolic BP of ≥130 mmHg or diastolic BP of ≥80 mmHg can be considered as the diagnostic criterion",
+   "grade": "COR: IIb, LOE: B-NR"
+  },
+  {
+   "text": "By contrast, for patients with 10-year risk of atherosclerotic cardiovascular disease of >10%, BP-lowering medication should be initiated when the average BP is >130/80 mmHg",
+   "grade": "COR: I and LOE: systolic BP A, diastolic BP C-EO"
+  },
+  {
+   "text": "For the primary prevention of stroke, it is recommended to lower the target BP below 140/90 mmHg",
+   "grade": "COR: I, LOE: A"
+  },
+  {
+   "text": "When the primary prevention of stroke is implemented in conjunction with the prevention of other cardiovascular diseases, it is recommended that the goal of BP control take into account the patient’s overall cardiovascular risks",
+   "grade": "COR: I, LOE: A"
+  },
+  {
+   "text": "For patients who have history of hypertension and have been treated with BP-lowering medication, after the acute phase of ischemic stroke, it is recommended to resume BP control to prevent recurrent stroke and other vascular events",
+   "grade": "COR: I, LOE: A"
+  },
+  {
+   "text": "For patients who have never received BP treatment, after the acute phase of ischemic stroke, it is recommended to start treatment with a target BP <140/90 mmHg",
+   "grade": "COR: I, LOE: B-R"
+  },
+  {
+   "text": "The control of BP goals is more important than the types of drugs used. The choice of antihypertensive drugs and the recommended BP targets for control should be individualized in accordance with the pharmacological characteristics and mechanisms of drugs, patient characteristics, and the cause of stroke",
+   "grade": "COR: I, LOE: B-NR"
+  },
+  {
+   "text": "After the acute phase of ischemic stroke caused by large-artery atherosclerosis, it is recommended to start treatment with a target BP <140/90 mmHg",
+   "grade": "COR: I, LOE: B-R"
+  },
+  {
+   "text": "In patients with intracranial or extracranial artery stenosis, especially those with bilateral internal carotid arterial stenosis >70% or basilar arterial stenosis >70%, more attention should be paid to the adverse effects of hypotension and hypoperfusion when lowering BP",
+   "grade": "COR: IIb, LOE: B-NR"
+  },
+  {
+   "text": "After the acute phase of small-vessel occlusion ischemic stroke, it is recommended to start treatment with a target BP <140/90 mmHg",
+   "grade": "COR: I, LOE: B-R"
+  },
+  {
+   "text": "After the acute phase of small-vessel occlusion ischemic stroke, it is reasonable to control the systolic BP <130 mmHg, and changes in renal function after active BP control should be monitored",
+   "grade": "COR: IIa, LOE: B-R"
+  }
+ ]
+}

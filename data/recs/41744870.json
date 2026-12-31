@@ -1,0 +1,59 @@
+{
+ "pmid": "41744870",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938948/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "If feasible, biopsy of a recurrent lesion(s) should be considered at the time of diagnosis to evaluate biomarkers (ER/PR/HER2 status) and confirm a breast cancer diagnosis if the clinical course is not as expected.",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Testing should be performed with appropriate methods and in a timely manner to guide treatment decisions.",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Given the rarity of breast cancer in men, participation in clinical trials should be encouraged whenever possible.",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "The preferred CDK4/6i is either ribociclib or abemaciclib; however, in the case of contraindications or intolerance, palbociclib may be considered.",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "In the case of contraindications or intolerance, palbociclib + fulvestrant may be considered.",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "For patients with HR+/HER2− breast cancer without a PIK3CA mutation and whose disease relapses on or ≤12 months after completion of adjuvant AI, and with prior adjuvant CDK4/6i, rechallenge with ET + CDK4/6i should be considered, depending on the clinical situation and timing of relapse.",
+   "grade": "Moderate recommendation"
+  },
+  {
+   "text": "For eligible older patients (e.g., ≥75 years of age) with HR+/HER2− metastatic breast cancer, the standard of care at standard recommended doses remains the same as that for younger patients.",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Palbociclib + ET may be considered if neither ribociclib nor abemaciclib are suitable.",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "For patients with HR+/HER2− metastatic breast cancer with bone metastases, the use of bone-modifying agents (e.g., bisphosphonates or denosumab) is standard of care to reduce and delay skeletal related adverse events.",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "For patients with HR+/HER2− metastatic breast cancer whose disease progresses on first-line therapy and whose tumour has an PI3K/AKT/PTEN pathway alteration (with no prior PI3K/AKT/PTEN-directed therapy), standard of care in the second-line setting is capivasertib + fulvestrant. [Strong recommendation] Alpelisib + fulvestrant could be considered for patients with a confirmed PIK3CA mutation. [Moderate recommendation]"
+  },
+  {
+   "text": "For patients who have had two prior lines of ET (without CDK4/6i) in the metastatic setting and whose disease progresses, a trial of CDK4/6i + ET using a different ET agent should be considered.",
+   "grade": "Moderate recommendation"
+  },
+  {
+   "text": "(a) For patients with HR+/HER2-low or ultralow metastatic breast cancer that has progressed on prior ET + CDK4/6i, T-DXd is an option as the next line of systemic therapy if no prior chemotherapy has been given, guided by shared decision-making. [Strong recommendation] (b) For patients with HER2-low disease who have not previously received T-DXd, but who have received at least one line of chemotherapy, T-DXd is standard of care. [Strong recommendation]"
+  },
+  {
+   "text": "For patients with HR+/HER2− metastatic breast cancer with germline BRCA1/2 mutations who are no longer benefiting from ET, an oral PARP inhibitor should be considered post-ET instead of chemotherapy.",
+   "grade": "Strong recommendation"
+  }
+ ]
+}

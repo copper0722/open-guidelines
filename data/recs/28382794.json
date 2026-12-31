@@ -1,0 +1,41 @@
+{
+ "pmid": "28382794",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5391389/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Minimally invasive surgical approaches such as laparoscopic or robotic surgery are recommended for treatment",
+   "grade": "1D"
+  },
+  {
+   "text": "In addition, less radical surgery like type 1 hysterectomy may offer a treatment option for carefully selected patients with lesions less than 2 cm in diameter that have no parametrial and nodal involvement",
+   "grade": "2D"
+  },
+  {
+   "text": "For patients who present with stage IVB, systemic chemotherapy and individualized radiation therapy are recommended",
+   "grade": "1B"
+  },
+  {
+   "text": "Adjuvant chemotherapy following definitive CCRT is not recommended in patients with locally advanced cervical cancer since there is a lack of data supporting the benefit of consolidation chemotherapy",
+   "grade": "2C"
+  },
+  {
+   "text": "D, very low) and 2 strengths of recommendation",
+   "grade": "1, strong; 2, weak"
+  },
+  {
+   "text": "Based on the results, laparoscopic or robotic radical hysterectomy can be performed in cervical cancer stage IB–IIA",
+   "grade": "1D"
+  },
+  {
+   "text": "Therefore, 2 treatment options could be selectively used considering the clinical situation of patients",
+   "grade": "1C"
+  },
+  {
+   "text": "The addition of adjuvant chemotherapy has not been recommended as the standard treatment after concurrent chemoradiotherapy in patients with locally advanced cervical cancer because of unavailable evidence to support it",
+   "grade": "2C"
+  }
+ ]
+}

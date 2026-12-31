@@ -1,0 +1,80 @@
+{
+ "pmid": "39495315",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11534970/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest a hemoglobin (Hb) threshold of 4.3 mmol/L for RBC transfusion in children with cancer.",
+   "grade": "weak recommendation, very low quality evidence"
+  },
+  {
+   "text": "We suggest against an Hb threshold of 3.7 mmol/L for RBC transfusion in children with cancer.",
+   "grade": "weak recommendation, very low quality evidence"
+  },
+  {
+   "text": "We recommend against an Hb threshold of 3.1 mmol/L or lower for RBC transfusion in children with cancer.",
+   "grade": "strong recommendation, very low quality evidence"
+  },
+  {
+   "text": "We suggest against an Hb threshold greater than 4.3 mmol/L for RBC transfusion in children with cancer.",
+   "grade": "weak recommendation, very low quality evidence"
+  },
+  {
+   "text": "We suggest an Hb threshold of 6.5 mmol/L for RBC transfusion in neonates with cancer when they are less than 1 week old."
+  },
+  {
+   "text": "We suggest an Hb threshold of 5.5 mmol/L for RBC transfusion in neonates with cancer when they are between 1 and 3 weeks old."
+  },
+  {
+   "text": "We suggest an Hb threshold of 4.5 mmol/L for RBC transfusion in neonates with cancer when they are between 3 and 4 weeks old."
+  },
+  {
+   "text": "We suggest an Hb threshold of 4.3 mmol/L for RBC transfusion in children with cancer during sepsis who are hemodynamically stable."
+  },
+  {
+   "text": "However, in hemodynamically unstable children with cancer during sepsis and evidence of oxygen deficiency (e.g., use of inotropes, elevated lactate), it is suggested to consider an Hb threshold ranging between 4.3 mmol/L and 6.2 mmol/L as part of a comprehensive approach to improve oxygen delivery for children with unstable non hemorrhagic shock and evidence of oxygen debt",
+   "grade": "WEAK recommendation"
+  },
+  {
+   "text": "We suggest an Hb threshold of 6.5 mmol/L for RBC transfusion in neonates with cancer during sepsis when they are less than 1 week old."
+  },
+  {
+   "text": "We suggest an Hb threshold of 5.5 mmol/L for RBC transfusion in neonates with cancer during sepsis when they are between 1 and 3 weeks old."
+  },
+  {
+   "text": "We suggest an Hb threshold of 4.5 mmol/L for RBC transfusion in neonates with cancer during sepsis when they are between 3 and 4 weeks old."
+  },
+  {
+   "text": "We suggest an Hb threshold of 4.3 mmol/L for RBC transfusion in children with cancer and cardiac and/or pulmonary comorbidities."
+  },
+  {
+   "text": "We suggest an Hb threshold of 7.5 mmol/L for RBC transfusion in neonates with cancer and cardiac and pulmonary comorbidities when they are less than 1 week old."
+  },
+  {
+   "text": "We suggest an Hb threshold of 6.5 mmol/L for RBC transfusion in neonates with cancer and cardiac and pulmonary comorbidities when they are between 2 and 3 weeks old."
+  },
+  {
+   "text": "We suggest an Hb threshold of 5.5 mmol/L for RBC transfusion in neonates with cancer and cardiac and pulmonary comorbidities when they are between 3 and 4 weeks old."
+  },
+  {
+   "text": "We suggest a transfusion volume of 10–15 ml/kg in children with cancer."
+  },
+  {
+   "text": "We suggest against a transfusion volume of 20 ml/kg or higher in children with cancer."
+  },
+  {
+   "text": "We suggest a transfusion volume with a maximum of 2 donor units (between 500 and 600 ml) per anemic episode."
+  },
+  {
+   "text": "The expert panel advises transfusing with a maximum of 2 donor units per anemic episode, which corresponds to a volume between 500 and 600 ml, based on shared expert opinion."
+  },
+  {
+   "text": "We suggest a transfusion volume of 10–15 ml/kg in neonates with cancer."
+  },
+  {
+   "text": "We suggest against a transfusion volume of 20 ml/kg or higher in neonates with cancer."
+  }
+ ]
+}

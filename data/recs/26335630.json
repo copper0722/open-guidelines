@@ -1,0 +1,223 @@
+{
+ "pmid": "26335630",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4712230/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "►1 Patients with ARDS and an impairment of arterial oxygenation (PaO2/FIO2 < 150) should be placed in the prone position",
+   "grade": "evidence level 1a, recommendation grade A"
+  },
+  {
+   "text": "The prone position should be considered at an early stage and implemented immediately after indication",
+   "grade": "evidence level 2b, recommendation grade B"
+  },
+  {
+   "text": "►3 Prone positioning should be concluded in the case of persistent improvement of oxygenation in the supine position (4 h after supine positioning: PaO2/FIO2 ≥ 150 with a PEEP ≤ 10 cm H2O and FIO2 ≤ 0.6) or if multiple positioning attempts remained unsuccessful",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "►5 An evaluation and adjustment of the ventilation mode in the context of a lung-protective strategy should be conducted after each change of position",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "The use of catecholamines is not a contraindication against the prone position",
+   "grade": "evidence level 2b, recommendation grade B"
+  },
+  {
+   "text": "For patients with acute abdominal diseases, no recommendation can currently be provided with respect to the type and duration of a prone position due to the lack of studies",
+   "grade": "evidence level 4, recommendation grade 0"
+  },
+  {
+   "text": "►8 The indication for the prone position with acute cerebral lesions may only be issued after individual consideration of benefit (improvement of oxygenation) and risk (intracranial pressure increase)",
+   "grade": "evidence level 3, recommendation grade 0"
+  },
+  {
+   "text": "►9 During the positioning method, intracranial pressure should be continuously monitored",
+   "grade": "evidence level 2b, recommendation grade A"
+  },
+  {
+   "text": "The head should be centred during this method and lateral rotation should be avoided",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "►10 The complete prone position has a stronger effect on the oxygenation than the incomplete prone position and should be primarily applied",
+   "grade": "evidence level 2b, recommendation grade A"
+  },
+  {
+   "text": "►11 The elevation of the upper body while in the prone position may be sensible for preventing an impact on other organs (intraocular pressure, intracranial pressure)",
+   "grade": "evidence level 3, recommendation grade 0"
+  },
+  {
+   "text": "►12 Compared to the supine position, the prone position leads to a higher incidence of pressure ulcers and respiratory problems, such that a positioning should be done particularly gentle and the airways should be protected and monitored",
+   "grade": "evidence level 2, recommendation grade A"
+  },
+  {
+   "text": "Within the scope of prone positioning, the use of a special anti-decubitus mattress system is recommended to prevent/reduce pressure ulcers (evidence level 4, recommendation grade 0), particularly in patients with an increased decubitus risk (high-dose catecholamine therapy, adiposity, cachexia, corticosteroid therapy) (evidence level 3, recommendation grade 0)."
+  },
+  {
+   "text": "It is recommended to focus on one technique that all involved are familiar with",
+   "grade": "evidence level 4, recommendation grade B for all previously described methods"
+  },
+  {
+   "text": "Ventilation must be adapted in the context of a lung-protective strategy and monitored after a brief stabilisation phase",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "While in the prone position, enteral nutrition is possible with a low flow rate (≤ 30 ml/h), however regular reflux checks are suggested",
+   "grade": "evidence level 2b, recommendation grade B"
+  },
+  {
+   "text": "►14 The early use of CLRT can be employed in certain groups of ventilated patients as a supplement to prevention of ventilator-associated pneumonia, however, other methods (e.g. adapted analgosedation, mobilisation concepts) should not be impacted by this",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "In some trials, the incidence and extent of atelectasis were reduced with the early, that is preventative use of CLRT from the start of ventilation. Few limitations of oxygenation occurred. In other trials, however, no significant effects were demonstrated (evidence level 3). Particularly in polytraumatised patients with a pulmonary injury, early CLRT was able to prevent the occurrence of ARDS or improve oxygenation (evidence level 2b)."
+  },
+  {
+   "text": "►15 CLRT should not be used in patients with ARDS (PaO2/FIO2 < 150)",
+   "grade": "recommendation grade A"
+  },
+  {
+   "text": "In the case of contraindications to the prone position, the use of CLRT may be considered for improving oxygenation",
+   "grade": "evidence level 3, recommendation grade 0"
+  },
+  {
+   "text": "The use of CLRT within 2 days after development of a respiratory insufficiency was linked to a significant reduction of intensive care therapy and hospitalisation compared to a later initiation of the method in two studies",
+   "grade": "evidence level 3"
+  },
+  {
+   "text": "CLRT should be concluded upon stabilisation of the gas exchange in the supine position without rotation, or if a continuous application showed no success over a period of 48 h to no more than 72 h",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "►17 For ventilation during CLRT, the principles of a lung-protective ventilation strategy should apply",
+   "grade": "evidence level 2b, recommendation grade A"
+  },
+  {
+   "text": "►19 It is necessary to individually consider between potential damage due to CLRT and the expected benefit in the case of severely injured patients",
+   "grade": "evidence level 4, recommendation grade 0"
+  },
+  {
+   "text": "To achieve optimal rotational periods (18–20 h/day), nursing and physician activities should be well coordinated with each other",
+   "grade": "evidence level 4, recommendation grade 0"
+  },
+  {
+   "text": "►21 Proper positioning and interpretation of invasively measured blood pressure values should be particularly ensured in the lateral position",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "However, in the case of a very high ‘closing volume’ it may be better to position the bad lung down",
+   "grade": "evidence level 2b"
+  },
+  {
+   "text": "Effects can be expected particularly with pneumonia, although not with central obstructions, such as carcinoma",
+   "grade": "evidence level 4"
+  },
+  {
+   "text": "These effects can be expected for gas exchange disorders due to pneumonia and atelectasis, but not due to pleural effusion",
+   "grade": "evidence level 4"
+  },
+  {
+   "text": "►22 In the case of ventilation of patients with unilateral lung damage, a lateral position of approximately 90° is recommended with the good lung down to improve the gas exchange",
+   "grade": "evidence level 2b, recommendation grade B"
+  },
+  {
+   "text": "Consequentially, measures that lead to decrease of gastrointestinal reflux and a reduction of the oropharyngeal secretion volume should accompany a lower incidence of nosocomial pneumonia and VAP",
+   "grade": "evidence level 3"
+  },
+  {
+   "text": "To improve practical implementation, numerous technical applications (angle measuring systems, trainings programmes for nursing staff) were recommended and implemented, which (with substantial effort) contributed to the increase of the precise execution",
+   "grade": "evidence level 2b"
+  },
+  {
+   "text": "Considering undesired accompanying effects, this expert consensus recommended that the elevated upper body position (20°–45°; more than 30°if possible) be used as a preferred position with reference to numerous limitations in ventilated patients",
+   "grade": "evidence level 2a"
+  },
+  {
+   "text": "►23 The preferred principle position for intubated patients is the backrest elevation position of 20°–45°, preferably ≥ 30°, considering the limitations",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "►25 Within the scope of thedifficult weaningof mechanical ventilation (without the presence of COPD), the elevated upper body (45°) should be used to reduce respiratory effort and to increase the comfort level of the patient",
+   "grade": "evidence level 2b, recommendation grade B"
+  },
+  {
+   "text": "►26 The flat supine position should be avoided in patients with severe obesity",
+   "grade": "evidence level 4, expert consensus"
+  },
+  {
+   "text": "►28 A 45° backrest elevation cannot be recommended without limitation in patients with suspicion of increased intracranial pressure due to the fact that cerebral perfusion pressure can become critically degraded with an increasingly elevated position",
+   "grade": "evidence level 2b, recommendation grade B"
+  },
+  {
+   "text": "The sitting position in patients with clinically significant dynamic distension, a deterioration of the activity of the diaphragm may occur to the extent that ventilation may be more effective in the supine position",
+   "grade": "evidence level 4"
+  },
+  {
+   "text": "Controlled ventilation (compared to augmented spontaneous ventilation), continuous analgosedation, an increased need for vasopressors, a high PEEP and a high SAP-II score are considered to be risk factors for this",
+   "grade": "evidence level 2b"
+  },
+  {
+   "text": "A maximum backrest elevation of 30° should be conducted in these patients",
+   "grade": "evidence level 2b, recommendation grade B"
+  },
+  {
+   "text": "►32 In patients with abdominal disease or severe obesity, the anti-Trendelenburg position without bending of the hip should be preferred for the elevated upper body position",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "►33 It is recommended with critically ill intensive care patients to reduce bending of the hip while in the elevated upper body position using the anti-Trendelenburg position",
+   "grade": "evidence level 3, recommendation grade 0"
+  },
+  {
+   "text": "►34 The flat supine position should not be applied in critically ill patients due to the numerous unfavourable effects on haemodynamics and pulmonary gas exchange",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "If the application of the flat supine position is absolutely necessary for special medical or nursing measures, it should be limited to the shortest possible period",
+   "grade": "evidence level 4, recommendation grade A"
+  },
+  {
+   "text": "►35 The Trendelenburg position should not be applied in critically ill patients due to numerous unfavourable effects on haemodynamics, pulmonary gas exchange and the respiratory system",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "If the application of the Trendelenburg position is absolutely necessary for special medical or nursing measures, it should be limited to a brief period",
+   "grade": "evidence level 4, recommendation grade A"
+  },
+  {
+   "text": "►36 The Trendelenburg position should principally be avoided in obese patients",
+   "grade": "evidence level 3a, recommendation grade A"
+  },
+  {
+   "text": "►37 In principle, early mobilisation should be conducted in all patients treated in intensive care, for whom no exclusion criteria apply",
+   "grade": "evidence level 2b, recommendation grade A"
+  },
+  {
+   "text": "If cardiopulmonary instability develops during ongoing mobilisation, the exercise unit should be discontinued until stabilisation returns or conducted to an adapted extent",
+   "grade": "evidence level 2b, recommendation grade A"
+  },
+  {
+   "text": "►39 The decision to conduct limited forms of mobilisation (passive or active with assistance) with the specified relative contraindications should be considered in individual cases in light of the benefits and risks",
+   "grade": "evidence level 2b, recommendation grade A"
+  },
+  {
+   "text": "During mobilisation, the heart rate, blood pressure and arterial oxygen saturation should be continuously/closed recorded for the monitoring of the vital parameters",
+   "grade": "evidence level 2b, recommendation grade A"
+  },
+  {
+   "text": "►41 In ventilated patients, the ventilation parameters should be continuously featured (tidal volume, inspiratory pressure, respiratory rate, respiratory minute volume; in the case of invasively ventilated patients capnometry)",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "In this regard, the development of an algorithm specific to a unit or hospital is recommended",
+   "grade": "evidence level 3, recommendation grade B"
+  },
+  {
+   "text": "►45 Early mobilisation should be incorporated into a set of measures, which includes the strategy for adapted symptom monitoring of pain, fear, agitation and delirium, as well as for the daily assessment of spontaneous breathing",
+   "grade": "evidence level 2b, recommendation level A"
+  }
+ ]
+}

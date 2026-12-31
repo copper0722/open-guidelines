@@ -1,0 +1,32 @@
+{
+ "pmid": "42617047",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696133/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For adults with primary ITP requiring initial therapy, the American Society of Hematology (ASH) guideline panel suggests either rituximab plus corticosteroids (with or without IV immunoglobulin [IVIG]) or a thrombopoietic agent plus corticosteroids (with or without IVIG) rather than mycophenolate mofetil (MMF) plus corticosteroids (with or without IVIG) or corticosteroids (with or without IVIG) alone",
+   "grade": "conditional recommendation based on low certainty in the evidence ⨁⨁◯◯"
+  },
+  {
+   "text": "If rituximab and thrombopoietic agents are not available options, the panel suggests corticosteroids (with or without IVIG) alone rather than MMF plus corticosteroids (with or without IVIG)",
+   "grade": "conditional recommendation based on very low certainty in the evidence ⨁◯◯◯"
+  },
+  {
+   "text": "For adults with primary ITP needing additional treatment after initial therapy with corticosteroids (with or without IVIG), the ASH guideline panel recommends a thrombopoietic agent (strong recommendation based on moderate certainty in the evidence of effects ⨁⨁⨁◯) or suggests rituximab (conditional recommendation based on low certainty in the evidence ⨁⨁◯◯)."
+  },
+  {
+   "text": "For adults with primary ITP needing additional treatment after initial therapy with corticosteroids (with or without IVIG) who are either ineligible for or choose not to receive a thrombopoietic agent or rituximab, the ASH guideline panel suggests a Bruton tyrosine kinase (BTK) inhibitor, MMF, or a spleen tyrosine kinase (SYK) inhibitor",
+   "grade": "conditional recommendation based on very low certainty in the evidence ⨁◯◯◯"
+  },
+  {
+   "text": "For adults with primary ITP requiring initial therapy, the ASH guideline panel suggests either rituximab plus corticosteroids (with or without IVIG) or a thrombopoietic agent plus corticosteroids (with or without IVIG) rather than MMF plus corticosteroids (with or without IVIG) or corticosteroids (with or without IVIG) alone",
+   "grade": "conditional recommendation based on low certainty in the evidence ⨁⨁◯◯"
+  },
+  {
+   "text": "For adults with primary ITP needing additional treatment after initial therapy with corticosteroids (with or without IVIG) who are either ineligible for or choose not to receive a thrombopoietic agent or rituximab, the ASH guideline panel suggests a BTK inhibitor, MMF, or an SYK inhibitor",
+   "grade": "conditional recommendation based on very low certainty in the evidence ⨁◯◯◯"
+  }
+ ]
+}

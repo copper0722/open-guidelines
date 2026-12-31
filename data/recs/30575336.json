@@ -1,0 +1,125 @@
+{
+ "pmid": "30575336",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6590186/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that diagnosis of IgG4‐SC be based on the following four criteria: characteristic biliary imaging findings, elevation of serum IgG4 levels, coexistence of IgG4‐related diseases, except those of the biliary tract, and characteristic histopathologic features",
+   "grade": "Recommendation 1, level C"
+  },
+  {
+   "text": "In a specialized facility in which detailed examinations such as endoscopic biliary biopsy and EUS‐FNA can be performed, we suggest evaluating the effectiveness of steroid therapy as an optional extra diagnostic criterion to confirm a diagnosis of IgG4‐SC after negative work‐up for malignancy",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We recommend an examination of serum IgG4 levels for the diagnosis of IgG4‐SC",
+   "grade": "Recommendation 1, level C"
+  },
+  {
+   "text": "We suggest an examination of serum IgG4 levels for differential diagnosis from cholangiocarcinoma",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We suggest an examination of serum IgG4 levels for differential diagnosis from PSC",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We suggest ultrasonography for diagnosis of IgG4‐SC",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We suggest EUS for differential diagnosis from cholangiocarcinoma",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "In order to detect dilation or stenosis of bile ducts and obtain a complete image of the biliary system, we suggest contrast‐enhanced CT and MRI/magnetic resonance cholangiopancreatography (MRCP)",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "For differential diagnosis of PSC or cholangiocarcinoma, we suggest contrast‐enhanced CT and MRI/MRCP",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "AIP is the disease most frequently associated with IgG4‐SC, recognized in about 90% of patients with IgG4‐SC. Apart from AIP, IgG4‐SC is associated with dacryoadenitis, sialadenitis, retroperitoneal fibrosis, kidney lesions, pulmonary lesions, lymph node lesions, and vascular lesions (aorta and coronary arteries). We suggest consideration of these IgG4‐related lesions",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We recommend determination of the serum IgG4 level, concomitant diseases, cholangiogram, bile duct wall findings of contrast‐enhanced CT or IDUS, mucosal findings of POCS, pathologic findings of biopsy or brush cytology, and clinical course for the differential diagnosis of IgG4‐SC from cholangiocarcinoma",
+   "grade": "Recommendation 1, level D"
+  },
+  {
+   "text": "We recommend consideration of age of onset, serum IgG4 level, coexisting diseases, image findings of biliary trees, liver histology, responsiveness to steroid therapy, and clinical course to differentially diagnose IgG4‐SC from PSC",
+   "grade": "Recommendation 1, level D"
+  },
+  {
+   "text": "We suggest performing bile duct biopsy for the diagnosis of IgG4‐SC",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We suggest performing bile duct biopsy for differential diagnosis from cholangiocarcinoma",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "Histopathology of endoscopic biopsy samples taken from the ampulla of Vater for IgG4‐immunostaining can be useful as a supplemental tool for the diagnosis of IgG4‐SC. We suggest this technique for use in cases involving a swollen ampulla associated with pancreatic head involvement due to AIP in particular",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We suggest IDUS for the differential diagnosis from cholangiocarcinoma or PSC",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "Lesions of IgG4‐SC may be obtained by liver biopsy, but specific histologic features are rarely observed",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We suggest the use of POCS for differentiating between cholangiocarcinoma and PSC",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We suggest that steroid trials should be carried out only by experts familiar with AIP and IgG4‐SC or in patients with diagnostically challenging cases of IgG4‐SC without AIP or other organ involvement only after exclusion of cholangiocarcinoma",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "The effectiveness of steroid trials for diagnosing IgG4‐SC should be assessed by confirming resolution of findings on bile duct images obtained using ERCP/MRCP after 1 or 2 weeks of steroid administration at a dose of 0.4–0.6 mg/kg. In the absence of amelioration, we suggest re‐evaluation, including resection of cases suspicious for cancer",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We recommend steroid therapy for almost all IgG4‐SC patients. Immediate steroid therapy should be considered for IgG4‐SC patients with obstructive jaundice, acute cholangitis, and symptomatic extrabiliary IgG4‐related diseases",
+   "grade": "Recommendation 1, level D"
+  },
+  {
+   "text": "We suggest performing biliary drainage in cases involving obstructive jaundice due to biliary stenosis",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "Steroid therapy can be initiated without biliary drainage in cases involving mild jaundice without cholangitis in patients for whom the diagnosis is definite and pathologic approaches to the biliary stenosis are unnecessary",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We suggest oral prednisolone at 0.6 mg/kg/day (usual dose: 30–40 mg/day) for 2–4 weeks for initial remission‐induction therapy",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "We suggest that the dose of prednisolone is reduced by 5 mg every 1–2 weeks after induction of remission, while confirming the response to steroid therapy by laboratory tests and imaging studies (e.g. ultrasonography, CT, or MRCP), and then gradually tapered further to the maintenance level by 2–3 months",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "Although the recommended maintenance dose is 5 mg/day, adjusting the dose within the range of approximately 5 mg/day based on the patient's response is suggested",
+   "grade": "Recommendation 2, level D"
+  },
+  {
+   "text": "After remission has been maintained for 3 years, it is possible to consider further reducing or discontinuing steroid therapy, but we suggest that this should be done carefully because there is a high risk of relapse",
+   "grade": "Recommendation 2, level C"
+  },
+  {
+   "text": "We recommend periodic assessment of symptoms, analysis of objective findings such as jaundice, and biochemistry tests, serum IgG/IgG4 levels, and imaging findings after the initiation of steroid therapy as well as after discontinuation of therapy. Care should be taken to identify relapse, exclude malignancy, and control adverse reactions to steroid therapy while managing the clinical course of these patients",
+   "grade": "Recommendation 1, level D"
+  },
+  {
+   "text": "We recommend both re‐administration and increasing the dose of steroids for treating relapse in IgG4‐SC patients",
+   "grade": "Recommendation 1, level D"
+  }
+ ]
+}

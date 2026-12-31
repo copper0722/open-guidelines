@@ -1,0 +1,49 @@
+{
+ "pmid": "40731025",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12308958/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that VV-ECMO be used for adult patients with polytrauma complicated with ARDS, if conventional lung protective ventilation is ineffective",
+   "grade": "strong recommendation, very low-quality evidence"
+  },
+  {
+   "text": "We recommend that VV-ECMO be used for adult TBI patients with ARDS, if conventional lung protective ventilation is ineffective",
+   "grade": "strong recommendation, very low-quality evidence"
+  },
+  {
+   "text": "We suggest that VV-ECMO be considered for adult trauma patients with ARDS caused by moderate to severe burn and inhalation injury, if optimal fluid resuscitation and lung protective ventilation are ineffective",
+   "grade": "weak recommendation, very low-quality evidence"
+  },
+  {
+   "text": "We suggest that VA-ECMO be considered for selected adult trauma patients with cardiac arrest or cardiogenic shock, if conventional resuscitation is ineffective",
+   "grade": "weak recommendation, very low-quality evidence"
+  },
+  {
+   "text": "We suggest using the ISS as an adjunctive screening tool for determining the ECMO candidates and treatment success in adult trauma patients with acute cardiopulmonary failure refractory to conventional therapy",
+   "grade": "weak recommendation, very low-quality evidence for both candidate and success"
+  },
+  {
+   "text": "For adult trauma patients with acute cardiopulmonary failure refractory to conventional therapy, we recommend that ECMO be initiated as early as possible provided that the initiation criteria are met",
+   "grade": "strong recommendation, very low-quality evidence"
+  },
+  {
+   "text": "We recommend that a multidisciplinary team and quality improvement program be established in the management of adult trauma patients requiring ECMO",
+   "grade": "strong recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For adult trauma patients treated with ECMO, we suggest minimal anticoagulation strategy be used to achieve individualized systemic anticoagulation goal",
+   "grade": "weak recommendation, very low-quality evidence"
+  },
+  {
+   "text": "We suggest that bedside ultrasound be used to optimize fluid management in adult trauma patients requiring ECMO",
+   "grade": "weak recommendation, very low-quality evidence"
+  },
+  {
+   "text": "We suggest that effective measures be taken to reduce the ECMO-related complications in adult trauma patients requiring ECMO",
+   "grade": "weak recommendation, very low-quality evidence"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "pmid": "42082413",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155889/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "All adult and youth (aged 12–25 yr) patients should be screened routinely for alcohol consumption above low risk as defined in Canada’s Guidance on Alcohol and Health",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "Individuals drinking at or below the CGAH low-risk levels can be offered brief education aimed at reinforcing safer alcohol consumption",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "Individuals drinking above the CGAH low-risk levels should be assessed for alcohol-attributable risks and possible health or other problems attributable to alcohol that might imply an underlying alcohol use concern",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "In individuals who exceed the CGAH low-risk thresholds but do not endorse alcohol-attributable problems, personalized information on alcohol risks should be provided and, where appropriate, advice on strategies to cut down consumption can be provided without pursuing a DSM-5 diagnostic assessment",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "Patients who exceed the CGAH low-risk thresholds and who subsequently report possible problems with alcohol consumption should be moved directly to a DSM-5 diagnostic interview for AUD rather than further screening",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  }
+ ]
+}

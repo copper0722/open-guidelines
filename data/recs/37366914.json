@@ -1,0 +1,237 @@
+{
+ "pmid": "37366914",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10297713/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Histopathology should be reported using the two-tiered terminology described by the LAST Project: LSIL for CIN1 and HSIL for CIN2/CIN3",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "p16 immunohistochemistry may be used to upgrade CIN2 to CIN3. P16 should not be used to upgrade morphologically appearing CIN1",
+   "grade": "strong, high"
+  },
+  {
+   "text": "People with a positive HPV screening test should undergo HPV genotyping and reflex cytology before referral to colposcopy",
+   "grade": "strong, high"
+  },
+  {
+   "text": "People with HPV 16/18 should be referred to colposcopy",
+   "grade": "strong, high"
+  },
+  {
+   "text": "People with HPV ‘other’ ASCUS or LSIL should have HPV testing repeated at 12 and 24 months, only referred to colposcopy if they meet other criteria or have persistent HPV “other” at 24 months",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "People with HPV-positive HSIL, ASC-H, AGC, AIS or cytology suspicious for invasive cancer should be referred directly to colposcopy, regardless of HPV genotype",
+   "grade": "strong, high"
+  },
+  {
+   "text": "People with immunocompromise with any HR HPV should be referred to colposcopy",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "The transformation zone should be assessed, and the type should be documented",
+   "grade": "strong, high"
+  },
+  {
+   "text": "International Federation of Cervical Pathology and Colposcopy (IFCPC) terminology is recommended for documenting colposcopic findings",
+   "grade": "strong, high"
+  },
+  {
+   "text": "Targeted biopsies of lesions are recommended. In the setting of HSIL, or positive HPV16/18, where colposcopic impression is normal, any area of acetowhitening, metaplasia or uncertainty should be biopsied",
+   "grade": "strong, high"
+  },
+  {
+   "text": "Endocervical curettage is recommended with: (i) a type 3 transformation zone, (ii) HSIL/ASC-H cytology when no lesion is identified, (iii) AGC/AIS cytology, (iv) when excisional treatment has positive margins and (v) in people over age 45 with HPV 16",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "Endometrial sampling is recommended in those 35 years and older for all categories of AGC/AIS or atypical endometrial cells on cytology. Endometrial sampling is also indicated in those under 35 with increased risks of endometrial cancer (obesity, chronic anovulation or abnormal uterine bleeding) or atypical endometrial cells on cytology in those of any age",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "For pain management for routine exam and cervical biopsies, thorough pre-procedure counseling and non-pharmacologic methods are recommended. Oral analgesics may be considered. Topical and injected analgesics are not recommended for routine exam and biopsies of the cervix",
+   "grade": "strong, low"
+  },
+  {
+   "text": "After initial colposcopy assessment, those with normal or LSIL histology can be discharged from colposcopy",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "Where HSIL is identified on histology, excisional procedure is recommended",
+   "grade": "strong, high"
+  },
+  {
+   "text": "People with evidence of histologic HSIL should undergo an excisional procedure",
+   "grade": "strong, high"
+  },
+  {
+   "text": "In cases where no cervical lesion is identified following referral for HPV-positive cytologic ASC-H/HSIL, VAIN must be ruled out by colposcopy",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "For a type 3 transformation zone, excisional procedure is recommended",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "For a type 1 or 2 transformation zone, the preferred management for ASC-H referral cytology is surveillance. For HSIL referral cytology, excisional procedure can be considered",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "If surveillance without treatment is undertaken, people should remain in colposcopy at 6-month intervals with HPV testing at annual intervals until HPV is negative on two consecutive tests and histology remains normal or LSIL",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "If HPV remains positive despite negative colposcopy, people should remain in colposcopy for surveillance at 12-month intervals until they meet the above criteria for discharge",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "If, during surveillance, there is evidence of cytologic or histologic HSIL, excisional procedure is recommended",
+   "grade": "strong, high"
+  },
+  {
+   "text": "In people under the age of 30, where childbearing considerations outweigh the risk of pre-invasive or invasive disease, and where a pathologic distinction between CIN2 and CIN3 can be reliably made, a conservative approach may be undertaken",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "Findings of CIN2 in a young person with a type 3 transformation zone or CIN2 identified on endocervical curettage should undergo excisional procedure",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "Findings of CIN2 in a young person with a type 1 or 2 transformation zone may be managed conservatively for childbearing considerations; surveillance should include colposcopy at 6-month intervals and HPV testing at annual intervals for 3 years to allow these young people to resolve their HPV infections",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "If CIN2 persists, continue colposcopy at 6-month intervals with HPV testing annually. People under 30 with persistent CIN2 > 36 months or CIN3 at any colposcopy visit should have an excisional procedure",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "People under the age of 30 with initial CIN2 who are managed conservatively can be discharged from colposcopy once histology is normal or LSIL and HPV is negative on two consecutive annual follow-up visits",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "People under the age of 30 with initial CIN2 who remain HPV-positive at annual follow-up should remain in colposcopy with HPV tests at annual intervals",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "Recommended treatment for histological HSIL is an excision procedure with a LEEP",
+   "grade": "strong, high"
+  },
+  {
+   "text": "Treatment should be performed in the clinic setting with local anesthesia plus a vasopressor to the cervix",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "All people undergoing an excisional procedure in colposcopy should have an HPV test of cure and cytology at 6 months post treatment, as well as colposcopic assessment and endocervical curettage if endocervical margin is positive on excision specimen",
+   "grade": "strong, high"
+  },
+  {
+   "text": "People who are HPV-negative with normal, ASCUS or LSIL cytology and histology after treatment can be discharged from colposcopy",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "People who remain persistently HPV-positive with cytology and/or histology that is normal, ASCUS or LSIL, regardless of genotype, should remain in colposcopy at 12-month intervals until HPV is negative",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "After discharge from colposcopy, people treated for HSIL should have 12-month HPV-based screening with their primary care provider. If HPV-negative, they can resume HPV-based screening at 3-year intervals indefinitely",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "All people with HPV-positive AGC or AIS cytology should be referred directly to colposcopy, regardless of HPV genotype",
+   "grade": "strong, high"
+  },
+  {
+   "text": "At time of initial colposcopic assessment, all people with HPV-positive AGC or AIS should have endocervical curettage",
+   "grade": "strong, high"
+  },
+  {
+   "text": "Endometrial biopsy is recommended for all people >35 years old AND/OR risk factors for endometrial cancer AND/OR atypical endometrial cells on cytology",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "People referred with AGC-NOS cytology, in the absence of endometrial pathology and histologic HSIL or AIS, may be managed conservatively with colposcopy, cytology and HPV testing at annual intervals. If all negative on two consecutive visits, they can be discharged from colposcopy to HPV-based screening at 5-year intervals",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "All people AGC-N or AIS should undergo excisional procedure regardless of HPV status",
+   "grade": "strong, high"
+  },
+  {
+   "text": "Following the excisional procedure for AIS/AGC-N, if margins are positive, consider re-excision",
+   "grade": "strong, high"
+  },
+  {
+   "text": "Following excisional procedure for AIS/AGC-N, in the absence of cancer, surveillance with 6-monthly colposcopy, ECC and HPV testing is recommended; if surveillance is negative ×3 years in colposcopy (HPV-negative, ≤HSIL/AIS), people can be discharged to HPV-based screening at 3-year intervals. If HPV is persistently positive or histology shows HSIL or persistent glandular abnormalities, people should stay in colposcopy and be managed per algorithms",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "Hysterectomy can be considered when post-treatment margins/ECC are persistently positive for AIS and/or fertility is not desired",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "All people discharged from colposcopy should have HPV-based screening at 12 months with their primary care provider",
+   "grade": "conditional, very low"
+  },
+  {
+   "text": "People referred with low-grade cytology who are HPV-positive (regardless of genotype) at 12-month screening with their primary care provider should be re-referred to colposcopy for the usual indications",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "People referred with high-grade cytology (untreated) should have two negative annual HPV tests in colposcopy with colposcopic findings that are normal or LSIL before they can be discharged to 12-month HPV-based screening with their primary care provider (conditional, low). If HPV remains negative at 12-month post-colposcopy screening, they may transition to HPV-based screening at 3-year intervals indefinitely. If HPV is positive at 12-month post-colposcopy screening, they should be re-referred to colposcopy for the usual indications",
+   "grade": "conditional, high"
+  },
+  {
+   "text": "Those under 25 should not have screening with HPV testing or cytology",
+   "grade": "strong, high"
+  },
+  {
+   "text": "When a CIN2 lesion is confirmed, and CIN3 is ruled out, conservative management may be undertaken when childbearing considerations outweigh the risk of invasive disease",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "Pregnant people should be evaluated by an experienced colposcopist",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "Pregnant people who are HR-HPV-positive with reflex normal or low-grade referral cytology (ASCUS or LSIL) should have HPV-based screening repeated 3 months post-partum (strong, moderate); pregnant people who are HR-HPV positive with reflex high-grade or glandular cytology (ASC-H, HSIL, AGC) should be seen in colposcopy within 4 weeks",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "Cervical biopsies are indicated when there is a concern for HSIL or cancer; adverse obstetrical outcomes of cervical biopsies are rare",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "Excisional procedures for biopsy-proven HSIL or AIS in pregnancy can be delayed until 8–12 weeks post-partum",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Biopsy-proven carcinoma in pregnancy should be referred urgently to gynecologic oncology",
+   "grade": "strong, high"
+  },
+  {
+   "text": "Colposcopy is recommended for all immunocompromised people who are HPV-positive, regardless of HPV genotype",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Menopausal people have higher rates of cervix cancer and unsatisfactory colposcopy. Consider ECC and larger excisions when indicated",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "Consider pre-treatment with vaginal estrogen for 6 weeks prior to colposcopy to increase the rates of a satisfactory exam in postmenopausal people",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Colposcopy providers should be aware of the barriers to access cervical cancer screening and colposcopy, including geographical, socioeconomic, cultural, physical, psychological, provider-related and system-related barriers",
+   "grade": "strong, low"
+  },
+  {
+   "text": "Every effort should be made to facilitate access to care for individuals from historically underserved populations, including people with mobility restrictions, obesity, members of the transgender community, immigrants, Indigenous peoples, people from rural communities and those with mental health disorders",
+   "grade": "strong, low"
+  }
+ ]
+}

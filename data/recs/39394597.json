@@ -1,0 +1,24 @@
+{
+ "pmid": "39394597",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11468362/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend pilot testing data collection instruments with appropriate testers (e.g., patients, clinicians) since rapid qualitative projects require focused and sometimes brief opportunities for data collection."
+  },
+  {
+   "text": "We recommend creating a training dataset (e.g., 2–3 transcripts) and examining (and potentially standardizing) the ways in which team members cross-reference the raw data."
+  },
+  {
+   "text": "We recommend that researchers write a concise summary immediately after data collection to provide an accessible and accurate window into that episode."
+  },
+  {
+   "text": "We strongly recommend calendar blocking for writing summaries at the conclusion of data collection episodes, unless transcripts will be used to prepare summaries in which case summaries can be completed as transcripts are received."
+  },
+  {
+   "text": "We recommend pausing, perhaps for a standardized time-period, between developing the initial summary and verifying the summary, to allow for reflection and learning."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "pmid": "37793979",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10555541/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "When selecting drugs, consider the presence of comorbidities (established atherosclerotic cardiovascular disease [eASCVD], heart failure [HF], and chronic kidney disease [CKD]), glucose-lowering efficacy, effects on body weight, risk of hypoglycemia, side effects, treatment acceptability, age, value of life pursued by patients, and cost",
+   "grade": "Expert opinion, General"
+  },
+  {
+   "text": "Insulin therapy is recommended for patients with severe hyperglycemia (HbA1c >9.0%) and hyperglycemic symptoms (polydipsia, polyuria, and weight loss)",
+   "grade": "Expert opinion, General"
+  },
+  {
+   "text": "Therefore, medication adherence should be evaluated regularly, and medication adjustment should not be delayed if necessary",
+   "grade": "Expert opinion, General"
+  },
+  {
+   "text": "BP should be measured at every clinic visit and at home",
+   "grade": "Expert opinion, General"
+  },
+  {
+   "text": "To evaluate the risk of CVD, serum lipid profiling (total cholesterol, high-density lipoprotein cholesterol [HDL-C], triglycerides, and low-density lipoprotein cholesterol [LDL-C]) should be performed at the time of the initial diagnosis of diabetes and at least once a year thereafter",
+   "grade": "Expert opinion, General"
+  },
+  {
+   "text": "To determine the LDL-C goal, comorbidities including past history of CVD, target organ damage (albuminuria, eGFR <60 mL/min/1.73 m 2, retinopathy, and LVH), major risk factors for CVD (age, family history of early-onset coronary artery disease, hypertension, smoking, and HDL-C <40 mg/dL), and duration of diabetes should be investigated first",
+   "grade": "Expert opinion, General"
+  },
+  {
+   "text": "All adults with T2DM should be evaluated for the presence of NAFLD",
+   "grade": "Expert opinion, General"
+  },
+  {
+   "text": "Alanine aminotransferase or abdominal ultrasonography should be performed as primary screening to evaluate NAFLD and exclude secondary causes",
+   "grade": "Expert opinion, General"
+  }
+ ]
+}

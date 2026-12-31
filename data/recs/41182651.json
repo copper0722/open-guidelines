@@ -1,0 +1,191 @@
+{
+ "pmid": "41182651",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790535/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Beyond PIK3CA mutations, other genetic alterations that can activate the phosphoinositide 3-kinase (PI3K)/activating receptor tyrosine kinases (AKT) pathway, such as those of AKT serine/threonine kinase 1 (AKT1) or phosphatase and tensin homolog (PTEN) genes, should be considered",
+   "grade": "I, B"
+  },
+  {
+   "text": "In addition, estrogen receptor 1 (ESR1) gene status should be assessed, so that the use of an oral selective estrogen receptor degrader (SERD) can be considered",
+   "grade": "I, A"
+  },
+  {
+   "text": "HER2-ultralow category may be evaluated in ER-positive ABC that shows minimal HER2 protein expression",
+   "grade": "I, B"
+  },
+  {
+   "text": "Next-generation sequencing (NGS) and circulating tumor DNA (ctDNA) genomic profiling tests could be considered to assist in identifying actionable alterations, such as PIK3CA, ESR1, BRCA1/2, and HER2 mutations, MSI-high status, elevated tumor mutational burden, and NTRK fusions/translocations",
+   "grade": "III, B"
+  },
+  {
+   "text": "Staging of metastatic disease should include thoracic and abdominal computed tomography (CT) and a bone scan [II, A]. 2-Deoxy-2-[fluorine-18] fluoro-D-glucose (¹⁸F-FDG) positron emission tomography (PET)-CT may be used instead of CT and bone scan [II, B]."
+  },
+  {
+   "text": "Tumor marker assessment may be useful, but changes in treatment lines should not be performed solely on findings of increases in these markers",
+   "grade": "II, C"
+  },
+  {
+   "text": "Central nervous system (CNS) screening in asymptomatic patients is not routinely recommended",
+   "grade": "V, C"
+  },
+  {
+   "text": "A biopsy of new metastatic disease or recurrence should be performed whenever possible, since discordance in ER, PR, and HER2 status between the primary tumor and metastatic tumors may occur",
+   "grade": "II, A"
+  },
+  {
+   "text": "Pre- and perimenopausal women should undergo ovarian function suppression or ablation and be treated as postmenopausal women",
+   "grade": "I, A"
+  },
+  {
+   "text": "Although no trial has assessed the preference of first- versus second-line CDK4/6i treatment, the general recommendation is to use them as soon as possible after diagnosis",
+   "grade": "II, C"
+  },
+  {
+   "text": "Hence, it seems reasonable to consider this combination after clinical stabilization or chemotherapy discontinuation due to toxicity for the few cases (e.g., visceral crisis) in whom chemotherapy has been delivered first",
+   "grade": "III, D"
+  },
+  {
+   "text": "In patients progressing on AI or within the first year after completion of adjuvant ET, treatment with CDK4/6i and fulvestrant is recommended",
+   "grade": "I, A"
+  },
+  {
+   "text": "However, in selected cases, particularly where there is a high tumor burden or when a rapid response is needed, combination treatment may be indicated",
+   "grade": "II, A"
+  },
+  {
+   "text": "Taxanes and anthracyclines should be considered in patients who have not received them in the neo/adjuvant setting",
+   "grade": "I, A"
+  },
+  {
+   "text": "In the HR-positive setting, for this specific population, treatment with a PARP inhibitor should be considered after first-line ET plus CDK4/6i",
+   "grade": "I, C"
+  },
+  {
+   "text": "Patients with PD-L1-positive tumors may benefit more from checkpoint inhibitor-based combinations than patients with other tumor types and, therefore, PD-L1 should be tested before first-line treatment is initiated",
+   "grade": "I, A"
+  },
+  {
+   "text": "Patients with metastatic TNBC who may be considered for treatment with a PARP inhibitor should undergo testing for germline BRCA1 and BRCA2 pathogenic or likely pathogenic mutations",
+   "grade": "I, B"
+  },
+  {
+   "text": "Other biomarkers, such as tumor mutational burden or deficient-mismatch repair/MSI-high, could be assessed in patients who are candidates for pembrolizumab, while NTRK fusions may be evaluated in those eligible for tyrosine receptor kinase inhibitors",
+   "grade": "III, B"
+  },
+  {
+   "text": "As a result, its use in clinical practice is now limited",
+   "grade": "II, A"
+  },
+  {
+   "text": "Therefore, it is considered the standard-of-care in this setting",
+   "grade": "I, A"
+  },
+  {
+   "text": "Therefore, sequential use of single-agent chemotherapy is preferred; hence, combination therapies should be reserved for patients with aggressive, symptomatic, or life-threatening disease",
+   "grade": "I, A"
+  },
+  {
+   "text": "Therefore, with the exception of conventional anthracyclines, chemotherapy should be administered until disease progression or unacceptable toxicity",
+   "grade": "I, B"
+  },
+  {
+   "text": "The TNT trial showed similar efficacy of carboplatin compared with docetaxel, and docetaxel should be also considered an option irrespective of gBRCAm status and previous exposure to anthracyclines and/or taxanes",
+   "grade": "I, A"
+  },
+  {
+   "text": "Bevacizumab improves PFS and objective response rate (ORR) but not OS when combined with taxanes or capecitabine in HER2-negative ABC patients and may be considered for patients with visceral crisis or high symptomatic disease",
+   "grade": "I, C"
+  },
+  {
+   "text": "Maintenance therapy with bevacizumab plus capecitabine after induction first-line treatment with bevacizumab plus docetaxel improves PFS and OS for HER2-negative ABC patients compared with bevacizumab alone and may be considered for selected cases",
+   "grade": "I, C"
+  },
+  {
+   "text": "Based on these results, SG should be considered the preferred treatment after anthracyclines and taxanes",
+   "grade": "I, A"
+  },
+  {
+   "text": "For patients with metastatic HER2-positive breast cancer, anti-HER2-directed therapy should be included in the treatment regimen",
+   "grade": "I, A"
+  },
+  {
+   "text": "In patients with contraindications to taxanes, vinorelbine may be considered as an alternative option",
+   "grade": "III, C"
+  },
+  {
+   "text": "Overall, the efficacy with these combinations seems inferior to that reached with chemotherapy plus anti-HER therapy and their use should be limited to low-risk or unfit patients",
+   "grade": "II, B"
+  },
+  {
+   "text": "For patients who progress ≥ 6 months after the completion of adjuvant therapy, the most accepted recommendation is trastuzumab plus pertuzumab in combination with a taxane, rather than other agents",
+   "grade": "I, A"
+  },
+  {
+   "text": "Patients with advanced HER2-positive breast cancer who have been treated with two or more lines of anti-HER2 therapy may benefit from a third or further line of such treatment",
+   "grade": "I, A"
+  },
+  {
+   "text": "Therefore, tucatinib–trastuzumab–capecitabine may be a good option for patients previously treated with T-DM1 and/or T-DXd",
+   "grade": "II, B"
+  },
+  {
+   "text": "The optimal number of lines of anti-HER2 therapy for ABC is currently unknown, although available data suggest that benefits are maintained in the third line and beyond",
+   "grade": "II, B"
+  },
+  {
+   "text": "Patients with BRCA-mutated HR-positive ABC who have experienced disease progression during or after one prior line of ET and who are no longer candidates for further ET, due to endocrine resistance or exhaustion, should be considered for palliative chemotherapy",
+   "grade": "I, A"
+  },
+  {
+   "text": "In platinum-naïve patients with gBRCAm TNBC, platinum chemotherapy is preferred to taxanes, based on the results of the phase 3 TNT trial, which compared first-line carboplatin to docetaxel",
+   "grade": "I, A"
+  },
+  {
+   "text": "Patients with HR-positive gBRCAm advanced disease should receive first-line ET with CDK4/6i and consider PARP inhibitor beyond progression",
+   "grade": "I, A"
+  },
+  {
+   "text": "However, routine CNS disease screening is not recommended currently in the absence of signs/symptoms",
+   "grade": "III, C"
+  },
+  {
+   "text": "Whole brain radiation therapy may be considered for patients with numerous brain metastases (> 10) and poor performance status [II, B]; hippocampus-sparing radiation therapy is a preferred strategy to decrease neurocognitive impairment [II, B]."
+  },
+  {
+   "text": "In patients who have new brain metastases and controlled systemic disease, maintenance systemic therapy using the same anti-HER2 regimen can be considered",
+   "grade": "II, B"
+  },
+  {
+   "text": "In those with new brain metastases who have progressive systemic disease, HER2-targeted therapy should be provided according to the algorithms for the treatment of HER2-positive ABC",
+   "grade": "I, B"
+  },
+  {
+   "text": "T-DXd may also considered, particularly if systemic progression is a clinical issue",
+   "grade": "II, C"
+  },
+  {
+   "text": "Bevacizumab can improve CNS response and may be an option, particularly in TNBC",
+   "grade": "III, C"
+  },
+  {
+   "text": "The standard-of-care for oligometastatic disease in breast cancer is systemic therapy, but given the likelihood of limited tumor burden, patients may benefit from the use of locoregional therapies, including surgical excision, radiofrequency, and stereotactic body radiotherapy (SBRT)",
+   "grade": "II, B"
+  },
+  {
+   "text": "However, selected patients with oligometastatic disease may be offered a multimodal approach with curative intent, including local therapy to all known metastases, if it can be safely accomplished and a multidisciplinary team is involved",
+   "grade": "III, C"
+  },
+  {
+   "text": "Since luminal B-like/HER2-negative invasive ductal carcinoma is the most frequent subtype occurring in males, both AIs (concurrently to gonadotropin-releasing hormone analogs or orchidectomy) or fulvestrant should be recommended as front-line, except in cases of visceral crisis or rapidly progressive disease",
+   "grade": "III, B"
+  },
+  {
+   "text": "In addition to receiving the best antineoplastic treatment along with the appropriate measures to avoid therapy-associated toxicity, patients should be offered optimal symptom control, and psychological, social, and spiritual support",
+   "grade": "II, A"
+  }
+ ]
+}

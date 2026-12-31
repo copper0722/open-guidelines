@@ -1,0 +1,21 @@
+{
+ "pmid": "39387873",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914302/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Optimal imaging and treatment planning: For supporting the suspected diagnosis, accurate staging, and therapy monitoring of neuroendocrine neoplasms, SSR-PET/CT with DOTA-conjugated somatostatin analogs should be utilized, especially due to its reference standard status for imaging well-differentiated NET and its role in determining eligibility for peptide receptor radionuclide therapy (PRRT) in advanced inoperable tumors with significant receptor overexpression",
+   "grade": "level of evidence: high"
+  },
+  {
+   "text": "SSR-PET/CT for initial and re-staging: SSR-PET/CT should be the imaging method of choice in every NET G1 or G2, with few exceptions, and should be considered for re-staging after both potentially curative and non-curative surgeries, as it is crucial in complementing conventional imaging methods and ensuring comprehensive diagnosis and treatment planning",
+   "grade": "level of evidence: high"
+  },
+  {
+   "text": "Follow-up interval: Recommended follow-up intervals (CT, MRI, or PET/CT) are 6–12 months for patients with NET G1 and NET G2 after complete resection or for those with residual tumors and a low Ki-67 index (< 5%), depending on the primary tumor site. For tumors with a high proliferation rate in NET G2 (Ki-67 > 5%) and neuroendocrine carcinomas (G3), more frequent follow-up examinations every 2 to 3 months are appropriate. Similar intervals apply to advanced metastatic disease",
+   "grade": "level of evidence: high"
+  }
+ ]
+}

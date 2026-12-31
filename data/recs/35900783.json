@@ -1,0 +1,143 @@
+{
+ "pmid": "35900783",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9513650/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Care for CYP with suspected or proven DTC in an age-appropriate tertiary centre linked to a paediatric or teenage and young adult oncology centre. A designated specialist clinician who has expertise in the investigation and treatment of patients with thyroid cancer should coordinate multidisciplinary care (endocrinology, surgery and oncology)",
+   "grade": "Strong Recommendation, Delphi Consensus 100%"
+  },
+  {
+   "text": "Clinicians should have a higher index of suspicion for DTC in CYP with a history of prior head and neck irradiation or family history of DTC (see Recommendation 10) (Strong Recommendation, Very Low-Quality Evidence, Delphi Consensus 100%)"
+  },
+  {
+   "text": "5. Consider testing thyroid function in CYP presenting with a thyroid nodule or enlargement",
+   "grade": "Moderate Recommendation, Low-Quality Evidence, GDG Consensus"
+  },
+  {
+   "text": "6. Consider measurement of thyroid autoantibodies in CYP with thyroid enlargement, including those undergoing investigation for a thyroid malignancy",
+   "grade": "Moderate Recommendation, Delphi Consensus 73%"
+  },
+  {
+   "text": "12. Report neck US using the U1–U5 US reporting system as recommended by the British Thyroid Association",
+   "grade": "Strong Recommendation, Moderate Quality Evidence, GDG Consensus"
+  },
+  {
+   "text": "13. Use US-guidance in CYP undergoing fine-needle aspiration (FNA) for the investigation of DTC",
+   "grade": "Strong Recommendation, High-Quality Evidence"
+  },
+  {
+   "text": "14. Offer sedation or general anaesthesia if FNA is required, depending on the needs of the individual child",
+   "grade": "Moderate Recommendation, Low-Quality Evidence, GDG Consensus"
+  },
+  {
+   "text": "16. Report cytology samples using the Thy 1–5 grading system. Thyroid cytology must be reported by a cytopathologist with expertise in thyroid disease",
+   "grade": "Strong Recommendation, Delphi Consensus 93%"
+  },
+  {
+   "text": "17. Consider diagnostic hemi-thyroidectomy in CYP if there is a discrepancy between clinical and/or radiological features and cytology",
+   "grade": "Moderate Recommendation, Delphi Consensus 71%"
+  },
+  {
+   "text": "18. Consider the use of MRI neck with contrast prior to surgery in CYP with known DTC with evidence of local invasion or lymph node metastases",
+   "grade": "Moderate Recommendation, Low-Quality Evidence, GDG Consensus"
+  },
+  {
+   "text": "19. Consider the use of pre-operative laryngoscopy to assess vocal cord function in CYP with DTC who have voice symptoms or extra-thyroidal disease or who have had previous neck surgery",
+   "grade": "Moderate Recommendation, Moderate Quality Evidence"
+  },
+  {
+   "text": "20. Surgery in CYP with DTC must be undertaken by a high-volume thyroid surgeon (>30 cervical endocrine procedures per year in adults and children) with collaborative care between adult and paediatric surgeons",
+   "grade": "Strong Recommendation, Moderate Quality Evidence, GDG Consensus"
+  },
+  {
+   "text": "21. The surgical team must be led by a thyroid MDT nominated all-age thyroid surgeon (with paediatric, adolescent and adult experience)",
+   "grade": "Strong Recommendation, Delphi Consensus 88%"
+  },
+  {
+   "text": "24. Offer total thyroidectomy for surgical management of CYP with cytologically proven DTC",
+   "grade": "Moderate Recommendation, Moderate Quality Evidence"
+  },
+  {
+   "text": "26. Consider selective lymphadenectomy of the lateral compartment in CYP with DTC with confirmed lateral neck node metastases",
+   "grade": "Moderate Recommendation, Moderate-Quality Evidence"
+  },
+  {
+   "text": "27. Consider prophylactic central neck node dissection in CYP with Papillary Thyroid Carcinoma (PTC), particularly those with multifocal disease",
+   "grade": "Moderate Recommendation, Moderate Quality Evidence"
+  },
+  {
+   "text": "28. Do not consider prophylactic lateral neck lymphadenectomy in CYP with DTC",
+   "grade": "Moderate Recommendation, Low-Moderate Quality Evidence"
+  },
+  {
+   "text": "34. Do not routinely use molecular genetic pathology testing (DNA/RNA tests looking for specific tumour mutations) in the assessment of histopathology samples for diagnostic purposes",
+   "grade": "Strong Recommendation, Delphi Consensus 93%"
+  },
+  {
+   "text": "36. Consider recording a prognostic score (TNM) for CYP with DTC in the MDT",
+   "grade": "Moderate Recommendation, Delphi Consensus 73%"
+  },
+  {
+   "text": "39. Radioiodine must be prescribed and administered by professionals experienced in the dosing and administration of radioiodine in CYP",
+   "grade": "Strong Recommendation, High-Quality Evidence"
+  },
+  {
+   "text": "41. Consider adjustment of the radioiodine activity for thyroid ablation and therapy based on the size of the CYP",
+   "grade": "Moderate recommendation, Low-Quality Evidence, Delphi Consensus 78%"
+  },
+  {
+   "text": "43. Consider fertility preservation with post-pubertal CYP if they are likely to receive more than two administrations of radioiodine (including the ablation administration)",
+   "grade": "Moderate Recommendation, Delphi Consensus 75%"
+  },
+  {
+   "text": "44. Consider preparing CYP for radioactive iodine (RRA or therapy) with either thyroid hormone withdrawal or recombinant thyroid stimulating hormone",
+   "grade": "Moderate Recommendation, Moderate-Quality Evidence"
+  },
+  {
+   "text": "45. Advise a low-iodine diet prior to radioiodine treatment in CYP with DTC",
+   "grade": "Strong Recommendation, High-Quality Evidence, Delphi Consensus 100%"
+  },
+  {
+   "text": "48. Perform a dynamic risk assessment following RRA. Use this to guide further management and ongoing follow-up",
+   "grade": "Strong Recommendation, High-Quality Evidence"
+  },
+  {
+   "text": "49. Use neck US as the first-line imaging modality for post-operative follow-up of CYP with DTC",
+   "grade": "Strong Recommendation, Moderate-Quality Evidence, GDG Consensus"
+  },
+  {
+   "text": "51. Use the baseline risk grouping and subsequent dynamic risk stratification to determine the frequency and duration of follow-up",
+   "grade": "Strong Recommendation, Moderate-Quality Evidence, GDG Consensus"
+  },
+  {
+   "text": "52. Use serial thyroglobulin measurement with additional imaging if required to monitor CYP with DTC",
+   "grade": "Strong Recommendation, Moderate-Quality Evidence, GDG Consensus"
+  },
+  {
+   "text": "53. Consider further surgical resection for persistent local structural disease",
+   "grade": "Moderate Recommendation, GDG Consensus"
+  },
+  {
+   "text": "54. Consider therapeutic radioiodine after further surgical resection",
+   "grade": "Moderate Recommendation, Moderate-Quality Evidence"
+  },
+  {
+   "text": "56. Consider chest imaging (chest X-ray or chest CT) in patients with high-risk disease or those with evidence of persistent or recurrent disease to diagnose and monitor metastatic lung disease",
+   "grade": "Moderate Recommendation, Moderate-Quality Evidence"
+  },
+  {
+   "text": "57. Consider the use of palliative targeted therapy in CYP with progressing radioiodine refractory DTC",
+   "grade": "Moderate Recommendation, Moderate-Quality Evidence"
+  },
+  {
+   "text": "58. Consider the use of external beam radiotherapy for symptom control in the palliative setting",
+   "grade": "Moderate Recommendation, Low-Quality Evidence, Delphi Consensus 73%"
+  },
+  {
+   "text": "We also recommend treatment at a high-volume tertiary centre where technologies and expertise can be most easily accessed, and the process streamlined with regards to ease of decision making and patient flow."
+  }
+ ]
+}

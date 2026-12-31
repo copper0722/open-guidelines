@@ -1,0 +1,129 @@
+{
+ "pmid": "37131020",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203028/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that continuous invasive arterial blood pressure monitoring is used to confirm of permanent cessation of circulation for patients who are potential organ donors undergoing DCC",
+   "grade": "strong recommendation, moderate certainty in evidence"
+  },
+  {
+   "text": "We suggest that continuous electrocardiogram (ECG) monitoring be used to confirm of permanent cessation of circulation in situations where the use of invasive arterial blood pressure monitoring is not possible for patients who are potential organ donors undergoing DCC",
+   "grade": "weak recommendation, moderate certainty in evidence"
+  },
+  {
+   "text": "We recommend that an arterial pulse pressure ≤ 5 mm Hg and within the error of measurement of clinical monitoring equipment is used to confirm permanent cessation of circulation for patients with an indwelling arterial cathether who are potential organ donors undergoing DCC",
+   "grade": "strong recommendation, very low certainty in evidence"
+  },
+  {
+   "text": "We recommend that a minimum of five minutes of observation time is used to confirm permanent cessation of circulation for patients who are potential organ donors undergoing controlled donation after DCC",
+   "grade": "strong recommendation, moderate certainty in evidence"
+  },
+  {
+   "text": "We recommend that a minimum of ten minutes of observation time is used to confirm permanent cessation of circulation for patients who are potential organ donors undergoing uncontrolled donation after DCC",
+   "grade": "strong recommendation, low certainty in evidence"
+  },
+  {
+   "text": "We suggest delaying the clinical assessment for at least 48 hr from the time of return of spontaneous circulation post-cardiac arrest for patients with hypoxic-ischemic injury who do not have imaging evidence consistent with devastating brain injury undergoing DNC",
+   "grade": "weak recommendation, low certainty in evidence"
+  },
+  {
+   "text": "We suggest ensuring a core body temperature of ≥ 36 °C for patients undergoing DNC",
+   "grade": "weak recommendation, very low certainty in evidence"
+  },
+  {
+   "text": "We suggest using either quantitative pupillometry or clinical pupil assessment for patients undergoing DNC",
+   "grade": "weak recommendation, low certainty in evidence"
+  },
+  {
+   "text": "We recommend against the addition of oculocephalic reflex testing to vestibulo-ocular reflex testing as part of the clinical assessment for patients undergoing DNC",
+   "grade": "strong recommendation, moderate certainty in evidence"
+  },
+  {
+   "text": "We recommend that one complete clinical assessment is sufficient for patients one year of age or older who are undergoing DNC",
+   "grade": "strong recommendation, moderate certainty in evidence"
+  },
+  {
+   "text": "We suggest two complete clinical assessments separated in time are sufficient for patients less than one-year corrected gestational age who are undergoing DNC",
+   "grade": "weak recommendation, very low certainty in evidence"
+  },
+  {
+   "text": "We suggest using an arterial CO2 partial pressure (PaCO2) threshold of ≥ 60 mm Hg (and ≥ 20 mm Hg above baseline) when performing apnea testing for patients undergoing DNC",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We suggest using either positive pressure (continuous positive airway pressure) or passive oxygenation when performing the apnea test for patients undergoing DNC",
+   "grade": "weak recommendation, low certainty in evidence"
+  },
+  {
+   "text": "We suggest using exogenously administered CO2 for patients undergoing DNC who have a high pre-test probability for cardiorespiratory instability that could prevent successful completion of the apnea test or who fail to complete the apnea test because of cardiorespiratory instability",
+   "grade": "weak recommendation, low certainty in evidence"
+  },
+  {
+   "text": "We suggest performing computed tomography (CT) perfusion, CT angiography, transcranial Doppler, or a radionuclide brain perfusion study employing a lipophilic radiopharmaceutical (with or without tomographic imaging) in adult patients who require ancillary investigation for DNC",
+   "grade": "weak recommendation, very low to moderate certainty in evidence"
+  },
+  {
+   "text": "We suggest against performing electroencephalography (EEG), brainstem auditory evoked potentials (BAEP), somatosensory evoked potentials (SSEP), a radionuclide brain flow only study employing a lipophobic radiopharmaceutical, four-vessel cerebral angiography, or magnetic resonance imaging in adult patients who require ancillary investigation for DNC",
+   "grade": "weak recommendation, very low certainty in evidence"
+  },
+  {
+   "text": "We suggest performing a radionuclide brain perfusion study employing a lipophilic radiopharmaceutical such as 99mTc-hexamethyl propylenamine oxime (HMPAO) or equivalent (which incorporates both a flow and parenchymal phase) with or without tomographic imaging in pediatric patients who require ancillary investigation for DNC",
+   "grade": "weak recommendation, low certainty in evidence"
+  },
+  {
+   "text": "We suggest performing a radionuclide brain flow study employing a lipophobic radiopharmaceutical such as 99mTc-diethylene-triamine-pentaacetate acid (DTPA), 99mTc-glucoheptonate (GHA), 99mTc-technetium-pertechnetate, or equivalent (which incorporate only a flow phase) when a study employing a lipophilic radiopharmaceutical cannot be performed, in pediatric patients who require ancillary investigation for DNC",
+   "grade": "weak recommendation, low certainty in evidence"
+  },
+  {
+   "text": "We suggest against performing EEG, transcranial Doppler, BAEP, SSEP, computer tomography (CT) angiography, and four-vessel angiography in pediatric patients who require ancillary investigation for DNC",
+   "grade": "weak recommendation, very low certainty in evidence"
+  },
+  {
+   "text": "We suggest against performing ancillary investigation in infants under two months corrected gestational age who require ancillary investigation for DNC",
+   "grade": "weak recommendation, very low certainty in evidence"
+  },
+  {
+   "text": "Fulfillment of all phases of death determination must be clearly documented by the most responsible physician in the patient’s medical record",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "A standardized checklist should be used for death determination and documentation",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Any clinician participating in death determination must have the requisite skills, training, and knowledge of death determination processes and procedures",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Where appropriate, assessment for DNC should be made in all persons with devastating brain injuries who are suspected to meet these criteria, regardless of organ donation potential",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "The cause of devastating brain injury should be supported by neuroimaging evidence consistent with the established cause",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Both clinicians determining death must not have an association or active involvement in transplant procedures, organ allocation, or care of the intended transplant recipients",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "For CT perfusion, radiologists should have requisite training in performance and interpretation of this investigation",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Physicians supervising and interpreting radionuclide ancillary investigation for DNC should be residency trained in nuclear medicine with experience in the performance and interpretation of the specific examination being conducted",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Physicians supervising and interpreting transcranial Doppler testing for DNC should be adequately trained in neurosonography with experience in the performance and interpretation of the specific examination being conducted",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "A multidisciplinary support team (e.g., nurses, social workers, psychologists, spiritual care advisors, religious officials, and donor coordinators where applicable) should be included in care discussions as early as possible when it is suspected that a patient may progress to death",
+   "grade": "good practice statement"
+  }
+ ]
+}

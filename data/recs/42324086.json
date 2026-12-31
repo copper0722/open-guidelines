@@ -1,0 +1,75 @@
+{
+ "pmid": "42324086",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13441402/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "It is recommended that the less standardized tests (semi‐open, open, strip and scratch patch test) are undertaken only by clinicians experienced in patch testing who fully understand the potential hazards of the applied substances/products (95.2%)."
+  },
+  {
+   "text": "It is recommended that the products' composition is assessed by reading safety data sheets, ingredient lists, information from the manufacturer and other data. (100%)."
+  },
+  {
+   "text": "It is recommended to test individual components of the patients' own products separately if possible (95.2%)."
+  },
+  {
+   "text": "It is recommended to check the pH, if necessary, and adjust to 4–9 before testing (95.2%)."
+  },
+  {
+   "text": "It is recommended that the test concentration of any individual ingredient in a product to be tested does not exceed the recommended test concentration for this substance (100%)."
+  },
+  {
+   "text": "It is recommended to usually test leave‐on cosmetic preparations, protective creams and topical medicaments ‘as is’, unless the composition indicates otherwise (95.2%)."
+  },
+  {
+   "text": "It is suggested to usually test rinse‐off cosmetic products such as liquid soap, shampoos and shower gels at concentrations of 1%–10% in aq./pet. unless the composition indicates otherwise (90.5%)."
+  },
+  {
+   "text": "It is recommended to test suitable solid materials which had come into contact with the patient's skin ‘as is’ (91.7%)."
+  },
+  {
+   "text": "It is recommended that the appropriately qualified physician always assesses whether a morphologically positive patch test (contact allergy) is of current, past or unknown relevance, or is attributable to cross‐reactivity (100%)."
+  },
+  {
+   "text": "It is recommended that for relevance assessment, exposures at home, at work, and during recreational activities are addressed (100%)."
+  },
+  {
+   "text": "It is recommended, in the case of unknown relevance of a positive patch test reaction, to re‐evaluate the history and exposures, to repeat the clinical examination, and to consider additional tests (e.g., ROATs, use tests, spot tests, chemical analyses and worksite visits) where indicated (100%)."
+  },
+  {
+   "text": "It is recommended in case of a strong suspicion of ACD to patch test also patients under immunosuppressive therapy (100%)."
+  },
+  {
+   "text": "It is recommended to patch test before starting a systemic therapy, if possible, because patch testing under immunosuppressive therapy may result in false‐negative reactions (100%)."
+  },
+  {
+   "text": "It is recommended to avoid topical corticosteroids and calcineurin inhibitors on the test area for 7–14 days (depending on potency and cumulative dose) preceding the patch test (100%)."
+  },
+  {
+   "text": "It is recommended to discuss all positive patch test results and explain allergen names, synonyms, cross‐reactors and typical exposure sources (100%)."
+  },
+  {
+   "text": "It is recommended to demonstrate reading of labels of cosmetics products (INCI),a detergents (INCI),a medicines (INN),b and chemical products (CAS),c and explain ROATd and use testing, where indicated (100%)."
+  },
+  {
+   "text": "It is recommended to provide concise written and oral information, for example, using the ‘teach‐back’ method (95.2%)."
+  },
+  {
+   "text": "It is suggested to support patients with additional tools like an allergy card, spot tests and safe product databases (100%)."
+  },
+  {
+   "text": "It is recommended to provide information on skin protection, including correct glove use (100%)."
+  },
+  {
+   "text": "It is suggested to inform patients about hidden, undeclared or mislabelled allergens and to debunk myths around ‘natural’ or ‘hypoallergenic’ claims (95.2%)."
+  },
+  {
+   "text": "It is recommended to emphasize the role of other factors in chronic dermatitis such as irritants or atopy, if present, and to reinforce skincare and protection measures (100%)."
+  },
+  {
+   "text": "It is recommended to consider, if avoidance fails, for example, overlooked exposures, additional allergens or alternative diagnoses upon follow‐up (100%)."
+  }
+ ]
+}

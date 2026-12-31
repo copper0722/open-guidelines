@@ -1,0 +1,67 @@
+{
+ "pmid": "39615406",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11648200/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In the presence of a solitary metastatic site on imaging studies, efforts should be made to obtain a cytological or histological confirmation of stage IV disease",
+   "grade": "IV, A"
+  },
+  {
+   "text": "FDG–PET–CT and brain imaging are recommended in patients suspectedof havingoligometastatic disease [IV, A]. In the presence of a solitary metastatic site on imaging studies, effortsmight be consideredto obtain a cytological or histological confirmation of stage IV disease [IV,B; consensus = 100%]."
+  },
+  {
+   "text": "For oligometastatic diseasewith the suspicion of mediastinal lymph node involvement, mediastinal disease should be pathologically proven if this potentially impacts the treatment plan",
+   "grade": "IV, A; consensus = 100%"
+  },
+  {
+   "text": "Patients with T790M-positive resistance should receivethird-generation EGFR TKIs (such asosimertinib)[I, A; ESMO-MCBS v 1.1 score: 4; ESCAT: I-A]as second-line therapy, whereas T790M-negative resistancemightbe treated with platinum-based ChT [III, A].Third-generation EGFR TKIs (such as osimertinib) can be considered in the case of brain-only progression [III, B; consensus = 100%]."
+  },
+  {
+   "text": "Genomic analysis byplasma- or tissue-basedNGSmight be considered fora patient who develops resistance to a third-generation TKI(such as osimertinib)",
+   "grade": "III, C; consensus = 100%"
+  },
+  {
+   "text": "The combination ofplatinum plus paclitaxel/pemetrexed ChT with an anti-PD-(L)1 and bevacizumab/biosimilarmay be considered as a treatment option for patientsfollowingEGFR TKI failure, no contraindication for ICIs and anti-angiogenic agent",
+   "grade": "III, B;for carboplatin-paclitaxel-atezolizumab-bevacizumabESMO-MCBS v1.1 score: 3; consensus = 100%"
+  },
+  {
+   "text": "Single-agent ICIs may be considered as a treatment option only after progression on EGFR TKIs and ChT",
+   "grade": "IV, C; consensus = 100%"
+  },
+  {
+   "text": "Patients should be treated in the first-line setting with alectinib, brigatinib, ensartinibor lorlatinib [I, A; ESMO-MCBS v1.1 score: 4; ESCAT: I-A]. These options are preferred over crizotinib or ceritinib [I, B; ESMO-MCBS v1.1 score: 4; ESCAT: I-A; consensus = 100%]."
+  },
+  {
+   "text": "Genomic analysis by plasma- or tissue-based NGS might be considered for a patient who develops resistance to a second- or third-generation ALK TKI",
+   "grade": "III, C; consensus = 100%"
+  },
+  {
+   "text": "If patients have received BRAF-MEK inhibition in the first-line setting, they may be offered platinum-based ChT with or without immunotherapy in the second-line setting, regardless of their smoking history[IV, A]. For patients with a smoking history, immunotherapy with or without ChT should be considered as per the ESMO clinical practice guideline (CPG) on non-oncogene-addicted mNSCLC [IV, B; consensus = 100%]."
+  },
+  {
+   "text": "Treatment with selpercatinib is recommended as first-line therapy for patients with RET fusion-positive NSCLC",
+   "grade": "I, A; ESMO-MCBS v1.1 score: 3; ESCAT: I-C; consensus = 100%"
+  },
+  {
+   "text": "Platinum-doublet ChT with or without ICIs is recommended as first-line therapy for patients with a MET amplificationorHER2 mutation",
+   "grade": "IV, B; consensus = 100%"
+  },
+  {
+   "text": "Ifpatients have received a MET-specific inhibitorin the first-linesetting,they may be offeredplatinum-basedChT with or withoutimmunotherapy in the second-line setting, regardless of smoking history [IV, A]. For patients with a smoking history, immunotherapy with or without ChT should be considered as per the ESMO CPG on non-oncogene-addicted mNSCLC [IV, B; consensus = 100%]."
+  },
+  {
+   "text": "Platinum-doublet ChT can be given to patients with KRAS G12C-mutated NSCLC and progression on first-line ICI monotherapy",
+   "grade": "III, A; consensus = 100%"
+  },
+  {
+   "text": "Amivantamabcombined with platinum-based ChTis recommended forthetreatment of EGFR exon 20 insertion-mutated NSCLCin the first-line setting [I, A; ESMO-MCBS v1.1 score: 3; ESCAT: I-B] or in the second- or later-line settings[III, B; ESMO-MCBS v1.1 score: 3; ESCAT: I-B]."
+  },
+  {
+   "text": "Mobocertinib can be given as treatment of EGFR exon 20 insertion-mutated NSCLC failing prior therapy",
+   "grade": "III, C; ESMO-MCBS v1.1 score: 2; ESCAT: I-B; FDA approved, not EMA approved"
+  }
+ ]
+}

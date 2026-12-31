@@ -1,0 +1,103 @@
+{
+ "pmid": "42660571",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13542233/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Antiviral therapy is recommended in all patients with active HBV who are diagnosed with HCC particularly those undergoing curative and/or systemic therapy.",
+   "grade": "II, A; consensus = 100%"
+  },
+  {
+   "text": "Liquid biopsy and analysis of ctDNA cannot be recommended for HCC surveillance in routine clinical practice. Its use should be limited to research protocols or investigational use, particularly where validated platforms exist.",
+   "grade": "IV, D"
+  },
+  {
+   "text": "Diagnostic work-up for HCC should include history, clinical examination, laboratory analysis, and imaging [III, A]. Tumour biopsy should be considered, particularly in patients where liver-directed therapy and/or systemic therapy are planned [III, A; consensus = 100%]."
+  },
+  {
+   "text": "An HCC diagnosis should be based on contrast-enhanced imaging findings and/or histological analysis",
+   "grade": "III, A; consensus = 100%"
+  },
+  {
+   "text": "For diagnosis by CT or MRI in patients at high risk for HCC, imaging features including tumour size, non-rim APHE, non-peripheral washout, enhancing capsule and tumour growth can be combined",
+   "grade": "IV, B; consensus = 100%"
+  },
+  {
+   "text": "In patients with advanced HCC, histopathological diagnosis of HCC is recommended before initiating systemic therapy",
+   "grade": "III, A; consensus = 100%"
+  },
+  {
+   "text": "Liquid biopsy and analysis of ctDNA cannot be recommended in routine clinical practice for the diagnosis of HCC",
+   "grade": "IV, D; consensus = 100%"
+  },
+  {
+   "text": "HCC staging is recommended for optimal therapy planning and should include assessment of tumour extent, liver function, portal hypertension, AFP, and PS",
+   "grade": "III, A; consensus = 100%"
+  },
+  {
+   "text": "Portal hypertension should be assessed according to the Baveno VII criteria by noninvasive methods [III, A]. Invasive methods may be considered when noninvasive results are inconclusive or when precise measurement will alter management [III, A; consensus = 100%]."
+  },
+  {
+   "text": "BCLC is the recommended staging system for prognostic prediction and treatment allocation [IV, A]. In certain Asian regions, alternative validated staging systems may be used for prognostic predication and treatment allocation [IV, A; consensus = 100%]."
+  },
+  {
+   "text": "Liver resection is recommended for patients with a single tumour >2 cm and no evidence of portal hypertension (BCLC 0 to A)",
+   "grade": "II, A; consensus = 100%"
+  },
+  {
+   "text": "Liver resection can be considered as an option in selected patients with intermediate-stage HCC",
+   "grade": "II, A; consensus = 100%"
+  },
+  {
+   "text": "For a solitary tumour <3 cm or up to three tumours (≤3 cm) (BCLC A), MWA or RFA is recommended in patients for whom surgery is not suitable, or as a bridge to OLT [II, B]. For solitary tumours measuring 3-5 cm, combination approaches such as thermal ablation plus TACE may be considered, depending on tumour characteristics, liver function, and local expertise [II, B; consensus = 100%]."
+  },
+  {
+   "text": "Adjuvant anticancer therapy is not recommended following OLT",
+   "grade": "IV, E; consensus = 100%"
+  },
+  {
+   "text": "UCSF criteria can also be considered in patients with HCC beyond the Milan criteria",
+   "grade": "III, B; consensus = 100%"
+  },
+  {
+   "text": "When a prolonged waiting time (>3 months) is anticipated, patients can be offered local HDR brachytherapy, SBRT, TACE, TARE or thermal ablation as a bridge to OLT [III, B]. TARE is recommended over TACE for small tumours in patients waiting for OLT [II, A; consensus = 100%]."
+  },
+  {
+   "text": "OLT can be considered in transplant-eligible patients with liver-limited disease following downstaging with systemic therapy, including ICIs, although there may be a higher risk of acute rejection with shorter time since last dose",
+   "grade": "IV, C; consensus = 100%"
+  },
+  {
+   "text": "Switching to mTOR inhibitors cannot be routinely recommended in patients undergoing OLT for HCC",
+   "grade": "I, D; consensus = 100%"
+  },
+  {
+   "text": "In early-stage HCC, SBRT, proton therapy and image-guided HDR brachytherapy can be considered as alternatives to thermal ablation for tumours that are not well-suited for or are recurrent following thermal ablation (BCLC A)",
+   "grade": "II, B; consensus = 100%"
+  },
+  {
+   "text": "TACE combined with an immunotherapy plus anti-angiogenic-based combination, such as atezolizumab–bevacizumab, durvalumab–bevacizumab or pembrolizumab–lenvatinib may be considered in patients with intermediate-stage HCC (BCLC B), but the long-term benefit has not been established [I, C; not EMA or FDA approved; consensus = 100%]."
+  },
+  {
+   "text": "The combination of TACE with lenvatinib can be considered if the combination of immunotherapy plus an antiangiogenic agent is not feasible",
+   "grade": "II, C; consensus = 100%"
+  },
+  {
+   "text": "Sorafenib may be considered after first-line lenvatinib",
+   "grade": "IV, C; consensus = 100%"
+  },
+  {
+   "text": "Major pathological response may be considered as the primary endpoint for phase II studies in the neoadjuvant setting, with OS as a secondary endpoint",
+   "grade": "III, B; consensus = 100%"
+  },
+  {
+   "text": "EFS may be considered as the primary endpoint for phase III studies in the neoadjuvant setting, with major pathological response and OS as secondary endpoints",
+   "grade": "V, A; consensus = 100%"
+  },
+  {
+   "text": "RFS may be considered as the primary endpoint for RCTs in the adjuvant setting, with OS as a co-primary or secondary endpoint",
+   "grade": "V, A; consensus = 100%"
+  }
+ ]
+}

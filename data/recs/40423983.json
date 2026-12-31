@@ -1,0 +1,101 @@
+{
+ "pmid": "40423983",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12235321/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For pediatric patients with symptomatic deep vein thrombosis (DVT) or pulmonary embolism (PE), the ASH/ISTH guideline panel suggests using anticoagulation rather than no anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with clinically unsuspected (previously termed asymptomatic) DVT or PE, the ASH/ISTH guideline panel suggests either using anticoagulation or no anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with unprovoked DVT or PE, the ASH/ISTH guideline panel suggests using anticoagulation for 6 to 12 months rather than indefinite anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with cerebral sinus venous thrombosis (CSVT) with and without hemorrhage secondary to venous congestion, the ASH/ISTH guideline panel suggests using anticoagulation rather than no anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence based on pediatric data ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with CSVT, the ASH/ISTH guideline panel suggests using anticoagulation alone rather than thrombolysis followed by anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For neonates and pediatric patients with right atrial thrombosis (RAT), the ASH/ISTH guideline panel suggests anticoagulation rather than no anticoagulation for patients with high-risk features and low perceived risk of bleeding",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For neonates and pediatric patients with RAT and the absence of high-risk features or with unacceptable perceived risk of bleeding, the ASH/ISTH guideline panel suggests no anticoagulation over anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For neonates and pediatric patients with RAT requiring antithrombotic treatment, the ASH/ISTH guideline panel suggests using anticoagulation alone over thrombolysis followed by anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For neonates with renal vein thrombosis (RVT), the ASH/ISTH guideline panel suggests using anticoagulation rather than no anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For neonates with non–life-threatening RVT, the ASH/ISTH guideline panel recommends anticoagulation alone vs thrombolysis followed by anticoagulation",
+   "grade": "strong recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For neonates with life-threatening RVT, the ASH/ISTH guideline panel suggests using thrombolysis followed by anticoagulation, rather than anticoagulation alone",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For neonates and children with occlusive portal vein thrombosis (PVT) and for children with nonocclusive PVT, post–liver transplant PVT, or unprovoked PVT, the ASH/ISTH guideline panel suggests using anticoagulation rather than no anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⊕◯◯◯"
+  },
+  {
+   "text": "For neonates with nonocclusive PVT, and for children who have already developed portal hypertension (PHTN) secondary to PVT, the ASH/ISTH guideline panel suggests no anticoagulation rather than using anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⊕◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with superficial vein thrombosis (SVT) secondary to IV cannulation in the upper limb, the ASH/ISTH guideline panel suggests no anticoagulation rather than using anticoagulation.",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with SVT in the upper limb, which is not cannula related, or in the lower limbs associated with cancer or varicose veins, the ASH/ISTH guideline panel suggests anticoagulation rather than no anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with proximal DVT, the ASH/ISTH guideline panel suggests using anticoagulation alone rather than thrombolysis followed by anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with PE and echocardiographic or biochemical evidence of right ventricular dysfunction but without hemodynamic compromise, the ASH/ISTH guideline panel suggests using anticoagulation alone rather than thrombolysis followed by anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with PE and hemodynamic compromise the ASH/ISTH guideline panel suggests using thrombolysis followed by anticoagulation rather than anticoagulation alone",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with symptomatic CVAD-related thrombosis who no longer require venous access or whose CVAD is nonfunctioning, the ASH/ISTH guideline panel suggests either immediate removal or delayed removal of the CVAD",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For pediatric patients with VTE the ASH/ISTH guideline panel suggests using rivaroxaban over SOC anticoagulants",
+   "grade": "LMWH, UFH, VKA, and fondaparinux; conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with VTE, the ASH/ISTH guideline panel suggests using dabigatran over SOC anticoagulants",
+   "grade": "LMWH, UFH, VKA, and fondaparinux; conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with VTE, the ASH/ISTH guideline panel suggests using either rivaroxaban or dabigatran, although there may be individual populations or jurisdictional availability that would lead clinicians to choose 1 agent over the other",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For pediatric patients with symptomatic DVT or PE, the ASH/ISTH guideline panel suggests using anticoagulation rather than no anticoagulation",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  }
+ ]
+}

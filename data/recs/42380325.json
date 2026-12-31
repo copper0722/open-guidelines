@@ -1,0 +1,29 @@
+{
+ "pmid": "42380325",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13661753/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In cervical cancer, MRI should be used to assess local tumour extent and guide treatment selection; it is mandatory to confirm eligibility for fertility-sparing surgery",
+   "grade": "level of evidence: moderate"
+  },
+  {
+   "text": "MRI should be used to reliably determine the maximal tumour size, measure tumour–internal os distance, and to evaluate parametrial invasion. These imaging features must be assessed and evaluated for optimal treatment selection, including fertility preservation",
+   "grade": "level of evidence: high"
+  },
+  {
+   "text": "In patients with endometrial cancer, MRI should be utilised for evaluating myometrial invasion and cervical stromal involvement",
+   "grade": "level of evidence: high"
+  },
+  {
+   "text": "MRI should be performed to determine whether a tumour originates from the endometrium or cervix when pathology is inconclusive",
+   "grade": "level of evidence: moderate"
+  },
+  {
+   "text": "Consider MRI the imaging modality of choice for evaluating indeterminate myometrial lesions, such as differentiating uterine leiomyomas from leiomyosarcomas",
+   "grade": "level of evidence: high"
+  }
+ ]
+}

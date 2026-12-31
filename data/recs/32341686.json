@@ -1,0 +1,49 @@
+{
+ "pmid": "32341686",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7174852/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Antibiotic treatment should last 14 days (early Lyme borreliosis) or 14–21 days (late Lyme borreliosis). ↑↑",
+   "grade": "strong consensus 13/13"
+  },
+  {
+   "text": "Estimation of treatment success should be based on the clinical symptoms. ↑↑",
+   "grade": "strong consensus 12/12"
+  },
+  {
+   "text": "The CSF analysis should include cytological, protein chemical and serological testing (AI calculation, see below). ↑↑",
+   "grade": "both recommendations have a strong consensus 13/13"
+  },
+  {
+   "text": "The Borrelia-specific AI should not be used to monitor treatment success. ↑↑",
+   "grade": "strong consensus for both recommendations 13/13"
+  },
+  {
+   "text": "CXCL13 can be determined in CSF when early Lyme neuroborreliosis is clinically suspected and the CSF cell count and/or Borrelia-specific AI are (still) inconspicuous. ↔",
+   "grade": "strong consensus 12/13"
+  },
+  {
+   "text": "The term Lyme encephalopathy should not be used due to its unclear definition and contradictory use in diagnoses. ↓↓",
+   "grade": "strong consensus 13/13"
+  },
+  {
+   "text": "Antibiotic treatment should be carried out in the case of Lyme neuroborreliosis with inflammatory cerebrospinal fluid syndrome (probable or confirmed Lyme neuroborreliosis) (Section 3.4). ↑↑",
+   "grade": "strong consensus 13/13"
+  },
+  {
+   "text": "Cerebral vasculitis resulting from Lyme borreliosis should be treated with antibiotics in accordance with the recommendations for “late Lyme neuroborreliosis”. ↑↑",
+   "grade": "strong consensus 12/12"
+  },
+  {
+   "text": "In addition to antibiotic treatment, symptoms should also be treated (physiotherapy, physical therapy, occupational therapy, speech therapy, neuropsychological training, psychosocial measures, the administration of analgesics, rehabilitative measures). ↑",
+   "grade": "strong consensus 13/13"
+  },
+  {
+   "text": "The success of the treatment should be assessed on the basis of the clinical symptoms. ↑↑",
+   "grade": "strong consensus 12/12"
+  }
+ ]
+}

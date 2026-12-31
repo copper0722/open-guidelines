@@ -1,0 +1,59 @@
+{
+ "pmid": "34091756",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8445869/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend treatment of the initial manifestation of an idiopathic NS (iNS) with prednisone in the dosage of 60 mg/m² body surface area (BSA)/d orally (administered in a single daily dose, maximum 80 mg/d) for 6 weeks, followed by the alternating administration of prednisone at a dose of 40 mg/m² BSA/d orally (in a single daily dose, maximum 60 mg/d) for another 6 weeks",
+   "grade": "level of evidence 1B for therapy duration of 12 weeks"
+  },
+  {
+   "text": "Since the duration of remission was not significantly different in initial therapy with a single daily dose of prednisone compared to splitting the daily dose into multiple doses, the KDIGO authors recommend the administration of prednisone as a single dose for 6 weeks",
+   "grade": "level of evidence 1 B"
+  },
+  {
+   "text": "Daily prednisone administration is recommended for 4–6 weeks",
+   "grade": "evidence level 1C"
+  },
+  {
+   "text": "The recommended dosage during daily administration is 60 mg/m² BSA/d; during alternate administration it is 40 mg/m²BSA/d",
+   "grade": "evidence level 1D"
+  },
+  {
+   "text": "We suggest that children and adolescents with infrequent steroid-sensitive NS (SSNS) be treated with oral prednisone at the dose of 60 mg/m² BSA/d (in a single daily dose, maximum 80 mg/d) until the urine is protein-free for 3 consecutive days",
+   "grade": "level of evidence 2D"
+  },
+  {
+   "text": "We recommend that children and adolescents with frequent relapses of steroid-sensitive NS (FRNS) or with steroid dependence (SDNS) be treated with prednisone in the dosage of 60 mg/m² BSA/d (in a single daily dose, maximum 80 mg/d) until the urine is protein-free for 3 consecutive days."
+  },
+  {
+   "text": "We recommend the administration of cyclosporine in the treatment of frequently relapsing and steroid-dependent NS",
+   "grade": "level of evidence 1B"
+  },
+  {
+   "text": "We recommend the administration of tacrolimus in the treatment of frequently relapsing NS or steroid-dependent NS",
+   "grade": "level of evidence 2B"
+  },
+  {
+   "text": "We recommend the administration of MMF in the treatment of frequently relapsing NS and steroid-dependent NS",
+   "grade": "level of evidence 1B"
+  },
+  {
+   "text": "We suggest considering the use of cyclophosphamide in individual cases of frequent relapses or steroid-dependence if other alternatives with fewer side effects have been used unsuccessfully."
+  },
+  {
+   "text": "Cyclophosphamide should be given at a dose of 2–3 mg/kg/day in a single oral dose for 8 to 12 weeks; the maximum cumulative dose of 168 mg/kg should not be exceeded",
+   "grade": "level of evidence 2C"
+  },
+  {
+   "text": "We suggest considering the use of levamisole in the treatment of frequently relapsing NS, especially when there is no steroid dependence",
+   "grade": "level of evidence 1B"
+  },
+  {
+   "text": "We suggest the administration of rituximab only in patients with complicated courses of a steroid-sensitive iNS (especially relapses under immunosuppressive maintenance therapy with calcineurin inhibitors and/or MMF) or severe side effects under these drugs",
+   "grade": "level of evidence 1B"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "pmid": "27710981",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074318/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The Saudi Expert Panel recommends the use of the HPV test followed by colposcopy over VIA followed by colposcopy to screen for CIN2+ in women at risk of cervical cancer.",
+   "grade": "strong recommendation, moderate quality evidence for diagnostic test accuracy and very low quality evidence for health outcomes evidence"
+  },
+  {
+   "text": "The Saudi Expert Panel recommends using cryotherapy over CKC to treat women at risk of cervical cancer who tested positive for CIN2+.",
+   "grade": "strong recommendation, very low quality evidence for health outcomes evidence"
+  },
+  {
+   "text": "The Saudi Expert Panel recommends using LEEP over CKC to treat women at risk of cervical cancer who test positive for CIN2+",
+   "grade": "strong recommendation, very low quality evidence for health outcomes evidence"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "pmid": "38158225",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774975/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "All patients with cancer should be regularly screened and assessed for insomnia during all phases of their treatment (e.g. after diagnosis and prior to surgery or any other primary treatment) and during the survivorship trajectory",
+   "grade": "I, A"
+  },
+  {
+   "text": "Validated screening tools should be used to assess insomnia severity on a regular basis in patients who have screened positive for insomnia",
+   "grade": "II, B"
+  },
+  {
+   "text": "The ISI is recommended for assessment of insomnia severity in patients with cancer",
+   "grade": "II, B"
+  },
+  {
+   "text": "The CSD may be useful for a detailed evaluation of insomnia and treatment effects",
+   "grade": "III, C"
+  },
+  {
+   "text": "CBT-I is recommended as the standard of care for treating insomnia in cancer survivors",
+   "grade": "I, A"
+  },
+  {
+   "text": "eCBT-I should be offered to cancer survivors with insomnia when face-to-face CBT-I is not available due to cost, lack of trained therapists, or physical or geographical constraints",
+   "grade": "II, A"
+  },
+  {
+   "text": "BBT-I, which reduces the patient burden of the intervention, should be considered for patients in active treatment for cancer who are experiencing insomnia",
+   "grade": "II, B"
+  },
+  {
+   "text": "MBT should be offered to cancer survivors with insomnia when CBT-I is not available or when MBT is preferable to survivors",
+   "grade": "II, B"
+  },
+  {
+   "text": "While currently available evidence is moderate, the general benefits of physical exercise suggest that exercise tailored to the patient’s abilities and needs should be offered as a stand-alone or supplementary intervention for insomnia in patients with cancer and cancer survivors",
+   "grade": "II, B"
+  },
+  {
+   "text": "There is currently insufficient evidence to support the use of bright light therapy in treating insomnia in patients with cancer and cancer survivors",
+   "grade": "II, C"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "pmid": "42815559",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13791197/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest a T2T strategy to achieve effective control of disease activity in adult patients with axSpA."
+  },
+  {
+   "text": "We suggest the use of the ASDAS rather than the BASDAI for disease activity assessment and prediction of structural progression."
+  },
+  {
+   "text": "Given the minimal additional burden associated with laboratory testing and the absence of evidence suggesting increased harm, the panel issued a conditional recommendation in favor of ASDAS-based monitoring",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We suggest patient education, including disease-related information and self-management training, to improve quality of life and pain management."
+  },
+  {
+   "text": "Given its favorable safety profile, high patient acceptability, and relatively low resource requirements, the panel issued a conditional recommendation in favor of structured patient education programs",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We recommend smoking cessation to reduce the risk of structural spinal progression and ankylosis."
+  },
+  {
+   "text": "We recommend regular exercise to improve disease activity and physical function."
+  },
+  {
+   "text": "We recommend NSAIDs as first-line pharmacologic therapy for active axSpA."
+  },
+  {
+   "text": "Given the substantial and clinically meaningful benefits, the high certainty of evidence, favorable patient acceptance, and cost-effectiveness of treatment, the panel issued a strong recommendation in favor of NSAIDs as first-line therapy for patients with active axSpA",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We suggest adding analgesics in patients whose pain remains inadequately controlled despite treatment with NSAIDs, bDMARDs, or JAKis."
+  },
+  {
+   "text": "Given the very low certainty of evidence, the increased risk of adverse events, and the limited role of analgesics as symptomatic treatment, the panel issued a conditional recommendation for selective add-on analgesic therapy in patients with persistent pain despite optimized treatment with NSAIDs, bDMARDs, or JAKis",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We suggest local glucocorticoid injections for patients with active sacroiliitis or peripheral arthritis refractory to NSAID treatment to improve pain and disease activity."
+  },
+  {
+   "text": "We suggest adding sulfasalazine in patients with persistent active peripheral arthritis despite NSAID treatment."
+  },
+  {
+   "text": "We recommend treatment with bDMARDs (TNFi or IL-17i) or JAKis in patients with active axSpA refractory to NSAIDs."
+  },
+  {
+   "text": "Given the substantial and clinically meaningful improvements in symptoms and disease activity, the potential to reduce structural progression, the favorable benefit–risk balance, and the high certainty of evidence, the panel issued a strong recommendation in favor of TNFis, IL-17is, or JAKis for patients with active axSpA who have an inadequate response to NSAID therapy",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We suggest preferential use of monoclonal antibody TNFis in patients with concomitant active uveitis or IBD."
+  },
+  {
+   "text": "Given the consistent evidence favoring monoclonal antibody TNFis and the potential harm associated with alternative treatment options in these patient populations, the panel issued a conditional recommendation favoring monoclonal antibody TNFis in patients with concomitant active uveitis or IBD",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We suggest preferential use of IL-17is in patients with concomitant active psoriasis."
+  },
+  {
+   "text": "Given the substantial efficacy of IL-17is for both axial symptoms and psoriatic skin disease, the panel issued a conditional recommendation favoring IL-17is in patients with concomitant active psoriasis",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We suggest JAKis when bDMARDs cannot be used in patients with concomitant psoriasis or IBD."
+  },
+  {
+   "text": "Given their efficacy across multiple disease domains and their value in situations where bDMARDs are contraindicated, not tolerated, or inaccessible, the panel issued a conditional recommendation supporting the use of JAKis in selected patients with concomitant psoriasis or IBD",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We suggest switching to another bDMARD or JAKi, either within the same class or with a different mechanism of action, in patients with an inadequate response or intolerance to initial bDMARD or JAKi therapy."
+  },
+  {
+   "text": "Given the substantial clinical benefits, acceptable safety profile, and the absence of evidence supporting continuation of an ineffective therapy, the panel suggests switching to another bDMARD or JAKi, either within the same class or to a different mechanism of action, in patients with inadequate response or intolerance to prior targeted therapy",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We suggest on-demand rather than continuous use of NSAIDs in patients with stable disease activity."
+  },
+  {
+   "text": "Given the lack of consistent evidence supporting a clinically relevant reduction in radiographic progression, together with similar symptom control and the potential to reduce long-term drug exposure, the panel suggests on-demand NSAID use in patients with stable axSpA rather than routine continuous treatment",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "Considering the consistent evidence demonstrating a substantially higher risk of flare after treatment withdrawal, the preservation of disease control with tapering strategies, patient preference for maintaining remission, and the potential reduction in treatment burden and costs through dose reduction, the panel recommends against complete discontinuation of biologic therapy and suggests tapering of TNFis through dose reduction or interval extension in patients with sustained remission or low disease activity",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We suggest active management of cardiovascular risk factors in patients with axSpA to reduce cardiovascular risk."
+  },
+  {
+   "text": "Therefore, the panel suggests active cardiovascular risk management in patients with identified cardiovascular risk factors, while recognizing that the recommendation is based on low-certainty evidence specific to axSpA",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "We suggest osteoporosis screening for fracture prevention in patients with axSpA."
+  },
+  {
+   "text": "We suggest spinal surgery (instrumentation and/or corrective osteotomy) in patients with neurologic deficits due to spinal fracture or severe kyphotic deformity causing substantial functional impairment."
+  },
+  {
+   "text": "We suggest considering THAE in patients with refractory pain or disability caused by advanced hip joint destruction."
+  },
+  {
+   "text": "We recommend pre-treatment screening and regular monitoring (including infection surveillance, tuberculosis screening, and laboratory testing) in patients receiving bDMARDs or JAKis to prevent and detect treatment-related adverse events at an early stage."
+  },
+  {
+   "text": "Considering the favorable balance between potential benefits and harms, the low cost and feasibility of monitoring, and its widespread acceptance in routine clinical practice, the panel issued a strong recommendation for baseline screening and regular monitoring in patients receiving bDMARDs or JAKis",
+   "grade": "agreement level: 100%"
+  },
+  {
+   "text": "The panel strongly recommends the intervention because the desirable effects clearly outweigh the undesirable effects, considering the certainty of evidence, patient values and preferences, resource use, and feasibility in most clinical situations."
+  },
+  {
+   "text": "The panel suggests the intervention because the balance between benefits and harms may vary according to clinical circumstances, patient or societal values, preferences, feasibility, and resource considerations."
+  },
+  {
+   "text": "The panel suggests against routine use of the intervention because the balance between benefits and harms may vary according to clinical circumstances, patient or societal values, preferences, feasibility, and resource considerations. Selective use may be appropriate in specific situations."
+  },
+  {
+   "text": "The panel recommends against the intervention because the undesirable effects outweigh the desirable effects in most clinical situations, considering the certainty of evidence, patient values and preferences, and resource use."
+  },
+  {
+   "text": "18. We suggest spinal surgery (instrumentation and/or corrective osteotomy) in patients with neurologic deficits due to spinal fracture or severe kyphotic deformity causing substantial functional impairment. Such procedures should be performed by experienced surgeons after careful assessment of surgical risks."
+  },
+  {
+   "text": "19. We suggest considering THA in patients with refractory pain or disability caused by advanced hip joint destruction."
+  }
+ ]
+}

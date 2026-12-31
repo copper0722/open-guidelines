@@ -1,0 +1,44 @@
+{
+ "pmid": "35502587",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9099381/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that physicians who administer endoscopic sedation and their assistant healthcare staff receive BLS training to prevent fatal progression of sedation AEs, such as death.",
+   "grade": "Evidence level: D, Grade of recommendation: II, Expert consensus: 88.0%"
+  },
+  {
+   "text": "We recommend equipping the endoscopy unit with equipment and drugs for emergency resuscitation, as fatal AEs, such as drug-related dyspnea, hypotension, and shock, may occur during endoscopic sedation.",
+   "grade": "Evidence level: C, Grade of recommendation: II, Expert consensus: 94.4%"
+  },
+  {
+   "text": "We recommend assessing the patients’ age, history, BMI, Mallampati score, and ASA Physical Status class to prevent AEs related to sedation.",
+   "grade": "Evidence level: B, Grade of recommendation: II, Expert consensus: 79.2%"
+  },
+  {
+   "text": "We recommend reducing the initial and additional doses to reduce the incidence of severe AEs of endoscopic sedation in older adults.",
+   "grade": "Evidence level: C, Grade of recommendation: II, Expert consensus: 93.2%"
+  },
+  {
+   "text": "We suggest that properly trained personnel in addition to the endoscopist monitor sedation during endoscopic sedation to prevent fatal AEs during highly challenging endoscopic procedures or extended procedures.",
+   "grade": "Evidence level: D, Recommendation grade: III, Expert consensus: 87.5%"
+  },
+  {
+   "text": "We strongly recommend continuously assessing the level of consciousness, performing pulse oximetry, and performing noninvasive blood pressure monitoring during endoscopic sedation to enable early detection and treatment of sedation-related AEs.",
+   "grade": "Evidence level: B, Grade of recommendation: I, Expert consensus: 94.0%"
+  },
+  {
+   "text": "We suggest that appropriate criteria should be established to determine a patient’s readiness for discharge to ensure safe recovery and that the level of consciousness, appendicular skeletal muscle activity, respiration, circulation, and oxygen saturation should be considered as criteria for discharge.",
+   "grade": "Evidence level: D, Grade of recommendation: III, Expert consensus: 91.5%"
+  },
+  {
+   "text": "We recommend that patients who undergo endoscopic sedation be accompanied by a caregiver to assist with safe discharge, as psychomotor and cognitive impairments can occur after sedation.",
+   "grade": "Evidence level: C, Grade of recommendation: II, Expert consensus: 81.4%"
+  },
+  {
+   "text": "6. We strongly recommend supplemental oxygen administration before and during endoscopic sedation to prevent severe hypoxia."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "pmid": "42367099",
+ "licence": "CC BY 2.5",
+ "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13636452/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The panel recommended distinguishing mild irritative phenomena from true allergic reactions: The former may respond to dose reduction, formulation change (e.g., rinse to gel), concentration adjustment (0.2% to 0.12%), or substitution with CPC, whereas the latter require complete discontinuation",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Comparative studies suggest that both concentrations provide similar clinical efficacy in reducing bacterial load (0.12% delivering approximately 18mg per rinse at 15mL, 0.2% delivering around 20mg at 10mL), while 0.12% tends to be better tolerated owing to fewer or milder adverse effects",
+   "grade": "Grade B"
+  },
+  {
+   "text": "For complex regenerative or implant procedures (bone augmentation, guided bone regeneration, sinus floor elevation, soft tissue grafts) and for all procedures in high-risk patients (poorly controlled diabetes, immunosuppression, heavy smoking, prior jaw radiotherapy), a more intensive perioperative protocol including preoperative rinsing, structured postoperative antiseptic therapy for a minimum of 7 days, and clinical follow-up at 7 days is recommended",
+   "grade": "Grade B"
+  },
+  {
+   "text": "CHX, alone or in combination with CPC, must not be considered a substitute for antibiotic prophylaxis when this is otherwise indicated",
+   "grade": "Grade C"
+  },
+  {
+   "text": "In healthy individuals with excellent oral hygiene undergoing minor, uncomplicated procedures (e.g., single tooth extraction with intact socket walls and tension-free primary closure), some studies suggest that mechanical irrigation with saline may be sufficient, and routine antiseptic use may be unnecessary",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Although sprays are less commonly prescribed in routine practice, the panel considered them a valuable option in selected patients",
+   "grade": "Grade C"
+  },
+  {
+   "text": "The selection among these strategies should be individualised according to the patient’s specific tolerance profile and the relative importance assigned to each adverse effect in terms of quality of life",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Weekly follow-up is recommended to monitor healing and allow early detection of infection",
+   "grade": "Grade C"
+  },
+  {
+   "text": "R2. Antiseptic use is particularly indicated in patients at increased risk of postoperative complications, including those with diabetes mellitus, immunosuppression, active smoking habit, poor baseline oral hygiene, and those undergoing complex or prolonged surgical procedures.",
+   "grade": "EC | Grade C"
+  },
+  {
+   "text": "R3. The use of CHX in pregnant women and children should be restricted to situations with clear clinical justification, given the limited evidence available in these populations.",
+   "grade": "EC | Grade C"
+  },
+  {
+   "text": "R5. Postoperative CHX therapy (in monotherapy or in combination with CPC) should be restricted to short, well-defined courses of 7-14 days. Chronic continuous use exceeding six months is discouraged owing to the potential accumulation of metabolites with mutagenic potential.",
+   "grade": "EB | Grade B"
+  },
+  {
+   "text": "R6. Clinicians should distinguish mild irritative phenomena (manageable by dose reduction, formulation change, or substitution with CPC) from true allergic reactions, which require complete discontinuation of CHX.",
+   "grade": "EC | Grade C"
+  },
+  {
+   "text": "R7. Preprocedural rinsing with CHX 0.12-0.2% (10-20 mL for 30-60 seconds; alone or in combination with CPC) immediately before surgery is recommended as a universal infection control measure applicable to all oral surgical interventions.",
+   "grade": "EB | Grade B"
+  },
+  {
+   "text": "R9. A single supervised chairside rinse immediately prior to surgery provides the principal clinical benefit. Multi-day preoperative home rinsing is not supported by current trial evidence and should not be adopted as routine practice.",
+   "grade": "EB/EC | Grade C"
+  },
+  {
+   "text": "R11. The standard postoperative antiseptic regimen consists of CHX 0.12-0.2% (monotherapy or combination with CPC) mouthrinse twice daily for a minimum of 7 days and up to 14 days. Protocol duration should be adapted according to patient risk stratification, surgical complexity, extent of bone manipulation, and quality of primary wound closure.",
+   "grade": "EB/EC | Grade B"
+  },
+  {
+   "text": "R12. In healthy patients with excellent oral hygiene undergoing minor, uncomplicated procedures with intact socket walls and tension-free primary closure, mechanical irrigation with saline may be sufficient for postoperative care, and routine antiseptic use may be unnecessary.",
+   "grade": "EC | Grade C"
+  },
+  {
+   "text": "R13. Patients must be instructed to rinse gently to avoid clot disruption or suture dislodgement. CHX gel (0.2%) is indicated for localised application and prolonged tissue contact; CHX sprays constitute an alternative for patients who cannot rinse effectively.",
+   "grade": "EB/EC | Grade C"
+  },
+  {
+   "text": "R14. CHX + CPC combination formulations provide antimicrobial efficacy equivalent to standard CHX 0.2% mouthrinses and should be considered an alternative first-line postoperative antiseptic in any patient, with particular advantage in those prone to dysgeusia or tooth staining.",
+   "grade": "EB/EC | Grade C"
+  },
+  {
+   "text": "R15. For patients with staining concerns, CHX formulations containing an ADS together with anti-staining toothpastes are recommended. For dysgeusia, switching from liquid rinse to localised gel application reduces oral cavity exposure. CPC 0.05-0.075% twice daily for at least 7 days remains a rational alternative when CHX containing formulations cannot be used.",
+   "grade": "EB/EC | Grade B"
+  },
+  {
+   "text": "R16. CHX must not be considered a substitute for antibiotic prophylaxis when this is otherwise indicated.",
+   "grade": "EC | Grade C"
+  },
+  {
+   "text": "R19. Suspected postoperative infection: initial intensification of the antiseptic regimen with more frequent CHX applications and gentle antiseptic irrigation. Systemic antibiotics (amoxicillin, amoxicillin-clavulanate, or clindamycin in penicillin-allergic patients) are indicated when signs exceed minimal local involvement or systemic symptoms are present.",
+   "grade": "EB/EC | Grade C"
+  }
+ ]
+}

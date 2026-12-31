@@ -1,0 +1,161 @@
+{
+ "pmid": "31203527",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6946738/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Surgical resection is recommended when the vertical margin is positive",
+   "grade": "Recommendation 1/Evidence level C"
+  },
+  {
+   "text": "When en bloc endoscopic resection is completed with a negative margin, then it is recommended that surveillance should be performed by endoscopic examination for approximately 1 year for the purpose of searching for any metachronous colon tumors",
+   "grade": "Recommendation 2/Evidence level B"
+  },
+  {
+   "text": "When piecemeal endoscopic resection is conducted with a positive horizontal margin, then it is recommended that surveillance should be performed by endoscopic examination for approximately 6 months, as the risks for local recurrence are increased",
+   "grade": "Recommendation 1/Evidence level C"
+  },
+  {
+   "text": "When an additional intestinal resection is not carried out for pT1 cancer, it is recommended that surveillance should be performed via endoscopic examination along with image diagnoses such as CT and tumor markers for the purpose of searching for lymph node metastasis and distant metastasis",
+   "grade": "Recommendation 1/Evidence level B"
+  },
+  {
+   "text": "Laparoscopic surgery is recommended as an option for colorectal cancer surgery",
+   "grade": "Recommendation 2/Evidence level B"
+  },
+  {
+   "text": "It is recommended that lateral lymph node dissection should be performed if a preoperative or intraoperative diagnosis reveals the presence of lateral lymph node metastasis",
+   "grade": "Recommendation 1/Evidence level C"
+  },
+  {
+   "text": "Lateral lymph node dissection is recommended, even if lateral lymph node metastasis is not detected by a preoperative or intraoperative diagnosis. Although the survival benefit of lateral lymph node dissection in this group of patients is limited, it can be expected to suppress local recurrence",
+   "grade": "Recommendation 2/Evidence level B"
+  },
+  {
+   "text": "If symptoms exist as a result of the primary tumor, which are difficult to control using other therapies, and the resection is not significantly invasive, primary tumor resection and early systemic therapy are recommended",
+   "grade": "Recommendation 1/Evidence level C"
+  },
+  {
+   "text": "If the metastasis is localized (P1, P2) and the resection is not significantly invasive, then the peritoneal metastasis should be resected at the same time as the primary tumor",
+   "grade": "Recommendation 1/Evidence level C"
+  },
+  {
+   "text": "The efficacy of resection in patients who have liver and lung metastases at the same time has been shown and, thus, resection should be considered for patients with resectable liver and lung metastases",
+   "grade": "Recommendation 2/Evidence level D"
+  },
+  {
+   "text": "Resection should be performed for cases in which chemotherapy has successfully made localized metastasis to the liver or lungs operable",
+   "grade": "Recommendation 2/Evidence level C"
+  },
+  {
+   "text": "Resection is recommended if liver metastasis is no longer visible on both CT and MRI after chemotherapy",
+   "grade": "Recommendation 2/Evidence level D"
+  },
+  {
+   "text": "If a well-experienced surgical team carefully considers adaptation, the safety of laparoscopic hepatectomy for colorectal cancer liver metastasis has been confirmed to be nearly equivalent to that of laparotomy. However, with respect to efficacy, the evidence is insufficient and it is not a standard surgical procedure for liver metastasis of colorectal cancer",
+   "grade": "No recommendation/Evidence level D"
+  },
+  {
+   "text": "As resection is the standard therapy for resectable lesions, it is not recommended as the first choice of treatment",
+   "grade": "Recommendation 1/Evidence level C"
+  },
+  {
+   "text": "As systemic therapy is the standard therapy for unresectable liver metastasis, it is not recommended for unresectable lesions",
+   "grade": "Recommendation 2/Evidence level C"
+  },
+  {
+   "text": "Resection is recommended for local recurrence of rectal cancer when R0 resection is considered possible",
+   "grade": "Recommendation 2/Evidence level C"
+  },
+  {
+   "text": "Oxaliplatin combination therapy is recommended for Stage III colon cancer",
+   "grade": "Recommendation 1/Evidence level A"
+  },
+  {
+   "text": "Fluoropyrimidine monotherapy is recommended for Stage III colon cancer",
+   "grade": "Recommendation 2/Evidence level A"
+  },
+  {
+   "text": "It is recommended that postoperative adjuvant chemotherapy should be performed for 6 months",
+   "grade": "Recommendation 1/Evidence level A"
+  },
+  {
+   "text": "However, if CAPOX therapy is used for low-risk colon cancer, it is recommended that postoperative adjuvant chemotherapy should be performed for 3 months",
+   "grade": "Recommendation 2/Evidence level A"
+  },
+  {
+   "text": "Even in patients 70 years old or older, postoperative adjuvant chemotherapy is recommended if their PS is good, if the function of major organs is adequate, and if there are no complications that may be a risk for performing chemotherapy",
+   "grade": "Recommendation 1/Evidence level A"
+  },
+  {
+   "text": "Postoperative adjuvant chemotherapy is recommended for high-risk Stage II patients",
+   "grade": "Recommendation 2/Evidence level B"
+  },
+  {
+   "text": "However, postoperative adjuvant chemotherapy is not recommended for other Stage II patients",
+   "grade": "Recommendation 2/Evidence level B"
+  },
+  {
+   "text": "Adjuvant chemotherapy is recommended for patients after the curative resection of liver metastases",
+   "grade": "Recommendation 2/Evidence level B"
+  },
+  {
+   "text": "Adjuvant chemotherapy is recommended for patients after curative resection of distant metastases other than liver metastasis (e.g., lung metastases)",
+   "grade": "Recommendation 2/Evidence level D"
+  },
+  {
+   "text": "Usage in combination with either Bevacizumab or anti-EGFR antibody drug is recommended",
+   "grade": "Recommendation 1/Evidence level A"
+  },
+  {
+   "text": "Usage in combination with an anti-VEGF antibody drug is recommended",
+   "grade": "Recommendation 1/Evidence level A"
+  },
+  {
+   "text": "Usage in combination with an anti-EGFR antibody drug is recommended",
+   "grade": "Recommendation 2/Evidence level A"
+  },
+  {
+   "text": "Anti-PD-1 antibody therapy is recommended for MSI-H unresectable colorectal cancer patient who have undergone previous treatment",
+   "grade": "Recommendation level 1/Evidence level B"
+  },
+  {
+   "text": "When systemic therapy is available, it is recommended that hepatic arterial infusion therapy not be performed for the treatment of unresectable liver metastasis",
+   "grade": "Recommendation 1/Evidence level C"
+  },
+  {
+   "text": "For rectal cancer with a high risk of local recurrence, preoperative chemoradiotherapy is recommended",
+   "grade": "Recommendation 2/Evidence level B"
+  },
+  {
+   "text": "The efficacy of preoperative chemotherapy (without radiation) has not been established. It is recommended that preoperative chemotherapy not be performed",
+   "grade": "Recommendation 2/Evidence level C"
+  },
+  {
+   "text": "Chemoradiotherapy directed to resection is recommended for cases in which R0 resection is expected to be possible due to tumor shrinkage",
+   "grade": "Recommendation 2/Evidence level B"
+  },
+  {
+   "text": "Stent treatment for symptomatic relief in patients who are not indicated for systemic therapy is recommended as a treatment option with a reduced physical and psychological burden on patients",
+   "grade": "Recommendation 2/Evidence level B"
+  },
+  {
+   "text": "Stent treatment is not recommended for patients who are indicated for systemic therapy",
+   "grade": "Recommendation 2/Evidence level B"
+  },
+  {
+   "text": "Obstruction relief by stent treatment as a bridge to surgery (BTS) premised on curative surgical removal avoids emergency surgery and reduces the risk of postoperative complications. However, it is also pointed out that perforation and other adverse effects may worsen the long-term prognosis",
+   "grade": "No recommendation/Evidence level C"
+  },
+  {
+   "text": "Metachronous colorectal cancer occurs more frequently in cases of colorectal cancer resection than in the general population and, as such, regular colonoscopic examination of the large bowel is recommended",
+   "grade": "Recommendation 1/Evidence level B"
+  },
+  {
+   "text": "There is no indication that post-surgical surveillance targeting multiple primary cancers in other organs is effective. As such, it is recommended that no examination be conducted for this purpose. The appropriate course of action is to educate the patient regarding the need for regular cancer examinations and to recommend that they undergo such examinations",
+   "grade": "Recommendation 2/Evidence level C"
+  }
+ ]
+}

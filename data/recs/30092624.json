@@ -1,0 +1,19 @@
+{
+ "pmid": "30092624",
+ "licence": "CC BY-NC 3.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6166104/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "However, this regimen is not recommended for patients with moderate or severe hepatic impairment (CTP class B or C)."
+  },
+  {
+   "text": "No dosage adjustment is recommended in patients with mild hepatic impairment",
+   "grade": "CTP class A"
+  },
+  {
+   "text": "Therefore, glecaprevir/pibrentasvir is contraindicated in patients with severe hepatic impairment (CTP class C) and is also not recommended in patients with moderate hepatic impairment (CTP class B)."
+  }
+ ]
+}

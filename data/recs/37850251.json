@@ -1,0 +1,60 @@
+{
+ "pmid": "37850251",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10791499/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest considering PEG for patients with swallowing difficulty that require a nasogastric feeding tube for at least 4 weeks",
+   "grade": "strength of recommendation: expert consensus; level of evidence: not applicable"
+  },
+  {
+   "text": "We recommend the administration of prophylactic antibiotics at least once before tube placement in patients undergoing PEG using the pull method",
+   "grade": "strength of recommendation: strong; level of evidence: high"
+  },
+  {
+   "text": "We suggest early enteral feeding within 24 hours after the PEG tube placement",
+   "grade": "strength of recommendation: weak; level of evidence: low"
+  },
+  {
+   "text": "We recommend using either the pull or push method for patients undergoing PEG for the first time, according to the endoscopist’s preference",
+   "grade": "strength of recommendation: weak; level of evidence: low"
+  },
+  {
+   "text": "We recommend using the push method for patients with esophageal or head and neck cancer who are undergoing PEG",
+   "grade": "strength of recommendation: weak; level of evidence: low"
+  },
+  {
+   "text": "If peristomal leakage persists despite the correction of its causes and conservative treatment, we suggest removing the existing PEG tube and placing a new PEG at a different site",
+   "grade": "strength of recommendation: expert consensus; level of evidence: not applicable"
+  },
+  {
+   "text": "We suggest replacing damaged, occluded, dislodged, or degraded PEG tubes",
+   "grade": "strength of recommendation: expert consensus; level of evidence: not applicable"
+  },
+  {
+   "text": "We suggest loosely positioning the external fixation device 1 to 2 cm from the abdominal wall and pushing the tube inward 2 weeks after PEG tube insertion, when the tract has matured, to prevent BBS",
+   "grade": "strength of recommendation: expert consensus; level of evidence: not applicable"
+  },
+  {
+   "text": "We suggest removing PEG tube in the presence of BBS",
+   "grade": "strength of recommendation: weak; level of evidence: very low"
+  },
+  {
+   "text": "We do not suggest routine replacement of internal bolster-type PEG tubes in the absence of infection, tube breakage, dislodgment, occlusion, or leakage",
+   "grade": "strength of recommendation: weak; level of evidence: low"
+  },
+  {
+   "text": "We suggest regularly replacing balloon-type PEG tubes once every 3 to 6 months or according to the manufacturer’s recommendation",
+   "grade": "strength of recommendation: weak; level of evidence: low"
+  },
+  {
+   "text": "We suggest using the cut-and-push technique for the removal of internal bolster-type PEG in patients without GI stenosis, a history of abdominopelvic surgery, or decreased GI motility",
+   "grade": "strength of recommendation: weak; level of evidence: very low"
+  },
+  {
+   "text": "It is suggested that the intervention be selectively used or used under certain conditions as its benefits may vary depending on the clinical situation or according to the society/patient value system."
+  }
+ ]
+}

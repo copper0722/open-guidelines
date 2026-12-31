@@ -1,0 +1,81 @@
+{
+ "pmid": "30991800",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6549067/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In patients with major ischemic stroke due to an acute LAO in the anterior circulation (internal carotid artery, M1, and possibly large M2 branch) within 6 hours, ERT is recommended to improve clinical outcomes",
+   "grade": "LOE Ia, GOR A"
+  },
+  {
+   "text": "In patients eligible for intravenous tissue plasminogen activator (IV-TPA), administration of IV-TPA is recommended before the initiation of ERT",
+   "grade": "LOE Ia, GOR A"
+  },
+  {
+   "text": "In patients who are contraindicated for IV-TPA, ERT is recommended as a first-line therapy in patients with major ischemic stroke due to an acute LAO in the anterior circulation within 6 hours",
+   "grade": "LOE IIa, GOR B"
+  },
+  {
+   "text": "In patients with major ischemic stroke due to acute LAO in the poster circulation (basilar artery, P1, and vertebral artery) within 6 hours, ERT can be considered",
+   "grade": "LOE III, GOR B"
+  },
+  {
+   "text": "If indicated, ERT should be initiated as fast as possible",
+   "grade": "LOE IIa, GOR B"
+  },
+  {
+   "text": "Stent-retriever thrombectomy is recommended as a first-line ERT",
+   "grade": "LOE Ia, GOR A"
+  },
+  {
+   "text": "If recanalization is not achieved with stent-retriever thrombectomy, the addition of other ERT modalities can be considered after taking into account the expected efficacy and safety",
+   "grade": "LOE IV, GOR C"
+  },
+  {
+   "text": "Other mechanical thrombectomy or thrombus aspiration devices may be considered as a first-line modality at the discretion of responsible interventionists after taking into account technical aspects",
+   "grade": "LOE IV, GOR C"
+  },
+  {
+   "text": "However, the decision should be made after consideration of patient’s condition and center’s experience",
+   "grade": "LOE III, GOR B"
+  },
+  {
+   "text": "1. In patients with major ischemic stroke due to an acute large artery occlusion in the anterior circulation (internal carotid ar- tery, M1, and possibly large M2 branch) within 6 hours, ERT is recommended to improve clinical outcomes",
+   "grade": "LOE Ia, GOR A"
+  },
+  {
+   "text": "3. In patients who are contraindicated for IV-TPA, ERT is recommended as a first-line therapy in patients with major ischemic stroke due to an acute large artery occlusion in the anterior circulation within 6 hours",
+   "grade": "LOE IIa, GOR B"
+  },
+  {
+   "text": "4. In patients with major ischemic stroke due to acute large artery occlusion in the poster circulation (basilar artery, P1, and vertebral artery) within 6 hours, ERT can be considered",
+   "grade": "LOE III, GOR B"
+  },
+  {
+   "text": "5. In selected patients with acute ischemic stroke due to large vessel occlusion in the anterior circulation presenting within 6 to 24 hours from last seen normal, ERT can be recommended when the patients have target mismatch assessed by multi- modal imaging and/or clinical deficit & when reperfusion by ERT is expected to improve the outcome of patients. For pa- tient selection, each institution is recommended to have its own criteria, which can help in the timely and reasonable identification of patients with target mismatch in the late time window",
+   "grade": "LOE III, GOR C"
+  },
+  {
+   "text": "6. In selected patients with acute ischemic stroke due to large vessel occlusion in the posterior circulation presenting after 6 hours, ERT can be considered for patients having favorable multimodal imaging profiles in consideration of risks and ben- efits. Each center is encouraged to define its own patient selection criteria",
+   "grade": "LOE IV, GOR C"
+  },
+  {
+   "text": "10. During ERT, conscious sedation is generally preferred to general anesthesia. However, the decision should be made after consideration of patient’s condition and center’s experience",
+   "grade": "LOE III, GOR B"
+  },
+  {
+   "text": "1. Non-contrast CT or MRI should be conducted to exclude hemorrhagic stroke or other non-stroke etiologies",
+   "grade": "LOE III, GOR C"
+  },
+  {
+   "text": "2. Non-invasive vascular imaging (CT angiography or MR angiography) is recommended to confirm acute large artery occlu- sion for patients with major ischemic stroke",
+   "grade": "LOE III, GOR C"
+  },
+  {
+   "text": "5. In selected patients who present within 6 to 24 hours from last seen normal, multimodal imaging for assessing collaterals, infarct core, or perfusion (or clinical)-diffusion mismatch is recommended to select eligible patients for ERT. Each center is encouraged to define its own imaging modality to timely identify target mismatch",
+   "grade": "LOE III, GOR C"
+  }
+ ]
+}

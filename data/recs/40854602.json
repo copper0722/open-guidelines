@@ -1,0 +1,56 @@
+{
+ "pmid": "40854602",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380440/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that all people who smoke tobacco cigarettes be encouraged to stop and be offered 1 or more of the recommended smoking cessation interventions",
+   "grade": "strong recommendation, high certainty"
+  },
+  {
+   "text": "We strongly recommend several behavioural, pharmacotherapy, and combined interventions, where there was evidence of benefit for smoking cessation."
+  },
+  {
+   "text": "We conditionally recommend behavioural interventions that had uncertain evidence or depended on the extent of additional support provided."
+  },
+  {
+   "text": "We strongly recommend against several interventions where data on effectiveness for smoking cessation were lacking."
+  },
+  {
+   "text": "We suggest against using e-cigarettes for smoking cessation except in certain circumstances",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "This RCT found that there may be a moderate cessation benefit when nicotine e-cigarettes with behavioural support and nicotine patch access were compared with nicotine patch and behavioural support alone (46 more per 1000, 95% CI 2 fewer to 200 more; low certainty)."
+  },
+  {
+   "text": "Non-nicotine e-cigarette use may result in a small cessation benefit (16 more per 1000, 95% CI 12 fewer to 109 more; low certainty)."
+  },
+  {
+   "text": "The task force also strongly recommends combined behavioural and pharmacotherapy interventions."
+  },
+  {
+   "text": "The task force recommends that e-cigarette use not be encouraged as a smoking cessation intervention for most people; rather, people who smoke should be directed toward other interventions with proven effectiveness",
+   "grade": "i.e., strong recommendation for their use"
+  },
+  {
+   "text": "The USPSTF recommends that clinicians ask all adults about tobacco use, advise them to stop using tobacco, and provide behavioural interventions and US Food and Drug Administration–approved pharmacotherapy for cessation to nonpregnant adults who use tobacco."
+  },
+  {
+   "text": "Digital tobacco cessation modalities (text messaging, smartphone applications, artificial intelligence–based interventions or Internet-based interventions), individually or combined, can be made available for tobacco users interested in quitting, as an adjunct to other tobacco cessation support or as a self-management tool",
+   "grade": "conditional recommendation"
+  },
+  {
+   "text": "Bupropion in combination with NRT or varenicline may be offered to tobacco users interested in quitting when there is inadequate response to first-line treatments",
+   "grade": "conditional recommendation"
+  },
+  {
+   "text": "WHO recommends combining pharmacotherapy and behavioural interventions to support tobacco users interested in quitting."
+  },
+  {
+   "text": "The task force strongly recommends that primary care providers encourage people who smoke to quit by using 1 or more recommended interventions."
+  }
+ ]
+}

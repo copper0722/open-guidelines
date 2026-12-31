@@ -1,0 +1,64 @@
+{
+ "pmid": "41213657",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12602111/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1. We recommend that all patients under investigation for NMOSD be tested for AQP4-IgG antibodies. If negative, then MOG-IgG antibodies should be tested."
+  },
+  {
+   "text": "2. We suggest that the treatment of pwNMOSD should be conducted within a specialized reference center."
+  },
+  {
+   "text": "4. We recommend administering high-dose intravenous methylprednisolone (IVMP; 1g/day for ≥ 5 days) as early as possible for the treatment of NMOSD attacks, regardless of the AQP4-IgG serostatus, to improve outcomes related to attack severity."
+  },
+  {
+   "text": "5. We recommend initiating therapeutic plasma exchange (TPE; for ≥ 5 cycles) as early as possible for the treatment of NMOSD attacks, either alone or associated with high-dose IVMP, regardless of the AQP4-IgG serostatus, to reduce functional disability and increase the likelihood of recovery."
+  },
+  {
+   "text": "7. We recommend rituximab monotherapy, initiated at diagnosis, after the first attack, or following relapse due to the failure of previous treatments, for the prevention of attacks and disability in adults and children with NMOSD, regardless of the AQP4-IgG serostatus."
+  },
+  {
+   "text": "8. We recommend treatment with eculizumab, inebilizumab, ravulizumab, or satralizumab, as monotherapy, a tdiagnosis, after the first attack, or following relapse due to the failure of previous treatments, for the prevention of attacks and disability in adults (aged ≥ 18 years) with AQP4-IgG-positive NMOSD."
+  },
+  {
+   "text": "9. We recommend that the choice among eculizumab, inebilizumab, ravulizumab, or satralizumab consider factors such as drug availability, comorbidities, other autoimmune disorders, and patient preference, since efficacy and safety have not been compared in head-to-head studies in AQP4-IgG-seropositive pwNMOSD."
+  },
+  {
+   "text": "7. We recommend monotherapy with rituximab at diagnosis, after the first attack, or following relapse due to the failure of previous treatments, for the prevention of relapses and disability in adults or children with NMOSD, regardless of the AQP4-IgG serostatus."
+  },
+  {
+   "text": "12. We suggest that azathioprine or mycophenolate mofetil may be used as initial preventive therapy in AQP4-IgG-negative patients (children and adults), only in the initial phase of the disease and when other options are not available. These oral therapies should be used with caution, given the absence of high-quality evidence supporting their application."
+  },
+  {
+   "text": "13. We suggest tocilizumab monotherapy at diagnosis, after the first attack, or following relapse due to the failure of previous treatments, for the prevention of attacks and disability in AQP4-IgG-negative adults with NMOSD."
+  },
+  {
+   "text": "15. We suggest that in all pwNMOSD (adults or children) who are relapse-free and without adverse events, the use of azathioprine, mycophenolate mofetil, or rituximab as preventive therapy may be maintained, regardless of the AQP4-IgG serostatus."
+  },
+  {
+   "text": "7. We recommend rituximab as monotherapy at diagnosis, after the first attack, or after relapse due to the failure of previous treatments, for the prevention of relapses and disability in adults or children with NMOSD, regardless of the AQP4-IgG serostatus."
+  },
+  {
+   "text": "16. We recommend satralizumab, at diagnosis, after the first attack, or after relapses due to the failure of previous treatments, as monotherapy or combined with oral immunosuppressants, for the prevention of relapses and disability in adolescents aged ≥ 12 years with NMOSD who are AQP4-IgG seropositive."
+  },
+  {
+   "text": "17. We suggest that preventive therapy with azathioprine or mycophenolate mofetil be used with caution in children with NMOSD, regardless of the AQP4-IgG serostatus, and only when rituximab and satralizumab are contraindicated."
+  },
+  {
+   "text": "19. We suggest the use of rituximab during pregnancy and breastfeeding in women with NMOSD, regardless of the AQP4-IgG serostatus, when the patient provides informed consent and is closely monitored in collaboration with the obstetrics team."
+  },
+  {
+   "text": "20. We recommend that treatment with cyclophosphamide, methotrexate, or mycophenolate mofetil be avoided during pregnancy and breastfeeding in women with NMOSD, regardless of the AQP4-IgG serostatus, due to teratogenic and toxicity risks."
+  },
+  {
+   "text": "The recommendation of satralizumab (120 mg via subcutaneous [SC] injection every 4 weeks [Q4w]; as monotherapy or in combination with oral ISTs) for relapse prevention in AQP4-IgG-seropositive NMOSD patients was supported by 2 RCTs and one observational study",
+   "grade": "moderate-quality evidence for ARR reduction and time until first relapse"
+  },
+  {
+   "text": "The panel recommends diligent monitoring of the treatment (statement 3)."
+  }
+ ]
+}

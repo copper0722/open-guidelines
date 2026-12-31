@@ -1,0 +1,24 @@
+{
+ "pmid": "41543789",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13176174/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation #1: In adults hospitalised with psychiatric illness and at low risk of VTE, we recommend against using prophylactic parenteral anticoagulation",
+   "grade": "strong recommendation against; moderate-certainty evidence"
+  },
+  {
+   "text": "Recommendation #2: In adults hospitalised with psychiatric illness and at high risk of VTE, we suggest in favour of prophylactic parenteral anticoagulation",
+   "grade": "conditional recommendation in favour; low-certainty evidence"
+  },
+  {
+   "text": "Recommendation #3: In adults hospitalised with psychiatric illness who are at high risk of VTE and in whom pharmacological thromboprophylaxis is contraindicated, we recommend against using GCS",
+   "grade": "strong recommendation against; low-certainty evidence"
+  },
+  {
+   "text": "We strongly recommend against the use of prophylactic parenteral anticoagulation in low-risk adults and conditionally recommend in favour of its use in high-risk adults."
+  }
+ ]
+}

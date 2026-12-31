@@ -1,0 +1,263 @@
+{
+ "pmid": "39091005",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11307112/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "3. Additional tests are indicated if FPG or HbA1c levelsmeet any of the following.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 4.2 Provide constant motivation to maintain lifestyle modifications and monitor them through various methods, including education and ICT-based interventions.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 4.3 For diabetes prevention, adults with prediabetes should follow individualized diet plans, considering each person’s eating patterns.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "1) Test HbA1c every 2 to 3 months. The test interval can be adjusted based on individual conditions, but the test should be conducted at least twice a year.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "3) Adults with T2DM who are not on insulin therapy should consider SMBG.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "4) SMBG can be done before and after the meal, before bedtime, at dawn, before and after exercise, and in the event of hypoglycemia, and the time and frequency of measurements can be individualized based on the patient’s condition.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "The test interval can be adjusted based on individual conditions, but the test should be conducted at least twice a year.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 6.2-1) Educate individuals on SMBG, and check methods and accuracy frequently.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 6.2-3) Adults with T2DM who are not on insulin therapy should consider self-monitoring their blood glucose levels.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 7.13 Abstinence from alcohol, when possible, is recommended.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "The WHO recommends limiting alcohol consumption to no more than one standard drink for women and two standard drinks for men (based on commonly used glasses for each type of alcohol) and abstaining from alcohol at least 2 days per week."
+  },
+  {
+   "text": "1) People with severe retinopathy should avoid high-intensity physical exercise because they are at a high risk of retinal hemorrhage or detachment.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "2) People with severe peripheral neuropathy or foot diseases should avoid weight-bearing exercises.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "3) People with CVDs or those at a high risk of CVDs should avoid high-intensity physical exercise.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "3. Preferably, a professional trainer should prescribe an appropriate exercise regimen.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 8.1 Individualize the type, frequency, duration, and intensity of physical exercise based on the individual’s age, physical capacity, and comorbidities.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 8.2 Assessment for CVD and microvascular complications and confirmation of the absence of contraindications before the start of the first training session.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 8.4 Pre-exercise blood glucose levels were measured to determine the exercise method.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 8.5 Blood glucose levels were measured for hypoglycemia or hyperglycemia when the intensity or duration of exercise increased.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "2. The educational understanding and self-management skills of adults with T1DM should be assessed and feedback given consistently and regularly from the time of diagnosis.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "3. For children and adolescents with T1DM and their parents or caregivers, personalized self-management education appropriate for the developmental stages of children and adolescents should be provided from the time of diagnosis. This should be regularly reassessed as the children or adolescents grow and their capacity for independent self-management evolves.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "This should be regularly reassessed as the children or adolescents grow and their capacity for independent self-management evolves.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "2. Consider the presence of comorbidities (cardiac failure, atherosclerotic cardiovascular disease [ASCVD], and chronic kidney diseases [CKDs]), hypoglycemic effects, effects on weight, risk of hypoglycemia, side effects, treatment acceptability, age, life value pursued by patients, and cost when selecting drugs.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 10.2 Consider the presence of comorbidities (cardiac failure, ASCVD, and CKDs), hypoglycemic effects, effects on weight, risk of hypoglycemia, side effects, treatment acceptability, age, life value pursued by patients, and cost when selecting drugs.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 10.3 Initiate insulin therapy for patients with severe hyperglycemia (HbA1c >9.0%) along with hyperglycemic symptoms (polydipsia, polyuria, weight loss, etc.).",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 10.6 During pharmacotherapy, check medication adherence regularly and adjust the medication if necessary.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "2. Antidiabetic agents may be used as adjunct therapy to support lifestyle modifications for weight reduction in obese individuals with T2DM.",
+   "grade": "Expert opinion, limited recommendation"
+  },
+  {
+   "text": "Recommendation 11.5 A multidisciplinary medical approach is required before and after surgery to enhance the efficacy and safety of bariatric surgery.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "1. Blood pressure should be measured in individuals with diabetes at every hospital visit.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "3. It is recommended that individuals with diabetes but without CVDs or risk factors maintain their blood pressure level at <140/90 mm Hg. [Randomized controlled trial, general recommendation]"
+  },
+  {
+   "text": "1. To evaluate the CVD risk, a serum lipid profile (total cholesterol, high-density lipoprotein cholesterol [HDL-C], triglycerides, and LDL-C) should be conducted at the time of initial diabetes diagnosis and annually thereafter.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "4. To determine the LDL-C targets, comorbidities including CVD and end-organ damage (albuminuria, eGFR <60 mL/min/1.73 m², retinopathy, and left ventricular hypertrophy), major CVD risk factors (age, family history of premature coronary artery disease, hypertension, smoking, and HDL-C <40 mg/dL), and duration of diabetes should be initially assessed.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 13.1 To evaluate the CVD risk, a serum lipid profile (total cholesterol, HDL-C, triglycerides, and LDL-C) should be conducted at the time of initial diabetes diagnosis and annually thereafter.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 13.2 A serum lipid profile is conducted 4 to 12 weeks after initiation of pharmacological therapy to evaluate response and adherence to treatment.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "2. If an individual is unconscious or unable to self-treat hypoglycemia, an intravenous infusion of 10 to 25 g of glucose should be administered over 1 to 3 minutes.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "3. To prevent recurrence of hypoglycemia in patients using insulin or insulin secretion stimulants, it is suggested to measure self-blood sugar periodically even after blood sugar levels return to normal and eat if necessary. Alternatively, it is suggested to educate children to consume additional snacks.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 15.1 For individuals who are conscious and have a blood glucose level below 70 mg/dL (<3.9 mmol/L), administer 15 to 20 g of glucose and repeat the glucose intake if the blood glucose level has not returned to average 15 minutes after the treatment.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Alternatively, it is suggested to educate children to consume additional snacks.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "1. All people with diabetes should be screened for diabetic peripheral neuropathy (DPN) and autonomic neuropathy, starting at 5 years after diagnosis of T1DM and at the time of diagnosis of T2DM, and annually thereafter.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "2. Screening for DPN should include the Michigan Neuropathy Screening Instrument Questionnaire (MNSIQ) and neurological examination (tests for vibration perception, ankle reflex, 10-g monofilament, pin-prick sensation, and temperature sensation).",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "6. For all individuals with diabetes, it is recommended to conduct an annual comprehensive assessment for risk factors of ulcers and amputation, and provide education on foot care.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 16.1 All people with diabetes should be screened for DPN and autonomic neuropathy, starting at 5 years after diagnosis of T1DM and at the time of diagnosis of T2DM, and annually thereafter.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 16.2 Screening for DPN should include the MNSIQ and neurological examination (tests for vibration perception, ankle reflex, 10-g monofilament, pin-prick sensation, and temperature sensation).",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 16.3 In the presence of symptoms of diabetic autonomic neuropathy (such as resting tachycardia, orthostatic hypotension, gastroparesis, constipation, diarrhea, fecal incontinence, erectile dysfunction, voiding dysfunction, urinary incontinence, sweating of the body trunk and face, or anhidrosis of the lower extremities), tests for CAN, GI autonomic nervous function, urodynamics, and sweating are required.",
+   "grade": "Expert opinion, limited recommendation"
+  },
+  {
+   "text": "Recommendation 16.8 A multidisciplinary approach is required for DFUs.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "1) Individuals with T1DM should have an initial comprehensive eye examination, including a dilated peripheral fundus examination, within 5 years of diagnosis.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "2) People with T2DM should have an initial comprehensive eye examination, including a dilated peripheral fundus examination, at the time of diabetes diagnosis.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 17.6 When retinopathy progresses to PDR, an immediate referral to an ophthalmologist for panretinal laser photocoagulation therapy is required.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "2. During pregnancy, regular SMBG is recommended; glycemic goals are FPG <95 mg/dL, 1-hour postprandial glucose <140 mg/dL, and 2-hour postpandial glucose <120 mg/dL.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "3. For pregnant women with diabetes, lifestyle correction, including MNT, is recommended.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "4. Light exercise is recommended if not contraindicated.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "1. Complications or comorbidities of diabetes should be evaluated in older adults, and comprehensive geriatric assessment should be performed to check functional autonomy and degree of aging.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "2. The glycemic goal is an HbA1c <7.5% but should be individualized considering an older adult’s health condition or degree of aging.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 19.5 Individualize the screening tests for complications and emphasize the dysfunction evaluation.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 19.6 Individualize treatments or drugs for the CVD risks based on general health.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "1. Screening for diabetes should be considered after the onset of puberty or ≥10 years of age in overweight or obese children with risk factors for diabetes.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "4. Initial pharmacologic therapy can be started with metformin monotherapy, insulin monotherapy, or a combination of both.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "5. Immediate insulin therapy should be considered if ketosis/ketonuria/ketoacidosis is present, the HbA1c is ≥8.5%, or the blood glucose level is ≥250 mg/dL.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "6. For children and adolescent diabetics without diabetes symptoms and an HbA1c level of <8.5%, treatment can be started with metformin alone.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "7. If metformin alone does not achieve the glycemic goal, basal insulin should be used concomitantly.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "8. If metformin and basal insulin treatment do not achieve the glycemic goal, MDIs or insulin pumps should be used.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "13. Youth with T2DM should be transferred to an adult clinic at an appropriate time.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 20.3 The HbA1c goal for children and adolescents with T2DM is <7.0%.",
+   "grade": "Expert opinion, general recommendation"
+  },
+  {
+   "text": "Recommendation 20.12 For youth with T2DM, routine assessments for depression, anxiety, eating disorders, sleep apnea, and sleep disorders should be conducted.",
+   "grade": "Expert opinion, general recommendation"
+  }
+ ]
+}

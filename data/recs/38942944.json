@@ -1,0 +1,69 @@
+{
+ "pmid": "38942944",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11289045/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The panel recommends that a prehabilitation program be used prior to colorectal surgery in elderly patients",
+   "grade": "Expert opinion based on low certainty of evidence"
+  },
+  {
+   "text": "The panel recommends a prehabilitation program be used prior to Upper GI surgery in elderly patients",
+   "grade": "Expert opinion based on low certainty of evidence"
+  },
+  {
+   "text": "The panel cannot recommend that a prehabilitation program be used in elderly patients prior to HPB surgery",
+   "grade": "Expert opinion based on very low certainty of evidence"
+  },
+  {
+   "text": "The panel cannot recommend that a prehabilitation program be used in elderly patients prior to Hernia surgery",
+   "grade": "Expert opinion based on very low certainty of evidence"
+  },
+  {
+   "text": "The panel cannot recommend that anemia be corrected prior to Colorectal, Upper GI, Hernia, or HPB surgery in elderly patients",
+   "grade": "Expert opinion based on low certainty of evidence"
+  },
+  {
+   "text": "The panel cannot recommend perioperative smoking cessation prior to colorectal, Upper GI, Hernia, or HPB surgery in elderly patients",
+   "grade": "Expert opinion based on very low certainty of evidence"
+  },
+  {
+   "text": "The panel cannot recommend alcohol cessation in elderly patients undergoing Colorectal, Upper GI, Hernia, or HPB surgery",
+   "grade": "Expert opinion based on very low certainty of evidence"
+  },
+  {
+   "text": "The panel recommends MIS over open surgery in elderly patients undergoing Colorectal surgery",
+   "grade": "Conditional recommendation based on moderate certainty of evidence"
+  },
+  {
+   "text": "The panel recommends that elderly adults undergoing Upper GI surgery may benefit from MIS over open surgery",
+   "grade": "Conditional recommendation based on very low certainty of evidence"
+  },
+  {
+   "text": "The panel recommends that elderly adults undergoing HPB surgery may benefit from MIS over open surgery",
+   "grade": "Conditional recommendation based on low certainty of evidence"
+  },
+  {
+   "text": "The panel recommends that elderly adults undergoing Hernia surgery may benefit from MIS over open surgery",
+   "grade": "Conditional recommendation based on very low certainty of evidence"
+  },
+  {
+   "text": "The panel recommends that elderly adults undergoing Colorectal surgery benefit from ERAS programs over conventional care",
+   "grade": "Strong recommendation based on moderate certainty of evidence"
+  },
+  {
+   "text": "The panel recommends that the older adult population undergoing Upper GI surgery may benefit from either ERAS programs over conventional care",
+   "grade": "Conditional recommendation based on low certainty of evidence"
+  },
+  {
+   "text": "The panel recommends that the older adult population undergoing HPB surgery may benefit from an ERAS program over conventional care",
+   "grade": "Conditional recommendation based on a very low certainty of evidence"
+  },
+  {
+   "text": "The panel cannot recommend an ERAS programs over conventional care for elderly patients undergoing hernia surgery",
+   "grade": "Conditional recommendation based on the absence of evidence on this topic"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "pmid": "39918340",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11804885/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Plasma C3 levels can be assessed - low levels are found in less than 20% of patients and normal levels do not rule out aHUS",
+   "grade": "grade 1B"
+  },
+  {
+   "text": "However, it is recommended in special situations such as renal graft dysfunction in which the histological findings can discriminate between TMA and graft rejection, define the presence of underlying glomerulonephritis, and determine chronicity index to manage treatment expectations",
+   "grade": "grade 1B"
+  },
+  {
+   "text": "All aHUS patients are eligible for C5 inhibitor therapy, recommended as first line treatment",
+   "grade": "grade 1A"
+  },
+  {
+   "text": "Other vaccines are also recommended, such as Pn13, Pn23, Hib, and influenza",
+   "grade": "grade 1A"
+  },
+  {
+   "text": "We also recommend updating the vaccination schedule with booster doses."
+  },
+  {
+   "text": "Although the manufacturer recommends antibiotics only for 15 days after vaccination, if vaccination was not possible before, we recommend using prophylactic antibiotics (against meningococcal disease) while the patient is under C5 inhibitor treatment",
+   "grade": "grade 1A"
+  },
+  {
+   "text": "Monitoring of complement blockade through CH50 inhibition for eculizumab is recommended",
+   "grade": "grade 1A"
+  },
+  {
+   "text": "For ravulizumab, CH50’s reliability has not been proven; hence, clinical monitoring coupled with serum drug level measurement is advised",
+   "grade": "grade 1A"
+  },
+  {
+   "text": "Dose spacing should be adjusted according to patient profile, comorbidities, treatment adherence, and available CH50 and/or serum eculizumab dosing",
+   "grade": "grade 1B"
+  },
+  {
+   "text": "Patient assessment should consider comorbidities, renal function, age, treatment adherence, commitment, and available genetic analysis",
+   "grade": "grade 2A"
+  },
+  {
+   "text": "CH50 monitoring is essential, and without it, dose spacing is not recommended",
+   "grade": "grade 1B"
+  },
+  {
+   "text": "Moreover, dose spacing is not recommended for kidney transplant patients",
+   "grade": "grade 1A"
+  },
+  {
+   "text": "Although some studies suggest spacing up to 6 weeks based on patient factors and weight, this consensus does not recommend intervals longer than 4 weeks",
+   "grade": "grade 2A"
+  },
+  {
+   "text": "We recommend shared decision making between the medical team and the patient regarding eculizumab discontinuation",
+   "grade": "grade 1A"
+  },
+  {
+   "text": "Whenever possible, we recommend laboratory evaluation of drug therapeutic levels and components of the complement system, at least serum CH50 dosage",
+   "grade": "grade 1A"
+  },
+  {
+   "text": "In addition, we recommend immediate access to drugs to treat patients with recurrence",
+   "grade": "grade 1A"
+  },
+  {
+   "text": "However, persistent TMA warrants consideration of neonatal aHUS",
+   "grade": "grade 1B"
+  },
+  {
+   "text": "Currently, the recommended treatment is a C5 inhibitor",
+   "grade": "grade 1B"
+  },
+  {
+   "text": "If aHUS is likely and hemolysis evident (active aHUS), a 6-month course of anti-C5 mAb before transplantation should be considered to evaluate potential kidney function recovery",
+   "grade": "grade 1C"
+  },
+  {
+   "text": "Using living related donors is not recommended for aHUS patients due to potential donor variant risks after nephrectomy",
+   "grade": "grade 1B"
+  },
+  {
+   "text": "Additionally, it is recommended to avoid mTOR inhibitors with calcineurin inhibitors, high calcineurin inhibitors doses, anti-donor antibodies in transplantation, expanded criteria donors, and prolonged cold ischemia times",
+   "grade": "grade 1B"
+  },
+  {
+   "text": "Immunosuppression with calcineurin inhibitors is advised with careful monitoring to prevent overexposure (grade 1B), while mTOR inhibitors should be avoided in aHUS patients undergoing kidney transplantation (grade 2B)."
+  }
+ ]
+}

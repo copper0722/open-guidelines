@@ -1,0 +1,27 @@
+{
+ "pmid": "38873876",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11539922/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend using data preprocessing that includes one of the many software solutions that automates the detection of potential heartbeats, followed by interactive visual inspection (e.g.;;;;;;;;;;;;)."
+  },
+  {
+   "text": "We recommend preferential use of the ECG over the PPG, with electrode placement favoring R-wave detection, that is, in a (modified) Lead II placement, and sampling at 1000 Hz. Use of PPG and lower sampling frequencies down to 100 Hz should be restricted to situations that limit feasibility of ECG use, for example, prolonged ambulatory recording. This usage should be accompanied by an acknowledgment of the limitations in precision when interpreting results based on, in particular, the HRV metrics."
+  },
+  {
+   "text": "We recommend using data preprocessing that includes a validated software solution (or one that you make verifiable by depositing it in an open-source repository like GitHub) that fully automatically corrects the HP time series, but adds a second stage of supervisory interactive visual inspection."
+  },
+  {
+   "text": "We recommend using triangulation across multiple methods and HRV measures. When introducing a new HRV method, adding a thorough comparison and reporting against one or more established or existing methods is mandatory."
+  },
+  {
+   "text": "We recommend that, when using transformed, normalized or residualized values, to always also include original, untransformed values and variance/range in the descriptive tables (or at least in supplemental materials). This will support between-study comparisons, including those in meta-analyses."
+  },
+  {
+   "text": "We strongly recommend adjustment of RSA for respiratory behavior in within-subject designs, with joint reporting of adjusted and unadjusted results. Between-subject designs may also benefit from reporting respiration-adjusted analyses. Inspection of the between-subject and (in prolonged time series) the within-subject HP by RSA relationships should be used to rule out/detect ceiling effects. We further recommend using the term cardiac parasympathetic control rather than cardiac parasympathetic activity when the focus is on individual differences in RSA."
+  }
+ ]
+}

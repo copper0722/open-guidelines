@@ -1,0 +1,21 @@
+{
+ "pmid": "27549116",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5026301/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Proteins separated by gels can be enzymatically digested in-gel while gel-free approaches take advantage of in-solution or on-filter protein digestion (Fig. 1C)."
+  },
+  {
+   "text": "Thus, only protein sequences represented in the target DB can be identified (Fig. 2A)."
+  },
+  {
+   "text": "Alternatively, spectral libraries can be used to correlate experimental spectra directly with identified reference spectra (Fig. 2A)."
+  },
+  {
+   "text": "Based on standardized taxonomic annotation, proteins in peptide sharing clusters can be reduced to the lowest common anchor (LCA) (Fig. 2B)."
+  }
+ ]
+}

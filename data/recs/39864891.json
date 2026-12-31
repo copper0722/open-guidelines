@@ -1,0 +1,37 @@
+{
+ "pmid": "39864891",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11846563/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Molecular profiling is recommended when first-line systemic treatment is initiated in patients with locally advanced, advanced or metastatic disease, particularly in those at high risk of progression or recurrence",
+   "grade": "I, A"
+  },
+  {
+   "text": "Cisplatin–gemcitabine–durvalumab and cisplatin–gemcitabine–pembrolizumab are recommended as first-line therapy",
+   "grade": "I, A"
+  },
+  {
+   "text": "Futibatinib [ESMO-Magnitude of Clinical Benefit (MCBS) v1.1 score: 3] and pemigatinib (ESMO-MCBS v1.1 score: 2) are recommended in patients with FGFR2 fusions or rearrangements who have progressed after one or more prior lines of systemic therapy",
+   "grade": "III, A; ESCAT score: I-B"
+  },
+  {
+   "text": "Trastuzumab deruxtecan should be considered in patients with HER2 overexpression and/or HER2 amplification who have progressed on or are intolerant to prior treatment",
+   "grade": "III, A; ESMO-MCBS v1.1 score: 3; ESCAT score: I-C; FDA approved, not EMA approved"
+  },
+  {
+   "text": "Zanidatamab is recommended in patients with previously treated HER2-positive disease",
+   "grade": "III, A; ESMO-MCBS v1.1 score: 3; ESCAT score: I-C; FDA approved, not EMA approved"
+  },
+  {
+   "text": "Entrectinib (ESMO-MCBS v1.1 score: 3), larotrectinib (ESMO-MCBS v1.1 score: 3) and repotrectinib (not EMA or FDA approved) are recommended in patients with NTRK fusions who have progressed on or are intolerant to prior treatment",
+   "grade": "III, A; ESCAT score: I-C"
+  },
+  {
+   "text": "Selpercatinib should be considered in patients with RET fusions who have progressed on or are intolerant to prior treatment",
+   "grade": "III, A; ESMO-MCBS v1.1 score: 3; ESCAT score: I-C"
+  }
+ ]
+}

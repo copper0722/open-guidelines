@@ -1,0 +1,24 @@
+{
+ "pmid": "38663372",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12416869/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We strongly recommend ensuring patients are up to date on all vaccines – including influenza and COVID-19 vaccines prior to administering teplizumab."
+  },
+  {
+   "text": "We recommend testing serology and viral loads for EBV and CMV, hepatitis B/C, HIV serology, and TB testing (QuantiFERON Gold™) prior to starting teplizumab."
+  },
+  {
+   "text": "We recommend a baseline CBC with differential to ensure no underlying hematologic abnormalities and then monitoring it throughout treatment or until normalization of levels (see above and refer to parameters to hold and discontinue teplizumab, Table 4)."
+  },
+  {
+   "text": "We recommend considering recommending that persons receiving teplizumab wear masks during the seasonal increase in viral infections and that patients and immediate household contacts attempt to avoid all ill contacts as a precaution from 2 weeks prior to treatment until full recovery of lymphocyte and neutrophil counts."
+  },
+  {
+   "text": "We recommend supportive care for pruritus, which may include the addition of another antihistamine or a low-dose topical steroid as a secondary treatment."
+  }
+ ]
+}

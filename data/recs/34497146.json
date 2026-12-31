@@ -1,0 +1,160 @@
+{
+ "pmid": "34497146",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that anaemia is defined as a haemoglobin (Hb) concentration below the lower limit of normal for the relevant population and laboratory performing the test",
+   "grade": "evidence quality—medium, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that iron deficiency should be confirmed by iron studies prior to investigation. Serum ferritin is the single most useful marker of IDA, but other blood tests (eg, transferrin saturation) can be helpful if a false-normal ferritin is suspected",
+   "grade": "evidence quality—medium, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that a good response to iron therapy (Hb rise ≥10 g/L within a 2-week timeframe) in anaemic patients is highly suggestive of absolute iron deficiency, even if the results of iron studies are equivocal",
+   "grade": "evidence quality—medium, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "We recommend taking a detailed history, as it may provide important clues as to the cause(s) of IDA in the individual case",
+   "grade": "evidence quality—low, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that initial investigation of confirmed IDA should include urinalysis or urine microscopy, screening for coeliac disease (CD) and in appropriate cases, endoscopic examination of the upper and lower GI tract",
+   "grade": "evidence quality—moderate, consensus—85%, statement strength—strong"
+  },
+  {
+   "text": "CD is found in 3%–5% of cases of IDA, and we recommend that it should be routinely screened for serologically, or on small bowel biopsy at the time of gastroscopy",
+   "grade": "evidence quality—high, consensus—84%, statement strength—strong"
+  },
+  {
+   "text": "Age, sex, Hb concentration and mean cell volume are all independent predictors of risk of GI cancer in IDA, and need to be considered as part of a holistic risk assessment. It follows that the cancer risk in iron deficiency without anaemia is low",
+   "grade": "evidence quality—high, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "There are insufficient grounds at present to recommend faecal immunochemical testing for risk stratification in patients with IDA. The evidence base is evolving rapidly, however, and on that basis, this guidance may therefore change",
+   "grade": "evidence quality—low, consensus—100%, statement strength—weak"
+  },
+  {
+   "text": "We recommend that in men and postmenopausal women with newly diagnosed IDA, gastroscopy and colonoscopy should generally be the first-line GI investigations. In those not suitable for colonoscopy, CT colonography is a reasonable alternative",
+   "grade": "evidence quality—moderate, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "In those with negative bidirectional endoscopy of acceptable quality and either an inadequate response to IRT or recurrent IDA, we recommend further investigation of the small bowel and renal tract to exclude other causes",
+   "grade": "evidence quality—moderate, consensus—85%, statement strength—strong"
+  },
+  {
+   "text": "We recommend capsule endoscopy as the preferred test for examining the small bowel in IDA because it is highly sensitive for mucosal lesions. CT/MR enterography may be considered in those not suitable, and these are complementary investigations in the assessment of inflammatory and neoplastic disease of the small bowel",
+   "grade": "evidence quality—high, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "After a negative capsule endoscopy of acceptable quality, we recommend that further GI investigation needs to be considered only if there is ongoing IDA after IRT",
+   "grade": "evidence quality—high, consensus—100%, recommendation—strong"
+  },
+  {
+   "text": "We recommend that long-term IRT may be an appropriate strategy when the cause of recurrent IDA is unknown or irreversible",
+   "grade": "evidence quality—low, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that IRT should not be deferred while awaiting investigations for IDA unless colonoscopy is imminent",
+   "grade": "evidence quality—high, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that the initial treatment of IDA should be with one tablet per day of ferrous sulphate, fumarate or gluconate. If not tolerated, a reduced dose of one tablet every other day, alternative oral preparations or parenteral iron should be considered",
+   "grade": "evidence quality—medium, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that patients should be monitored in the first 4 weeks for an Hb response to oral iron, and treatment should be continued for a period of around 3 months after normalisation of the Hb level, to ensure adequate repletion of the marrow iron stores",
+   "grade": "evidence quality—medium, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that parenteral iron should be considered when oral iron is contraindicated, ineffective or not tolerated. This consideration should be at any early stage if oral IRT is judged unlikely to be effective (see the Treatment section), and/or the correction of IDA is particularly urgent",
+   "grade": "evidence quality—high, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "There is insufficient evidence to support invasive investigation in non-anaemic iron deficiency unless there are additional indications (see the Definitions section), but periodic blood count monitoring is suggested",
+   "grade": "evidence quality—low, consensus—92%, statement strength—weak"
+  },
+  {
+   "text": "After the restoration of Hb and iron stores with IRT, we recommend that the blood count should be monitored periodically (perhaps every 6 months initially) to detect recurrent IDA",
+   "grade": "evidence quality—very low, consensus—85%, statement strength—strong"
+  },
+  {
+   "text": "Underlying GI pathology is uncommon in young women with IDA, and so after screening for CD, we recommend that further investigation is warranted only if there are additional clinical features of concern—as detailed in the text",
+   "grade": "evidence quality—moderate, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "If GI investigation in a pregnant woman is deemed necessary prior to delivery, gastroscopy and (after the first trimester) MR enterography are considered safe in pregnancy",
+   "grade": "evidence quality—low, consensus—91%, statement strength—strong"
+  },
+  {
+   "text": "Confirmed IDA is uncommon in young men, but when found we recommend that it warrants the same investigational algorithm as for older people",
+   "grade": "evidence quality—moderate, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that the risks and benefits of invasive endoscopic and alternative investigation(s) are carefully considered in those with major comorbidities and/or limited performance status",
+   "grade": "evidence quality—medium, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "In the management of iron deficiency associated with CKD or CHF, reference to the appropriate specialist published guidelines is recommended",
+   "grade": "evidence quality—moderate, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "Intolerance and malabsorption of oral IRT can be particular problems in the treatment of IBD-associated IDA, and parenteral IRT may be required",
+   "grade": "evidence quality—medium, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "In new presentations of IDA, we recommend that a history of GI or bariatric surgery should not preclude a search for other causes of IDA",
+   "grade": "evidence quality—low, consensus—85%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that all service providers should have clear points of referral and management pathways for patients with IDA",
+   "grade": "evidence quality—low, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "To ensure efficient use of resources, we recommend that IDA pathways should be delivered by a designated team led by a senior clinician",
+   "grade": "evidence quality—low, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that service providers should aim to have an ambulatory care base for the administration of parenteral iron",
+   "grade": "evidence quality—low, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that iron deficiency should be confirmed by iron studies prior to investigation."
+  },
+  {
+   "text": "Serum ferritin is the single most useful marker of IDA, but other blood tests (eg, transferrin saturation) can be helpful if a false-normal ferritin is suspected",
+   "grade": "evidence quality—medium, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that in men and postmenopausal women with newly diagnosed IDA, gastroscopy and colonoscopy should generally be the first-line GI investigations."
+  },
+  {
+   "text": "We recommend capsule endoscopy as the preferred test for examining the small bowel in IDA because it is highly sensitive for mucosal lesions."
+  },
+  {
+   "text": "CT/MR enterography may be considered in those not suitable, and these are complementary investigations in the assessment of inflammatory and neoplastic disease of the small bowel",
+   "grade": "evidence quality—high, consensus—100%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that the initial treatment of IDA should be with one tablet per day of ferrous sulphate, fumarate or gluconate."
+  },
+  {
+   "text": "If not tolerated, a reduced dose of one tablet every other day, alternative oral preparations or parenteral iron should be considered",
+   "grade": "evidence quality—medium, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "We recommend that parenteral iron should be considered when oral iron is contraindicated, ineffective or not tolerated."
+  },
+  {
+   "text": "This consideration should be at any early stage if oral IRT is judged unlikely to be effective (see text), and/or the correction of IDA is particularly urgent",
+   "grade": "evidence quality—high, consensus—92%, statement strength—strong"
+  },
+  {
+   "text": "There is insufficient evidence to support invasive investigation in non-anaemic iron deficiency unless there are additional indications (see text), but periodic blood count monitoring is suggested",
+   "grade": "evidence quality-low, consensus-92%, statement strength-weak"
+  }
+ ]
+}

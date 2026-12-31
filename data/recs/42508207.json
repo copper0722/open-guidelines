@@ -1,0 +1,25 @@
+{
+ "pmid": "42508207",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13446320/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Justification: Endoscopic findings considered to carry higher risk include tumor progression with reduction of functional airway space; significant edema during or after radiotherapy; unilateral or bilateral vocal fold fixation associated with tumor volume; presence of a mobile tumor mass with potential for inspiratory collapse; and friable tumors with recurrent bleeding and risk of bronchoaspiration.,,",
+   "grade": "GRADE: Suggestion, low to moderate quality of evidence"
+  },
+  {
+   "text": "In selected scenarios, awake endoscopic intubation may be considered, provided that it is performed by an experienced team, in a controlled environment, and without delaying definitive surgical airway access.,,",
+   "grade": "GRADE: Strong Recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "The prior use of imaging studies contributes to spatial orientation of the trachea and reduction of adverse events, aligning with safety principles in the management of complex oncologic airways.",
+   "grade": "GRADE: Strong Recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "From the perspective of conservative laryngeal surgery, when tracheostomy is temporary, a low tracheostomy should preferably be performed, positioned between the lower rings of the cervical trachea, in order to avoid interference with laryngeal preservation procedures such as cricohyoidopexy.,,,",
+   "grade": "GRADE: Strong Recommendation, moderate quality of evidence"
+  }
+ ]
+}

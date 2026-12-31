@@ -1,0 +1,24 @@
+{
+ "pmid": "28925929",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5671796/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "37) We recommend that a well-functioning arterial catheter be used to confirm arrest of anterograde arterial circulation for the determination of death.",
+   "grade": "strong recommendation, low certainty in evidence"
+  },
+  {
+   "text": "38) We suggest 5 minutes of hands-off observation of arrest of circulation prior to determination of death.",
+   "grade": "conditional recommendation, very low certainty in evidence"
+  },
+  {
+   "text": "44) We recommend that regional perfusion not be used in the setting of pDCD",
+   "grade": "strong recommendation, very low certainty in evidence"
+  },
+  {
+   "text": "We recommend that pDCD can be offered to patients born with anencephaly or other similar severe, life-limiting neurologic disorders."
+  }
+ ]
+}

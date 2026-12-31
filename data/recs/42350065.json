@@ -1,0 +1,53 @@
+{
+ "pmid": "42350065",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13612986/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The panel recommends screening for GLILD in all adults with CVID.",
+   "grade": "Strong recommendation; low-certainty evidence"
+  },
+  {
+   "text": "The panel recommends that children with CVID who are at high risk for GLILD, or who have impaired lung function or respiratory symptoms, undergo regular screening for GLILD.",
+   "grade": "Strong recommendation; low-certainty evidence"
+  },
+  {
+   "text": "In patients with CVID and in whom a decision to screen for GLILD has been made, the panel suggests the use of HRCT of the chest as the first line test for screening or early diagnosis of GLILD over the use of MRI or PET-CT.",
+   "grade": "Conditional recommendation; very low-certainty evidence"
+  },
+  {
+   "text": "In patients with CVID in whom GLILD is suspected, the panel suggests performing PFTs including assessment of gas transfer to determine the severity of lung function impairment.",
+   "grade": "Conditional recommendation; very low-quality evidence"
+  },
+  {
+   "text": "In patients with CVID in whom GLILD is suspected, the panel does not suggest routine assay of blood biomarkers as part of the diagnostic assessment.",
+   "grade": "Conditional recommendation; very low-certainty evidence"
+  },
+  {
+   "text": "Healthcare professionals should exclude pulmonary infection in patients with CVID in whom GLILD is suspected.",
+   "grade": "Ungraded good practice statement"
+  },
+  {
+   "text": "In patients with CVID in whom GLILD is suspected, the panel suggests the use of bronchoscopy and BAL to exclude infection as part of the diagnostic process.",
+   "grade": "Conditional recommendation; low-certainty evidence"
+  },
+  {
+   "text": "In patients with CVID in whom GLILD is suspected, the panel suggests performing a differential cell count on BAL fluid (BALF) to support the diagnosis of GLILD.",
+   "grade": "Conditional recommendation; very low-certainty evidence"
+  },
+  {
+   "text": "Healthcare professionals should ensure that CVID patients in whom GLILD is suspected are evaluated by a multidisciplinary team skilled in the diagnosis of GLILD.",
+   "grade": "Ungraded good practice statement"
+  },
+  {
+   "text": "In patients with CVID in whom GLILD is suspected, the panel does not suggest routinely performing a lung biopsy.",
+   "grade": "Conditional recommendation; low-certainty evidence"
+  },
+  {
+   "text": "In patients with CVID in whom GLILD is suspected, the panel suggests performing a lung biopsy to establish a definitive diagnosis only when radiological findings are unclear or alternative diagnoses are being considered.",
+   "grade": "Conditional recommendation; very low-certainty evidence"
+  }
+ ]
+}

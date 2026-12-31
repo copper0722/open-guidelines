@@ -1,0 +1,279 @@
+{
+ "pmid": "42576681",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13613263/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Routine frailty screening is recommended for patients aged ≥65 years undergoing lung cancer surgery",
+   "grade": "1A"
+  },
+  {
+   "text": "The Geriatric 8 (G8) scale is suggested as the initial screening tool",
+   "grade": "2A"
+  },
+  {
+   "text": "Patients with a positive G8 screening result (score ≤14) should undergo comprehensive geriatric assessment (CGA)",
+   "grade": "1B"
+  },
+  {
+   "text": "On the basis of the assessment results, a stratified management approach is recommended: standard enhanced recovery after surgery (ERAS) protocols for non‐frail patients; a “prehabilitation + ERAS” model for prefrail patients; and individualized treatment through multidisciplinary consultation for frail patients",
+   "grade": "1A"
+  },
+  {
+   "text": "Timely identification of potential delirium is recommended for older patients with lung cancer during the perioperative period",
+   "grade": "1A"
+  },
+  {
+   "text": "Assessment tools, such as confusion assessment method (CAM) or CAM–intensive care unit (ICU), may be used (1B), with an assessment frequency of at least once daily for a minimum of 3 days (2C)."
+  },
+  {
+   "text": "Delirium prevention should primarily focus on multimodal non‐pharmacological interventions",
+   "grade": "1B"
+  },
+  {
+   "text": "Routine use of antipsychotic medications for prophylaxis is not recommended",
+   "grade": "1B"
+  },
+  {
+   "text": "Short‐term, low‐dose, and symptom‐directed use may be considered only when non‐pharmacological measures prove ineffective and significant agitation or safety risks are present",
+   "grade": "2C"
+  },
+  {
+   "text": "Nutrition risk screening 2002 and/or mini‐nutritional assessment (MNA)/mini‐nutritional assessment short form (MNA‐SF) are recommended for nutritional risk screening; the patient‐generated subjective global assessment (PG‐SGA) and/or Global Leadership Initiative on Malnutrition (GLIM) criteria are recommended for the diagnosis and severity grading of malnutrition",
+   "grade": "2C"
+  },
+  {
+   "text": "For patients at risk of dysphagia, swallowing function screening should be initiated as early as possible",
+   "grade": "2C"
+  },
+  {
+   "text": "For patients with suspected severe dysphagia or recurrent aspiration, consultation with rehabilitation medicine specialists or swallowing therapists is recommended, with consideration of fiber‐optic endoscopic evaluation of swallowing (FEES) or video fluoroscopic swallowing study (VFSS) (2D) to confirm the diagnosis and guide subsequent clinical interventions (2C)."
+  },
+  {
+   "text": "For older patients (≥75 years), those with multiple chronic conditions, or those with frailty, multidisciplinary nutritional management involving or led by the geriatrics department is recommended",
+   "grade": "1B"
+  },
+  {
+   "text": "Routine preoperative screening and assessment of sarcopenia are recommended",
+   "grade": "1A"
+  },
+  {
+   "text": "Computed tomography (CT)‐based muscle mass evaluation methods are recommended, particularly using the lumbar 3 (L3) skeletal muscle index (L3MI = (L3 skeletal muscle cross‐sectional area)/(height²)) as the diagnostic criterion for sarcopenia, combined with muscle function indicators (such as grip strength, gait speed, or the five‐repetition sit‐to‐stand test) for comprehensive evaluation",
+   "grade": "2B"
+  },
+  {
+   "text": "For patients diagnosed with sarcopenia, comprehensive management combining exercise intervention and nutritional support is recommended",
+   "grade": "1A"
+  },
+  {
+   "text": "Preoperative rehabilitation should be incorporated into routine management pathways",
+   "grade": "1B"
+  },
+  {
+   "text": "The Hendrich II fall risk assessment model (HFRM) and Morse Fall Scale (MFS) are recommended as screening tools",
+   "grade": "1B"
+  },
+  {
+   "text": "For patients with fall risk or rehabilitation needs, personalized rehabilitation plans should be developed (2C), and comprehensive rehabilitation management centered on multifactorial intervention should be implemented in the early postoperative period (2B)."
+  },
+  {
+   "text": "Intraoperative use of local anesthetics for thoracic paravertebral nerve block, intercostal nerve block, or incisional infiltration aids in preventive analgesia",
+   "grade": "1B"
+  },
+  {
+   "text": "Postoperatively, recommend daily dynamic assessment of resting and cough‐related pain using standardized scales during hospitalization",
+   "grade": "2C"
+  },
+  {
+   "text": "Patient‐controlled intravenous analgesia (PCIA) is recommended postoperatively (1C), with scheduled and as‐needed analgesia, primarily using non‐opioid analgesics, supplemented with opioids when necessary (1B)."
+  },
+  {
+   "text": "Intervention for postoperative sleep disturbance should be initiated when RCSQ <50 or NRS <5",
+   "grade": "1B"
+  },
+  {
+   "text": "For patients with a preoperative PSQI ≥5 and postoperative RCSQ <50 or NRS <5, targeted interventions should be implemented on the basis of the main influencing factors, including perioperative cognitive behavioral therapy (CBT) delivered by multidisciplinary treatment (MDT) and multimodal analgesia management centered on combined stellate ganglion block (SGB) and PCIA during surgery",
+   "grade": "1B"
+  },
+  {
+   "text": "It is recommended to assess ADL/IADL using the Katz‐15 scale",
+   "grade": "2D"
+  },
+  {
+   "text": "It is recommended to prioritize the use of the geriatric depression scale (GDS)‐15 (or GDS‐11 for Chinese‐speaking patients) for depression assessment",
+   "grade": "1B"
+  },
+  {
+   "text": "The geriatric anxiety inventory (GAI) is recommended for anxiety screening, with threshold adjustment appropriate to the characteristics of the lung cancer population",
+   "grade": "2B"
+  },
+  {
+   "text": "Mental status should be closely monitored during use, with vigilance for drug‐related adverse reactions",
+   "grade": "2B"
+  },
+  {
+   "text": "Systematic preoperative assessment of medical history and cardiovascular risk factors is recommended, combined with clinical risk scoring tools and functional status evaluation to complete preliminary risk stratification",
+   "grade": "2B"
+  },
+  {
+   "text": "Specific protocols should be determined through shared decision‐making between MDT and patient to establish optimal surgical timing",
+   "grade": "1B"
+  },
+  {
+   "text": "For patients with recent or worsening unstable acute coronary syndrome, hemodynamic instability, uncontrolled heart failure, or severe ventricular arrhythmias, elective surgery should be postponed in favor of prioritized cardiovascular optimization, with MDT management when indicated",
+   "grade": "1B"
+  },
+  {
+   "text": "In hemodynamically stable patients, these medications can be resumed on the second postoperative day",
+   "grade": "1B"
+  },
+  {
+   "text": "The use of α‐blockers for perioperative blood pressure control is not recommended",
+   "grade": "2C"
+  },
+  {
+   "text": "Aspirin should be discontinued for ≥7 days, clopidogrel for ≥5 days, and ticagrelor for ≥3 days before surgery",
+   "grade": "1B"
+  },
+  {
+   "text": "Surgery is not recommended for patients on dual antiplatelet therapy (DAPT)",
+   "grade": "1A"
+  },
+  {
+   "text": "If surgery is necessary, it is advisable to postpone the surgery until at least 6 weeks after percutaneous coronary intervention (PCI) and discontinue one of the antiplatelet agents",
+   "grade": "2C"
+  },
+  {
+   "text": "For patients receiving novel oral anticoagulants (NOACs), discontinuation 48 h preoperatively is recommended, with resumption 48–72 h postoperatively",
+   "grade": "1B"
+  },
+  {
+   "text": "The preoperative international normalized ratio (INR) should be maintained below 1.5, and anticoagulation should be resumed 48–72 h postoperatively",
+   "grade": "1B"
+  },
+  {
+   "text": "The decision regarding bridging therapy should arise from an MDT discussion, enhancing the prevention of the perioperative bleeding risks",
+   "grade": "2C"
+  },
+  {
+   "text": "For older lung cancer patients with cardiac dysfunction, surgical decision and perioperative management plans should be collaboratively developed through MDT discussion",
+   "grade": "2C"
+  },
+  {
+   "text": "Cardiopulmonary exercise testing (CPET) is recommended, and if the decline in peripheral oxygen saturation (SpO2) exceeds 15%, surgical indications should be carefully evaluated",
+   "grade": "1B"
+  },
+  {
+   "text": "This structured approach should progress sequentially through the acute phase, recovery phase, discharge transition phase, and long‐term maintenance phase",
+   "grade": "1A"
+  },
+  {
+   "text": "Postoperative FBG should be maintained below 10 mmol/L with dynamic monitoring to reduce the risk of infection",
+   "grade": "2C"
+  },
+  {
+   "text": "The combination of ACEIs and ARBs should be avoided",
+   "grade": "1B"
+  },
+  {
+   "text": "If low‐density lipoprotein cholesterol targets are not met or if statins are not tolerated, cholesterol absorption inhibitors or proprotein convertase subtilisin/kexin type 9 (PCSK9) inhibitors may be used either in combination or as alternatives",
+   "grade": "1B"
+  },
+  {
+   "text": "The dosage of metformin should be adjusted based on renal function: contraindicated when the estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m²; not recommended as initial therapy when the eGFR <45 mL/min/1.73 m², and dose reduction is necessary for patients already receiving it",
+   "grade": "1B"
+  },
+  {
+   "text": "Perioperative blood transfusions should follow a restrictive threshold strategy",
+   "grade": "1B"
+  },
+  {
+   "text": "After excluding contraindications, short‐term ESAs may be administered in conjunction with iron supplementation, with dynamic assessment of thromboembolic risk and individualized treatment under close monitoring",
+   "grade": "2B"
+  },
+  {
+   "text": "It is recommended to integrate anemia management into the thoracic surgery ERAS pathway and MDT framework to standardize implementation and ensure systematic follow‐up",
+   "grade": "1B"
+  },
+  {
+   "text": "Patients should be classified using the Child‐Pugh or model for end‐stage liver disease (MELD) score, and perioperative medication should be adjusted accordingly",
+   "grade": "2C"
+  },
+  {
+   "text": "After ruling out contraindications for bleeding, prophylactic anticoagulation should be considered",
+   "grade": "2C"
+  },
+  {
+   "text": "For patients at high risk of brain metastasis, the evaluation frequency should be increased for early detection of brain metastasis or cerebrovascular events",
+   "grade": "2C"
+  },
+  {
+   "text": "Periodic medication reviews are recommended (1B) to reduce inappropriate medication use and improve medication adherence through interventions such as prescription simplification (1B), patient education (1C), and medication nursing (1C)."
+  },
+  {
+   "text": "For high‐risk patients, multimodal pre‐rehabilitation should be initiated 4–6 weeks before surgery",
+   "grade": "1A"
+  },
+  {
+   "text": "Use protective lung ventilation and restrictive/targeted fluid management, continuously monitor respiratory mechanics, and reduce ventilation‐associated lung injury and acute respiratory distress syndrome",
+   "grade": "1B"
+  },
+  {
+   "text": "The I COUGH strategy is recommended for postoperative PR, using multimodal or regional analgesia to ensure deep breathing and effective coughing, combined with nutritional and electrolyte optimization, to reduce the risk of atelectasis, infection, and hypoxia",
+   "grade": "2A"
+  },
+  {
+   "text": "Cardiovascular risk stratification should be performed, and cardiac imaging should be selected individually to enable early identification of MI and heart failure",
+   "grade": "1B"
+  },
+  {
+   "text": "Individualized selection of interventional or surgical treatment versus conservative pharmacological management is recommended for older patients based on the type of perioperative MI and the risk associated with coronary revascularization",
+   "grade": "1B"
+  },
+  {
+   "text": "In patients with chronic heart failure, continuation of the pre‐existing treatment regimen is recommended; in those with acute heart failure, immediate pharmacological and non‐pharmacological interventions should be initiated",
+   "grade": "1C"
+  },
+  {
+   "text": "For high‐risk patients (score ≥5), pharmacological prophylaxis combined with mechanical prophylaxis is recommended",
+   "grade": "2C"
+  },
+  {
+   "text": "Postoperatively, anticoagulation therapy should be resumed within 12–24 h based on bleeding risk assessment, and extended prophylaxis up to 4 weeks post‐surgery should be considered",
+   "grade": "1B"
+  },
+  {
+   "text": "Risk factors for postoperative pneumothorax/prolonged air leak following lung cancer surgery include smoking history/failure to quit smoking preoperatively (2C), preoperative pulmonary dysfunction/COPD history (1B), absence of preoperative respiratory rehabilitation (2C), open surgical incision (2C), non‐utilization of fissureless lobectomy techniques (2C), and intraoperative non‐use of sealants for parenchymal wound coverage (1B)."
+  },
+  {
+   "text": "Early and progressive ambulation after surgery is recommended to prevent postoperative urinary retention",
+   "grade": "1A"
+  },
+  {
+   "text": "Indwelling urinary catheterization duration should be minimized (≤24 h) to prevent and control catheter‐associated urinary tract infection",
+   "grade": "1B"
+  },
+  {
+   "text": "Multimodal analgesia is recommended to reduce opioid use while ensuring adequate pain control, thereby decreasing the risk of postoperative ileus and constipation",
+   "grade": "2B"
+  },
+  {
+   "text": "In the absence of contraindications, early mobilization and resumption of oral fluid/food intake are recommended as fundamental measures to promote postoperative gastrointestinal recovery and prevent ileus and constipation",
+   "grade": "1A"
+  },
+  {
+   "text": "Sham feeding is recommended as an adjunctive intervention",
+   "grade": "1B"
+  },
+  {
+   "text": "In high‐risk patients, enhanced intraoperative and postoperative electrocardiographic monitoring should be implemented, and postoperative analgesia should be optimized to reduce the risk of arrhythmia",
+   "grade": "2C"
+  },
+  {
+   "text": "For hemodynamically unstable ventricular tachycardia, immediate electrical cardioversion is indicated; for stable sustained ventricular tachycardia, amiodarone or lidocaine may be considered",
+   "grade": "2C"
+  }
+ ]
+}

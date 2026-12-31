@@ -1,0 +1,308 @@
+{
+ "pmid": "30506489",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6344397/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Statement: We recommend that CKD severity should be evaluated by cause, GFR category, and degree of proteinuria/albuminuria based on the CGA classification.",
+   "grade": "Level: A, Grade: 1"
+  },
+  {
+   "text": "We recommend that health check-up subjects with dipstick proteinuria (1+ or greater) consult a specialized clinic, because these risks could be decreased by adequate treatment.",
+   "grade": "Level: C, Grade: 1"
+  },
+  {
+   "text": "Thus, we recommend that elderly CKD patients with an eGFR level of less than 45 should visit the clinic.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "Statement: Examination of proteinuria/albuminuria is recommended in the Specific Health Check-ups and Guidance Program in Japan, because proteinuria/albuminuria is associated with increased risks of all-cause mortality, CVD onset, and renal impairment.",
+   "grade": "Level: C, Grade: 1"
+  },
+  {
+   "text": "Statement: We recommend that individuals with CKD stop smoking to reduce progression of CKD and risk of all-cause mortality.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "Statement: We suggest that CKD patients with SAS undergo medical treatment.",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "Statement: We recommend intervention of registered dietitian with specific training on medical guidance of CKD patients to prevent the progression of CKD stages.",
+   "grade": "Level: C, Grade: 1"
+  },
+  {
+   "text": "Statement: We recommend individualized protein restriction for patients with CKD in accordance with their specific clinical condition, in addition to nutrition guidance consisting of a low protein diet under the management of the medical team with nephrologists and registered dietitians.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "Statement: We suggest that serum potassium levels should be maintained between 4.0 and 5.4 mEq/L for the reduction of mortality and CVD in patients with CKD.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "It is recommended to set a lower limit for each patient with 3 g/day as a guide because extreme salt restriction could be harmful.",
+   "grade": "Level: C, Grade: 1"
+  },
+  {
+   "text": "It is recommended to consider treatment when a patient’s HCO3⁻ is below 21 mmol/L.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "A target BP < 130/80 mmHg is recommended for adults with hypertension and CKD associated with diabetes.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "A target BP < 140/90 mmHg is recommended for adults with hypertension and CKD with A1 level proteinuria not associated with diabetes.",
+   "grade": "Level: A, Grade: 1"
+  },
+  {
+   "text": "A target BP < 130/80 mmHg is recommended for adults with hypertension and CKD with A2 or A3 level proteinuria not associated with diabetes.",
+   "grade": "Level: C, Grade: 1"
+  },
+  {
+   "text": "A systolic BP suppression below 110 mmHg is not recommended for adults with hypertension and CKD, regardless of CKD stage.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "A target BP < 150/90 mmHg is recommended for elderly patients with hypertension and CKD.",
+   "grade": "Level: C, Grade: 1"
+  },
+  {
+   "text": "A target BP < 140/90 mmHg is recommended for elderly patients with hypertension and CKD who may tolerate treatment with antihypertensive agents without any adverse events.",
+   "grade": "Level: C, Grade: 1"
+  },
+  {
+   "text": "Recommendations are the same as those for CKD stage G1, 2.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Systolic BP suppression below 110 mmHg is not recommended for elderly patients with hypertension and CKD, regardless of the CKD stage.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "In CKD patients with diabetes mellitus (A1–A3 category) and without diabetes mellitus (A2, 3 category), ACEIs or ARBs are recommended.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "In CKD patients without diabetes (A1 category), ACEIs, ARBs, CCBs or thiazide diuretics are recommended.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "In CKD stages G4, 5, CCBs are recommended if ACEIs or ARBs may not be tolerated, despite dose-reduction, due to worsening of renal function or hyperkalemia.",
+   "grade": "Level: C, Grade: 1"
+  },
+  {
+   "text": "In CKD stages G4, 5 in elderly patients aged more than 75 years, initial therapy should be CCBs because RAS inhibitors could deteriorate renal function in elderly patients due to dehydration or ischemia.",
+   "grade": "Level: C, Grade: 1"
+  },
+  {
+   "text": "Initial antihypertensive therapy should be ACEIs, beta-blockers, or ARBs.",
+   "grade": "Level: A, Grade: 1"
+  },
+  {
+   "text": "ACEIs, beta-blockers, MRBs, or ARBs are recommended as the preferred antihypertensive agents in patients with CKD and HFrEF.",
+   "grade": "Level: A, Grade: 1"
+  },
+  {
+   "text": "Appropriate initial antihypertensive agents could not be recommended.",
+   "grade": "Level: D, Grade: None"
+  },
+  {
+   "text": "Appropriate initial antihypertensive reagents could not be recommended.",
+   "grade": "Level: D, Grade: None"
+  },
+  {
+   "text": "The initial dose of ACEIs or ARBs should be low and gradually titrated upward as needed.",
+   "grade": "Level: D, Grade: None"
+  },
+  {
+   "text": "When these tests do not lead to a diagnosis or when the indication of angioplasty is considered, we suggest performing renal artery angiography.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: We do not suggest performing revascularization for CKD with arteriosclerotic renal artery stenosis in principle due to the risk of complications, because it does not suppress the progression of renal dysfunction or decrease the risk of developing CVD.",
+   "grade": "Level: B, Grade: 2"
+  },
+  {
+   "text": "For patients with a past history or complication of severe CVD or any other medical indications, one should consider reducing or terminating ESA use if Hb level exceeds 12 g/dL",
+   "grade": "Level: B, Grade: 2"
+  },
+  {
+   "text": "Statement: In non-dialysis CKD patients with hyperphosphatemia, the use of phosphate binders may be considered because phosphate binders have the possibility of reducing progression to mortality.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: In non-dialysis CKD patients with hyperphosphatemia, the administration of non-calcium-containing phosphate binders may be considered because they are potentially more effective in preventing progression to mortality and vascular calcification progression compared to calcium-containing phosphate binders",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "We also suggest that, in the case of hypercalcemia or worsening renal function, active vitamin D should be reduced or stopped promptly.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: Uric acid-lowering therapy is suggested for patients with CKD and hyperuricemia, because it may potentially slow the progression of renal dysfunction and reduce urinary protein excretion.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: Lipid-lowering therapy with statins or statins plus ezetimibe is recommended for patients with CKD and dyslipidemia, because it may potentially inhibit the development and recurrence of CVD events, reduce urinary protein excretion, and slow progression of renal dysfunction",
+   "grade": "Level: B Grade: 2"
+  },
+  {
+   "text": "Meanwhile, lipid-lowering therapy with fibrates also could be useful for preventing development and recurrence of CVD events in those patients; however, we should use them carefully because fibrates are contraindicated or necessitate to be administered carefully in patients with moderate to severe renal dysfunction",
+   "grade": "Level: D, Grade: None"
+  },
+  {
+   "text": "Considering the clinical characteristics of each patient, the adequate load of aerobic exercise training should be estimated carefully.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: In pediatric populations, urinary screening at 3 years of age and throughout school age is considered to contribute to the discovery of CKD at an early stage, thus, facilitating early management and improving the renal prognosis.",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "Statement: Since low birth weight, preterm birth, and fetal growth retardation are associated with future onset of CKD, it is recommended that they should be treated as risk factors.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "Statement: We suggest that pediatric patients with CKD perform mild to moderate exercise to improve QOL, motor function, and respiratory function.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: As any preventive effects due to protein intake restriction against deterioration of renal function are still unclear, we suggest that this should not be implemented.",
+   "grade": "Level: B, Grade: 2"
+  },
+  {
+   "text": "Statement: As pediatric patients with CKD are susceptible to infections that are likely to become severe, vaccination is recommended.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: For pediatric CKD patients with hypertension we suggest that antihypertensive therapy should be implemented along with lifestyle instruction and medication including RA inhibitors and calcium antagonists, on an individual basis and according to age.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "We suggest that the corrected serum levels of calcium and phosphorus should be maintained within normal ranges in accordance with patient age.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: We suggest that rhGH administration should be considered for pediatric CKD patients with growth stunting as it can significantly increase the height of patients.",
+   "grade": "Level: A, Grade: 2"
+  },
+  {
+   "text": "Statement: We suggested that preemptive kidney transplantation should be considered for pediatric patients with CKD, as the likelihood of graft survival is higher than that after dialysis has been implemented.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Hypercalcemia must be avoided when using active vitamin D agents.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: For elderly CKD patients aged 65–71 years, we propose that lipid lowering therapy (statin alone or a statin and ezetimibe combination) should be performed in elderly CKD patients aged 75 years or more since statins are effective for decreasing all -cause mortality and for primary or secondary prevention of CVD.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "With respect to implementation, renal biopsy on elderly people should be introduced to experienced nephrologists and specialized medical institutions and their recommendations should be judged in consideration of renal function prognosis/life prognosis.",
+   "grade": "Level: D, Grade: None"
+  },
+  {
+   "text": "We suggest that the target for glycemic control for elderly CKD patients should be decided individually depending on the health condition (age, cognitive function, physical function, comorbidity, risk of hypoglycemia, and time to live).",
+   "grade": "Level: D, Grade: None"
+  },
+  {
+   "text": "During the ESA therapy, clinical factors associated with resistance to ESAs should be removed to avoid use of high-dose ESAs.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Moreover, to avoid polypharmacy, we propose to check the medication notebook.",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "Statement: Because interdisciplinary team management including doctors and nurses may prolong dialysis initiation, patient education by various medical staff members is recommended for CKD patients at CKD stage G3b or later.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "However, as CKD is a well-known risk factor for CVD, we suggest treatable CVD should be identified at least before the initiation of dialysis.",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "Statement: We suggest donors undergo appropriate follow-up similarly to CKD patients",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "Statement: We suggest that PEKT is the renal replacement modality of choice for all suitable patients whenever a donor is available.",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "Statement: We suggest that PEKT is the renal replacement modality of choice for diabetic patients.",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "Statement: Although the therapeutic effect of an oral spherical carbon adsorbent on end-stage kidney disease (ESKD) or death in CKD patients is unclear, its treatment may be considered because there is a possibility of delaying CKD progression.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "In many cases, it may be expected that there will be a decrease in the adverse event occurrence by a drug administration design based on renal function, but even if only the dose is adjusted, it is necessary to pay close attention to the occurrence of adverse events",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "Meanwhile, given the potential increased risk of developing severe bleeding complications, a decision for administration is made in considering the balance between benefits and disadvantages in each case.",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "If the radiography with intravascular administration of iodinated radiocontrast media is required for patients with GFR < 60 mL/min/1.73 m² (GFR categories G3a-5), informed consent, sufficient hydration with saline before, during, and after the procedure, and use of lowest possible iodinated radiocontrast media dose are recommended.",
+   "grade": "Level: D, Grade: 1"
+  },
+  {
+   "text": "Statement: We recommend that prescribers take kidney function into account and modify administration methods and doses of renally excreted drugs in patients with CKD to reduce the possibility of adverse events.",
+   "grade": "Level: C, Grade: 1"
+  },
+  {
+   "text": "Statement: Measurement of urine albumin is recommended in patients with diabetes mellitus since it is essential for the early diagnosis of diabetic nephropathy.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "Statement: Multifactorial intensive treatment including a life-style modification and suitable management of risk factors such as blood glucose levels, BP and lipid profiles is recommended to inhibit the development and progression of diabetic vascular complications and to improve prognosis in patients with diabetes mellitus.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "Statement: Since it has been reported that ACEIs or ARBs decrease the incidence of ESKD, the progression of renal dysfunction and reduce the amount of proteinuria in patients with IgA nephropathy, use of RAS inhibitors is recommended.",
+   "grade": "Level: B, Grade: 1"
+  },
+  {
+   "text": "Statement: In adults with steroid-resistant or immunosuppressant-resistant primary nephrotic syndrome but without hypertension, we suggest using ACEIs or ARBs (not covered by medical insurance).",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: We found no evidence to suggest/recommend renal biopsy in elderly patients with nephrotic syndrome and we propose consultation with kidney specialists and special medical institutions for specific indications.",
+   "grade": "Level: D, Grade: None"
+  },
+  {
+   "text": "Considering that prevalence of intracranial aneurysms in ADPKD patients is significantly higher than that in general population, however, their screening using MRI is suggested for ADPKD patients with a family history of intracranial aneurysms or subarachnoid hemorrhage.",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "We also recommend using tolvaptan for later-stage ADPKD patients with an eGFR of 25–60 mL/min/1.73 m² to slow the increase in total kidney volume and the decline in kidney function."
+  },
+  {
+   "text": "Statement: We suggest that ACEIs or ARBs should be administered for hypertensive ADPKD patients from the viewpoint of suppressing the development of ESKD.",
+   "grade": "Level: C, Grade: 2"
+  },
+  {
+   "text": "Statement: We recommend the use of “The guide for early diagnosis of rapidly progressive nephritic syndrome” for detecting RPGN in patients with urinary abnormalities and renal dysfunction.",
+   "grade": "Level: D, Grade: 1"
+  },
+  {
+   "text": "Statement: Immediate testing of serum MPO-ANCA, PR3-ANCA and anti-GBM antibody levels is recommended for a differential diagnosis of RPGN in patients showing urinary abnormalities and worsening renal function.",
+   "grade": "Level: D, Grade: 1"
+  },
+  {
+   "text": "Statement: For the initial treatment of ANCA-associated RPGN, starting glucocorticoids alone is useful and is suggested for ameliorating patient prognosis.",
+   "grade": "Level: D, Grade: 2"
+  },
+  {
+   "text": "However, we recommend that patients refractory to initial treatment or having organ-threatening or life-threatening involvement be referred to, or managed in close collaboration with, an expert center and combined use of immunosuppressive therapy should be considered.",
+   "grade": "Level: D, Grade: 1"
+  }
+ ]
+}

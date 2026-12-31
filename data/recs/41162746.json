@@ -1,0 +1,24 @@
+{
+ "pmid": "41162746",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572025/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Conservative treatment should be considered for all grades of HD, whereas surgery should be considered for grade III or IV internal HD",
+   "grade": "Quality of evidence: Moderate; Recommendation: Strong"
+  },
+  {
+   "text": "The prevention of HD recurrence hinges on the avoidance of constipation and the engagement in physical activity",
+   "grade": "Quality of evidence: Moderate to High; Recommendation: Strong"
+  },
+  {
+   "text": "Prophylactic antibiotics are not indicated in the majority of clinical scenarios, as the risk of infection is low. Patients with underlying immunosuppression may benefit from perioperative antibiotics",
+   "grade": "Quality of evidence: Moderate; Recommendation: Strong"
+  },
+  {
+   "text": "MPFFs could be used postoperatively to reduce pain (Quality of evidence: Moderate to High; Recommendation: Moderate) and mitigate the risk of recurrence. (Quality of evidence: Low; Recommendation: Weak)"
+  }
+ ]
+}

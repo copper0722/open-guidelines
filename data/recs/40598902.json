@@ -1,0 +1,245 @@
+{
+ "pmid": "40598902",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12230268/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Adult patients (aged ≥19 years) diagnosed with low-risk PTMC may be considered for AS.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "For PTMCs not meeting the low-risk criteria, surgery is recommended.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "The extent of surgery for PTMC should follow the KTA guidelines on the management of differentiated thyroid cancers.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "Appropriate imaging of the thyroid and neck LNs should be performed to confirm eligibility for AS.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "High-quality US examinations of the thyroid and neck should be conducted by physicians experienced in thyroid and neck US imaging.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "In addition to US, contrast-enhanced neck CT may be considered for evaluating neck LNs.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "If LN metastasis is suspected, US-guided FNA with washout thyroglobulin measurement should be performed.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "Routine chest CT for evaluating lung metastasis in PTMC patients is not recommended.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "If aggressive subtypes are suspected based on pathology, they should be explicitly reported in the pathology report.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "Surgery is recommended if high-risk genetic mutations or multiple genetic mutations are identified.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "Subcapsular and paratracheal tumors should be carefully evaluated for the risk of gross ETE.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "Gray-scale and color Doppler US should be used to thoroughly assess neck LNs in both central and lateral compartments for evidence of metastasis.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "If LN metastasis is confirmed, surgery is recommended.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "When considering AS, a comprehensive evaluation of the patient’s characteristics—including tumor features, general health status, age, and ability to undergo regular follow-up—is necessary.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "AS may be preferentially considered for older patients or those with smaller tumors.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "Patient preferences regarding disease prognosis (progression or recurrence), potential complications, QoL and anxiety, and the medical and/or societal costs of AS versus immediate surgery should be considered.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "Assessment of suitability for AS should be performed by experienced physicians capable of accurately identifying high-risk US features.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "Based on this assessment, tumors can be classified as ideal, appropriate, or inappropriate candidates for AS.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "Clinicians should provide adult patients with low-risk PTMC sufficient information about the benefits and risks of both surgery and AS.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "Clinicians should determine the management strategy for low-risk PTMC through a shared decision-making process with the patient.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "Thus, AS can be considered an appropriate management strategy.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "Therefore, social healthcare costs should be comprehensively considered when determining the treatment strategy.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "Although studies directly comparing QoL between treatment modalities in patients with low-risk PTMC remain limited, patient-reported outcomes (PROs) should be incorporated into treatment decision-making, as they may help reduce patient anxiety.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "During AS, periodic thyroid function tests should be performed to monitor hormonal status.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "If no progression is observed, annual US is recommended thereafter.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "Tumor size, ETE, and LN metastasis should be assessed using US during AS.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "Tumor size should be measured in three dimensions during each US examination.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "If LN metastasis is suspected, FNA should be performed under US guidance, along with measurement of thyroglobulin in the FNA washout fluid.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "(2) A new US finding is identified that corresponds to image features considered inappropriate for AS, as outlined in Fig. 1.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "The extent of surgery should be determined according to the KTA guidelines on the management of differentiated thyroid cancers.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "1.2.B. Adult patients (aged ≥19 years) diagnosed with low-risk PTMC may be considered for AS.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "1.2.C. For PTMCs that do not meet the criteria for low-risk, surgery is recommended.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "1.2.D. The extent of surgery for PTMC should follow the KTA guidelines on the management of differentiated thyroid cancers.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "2.2.A. Appropriate imaging of the thyroid and neck LNs should be performed to confirm eligibility for AS.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "2.2.B. High-quality US examinations of the thyroid and neck should be conducted by physicians experienced in thyroid and neck US imaging.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "2.2.C. In addition to US, contrast-enhanced neck CT may be considered for evaluating neck LNs.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "2.2.D. If LN metastasis is suspected, US-guided FNA with washout thyroglobulin measurement should be performed.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "2.2.E. Routine chest CT for evaluating lung metastasis in PTMC patients is not recommended.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "2.2.F. If aggressive subtypes are suspected based on pathology, they should be explicitly reported in the pathology report.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "2.2.G. Surgery is recommended if high-risk genetic mutations or multiple genetic mutations are identified.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "2.3.A. Subcapsular and paratracheal tumors should be carefully evaluated for the risk of gross ETE.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "2.3.C. Gray-scale and color Doppler US should be used to thoroughly assess neck LNs in both central and lateral compartments for evidence of metastasis.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "2.3.D. If LN metastasis is confirmed, surgery is recommended.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "2.4.A. When considering AS, a comprehensive evaluation of the patient’s characteristics—including tumor features, general health status, age, and ability to undergo regular follow-up—is necessary.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "2.4.B. AS may be preferentially considered for older patients or those with smaller tumors.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "2.4.C. Patient preferences regarding disease prognosis (progression or recurrence), potential complications, QoL and anxiety, and the medical and/or societal costs of AS versus immediate surgery should be considered.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "2.5.A. Suitability for AS must be evaluated carefully by an expert capable of accurately identifying high-risk US features. Assessment of suitability for AS should be performed by experienced physicians capable of accurately identifying high-risk US features.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "2.5.B. The appropriateness of AS should be determined through a comprehensive assessment of both tumor-specific factors (e.g., size, location, histopathology, or presence of LN metastasis) and patient-related factors (e.g., age, preference, comorbidities, or feasibility of follow-up). Based on this assessment, tumors can be classified as ideal, appropriate, or inappropriate candidates for AS.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "3.A. Clinicians should provide adult patients with low-risk PTMC sufficient information about the benefits and risks of both surgery and AS.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "3.B. Clinicians should determine the management strategy for low-risk PTMC through a shared decision-making process with the patient.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "3.3.A. In patients with low-risk PTMC, delayed surgery following AS may be associated with a higher risk of temporary surgical complications compared to immediate surgery; however, delayed surgery does not increase the risk of permanent complications or disease recurrence. Thus, AS can be considered an appropriate management strategy.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "3.4.A. In patients with low-risk PTMC, both short-term and long-term costs vary depending on the treatment strategy. Therefore, social healthcare costs should be comprehensively considered when determining the treatment strategy.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "3.5.A. Although studies directly comparing QoL between treatment modalities in patients with low-risk PTMC are limited, PROs should be considered during treatment decision-making, as they may help reduce patient anxiety.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "4.B. During AS, periodic thyroid function tests should be performed to monitor hormonal status.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "4.1.A. To evaluate disease progression, US should be performed every 6 months for the first 1–2 years following diagnosis. If no progression is observed, annual US is recommended thereafter.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "4.1.B. Tumor size, ETE, and LN metastasis should be assessed using US during AS.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "4.1.C. Tumor size should be measured in three dimensions during each US examination.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "4.1.D. If LN metastasis is suspected, FNA should be performed under US guidance, along with measurement of thyroglobulin in the FNA washout fluid.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "5.2.B. The extent of surgery should be determined according to the KTA guidelines on the management of differentiated thyroid cancers.",
+   "grade": "Recommendation level 1"
+  }
+ ]
+}

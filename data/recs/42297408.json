@@ -1,0 +1,81 @@
+{
+ "pmid": "42297408",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277411/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For patients with cardiac arrest caused by acute hyperkalemia, intravenous administration of insulin and glucose is recommended",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Current evidence is insufficient to recommend for or against the administration of intravenous bicarbonate in this setting",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Likewise, the evidence remains inadequate to support or oppose the use of intravenous calcium in patients with cardiac arrest caused by acute hyperkalemia",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Thrombolytics may be administered if pulmonary embolism is suspected as the cause of cardiac arrest",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "When pulmonary embolism is confirmed, thrombolytics, surgical embolectomy, or percutaneous mechanical thrombectomy may be considered",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "However, if the rescuer is unsure whether a patient with suspected opioid toxicity is in true cardiac arrest, an opioid antagonist (e.g., naloxone) may be administered",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "In patients who experience cardiac arrest in the prone position, prone cardiopulmonary resuscitation (CPR) may be attempted if the patient is intubated, and it is difficult or dangerous to turn the patient immediately to the supine position",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "If a patient with cardiac arrest in the prone position does not have an advanced airway in place, it is suggested that the patient be turned to the supine position immediately for CPR",
+   "grade": "strong recommendation, low certainty of evidence"
+  },
+  {
+   "text": "If a patient requiring defibrillation is in the prone position and cannot be turned immediately, defibrillation may be performed in this position",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Thrombolytics may be administered when PTE is suspected to be the cause of cardiac arrest",
+   "grade": "weak recommendation and very low certainty of evidence"
+  },
+  {
+   "text": "For patients in whom PTE is confirmed as the cause of cardiac arrest, thrombolytics, surgical embolectomy, or percutaneous mechanical thrombectomy may be considered",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "If the rescuer is unsure whether a patient with suspected opioid toxicity is in cardiac arrest, an opioid antagonist (e.g., naloxone) may be administered",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Endotracheal intubation may be performed if necessary",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In cases of moderate or severe acute lung injury following drowning, noninvasive ventilation may be considered as an alternative to mechanical ventilation",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In patients who experience cardiac arrest in the prone position, prone CPR may be attempted if the patient is intubated, and it is difficult or unsafe to turn the patient to the supine position immediately",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Invasive arterial pressure or ETCO2 partial pressure monitoring can be useful indicators of perfusion pressure during prone CPR and may assist in determining the optimal timing for repositioning the patient to the supine position for CPR",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "If a patient with cardiac arrest in the prone position does not have an advanced airway in place, it is recommended that the patient be turned immediately to the supine position for CPR",
+   "grade": "strong recommendation, low certainty of evidence"
+  },
+  {
+   "text": "If a patient requiring defibrillation is in the prone position and cannot be turned immediately, defibrillation may be performed in the prone position",
+   "grade": "good practice statement"
+  }
+ ]
+}

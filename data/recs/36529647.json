@@ -1,0 +1,57 @@
+{
+ "pmid": "36529647",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9874360/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Regardless of UNHS outcomes, all infants and children should be routinely monitored for hearing, cognitive, and oral language development, as well as for achievement of educational milestones",
+   "grade": "Strong recommendation – High-quality evidence"
+  },
+  {
+   "text": "Indiscriminate laboratory testing without diagnostic suspicion is not recommended, as it has a low yield (0% to 2%)",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Electrocardiographic changes may be more common among children with unilateral or bilateral sensorineural hearing loss, regardless of the severity of hearing loss",
+   "grade": "Weak recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "cCMV has been a major challenge for several mother-and-child health professionals, and because its most frequent sequela is sensorineural hearing loss, the otolaryngologist should be directly involved in the multidisciplinary team responsible for the diagnosis and rehabilitation process of children",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Because of the different phenotypes of sensorineural hearing loss, a complete protocol including follow-up during the first 6 years of life is suggested, as this will cover delayed-onset losses, which are approximately 1% per year in asymptomatic forms and 4% per year in symptomatic forms",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Lower CI performance in children with cCMV can be attributed to comorbidities",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "For individuals without physical findings suggestive of syndromic deafness and without medical or neonatal history suggestive of acquired causes, nonsyndromic genes should be investigated – single-gene (GJB2) testing using gene panel tests",
+   "grade": "Weak recommendation – Moderate level of evidence"
+  },
+  {
+   "text": "Given the high prevalence and costs in Brazil, it is suggested to start investigating the 35delG mutation in GJB2, followed by a gene panel including GJB2 and GJB6 and, if all testing is negative until that moment, large sequencing panels should be used for the different genes involved",
+   "grade": "Weak recommendation – Moderate level of evidence"
+  },
+  {
+   "text": "The MRI scan, in particular heavily weighted T2 sequences (CISS, SPACE, FIESTA), offer most of the information about cochlear nerve size and integrity, unusual morphologic inner ear anatomy, and intracranial anomalies that might identify the etiology of deafness and possibly affects the cochlear implant process.",
+   "grade": "Strong recommendation – High-quality evidence"
+  },
+  {
+   "text": "Temporal bone CT scan should be considered for children with trauma of temporal bone, craniofacial, and cochlear anomalies at risk of having more surgically challenging anatomy in cochlear implant.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Despite the difficulties in performing vestibular tests, whenever possible, they should be ordered for children who will undergo CI surgery, both unilaterally and in simultaneous or sequential bilateral cases",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Children undergoing CI surgery experienced vestibular deterioration postoperatively, especially in cVEMP and caloric test, suggesting that the otolith organs are more affected and that low-frequency tests are more sensitive than high-frequency tests for the analysis of the impact of cochlear implantation on the vestibular system",
+   "grade": "Strong recommendation – Low-quality evidence"
+  }
+ ]
+}

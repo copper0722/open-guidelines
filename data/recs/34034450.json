@@ -1,0 +1,33 @@
+{
+ "pmid": "34034450",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171176/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The use of BMV is recommended rather than endotracheal intubation or SGA insertion for pediatric out-of-hospital cardiac arrest (OHCA)",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "It is recommended to provide dispatcher-assisted CPR with the help of emergency services for pediatric OHCA",
+   "grade": "Class I, Level C-LD"
+  },
+  {
+   "text": "If bystander CPR is not performed for OHCA, it is recommended to provide dispatcher-assisted CPR using the help of emergency services",
+   "grade": "Class I, Level C-LD"
+  },
+  {
+   "text": "The rescuer should perform standard CPR with ventilation for infant and pediatric OHCA",
+   "grade": "Class I, Level B-NR"
+  },
+  {
+   "text": "Although the bystander is unable to perform rescue breaths or has not been trained in it for pediatric OHCA, at least compression-only CPR should be done",
+   "grade": "Class I, Level B-NR"
+  },
+  {
+   "text": "However, it can be helpful to measure the ETCO2 if possible",
+   "grade": "Class IIb, Level C-LD"
+  }
+ ]
+}

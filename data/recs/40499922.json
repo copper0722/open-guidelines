@@ -1,0 +1,235 @@
+{
+ "pmid": "40499922",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12316377/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "All people with lived experience of active (newly diagnosed or relapsed) AAV should be considered as having potentially life- or organ-threatening disease",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "All people with lived experience of active GPA or MPA should be assessed for induction of remission treatment with immunosuppressants combined with glucocorticoids (GC) or avacopan",
+   "grade": "GRADE 1A, SoA 99%"
+  },
+  {
+   "text": "The recommended options for immunosuppression for remission induction of newly diagnosed GPA or MPA are intravenous pulsed cyclophosphamide (CYC) or rituximab (RTX)",
+   "grade": "GRADE 1A, SoA 98%"
+  },
+  {
+   "text": "For active relapsing disease, treatment with RTX is preferred",
+   "grade": "GRADE 1B, SoA 97%"
+  },
+  {
+   "text": "A combination of both CYC and RTX can be considered for organ-threatening or life-threatening disease",
+   "grade": "GRADE 2C, SoA 98%"
+  },
+  {
+   "text": "Certain individuals with active GPA or MPA, with no evidence of life- or organ-threatening disease, may be considered for alternative induction therapy with methotrexate (MTX) or mycophenolate mofetil (MMF)",
+   "grade": "GRADE 1A, SoA 96%"
+  },
+  {
+   "text": "This agrees with the 2022 EULAR guideline, but is discordant with the ACR guideline that conditionally recommends RTX over CYC for active severe disease due to a preferable toxicity profile, although this is not supported by the PEXIVAS trial",
+   "grade": "evidence level 1A"
+  },
+  {
+   "text": "Active GPA or MPA and severe kidney involvement with creatinine >300 μmol/l should be considered for adjunctive plasmapheresis provided their risk of potential adverse events has been considered",
+   "grade": "GRADE 2B, SoA 96%"
+  },
+  {
+   "text": "For children living with active GPA or MPA, there is insufficient data to routinely recommend plasmapheresis for severe renal involvement; this therefore should only be considered on a case-by-case basis after discussion with an expert centre",
+   "grade": "GRADE 2C, SoA 96%"
+  },
+  {
+   "text": "Adjunctive plasmapheresis is not routinely recommended for pulmonary haemorrhage without severe kidney involvement",
+   "grade": "GRADE 1A, SoA 96%"
+  },
+  {
+   "text": "In organ- or life-threatening disease, we advocate treatment with oral GC at a starting dose of 50–75 mg or 1.0 mg/kg/day (dependent on weight with a maximum of 75 mg daily). Oral GC (prednisolone) should be tapered in accordance with the PEXIVAS tapering schedule, achieving a dose of 5 mg prednisolone equivalent per day by 4–5 months (see Table 3)",
+   "grade": "GRADE 1B, SoA 96%"
+  },
+  {
+   "text": "In non-organ- or non-life-threatening disease, lower GC-tapering regimens can be considered, at a starting dose of 0.5 mg/kg/day oral GC (prednisolone), with tapering in accordance with the LoVAS regimen (see Table 3)",
+   "grade": "GRADE 1B, SoA 97%"
+  },
+  {
+   "text": "Whilst children were not included in PEXIVAS, this tapering regimen can be considered for adolescents. For younger children, the SHARE guideline for prednisolone tapering could also be considered",
+   "grade": "GRADE 2C, SoA 96%"
+  },
+  {
+   "text": "Despite commonplace use, there is a lack of supporting trial evidence for intravenous methylprednisolone (IV MP) pulses. Therefore, IV MP pulses are not routinely recommended but can be reserved as an option for the management of organ-threatening manifestations, including active renal disease and diffuse alveolar haemorrhage",
+   "grade": "GRADE 2C, SoA 97%"
+  },
+  {
+   "text": "Patients with active GPA or MPA should be considered for avacopan use as a steroid sparing agent, with or without a short course of glucocorticoids (tapering over four weeks)",
+   "grade": "GRADE 1A, SoA 96%"
+  },
+  {
+   "text": "Following induction of remission with an RTX or CYC-based treatment regimen, we recommend maintenance of remission with RTX in preference to other agents",
+   "grade": "GRADE 1A, SoA 98%"
+  },
+  {
+   "text": "Maintenance rituximab should be administered at a dosing range of 500 mg to 1000 mg every 4–6 months",
+   "grade": "GRADE 1A, SoA 97%"
+  },
+  {
+   "text": "Azathioprine (AZA) or MTX may be considered as alternative options",
+   "grade": "GRADE 1A, SoA 98%"
+  },
+  {
+   "text": "Maintenance of remission should be continued for a period of 24–48 months",
+   "grade": "GRADE 1A, SoA 97%"
+  },
+  {
+   "text": "People living with severe renal involvement who remain dialysis dependent have a high risk of infection. Patients with renal limited disease who remain dialysis dependent may not require ongoing immunotherapy. Maintenance of remission therapy to prevent relapse should be balanced against the risks of immunosuppression",
+   "grade": "GRADE 2C, SoA 98%"
+  },
+  {
+   "text": "We recommend that maintenance immunosuppressive therapy should be continued for 24–48 months."
+  },
+  {
+   "text": "The optimum length of treatment with GC during the maintenance phase is uncertain. Depending on concurrent immunosuppression, complete GC withdrawal may be possible within 6–12 months following induction of remission treatment",
+   "grade": "GRADE 2B, SoA 98%"
+  },
+  {
+   "text": "People living with GPA or MPA should be in stable clinical remission for at least 6–12 months prior to receiving a kidney transplant",
+   "grade": "GRADE 2C, SoA 98%"
+  },
+  {
+   "text": "We recommend that people with lived experience of GPA or MPA should be in stable remission for at least 6–12 months before receiving a kidney transplant."
+  },
+  {
+   "text": "Airway symptoms (exertional dyspnoea, stridor) associated with GPA should be investigated by an Ear, Nose and Throat (ENT) and/or Respiratory specialist with expertise in vasculitis and airway stenosis",
+   "grade": "GRADE 1C, SoA 99%"
+  },
+  {
+   "text": "GC therapy can help reduce inflammation in GPA-sub-glottic stenosis but is not the preferred option for maintenance therapy. More significant disease requires induction and maintenance therapy following the recommendations for systemic GPA and MPA treatment",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "All people living with AAV affecting the sino-nasal tract should be offered multi-disciplinary assessment that includes input from ENT surgeons and physicians experienced in the management of AAV",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "History of previous and current cocaine use should be assessed (both drug history and toxicology) at baseline in all individuals suspected of having AAV and repeat toxicology screening considered in patients with persistent or refractory sino-nasal disease",
+   "grade": "GRADE 1B, SoA 99%"
+  },
+  {
+   "text": "Immunosuppression: first line treatment with RTX or CYC and GC or avacopan for organ-threatening ENT disease is recommended as this provides early disease control and limits accrual of damage",
+   "grade": "GRADE 1A, SoA 98%"
+  },
+  {
+   "text": "Topical and local symptomatic treatments should be offered to people living with sino-nasal disease",
+   "grade": "GRADE 1B, SoA 99%"
+  },
+  {
+   "text": "Screening for bacterial carriage and infection, and antimicrobial treatment where indicated, should be offered to people living with sino-nasal disease",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "A diagnosis of EGPA should be considered in any individual with a combination of asthma (especially of adult-onset), chronic rhinosinusitis (with or without nasal polyposis) and peripheral eosinophilia typically ≥1 × 10⁹/L who develop end-organ involvement",
+   "grade": "GRADE 1C, SoA 99%"
+  },
+  {
+   "text": "The diagnosis of EGPA can be challenging due to the heterogeneous clinical phenotype and requires a specialized multi-disciplinary approach to exclude alternative eosinophilic syndromes – MDT discussion and consensus are encouraged when ratifying the diagnosis of EGPA",
+   "grade": "GRADE 1C, SoA 99%"
+  },
+  {
+   "text": "Management of EGPA should be stratified according to clinical manifestations and disease severity",
+   "grade": "GRADE 1C, SoA 99%"
+  },
+  {
+   "text": "All people living with active (newly diagnosed or relapsed) EGPA should be considered as having potentially life- or organ-threatening disease",
+   "grade": "GRADE 1C, SoA 99%"
+  },
+  {
+   "text": "All people living with active EGPA should be assessed for induction of remission treatment with GC combined with other immunomodulatory agents",
+   "grade": "GRADE 1C, SoA 99%"
+  },
+  {
+   "text": "The recommended immunomodulatory options for people with life- or organ-threatening EGPA are intravenous pulse CYC as first line OR RTX if CYC is either contraindicated or not acceptable to the patient",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "Anti-IL-5/IL-5R directed therapies (both ligand and receptor) have demonstrated broad efficacy in EGPA and are recommended (if available for any of the licensed indications) for remission induction in non-life or non-organ-threatening disease",
+   "grade": "GRADE 1A, SoA 98%"
+  },
+  {
+   "text": "In non-life- or organ-threatening active EGPA, alternative induction therapy with MTX, MMF or AZA may be considered when anti-IL-5/IL-5R is not available or as adjunctive therapy depending on disease phenotype",
+   "grade": "GRADE 2C, SoA 98%"
+  },
+  {
+   "text": "Anti-IL-5/IL-5R directed therapies are recommended (if available for any of the licensed indications) for maintenance of remission and to aid tapering of GC",
+   "grade": "GRADE 1A, SoA 99%"
+  },
+  {
+   "text": "RTX, MTX, MMF or AZA may be considered as alternative options when anti-IL-5/IL-5R is not available, or as adjunctive maintenance therapies depending on disease phenotype",
+   "grade": "GRADE 2C, SoA 98%"
+  },
+  {
+   "text": "GC should be tapered to the lowest possible effective dose whilst maintaining disease remission and considering patient-specific disease manifestations, comorbidities and preferences",
+   "grade": "GRADE 1A, SoA 99%"
+  },
+  {
+   "text": "Children living with suspected AAV should be discussed acutely with tertiary paediatric sub-specialty teams",
+   "grade": "GRADE 1C, SoA 99%"
+  },
+  {
+   "text": "Services offering AAV care should be enabled to access intravenous therapy for initial treatment or relapse within 7 days",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "People living with AAV should be cared for in cohorted* rather than general clinics (*where people living with AAV are grouped together and seen in a dedicated clinic)",
+   "grade": "GRADE 1B, SoA 98%"
+  },
+  {
+   "text": "Services for people living with AAV should be coordinated across specialties to deliver timely and effective care. Multi-specialty clinics should form the gold standard",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "AAV services should have access to a nurse with specialist knowledge of vasculitis to support care coordination and holistic care. Nurse-led clinics should be implemented, complementing care delivered through cohorted clinics",
+   "grade": "GRADE 1B, SoA 98%"
+  },
+  {
+   "text": "Transition from paediatric to adult care should be supported by multi-disciplinary teams with dedicated clinics. Established NICE guidelines on healthcare transition should be followed",
+   "grade": "GRADE 1C, SoA 99%"
+  },
+  {
+   "text": "AAV services should offer access to a nurse advice line to offer patient support and rapid access to advice in between clinic appointments",
+   "grade": "GRADE 1B, SoA 99%"
+  },
+  {
+   "text": "All services looking after patients with AAV should have access to regular specialist MDT meetings",
+   "grade": "GRADE 1B, SoA 99%"
+  },
+  {
+   "text": "There should be protected time and administrative support for leadership and attendance at MDT meetings and recording of outcomes",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "A specialist centre should provide an overall MDT meeting for the surrounding region",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "A specialist centre should hold an MDT or MDT(s) meetings with a range of appropriate specialties, with identified leads for each specialty",
+   "grade": "GRADE 1C, SoA 97%"
+  },
+  {
+   "text": "The regional MDT meeting should have arrangements for specialist centre approval of high-cost drugs with arrangements for local prescribing and administration, where agreed between centre and regional hospitals",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "There should be resource in job planning and administrative support for leading and supporting regional MDTs and meetings",
+   "grade": "GRADE 1C, SoA 99%"
+  },
+  {
+   "text": "All adults, children and young people with AAV (and their families and carers) should receive ongoing and tailored information and education about their disease, treatment and side effects, including relapse, support systems, as well as diet and exercise from an appropriately qualified individual or organization",
+   "grade": "GRADE 1C, SoA 98%"
+  },
+  {
+   "text": "AAV impacts on patients’ quality of life; psychological support and self-management help should be provided for all patients",
+   "grade": "GRADE 1D, SoA 99%"
+  }
+ ]
+}

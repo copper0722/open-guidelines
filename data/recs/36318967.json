@@ -1,0 +1,153 @@
+{
+ "pmid": "36318967",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10070063/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Pre-conception counselling should be addressed by all healthcare professionals, with referral to professionals with relevant experience as appropriate to optimize all therapy, including non-pharmacological options for chronic pain management during pregnancy",
+   "grade": "GRADE 1A, SOA 99.5"
+  },
+  {
+   "text": "The risks and benefits of drug treatment to mother and foetus should be discussed and clearly documented by all healthcare professionals involved in the patient’s care",
+   "grade": "GRADE 1A, SOA 99"
+  },
+  {
+   "text": "The cause of pain and other symptoms should be assessed and managed appropriately",
+   "grade": "GRADE 1B, SOA 98.5"
+  },
+  {
+   "text": "The requirement for analgesia should be assessed and minimum effective dose should be prescribed and titrated according to response",
+   "grade": "GRADE 1B, SOA 100"
+  },
+  {
+   "text": "Cessation of anti-depressant therapy that is being used as chronic pain medication in the post-natal period is not recommended, due to the risk of adverse impact on mood",
+   "grade": "GRADE 1C, SOA 96"
+  },
+  {
+   "text": "LDA (≤150 mg/day) is recommended in all patients at high risk for pre-eclampsia",
+   "grade": "GRADE 1A, SOA 99.5"
+  },
+  {
+   "text": "Caution is advised with use of codeine in breastfeeding, due to the risk of CNS depression resulting from unpredictable metabolism of codeine to morphine",
+   "grade": "GRADE 1C, SOA 98"
+  },
+  {
+   "text": "Avoid tramadol peri-conception and in first trimester and only consider in second/third trimester if no alternative analgesia",
+   "grade": "GRADE 2B, SOA 97.8"
+  },
+  {
+   "text": "Based on limited data, tramadol may be compatible with short-term use in breastfeeding",
+   "grade": "GRADE 2C, SOA 94.8"
+  },
+  {
+   "text": "Gabapentin at lowest effective dose may be considered in pregnancy with folic acid supplementation if no alternative analgesic is suitable",
+   "grade": "GRADE 1B, SOA 95"
+  },
+  {
+   "text": "Gabapentin may be considered in breastfeeding if no alternative analgesic is suitable",
+   "grade": "GRADE 2C, SOA 96"
+  },
+  {
+   "text": "Pregabalin may be considered in pregnancy (with folic acid supplementation) and during breastfeeding",
+   "grade": "GRADE 2C, SOA 95.3"
+  },
+  {
+   "text": "Venlafaxine is compatible at conception and throughout pregnancy. There may be an increased risk of neonatal abstinence syndrome/short-term behavioural effects, but larger studies are needed to evaluate this finding",
+   "grade": "GRADE 2C, SOA 95.8"
+  },
+  {
+   "text": "Duloxetine may be considered in pregnancy and breastfeeding but there are fewer data than for venlafaxine",
+   "grade": "GRADE 2C, SOA 95.3"
+  },
+  {
+   "text": "Venlafaxine and duloxetine may be considered in breastfeeding if there is no alternative chronic pain medication",
+   "grade": "GRADE 2C, SOA 95.8"
+  },
+  {
+   "text": "Discordant findings from retrospective, large studies with population controls on the use of non-selective NSAIDs in the first trimester of pregnancy raise the possibility of a low risk of miscarriage and malformation. Therefore, these drugs should only be used intermittently in the first trimester of pregnancy",
+   "grade": "GRADE 1B, SOA 97.3"
+  },
+  {
+   "text": "Intermittent rather than regular use of all non-selective NSAIDs except LDA is recommended throughout pregnancy and weaned from end of second trimester (26 weeks) to stop by gestational week 30 to avoid premature closure of the ductus arteriosus",
+   "grade": "GRADE 1B, SOA 98"
+  },
+  {
+   "text": "At present there are limited data on selective cyclooxygenase-2 inhibitors; they should therefore be avoided during pregnancy",
+   "grade": "GRADE 2C, SOA 98.5"
+  },
+  {
+   "text": "LDA may be continued throughout pregnancy and NICE guidelines (2019) for hypertension in pregnancy advise treatment with LDA (for prophylaxis of pre-eclampsia) until delivery",
+   "grade": "GRADE 1B, SOA 99.0"
+  },
+  {
+   "text": "There are limited data on clopidogrel but it may be considered where alternative drugs are not suitable in pregnancy and breastfeeding",
+   "grade": "GRADE 2C, SOA 96.3"
+  },
+  {
+   "text": "Colchicine therapy may be considered during pregnancy",
+   "grade": "GRADE 1B, SOA 99.5"
+  },
+  {
+   "text": "Dapsone may be used in breastfeeding and due to the risk of haemolytic anaemia it is advised to monitor the infant for signs of haemolysis, especially in newborn or premature breastfed infants",
+   "grade": "GRADE 2C, SOA 90.7"
+  },
+  {
+   "text": "The use of warfarin in pregnancy is associated with increased foetal risk throughout pregnancy and has limited indications, therefore should only be considered in exceptional circumstances",
+   "grade": "GRADE 1B, SOA 98.8"
+  },
+  {
+   "text": "Direct oral anticoagulants (DOACs) cannot be recommended in pregnancy",
+   "grade": "GRADE 1C, SOA 97.9"
+  },
+  {
+   "text": "Other DOACs are not recommended in breastfeeding due to lack of human data and concerns from animal studies",
+   "grade": "GRADE 1C, SOA 97.4"
+  },
+  {
+   "text": "Fondaparinux may be considered in pregnancy and breastfeeding if there is an allergy or adverse response to LMWH",
+   "grade": "GRADE 2C, SOA 95.5"
+  },
+  {
+   "text": "There is insufficient data upon which to recommend bisphosphonates in pregnancy or to advise a specific time for them to be stopped pre-conception. Given their biological half-life in bone of up to 10 years and no evidence of harm from limited reports of their use in pregnancy, a pragmatic recommendation is that they should be stopped 3 months in advance of pregnancy",
+   "grade": "GRADE 2C, SOA 96.8"
+  },
+  {
+   "text": "There are no data on which to base a recommendation for the use of bisphosphonates during breastfeeding",
+   "grade": "GRADE 2C, SOA 98.5"
+  },
+  {
+   "text": "ACEis and ARBs should be stopped as soon as possible when pregnancy is confirmed in the first trimester and if necessary an alternative antihypertensive compatible with pregnancy given",
+   "grade": "GRADE 1A, SOA 100"
+  },
+  {
+   "text": "ACEis/ARBs should be avoided in the second and third trimester but may be considered under specialist advice in certain circumstances",
+   "grade": "GRADE 1C, SOA 98.5"
+  },
+  {
+   "text": "Amlodipine can be considered in pregnancy and breastfeeding as there is no evidence of harm",
+   "grade": "GRADE 1C, SOA 97.9"
+  },
+  {
+   "text": "Established moderate to severe PHT remains a contraindication to pregnancy. If pregnancy occurs, the use of these pulmonary vasodilator drugs in pregnancy should be considered only as part of a multidisciplinary team assessment",
+   "grade": "GRADE 1C, SOA 99.5"
+  },
+  {
+   "text": "Limited evidence supports the use of prostacyclines to treat PHT during pregnancy",
+   "grade": "GRADE 2C, SOA 98.0"
+  },
+  {
+   "text": "Limited evidence supports the use of sildenafil to treat PHT during pregnancy",
+   "grade": "GRADE 2C, SOA 98.0"
+  },
+  {
+   "text": "Bosentan is teratogenic in animals and although there is no evidence of harm from human pregnancy, the evidence is insufficient to recommend in pregnancy",
+   "grade": "GRADE 1C, SOA 98.8"
+  },
+  {
+   "text": "There are no data relating to breastfeeding exposure to pulmonary vasodilators on which to base a recommendation",
+   "grade": "GRADE 2C, SOA 98.8"
+  }
+ ]
+}

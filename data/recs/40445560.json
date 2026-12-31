@@ -1,0 +1,43 @@
+{
+ "pmid": "40445560",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12259768/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "FDG-PET is not recommended for primary diagnoses, but may facilitate detection of nodal metastases, distant metastases, and disease recurrence",
+   "grade": "III, C"
+  },
+  {
+   "text": "MDT discussion should be the forum for all agreed treatment decisions.",
+   "grade": "III, A"
+  },
+  {
+   "text": "Adjuvant CT with eight cycles of capecitabine should be offered to post-resection BTC patients",
+   "grade": "II, A"
+  },
+  {
+   "text": "Following completion of adjuvant capecitabine, RT could be considered as an exception in selected cases (R1 resection of GBC or eCCA)",
+   "grade": "III, C"
+  },
+  {
+   "text": "We suggest rechecking the NGS panel regularly for molecular alterations labeled as non-targetable, in search of changes in status, not only for approved drugs but also for opportunities to participate in clinical trials."
+  },
+  {
+   "text": "Despite the fact that there is no universal follow-up schedule, follow-up is suggested for patients with resected BTC, although there is insufficient evidence that points toward an impact on overall survival. [IV, B] Biliary obstruction requires a specialized MDT to determine the optimal approach to drainage. [IV, A] A MDT should follow up long-term survivors [V, A]."
+  },
+  {
+   "text": "Thoraco-abdominal-pelvic CT remains the reference examination for lymph node and metastatic spread. [III, A] MRI is the gold standard to assess local extension of pCCA and eCCA and to detect hepatic metastases. (III, A) FDG-PET is not recommended for primary diagnosis, but might make to possible to identify nodal metastases, distant metastases, and disease recurrence. (III, C) Staging is conducted as per the 8 th edition of the AJCC/UICC staging manual and is specific for each BTC subtype. pCCA are further subclassified according to the Bismuth-Corlette classification to describe their anatomical location (III, A)."
+  },
+  {
+   "text": "Bearing in mind sample scarcity, rational histopathological evaluation should be performed to confirm the diagnosis of BTC, utilizing IHC markers such as CK7, CK19, and CA19 - 9 to verify biliary origin. [III, B] iCCA growth patterns (i.e., mass-forming, periductal-infiltrating, and intraductal-growing) should be assessed, inasmuch as they entail diagnostic and prognostic implications (III, B)."
+  },
+  {
+   "text": "Comprehensive molecular profiling should be conducted using NGS to identify potential targetable alterations (e.g., mutations in IDH1/2, FGFR2 fusions, KRAS, BRAF V600E mutations, and NTRK fusions) in BTC, focusing on advanced cases (II, A). Subjects should be tested for HER2/neu overexpression. (II, A); MSI testing should be included as part of BTC molecular profiling to identify candidates for immunotherapy (II, B)."
+  },
+  {
+   "text": "While there is no universal follow-up schedule, follow-up is suggested for patients with resected BTC, albeit there is insufficient evidence of an impact on overall survival. [IV, B] Biliary obstruction must be addressed by a specialized MDT to determine the optimal approach to drainage. [IV, A] A MDT should follow up long-term survivors [V, A]."
+  }
+ ]
+}

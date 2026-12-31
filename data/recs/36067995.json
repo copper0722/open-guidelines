@@ -1,0 +1,25 @@
+{
+ "pmid": "36067995",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9448671/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Therefore, we suggest desmopressin for the treatment of nocturia in men",
+   "grade": "weak recommendation, low CoE"
+  },
+  {
+   "text": "We suggest desmopressin for men with nocturia compared to placebo or behavior modification only."
+  },
+  {
+   "text": "We suggest desmopressin for men with nocturia compared to alpha-blocker."
+  },
+  {
+   "text": "We suggest desmopressin combination therapy with alpha-blocker for men with nocturia compared to alpha-blocker monotherapy."
+  },
+  {
+   "text": "We suggest desmopressin combination therapy with alpha-blocker for men with nocturia compared to alpha-blocker combination therapy with anticholinergic."
+  }
+ ]
+}

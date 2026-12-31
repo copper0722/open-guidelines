@@ -1,0 +1,33 @@
+{
+ "pmid": "42544493",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13430031/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1: We recommend statin therapy irrespective of lipid parameters or cardiovascular risk score in the following groups: Established cardiovascular disease, Chronic kidney disease (eGFR < 60 mL/min), Diabetes aged > 40 years, Diabetes with duration ≥ 20 years, Adults with T1DM with duration ≥ 10 years and Established familial hypercholesterolemia."
+  },
+  {
+   "text": "Recommendation 2: We recommend statin therapy for adults LDL-C ≥ 3.0 mmol/L or triglyceride ≥ 2.4 mmol/L (fasting)."
+  },
+  {
+   "text": "Recommendation 3: We recommend statin therapy for adults aged 18 years or over with a 10-year CV risk score of 10% or higher."
+  },
+  {
+   "text": "Recommendation 4: We suggest statin therapy for adults aged 18 years or over with a 10-year CV risk score of >5%."
+  },
+  {
+   "text": "Recommendation 5: We suggest statin therapy for antipsychotic-related dyslipidemia in people aged 10-17 years with LDL ≥ 4.0 mmol/L that has been confirmed on at least 2 laboratory samples, one to be fasting, after a 3-month watch and wait period. (Note: unlicensed indication for statin therapy in this age group)."
+  },
+  {
+   "text": "Recommendation 6: We suggest statin therapy for antipsychotic-related dyslipidemia in people aged 10-17 years with LDL ≥ 3.4 mmol/L that has been confirmed on at least 2 laboratory samples, one to be fasting, and the presence of one or more risk-enhancing co-morbidities, after a 3-month watch and wait period. (Note: unlicensed indication for statin therapy in this age group)."
+  },
+  {
+   "text": "Recommendation 7: We suggest high-dose omega-3 fatty acid supplements (with at least 2 EPA: 1 DHA) in adults and young people (aged 10 years and over) who do not meet criteria for a statin if triglyceride ≥ 1.7 mmol/L (fasting)."
+  },
+  {
+   "text": "The GDG recommends that non-pharmacological interventions should be offered to individuals taking antipsychotic medicines at initiation and continued alongside statin/high-dose omega-3 therapy."
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "pmid": "26104751",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4680188/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest that the term ‘non-pedunculated colorectal polyp’ (NPCP) is the most appropriate term to define sessile and flat colonic lesions, whereas the Paris classification and the term ‘laterally spreading type polyp’ (LST) may be used to subclassify lesions further."
+  },
+  {
+   "text": "We suggest that the term ‘large NPCP’ (LNPCP) may be used to describe NPCPs >2 cm in size."
+  },
+  {
+   "text": "We recommend that lesions displaying the following characteristics are identified as those with an increased risk of malignancy: lesions exhibiting: pit pattern type V, Paris 0–IIc or 0–IIa+IIc morphology, non-granular LST (laterally spreading type polyp, LST-NG), granular LSTs (LST-G) with a dominant nodule, distorted surface pattern, colour and vessels (NICE NBI type III), thick and irregular microvessels (Sano capillary pattern type III)",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that the following lesions with the following characteristics are identified as having an increased risk of incomplete excision/recurrence: size >40 mm, location involving ileocaecal valve, appendix, diverticulum or dentate line; within an inflamed segment of colitis; prior failed attempt at resection or recurrence at site of previous resection (excluding unifocal, diminutive and easily resected/ablated residual adenoma on first site check); non-lifting sign after submucosal injection; endoscopist concern about difficult location (eg, behind flexure or fold, in stenotic diverticular disease)",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that endoscopic factors associated with an increased risk of adverse events include: caecal location, size >40 mm and endoscopist inexperience",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "Complex NPCP: we suggest this term to describe NPCPs with any of the following features: (a) increased risk of malignancy; (b) increased risk of incomplete resection/recurrence; (c) increased risk of adverse event; (d) size, morphology, size, access (SMSA) level 4",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that hospitals that detect or manage LNPCPs should develop a referral pathway to facilitate their management and processes to monitor the quality of the service. The pathway should ensure that patients have access to, and information about, a full range of therapeutic options, including laparoscopic surgery, a provision for the management of complex rectal lesions and endoscopists capable of performing endotherapy on complex NPCPs",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that clinicians involved in the management of LNPCPs should have access to a multidisciplinary network such as a multidisciplinary meeting (MDM) to discuss complex cases (complex as defined in these guidelines). Membership should include at least one complex NPCP endoscopist, at least one colorectal laparoscopic surgeon and a gastrointestinal histopathologist",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that all endoscopists performing endotherapy on LNPCPs should be highly experienced in standard polypectomy, should have endoscopy service approval for this work and should be subject to regular audit to ensure their key performance indicators are above minimum quality standards",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that patients with benign NPCPs should not undergo surgery without prior complex polyp MDM discussion",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that primary therapeutic management of LNPCPs should be undertaken within 8 weeks of receipt of referral",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that endoscopic resection should be first-line therapy for the removal of LNPCPs where there is no suspicion of malignancy (suspicion of malignancy as defined in these guidelines)",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that piecemeal resection (either endoscopic or surgical) should be avoided if malignancy is suspected",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that in the context of significant comorbidity, conservative management may sometimes be appropriate after detailed patient discussion and documentation",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that all LNPCPs should be photographed or videoed before removal",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that a size estimate of LNPCPs should be made, ideally by measuring against an open snare",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that the Paris classification should be used wherever possible to describe polyp morphology",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that the surface characteristics of a polyp should be described using a classification system such as the NICE NBI or Kudo Pit Pattern classification. The use of image enhancement techniques (digital or chromoendoscopic) can improve diagnostic accuracy in lesion assessment",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that if a lesion may be amenable to endoscopic removal, biopsies should be used with caution, as there is a risk of submucosal tethering due to scarring, rendering the lesion unresectable. Where biopsies are required because of concern about cancer, they should be targeted to the area exhibiting features indicative of cancer, avoiding flat areas and the lesion periphery. Tunnelling biopsies (biopsy through biopsy) should not be used",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that adequate planning should be undertaken (including length of time booked for procedure, endoscopist and nursing staff skills and endoscopic equipment) so that before an attempt at advanced polypectomy, the endoscopist has a high level of confidence that complete resection can be achieved in a single procedure",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that antiplatelet drugs such as clopidogrel and prasugrel, and newer antiplatelet agents such as ticagrelor should be stopped at least 7 days before resection in accordance with BSG Antiplatelet Guidelines",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that warfarin should be stopped at least 5 days before resection of LNPCPs, and the international normalised ratio (INR) should be confirmed as <1.5 before the procedure, in accordance with BSG Anticoagulation Guidelines",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that general recommendations about the management of newer anticoagulants which have differing properties, such as rivaroxaban and dabigatran, cannot be made owing to a lack of evidence. Appropriate specialist advice should be sought in this situation",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that patients should consent to the risk of thromboembolic events such as stroke and venous thromboembolism when stopping anticoagulants before endoscopic resection",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "Advice given should be tailored to a patient's individual risk with a ‘bridging regimen’ of low molecular weight heparin given to high-risk individuals in accordance with BSG guidelines. The risk of bleeding versus risk of thromboembolic episode should also be explained",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that where cessation of anticoagulants or antiplatelet drugs is contraindicated owing to comorbidity, or where there is uncertainty, appropriate specialist advice should be sought. If the anticoagulation/antiplatelet medication is temporary and the lesion has been adequately assessed as being of low risk for cancer, deferral of resection until after this medication can be discontinued may be appropriate",
+   "grade": "Grade of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that evidence for the cessation/continuation of low-dose aspirin in the context of LNPCPs is weak and the decision should be individualised according to patient risk",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that when obtaining consent for the endoscopic resection of LNPCPs, written information in plain English should be given. Management options including endoscopic therapy, surgery and conservative management should be discussed. For endoscopic therapy, patients should be informed of the potential need for subsequent check procedures and surveillance endoscopy. The risks of post-procedure bleeding (both immediate and delayed), perforation and residual polyp/recurrence should be explained",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that carbon dioxide should be used in preference to air insufflation during colonoscopy to improve patient comfort and safety",
+   "grade": "GRADE of evidence: high; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that the use of contrast agents such as indigo carmine or methylene blue in the submucosal injection solution may be considered to help demarcate a lesion, its resection margins, and to outline a clear submucosal plane",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that the addition of low-concentration adrenaline to the submucosal injection solution may be considered to keep the resection field clear during endoscopic resection",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest consideration of the use of colloidal-type submucosal injection solutions in preference to normal saline lifting solution for LNPCPs",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that endoscopists should be familiar with the range of snares available, although a single optimal snare cannot be recommended",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that a prolonged pure coagulation current should be avoided owing to an increased risk of delayed post-polypectomy bleeding and thermal tissue injury",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that although en bloc endoscopic snare resection of lesions <20 mm is recommended to reduce the risk of recurrence and to enable more accurate histopathological interpretation, this practice should be used with caution in LNPCPs owing to an increased risk of diathermy-associated thermal injury and perforation",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that therapy-naïve lesions that fail to lift after adequate submucosal injection should not be subject to attempted resection with conventional snare polypectomy technique",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that during endoscopic piecemeal resection, the snare should be used to resect a lesion completely wherever possible. Thermal coagulation techniques, such as argon plasma coagulation (APC) and soft coagulation, may be used as adjuncts when snare resection of small residual fragments of polyp is not possible",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend careful post-procedure inspection of the resection site and photographic documentation of completeness of resection",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that with the exception of the rectum or caecum, a tattoo should be applied in accordance with local policy to aid endoscopic follow-up or subsequent surgical resection. As tattooing may cause submucosal fibrosis, the tattoo should be placed at least 3 cm from the lesion",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that written information about the risk of post-procedure complications (including bleeding risk for up to 2 weeks), together with recommended actions and an emergency phone number should be provided for patients",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that recommencement of anticoagulant and antiplatelet treatment after polypectomy should be considered on an individual basis, weighing up the risks of post-procedure bleeding with the risks of a thromboembolic event. Further specialist advice (ideally sought before the procedure) may be appropriate",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that in the case of piecemeal endoscopic mucosal resection (EMR), the initial follow-up should take place within 2–6 months",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that on follow-up, the scar site should be positively identified, scrutinised and photographed. Image enhancement with techniques such as dye spray and digital enhancement may aid detection of residual neoplasia on a polypectomy scar. Areas of possible residual polyp require tissue diagnosis and definitive treatment",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that the management of residual/recurrent polyp tissue can be challenging and should be performed by an endoscopist with complex NPCP experience",
+   "grade": "GRADE: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that the management of ongoing recurrence should be discussed in a complex polyp MDM",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that surgical therapy should be considered where malignancy is suspected or concerns about the likelihood of incomplete endoscopic resection arise after complex polyp MDM discussion",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that laparoscopic therapy should be used in preference to open surgery in the surgical management of LNPCPs",
+   "grade": "GRADE of evidence: high; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that lesions with the following characteristics should be identified as those with as increased risk of malignancy: lesions exhibiting; pit pattern type V, Paris 0–IIc or 0–IIa+IIc morphology, non-granular LST (LST-NG), granular LSTs (LST-G) with a dominant nodule, distorted surface pattern, colour and vessels (NICE NBI type III), thick and irregular microvessels (Sano capillary pattern type III)",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that lesions with the following characteristics are identified as having an increased risk of incomplete excision/recurrence: size >40 mm, location involving ileocaecal valve, appendix, diverticulum or dentate line; within an inflamed segment of colitis; prior failed attempt at resection or recurrence at site of previous resection (excluding unifocal, diminutive and easily resected/ablated residual adenoma on first site check); non-lifting sign after submucosal injection; endoscopist concern about difficult location (eg, behind flexure or fold, in stenotic diverticular disease);",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "Complex NPCP. We suggest this term to describe NPCPs with any of the following features: (a) increased risk of malignancy; (b) increased risk of incomplete resection/recurrence; (c) increased risk of adverse event; (d) SMSA level 4",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that clinicians involved in the management of LNPCPs should have access to a multidisciplinary network such as a MDM to discuss complex cases (complex as defined in these guidelines). Membership should include at least one complex NPCP endoscopist, at least one colorectal laparoscopic surgeon and a gastrointestinal histopathologist",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that endoscopic resection is first-line therapy for the removal of LNPCPs where there is no suspicion of malignancy (suspicion of malignancy as defined in these guidelines)",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that warfarin should be stopped at least 5 days before resection of LNPCPs and the INR should be confirmed as <1.5 before the procedure, in accordance with BSG Anticoagulation Guidelines",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that general recommendations about the management of newer anticoagulants which have differing properties, such as rivaroxaban and dabigatran, cannot currently be made owing to a lack of evidence. Appropriate specialist advice should be sought in this situation",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that patients should consent to the risk of thromboembolic events such as stroke and venous thromboembolism when stopping anticoagulants before endoscopic resection",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that advice given should be tailored to a patient's individual risk with a ‘bridging regimen’ of low molecular weight heparin given to high-risk individuals in accordance with BSG guidelines. The risk of bleeding versus risk of thromboembolic episode should also be explained",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that where cessation of anticoagulants or antiplatelet medications is contraindicated owing to comorbidity, or where there is uncertainty, appropriate specialist advice should be sought. If the anticoagulation/antiplatelet medication is temporary and the lesion has been adequately assessed as being of low risk for cancer, deferral of resection until after this medication can be discontinued may be appropriate",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that the evidence for the cessation/continuation of low-dose aspirin in the context of LNPCPs is weak and the decision should be individualised according to patient risk",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that the use of contrast agents such as indigo carmine or methylene blue in the submucosal injection solution is considered to help demarcate a lesion, its resection margins, and to outline a clear submucosal plane",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that while en bloc endoscopic snare resection of lesions <20 mm is recommended to reduce the risk of recurrence and to enable more accurate histopathological interpretation, this practice should be used with caution in LNPCPs owing to an increased risk of diathermy-associated thermal injury and perforation",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that treatment-naïve lesions which fail to lift after adequate submucosal injection should not be subject to attempted resection with conventional snare polypectomy technique",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that during endoscopic piecemeal resection, the snare should be used to resect a lesion completely wherever possible. Thermal coagulation techniques such as APC and soft coagulation may be used as adjuncts when snare resection of small residual fragments of polyp is not possible",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that with the exception of the rectum or caecum, a tattoo should be applied in accordance with local policy to aid endoscopic follow-up or subsequent surgical resection. As tattooing may cause submucosal fibrosis, the tattoo should be placed at least 30 mm from the lesion",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that written information about the risk of post-procedure complications (including bleeding risk for up to 2 weeks), together with recommended actions and an emergency phone number should be provided to patients",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that recommencement of anticoagulant and antiplatelet therapy after polypectomy should be considered on an individual basis, weighing up the risks of post-procedure bleeding with the risks of a thromboembolic event. Further specialist advice (ideally sought before the procedure) may be appropriate",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that in the case of piecemeal EMR, initial follow-up should take place within 2–6 months",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  }
+ ]
+}

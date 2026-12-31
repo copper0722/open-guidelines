@@ -1,0 +1,122 @@
+{
+ "pmid": "42020098",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13131131/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "A biopsy is recommended if the clinical diagnosis is uncertain and if it has been discussed with the patient due to the potential risks of the procedure and the uncertainty of a conclusive result",
+   "grade": "II, A"
+  },
+  {
+   "text": "If technically feasible regarding size and localisation, FNA biopsies should be discussed for prognostication via transcleral or transvitreal routes",
+   "grade": "III, B"
+  },
+  {
+   "text": "HLA-A∗02:01 peripheral blood testing is mandatory in the metastatic setting [I, A] but can also be considered in the localised setting to facilitate access to adjuvant clinical trials [V, B]."
+  },
+  {
+   "text": "Routine peripheral blood examination for standard-of-care tests cannot be recommended, as current evidence does not support that it affects diagnosis of metastatic disease or survival",
+   "grade": "III, D"
+  },
+  {
+   "text": "Liquid biopsy testing is considered experimental and for research use only and cannot be recommended at this time",
+   "grade": "III, D"
+  },
+  {
+   "text": "Assessment of mutational status of GNAQ, GNA11, SF3B1 and MBD4 may be recommended in the metastatic setting as results may impact treatment decisions",
+   "grade": "IV, C"
+  },
+  {
+   "text": "If eye-preserving techniques are possible, RT options should be preferred over endo- and transscleral resections",
+   "grade": "I, B"
+  },
+  {
+   "text": "Enucleation should be limited to large tumours and tumours with extrascleral extension",
+   "grade": "II, A"
+  },
+  {
+   "text": "Patients should be informed of the high risk of RT-induced side-effects and the risk of vision loss",
+   "grade": "III, A"
+  },
+  {
+   "text": "Brachytherapy or PBR can be used as both are associated with excellent results in terms of local control",
+   "grade": "III, A"
+  },
+  {
+   "text": "It is recommended that brachytherapy dose values be interpreted with caution, as they vary by applicator type (Ru-106 versus I-125), and the lack of international dosimetry standards limits the comparability of published data",
+   "grade": "V, B"
+  },
+  {
+   "text": "The recommended total doses of PBR are 60 Gy in four fractions, or 50 or 70 Gy in five fractions",
+   "grade": "III, A"
+  },
+  {
+   "text": "The recommended proton treatment modalities are a therapeutic sitting position facing a fixed horizontal proton line and using a passive delivery beam",
+   "grade": "III, A"
+  },
+  {
+   "text": "The inclusion of patients in controlled studies for follow-up after RT is recommended",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Intravitreal anti-VEGF therapy is recommended to prevent the formation of intraocular neovascularisation",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Patients should receive routine ophthalmologic examinations every 6 months for 2-5 years, then annually to allow for timely detection of any recurrences or complications",
+   "grade": "II, A"
+  },
+  {
+   "text": "In cases where tumour stability is uncertain, the interval between follow-up visits should be shortened to help confirm whether the tumour remains stable or requires additional intervention",
+   "grade": "II, A"
+  },
+  {
+   "text": "Colour photography can be used as it effectively detects almost all local recurrences [II, B]. If the tumour is not fully visible, ophthalmic US is recommended as a valuable tool [II, A]."
+  },
+  {
+   "text": "There is no current standard treatment of local recurrence. TTT, re-RT or enucleation can all be recommended as feasible and effective treatment options, depending on the extent and location of the recurrence",
+   "grade": "V, B"
+  },
+  {
+   "text": "For patients with a high risk of local recurrence (i.e. positive margins after enucleation or extraocular tumour extension), adjuvant external beam RT can be recommended",
+   "grade": "II, B"
+  },
+  {
+   "text": "Patients with a genomic and/or clinical high risk of metastasis should be offered an adjuvant clinical trial, if available",
+   "grade": "II, A"
+  },
+  {
+   "text": "The risk–benefit ratio of liver-directed strategies should be weighed in a multidisciplinary tumour board",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Preoperative MRI can be recommended as well as laparoscopy before or at the time of planned resection",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Patients with multifocal liver metastases confined to the liver should be considered for regional liver-directed therapies (PHP or IHP)",
+   "grade": "II, B"
+  },
+  {
+   "text": "Surveillance strategies should be managed at reference centres [III, A]. This should include input from ophthalmology, molecular genetics, liver imaging, oncology and supportive care to ensure patients receive comprehensive care specific to their risk profile [III, A]."
+  },
+  {
+   "text": "Genetic and clinical factors should be used to guide surveillance, as there is no standard approach to detecting metastases in patients with UM",
+   "grade": "III, A"
+  },
+  {
+   "text": "Regular assessment of QoL, including the use of specific UM-related tools such as the EORTC QLQ-OPT30, is recommended to identify psychological support needs and ensure that patients receive holistic care tailored to their experiences and preferences",
+   "grade": "III, A"
+  },
+  {
+   "text": "In low-risk patients, liver US every 6-12 months for ≥5 years is recommended; liver MRI should be scheduled if any suspicious finding is detected",
+   "grade": "III, A"
+  },
+  {
+   "text": "In high-risk patients, liver MRI is recommended every 4-6 months for ≥10 years",
+   "grade": "III, A"
+  }
+ ]
+}

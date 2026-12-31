@@ -1,0 +1,26 @@
+{
+ "pmid": "40558283",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12191832/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Although there is no robust evidence, the expert panel recommends considering the addition of chemotherapy to radiotherapy (brachytherapy + external beam radiotherapy) as adjuvant treatment for FIGO I/II R0 carcinosarcoma cases. [expert opinion] [strength of evidence V] (grade of recommendation: 1)."
+  },
+  {
+   "text": "In cases of HER2-positive serous carcinoma, the addition of trastuzumab to carboplatin plus paclitaxel was recommended as it was proven that it prolongs progression-free survival/PFS/",
+   "grade": "strength of evidence IIA; grade of recommendation 1"
+  },
+  {
+   "text": "In cases of high-grade endometrioid and non-endometrioid carcinoma types (serous, clear cell, carcinosarcoma), the initial treatment should now be immunotherapy (I/O) plus chemotherapy (CHTH) followed by I/O maintenance therapy instead of chemotherapy (CHTH) alone [strength of evidence IIA, IIA, IIA, IIA] (grade of recommendation 1)."
+  },
+  {
+   "text": "For patients with MMRd/MSI-H tumors, recommended options include PD-1 inhibitors such as dostarlimab or pembrolizumab, or the combination of pembrolizumab with lenvatinib",
+   "grade": "grade of recommendation: 1"
+  },
+  {
+   "text": "However, due to the high rate of treatment discontinuation associated with the pembrolizumab–lenvatinib combination, PD-1 inhibitor monotherapy is preferred in this subgroup [expert opinion; strength of evidence: V] (grade of recommendation: 2B)."
+  }
+ ]
+}

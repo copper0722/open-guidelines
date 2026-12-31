@@ -1,0 +1,281 @@
+{
+ "pmid": "38869512",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519095/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The incidental finding of steatosis should prompt assessment of the potential aetiology of SLD, alongside tests for the presence of advanced fibrosis, as this could determine the risk of liver-related and/or cardiovascular outcomes and appropriate care",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "MASLD, ALD and MetALD are the most common causes of SLD, but other causes such as drug-induced liver disease and monogenic SLD should be considered, depending on the context",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "General population-based screening for SLD is not advised",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Accumulating evidence shows that alcohol consumption and metabolic risk factors have modifying effects on the onset and progression of chronic liver disease, which are independent and can be synergistic",
+   "grade": "LoE 2, strong consensus"
+  },
+  {
+   "text": "The amount, pattern and history of alcohol intake should be documented in all individuals with SLD",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Alcohol intake may be qualitatively and quantitatively assessed by validated instruments and/or specific biomarkers in individuals with SLD (ESM Table 5)",
+   "grade": "LoE 3, open recommendation, strong consensus"
+  },
+  {
+   "text": "Individuals with SLD, particularly those with moderate or high alcohol intake, should be discouraged from consuming alcohol",
+   "grade": "LoE 3, strong recommendation, consensus"
+  },
+  {
+   "text": "All alcohol consumption should be stopped completely and permanently in individuals with advanced fibrosis or cirrhosis",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In the general population, non-pharmacological measures should be recommended to prevent the development of MASLD and its complications, including hepatocellular carcinoma, and preventive measures should be reinforced in high-risk groups",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Healthcare providers may consider case-finding strategies for MASLD with liver fibrosis in individuals with cardiometabolic risk factors (ESM Table 3), abnormal liver enzymes and/or radiological signs of hepatic steatosis",
+   "grade": "LoE 3, weak recommendation, consensus"
+  },
+  {
+   "text": "Healthcare providers should look for MASLD with liver fibrosis either in individuals with (1) type 2 diabetes; (2) abdominal obesity and ≥1 additional metabolic risk factor(s) (ESM Table 3); or (3) abnormal liver function tests",
+   "grade": "LoE 3, strong recommendation, consensus"
+  },
+  {
+   "text": "In adults with MASLD, non-invasive scores based on combinations of blood tests or combinations of blood tests with imaging techniques measuring mechanical properties and/or hepatic fat content should be used for the detection of fibrosis since their diagnostic accuracy is higher than standard liver enzyme testing (alanine aminotransferase [ALT] and aspartate aminotransferase [AST])",
+   "grade": "LoE 2, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with MASLD, a multi-step approach is recommended (detailed in Fig. 2): first, an established non-patented blood-based score, such as the fibrosis-4 index (FIB-4), should be used. Thereafter, established imaging techniques, such as liver elastography, are recommended as a second step to further clarify the fibrosis stage if fibrosis is still suspected or in high-risk groups",
+   "grade": "LoE 2, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Clinical care pathways may be adopted based on the sequential application of non-invasive scores and imaging tests in adults with MASLD or at-risk individuals, recognising that most adults with MASLD are seen in non-hepatology settings",
+   "grade": "LoE 2, weak recommendation, strong consensus"
+  },
+  {
+   "text": "Blood biomarker-derived scores and elastography should be used to exclude advanced fibrosis, while elastography is better suited to predict advanced fibrosis",
+   "grade": "LoE 2, strong recommendation, consensus"
+  },
+  {
+   "text": "Clinicians in specialised centres may consider assessing the genetic risk profile (e.g. PNPLA3 p.I148M variant and/or polygenic risk scores) to personalise risk stratification, but this concept should be evaluated in larger prospective studies",
+   "grade": "LoE 3, open recommendation, consensus"
+  },
+  {
+   "text": "Genetic risk variants can be evaluated in clinical studies for stratification of disease risk progression and sub-phenotyping of MASLD",
+   "grade": "LoE 3, open recommendation, strong consensus"
+  },
+  {
+   "text": "Clinicians can consider referring individuals with a strong family history of severe disease in first degree relatives or early presentation with a severe phenotype, especially in the absence of metabolic triggers (and/or e.g. in individuals with normal body weight), for the evaluation of coexisting, treatable, genetic causes of liver disease by next-generation sequencing approaches",
+   "grade": "LoE 4, open recommendation, consensus"
+  },
+  {
+   "text": "Clinicians should assess associated comorbidities (e.g. type 2 diabetes, dyslipidaemia, hypertension, kidney disease, sleep apnoea, polycystic ovary syndrome) and cardiovascular risk in adults with MASLD",
+   "grade": "LoE 2, strong recommendation, strong consensus"
+  },
+  {
+   "text": "At initial diagnosis of MASLD and at regular follow-up intervals, laboratory tests and physical examinations for related comorbidities are recommended (Table 2)",
+   "grade": "LoE 2, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Adults with MASLD should be encouraged to participate in extrahepatic cancer screening according to current guidelines, based on their exposure to obesity and type 2 diabetes as risk factors for extrahepatic malignancies",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Assessment of insulin resistance (e.g. using the homeostasis model assessment of insulin resistance [HOMA-IR] or estimates derived from the oral glucose tolerance test) may be considered to clarify metabolic dysfunction in adults with (suspected) MASLD and without an established diagnosis of type 2 diabetes",
+   "grade": "LoE 3, weak recommendation, consensus"
+  },
+  {
+   "text": "In adults with non-cirrhotic MASLD or MASH in the absence of severe fibrosis (i.e. those with fibrosis stage <F3) assessed by non-invasive markers or liver biopsy, surveillance for early detection of hepatocellular carcinoma is currently not recommended",
+   "grade": "LoE 3, weak recommendation, consensus"
+  },
+  {
+   "text": "In adults with non-cirrhotic MASLD or MASH in the presence of severe fibrosis (F3) assessed by non-invasive markers or liver biopsy, surveillance may be considered based on an individual risk assessment",
+   "grade": "LoE 4, weak recommendation, strong consensus"
+  },
+  {
+   "text": "According to current guidelines, hepatocellular carcinoma monitoring programmes should be applied to individuals with MASLD-related cirrhosis",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "As ultrasound-based surveillance has a low sensitivity for detection of hepatocellular carcinoma at an early-stage, particularly in adults with MASLD-related cirrhosis and obesity, alpha-fetoprotein (AFP) measurement can be combined with ultrasound in individuals at high risk",
+   "grade": "LoE 3, open recommendation, consensus"
+  },
+  {
+   "text": "Cross-sectional imaging by MRI may be undertaken in selected adults at high risk with persistent poor visualisation at ultrasound, particularly in individuals with dysplastic or regenerative nodules",
+   "grade": "LoE 3, open recommendation, strong consensus"
+  },
+  {
+   "text": "At the individual level, non-invasive tests may be repeatedly used to assess fibrosis progression in a tailored fashion but may provide limited information about treatment response",
+   "grade": "LoE 5, weak recommendation, strong consensus"
+  },
+  {
+   "text": "In individual cases and in clinical trials, liver biopsy can be used to monitor disease progression or response to treatment",
+   "grade": "LoE 1, open recommendation, strong consensus"
+  },
+  {
+   "text": "Given the multidirectional connections between MASLD and cardiometabolic comorbidities, a multidisciplinary approach is recommended to ensure all components are appropriately targeted to improve both liver-related and extrahepatic outcomes",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with MASLD, dietary and behavioural therapy-induced weight loss should be recommended to improve liver injury, as assessed histologically or non-invasively",
+   "grade": "LoE 1, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with MASLD and overweight, dietary and behavioural therapy-induced weight loss should aim at a sustained reduction of ≥5% to reduce liver fat, 7–10% to improve liver inflammation and ≥10% to improve fibrosis",
+   "grade": "LoE 2, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with MASLD, improving diet quality (similar to the Mediterranean dietary pattern), limiting the consumption of ultra-processed food (rich in sugars and saturated fat) and avoiding sugar-sweetened beverages should be recommended to improve histologically or non-invasively assessed liver injury",
+   "grade": "LoE 2, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with MASLD, physical activity and exercise should be recommended to reduce steatosis, tailored to the individual’s preference and ability (preferably >150 min/week of moderate- or 75 min/week of vigorous-intensity physical activity)",
+   "grade": "LoE 1, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In normal-weight adults with MASLD, diet and exercise interventions should be recommended to reduce liver fat",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with MASLD, nutraceuticals cannot be recommended since there is insufficient evidence of their effectiveness in reducing histologically/non-invasively assessed liver damage/fibrosis and liver-related outcomes in MASLD, nor of their safety",
+   "grade": "LoE 2, open recommendation, strong consensus"
+  },
+  {
+   "text": "If approved locally and dependent on the label, adults with non-cirrhotic MASH with significant liver fibrosis (stage ≥2) should be considered for treatment with resmetirom as a MASH-targeted therapy, as this treatment demonstrated histological efficacy on steatohepatitis and fibrosis in a large Phase III registrational trial with an acceptable safety and tolerability profile",
+   "grade": "LoE 2, strong recommendation, consensus"
+  },
+  {
+   "text": "Treatment with resmetirom, if approved locally, may be considered for individuals with MASLD who are non-cirrhotic and with documentation of either: (1) advanced fibrosis; (2) at-risk steatohepatitis with significant fibrosis (by liver biopsy, when available, or by non-invasive panels validated for that purpose); or (3) risk of adverse liver-related outcomes (e.g. by elastography- or biomarker-defined thresholds)",
+   "grade": "LoE 3, open recommendation, consensus"
+  },
+  {
+   "text": "No MASH-targeted pharmacotherapy can currently be recommended for adults with MASH at the cirrhotic stage",
+   "grade": "LoE 5, weak recommendation, strong consensus"
+  },
+  {
+   "text": "Given the lack of robust demonstration of histological efficacy on steatohepatitis and liver fibrosis derived from large Phase III trials and potential long-term risks, vitamin E cannot be recommended as a MASH-targeted therapy",
+   "grade": "LoE 2, weak recommendation, strong consensus"
+  },
+  {
+   "text": "In the absence of a formal demonstration of histological improvement in large, well conducted, Phase III trials, glucagon-like peptide 1 receptor agonists (GLP1RA) cannot currently be recommended as MASH-targeted therapies",
+   "grade": "LoE 5, strong recommendation, strong consensus"
+  },
+  {
+   "text": "GLP1RAs are safe to use in MASH (including compensated cirrhosis) and should be used for their respective indications, namely type 2 diabetes and obesity, as their use improves cardiometabolic outcomes",
+   "grade": "LoE 2, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Where available, pioglitazone is safe to use in adults with non-cirrhotic MASH but given the lack of robust demonstration of histological efficacy on steatohepatitis and liver fibrosis in large Phase III trials, pioglitazone cannot be recommended as a MASH-targeted therapy",
+   "grade": "LoE 2, weak recommendation, consensus"
+  },
+  {
+   "text": "Non-incretin-based weight-loss agents are not recommended as MASH-targeted therapies",
+   "grade": "LoE 5, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with non-cirrhotic MASLD who have an approved indication, bariatric surgery should be considered, because it can induce long-term beneficial effects on the liver and is associated with remission of type 2 diabetes and improvement of cardiometabolic risk factors",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with MASLD-related compensated advanced chronic liver disease/compensated cirrhosis who have an approved indication, bariatric surgery can be considered but careful evaluation (indication, type of surgery, presence of clinically significant portal hypertension) by a multidisciplinary team with experience in bariatric surgery in this particular population is required",
+   "grade": "LoE 4, weak recommendation, strong consensus"
+  },
+  {
+   "text": "Metabolic/bariatric endoscopic procedures require further validation as MASH-targeted therapy and cannot currently be recommended",
+   "grade": "LoE 4, weak recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with MASH cirrhosis, it is recommended that dietary and lifestyle recommendations be adapted to the severity of liver disease, nutritional status and the presence of sarcopenia/sarcopenic obesity",
+   "grade": "LoE 2, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with sarcopenia, sarcopenic obesity or decompensated cirrhosis, it is recommended that a high-protein diet is provided, as well as a late-evening snack",
+   "grade": "LoE 2, strong recommendation, consensus"
+  },
+  {
+   "text": "Moderate weight reduction can be suggested in adults with compensated cirrhosis and obesity, with an emphasis on high protein intake and physical activity to maintain muscle mass and reduce the risk of sarcopenia",
+   "grade": "LoE 3, weak recommendation, strong consensus"
+  },
+  {
+   "text": "Metformin can be used in adults with compensated cirrhosis and preserved renal function but should not be used in adults with decompensated cirrhosis, especially when there is concomitant renal impairment, because of the risk of lactic acidosis",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Sulfonylureas should be avoided in adults with hepatic decompensation because of the risk of hypoglycaemia",
+   "grade": "LoE 4, weak recommendation, strong consensus"
+  },
+  {
+   "text": "GLP-1 receptor agonists can be used in adults with Child–Pugh class A cirrhosis, according to its indication",
+   "grade": "LoE 2, weak recommendation, strong consensus"
+  },
+  {
+   "text": "SGLT2 inhibitors can be used in adults with Child–Pugh class A and B cirrhosis",
+   "grade": "LoE 4, weak recommendation, consensus"
+  },
+  {
+   "text": "Statins can be used in adults with chronic liver disease, including those with compensated cirrhosis; they should be used in adults according to cardiovascular risk guidelines to reduce cardiovascular events",
+   "grade": "LoE 1, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Liver stiffness measurement (LSM) by vibration-controlled transient elastography (VCTE) ≤15 kPa plus platelet count ≥150×10⁹/l may be used to rule out clinically significant portal hypertension (CSPH) in adults with MASLD",
+   "grade": "LoE 3, weak recommendation, strong consensus"
+  },
+  {
+   "text": "If CSPH is present, non-selective beta-blockers may be started unless contraindicated",
+   "grade": "LoE 3, weak recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with compensated advanced chronic liver disease but LSM ≥20 kPa and/or platelet count <150×10⁹/l, an upper gastrointestinal endoscopy should be performed to screen for varices unless they already fulfil the criteria to initiate non-selective beta-blockers",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "The threshold of LSM ≥25 kPa to rule in CSPH is only applicable to non-obese (BMI <30 kg/m²) adults with MASLD; while obesity can confound LSM, current evidence is insufficient to suggest the optimal non-invasive test to rule in CSPH in adults with MASLD and obesity",
+   "grade": "LoE 3, strong consensus"
+  },
+  {
+   "text": "Adults with MASLD who are candidates for liver transplantation should be evaluated by a multidisciplinary team for cardiovascular and metabolic comorbidities to mitigate the risk of major cardiovascular events in the pre-, peri- and post-transplant phase",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Adults with obesity and end-stage MASLD listed for liver transplantation should undergo therapeutic interventions aimed at weight reduction without worsening sarcopenia as this will improve peri-operative outcomes",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "Implementation of dietary modification and supervised physical exercise should be the first line management approach with the objective of reducing BMI <40 kg/m² and ideally <35 kg/m²",
+   "grade": "LoE 1, strong recommendation, strong consensus"
+  },
+  {
+   "text": "In adults with end-stage MASLD listed for liver transplantation, pharmacological weight-loss strategies may be considered after careful risk–benefit assessment (e.g. presence of sarcopenia, liver function impairment)",
+   "grade": "LoE 4, weak recommendation, consensus"
+  },
+  {
+   "text": "In adults with compensated cirrhosis and without clinically significant portal hypertension, sleeve gastrectomy prior to liver transplantation may be considered as an alternative option to dietary or pharmacological weight loss",
+   "grade": "LoE 3, open recommendation, strong consensus"
+  },
+  {
+   "text": "In case of decompensated cirrhosis, bariatric surgery is contraindicated and needs to be discussed in the context of considering liver transplantation",
+   "grade": "LoE 4, open recommendation, strong consensus"
+  },
+  {
+   "text": "In adults transplanted for MASLD-related end-stage liver disease, therapeutic interventions to control obesity and related cardiometabolic complications are recommended",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "After liver transplantation, standard non-pharmacological dietary and lifestyle interventions should be universally implemented; pharmacological management of hypertension, type 2 diabetes and lipid disorders should be implemented according to general clinical guidelines",
+   "grade": "LoE 3, strong recommendation, strong consensus"
+  },
+  {
+   "text": "GLP1 receptor agonists may be considered to control weight and obesity-related comorbidities, although specific trials in transplant recipients are needed",
+   "grade": "LoE 5, weak recommendation, strong consensus"
+  }
+ ]
+}

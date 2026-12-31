@@ -1,0 +1,48 @@
+{
+ "pmid": "35341739",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8926872/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1: We suggest against using anticoagulants in outpatients with suspected or confirmed COVID-19",
+   "grade": "conditional recommendation, very low certainty in evidence"
+  },
+  {
+   "text": "Recommendation 2: We recommend against using azithromycin in outpatients with suspected or confirmed COVID-19",
+   "grade": "strong recommendation, moderate certainty in evidence"
+  },
+  {
+   "text": "Recommendation 3: It was not possible to make a recommendation regarding the use of monoclonal antibodies in outpatients with suspected or confirmed COVID-19 (no recommendation against or for the intervention performed, moderate certainty in evidence)."
+  },
+  {
+   "text": "Recommendation 4: We suggest against using budesonide in outpatients with suspected or confirmed COVID-19",
+   "grade": "conditional recommendation, low certainty in evidence"
+  },
+  {
+   "text": "Recommendation 5: We suggest against using colchicine in outpatients with suspected or confirmed COVID-19",
+   "grade": "conditional recommendation, low certainty in evidence"
+  },
+  {
+   "text": "Recommendation 6: We recommend against using corticosteroids in outpatients with suspected or confirmed COVID-19",
+   "grade": "recommendation not graded"
+  },
+  {
+   "text": "Recommendation 7: We recommend against using chloroquine/hydroxychloroquine, either alone or combined with azithromycin, in outpatients with suspected or confirmed COVID-19",
+   "grade": "strong recommendation, moderate certainty in evidence"
+  },
+  {
+   "text": "Recommendation 8: We suggest against using ivermectin in outpatients with suspected or confirmed COVID-19",
+   "grade": "conditional recommendation, low certainty in evidence"
+  },
+  {
+   "text": "Recommendation 9: We suggest against using nitazoxanide in outpatients with suspected or confirmed COVID-19",
+   "grade": "conditional recommendation, very low certainty in evidence"
+  },
+  {
+   "text": "Recommendation 10: We suggest against using convalescent plasma in outpatients with suspected or confirmed COVID-19",
+   "grade": "conditional recommendation, moderate certainty in evidence"
+  }
+ ]
+}

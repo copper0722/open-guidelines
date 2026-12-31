@@ -1,0 +1,360 @@
+{
+ "pmid": "38796284",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11145753/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Regular (every 2 years) mammography is recommended in women aged 45-69 years [I, A]. Regular mammography may also be carried out in women aged 40-44 and 70-74 years, where there is emerging evidence of benefit [I, B]"
+  },
+  {
+   "text": "Screening in women with a strong family history or known germline BRCA1/2 mutations (gBRCA1/2m) and other high-risk pathogenic variants (PVs) should follow the ESMO CPG for risk reduction and screening of cancer in hereditary breast–ovarian cancer syndromes",
+   "grade": "III, A"
+  },
+  {
+   "text": "Digital breast tomosynthesis (with or without synthetic mammography) and contrast-enhanced mammography can be considered as alternatives, where available and appropriate",
+   "grade": "II, B"
+  },
+  {
+   "text": "Magnetic resonance imaging (MRI) of the breasts is recommended in case of uncertainties following standard imaging and in special clinical situations (e.g. familial breast cancer associated with gBRCA1/2m and other high-risk PVs, lobular cancers, suspicion of multifocality and/or multicentricity, presence of breast implants)",
+   "grade": "I, A"
+  },
+  {
+   "text": "Assessment of distant metastases (bone, liver and lung) is recommended only in patients with stage IIb and higher disease (especially with extended LN involvement), patients with a high risk of recurrence and/or in symptomatic patients",
+   "grade": "III, A"
+  },
+  {
+   "text": "Pretreatment pathological assessment including a complete histomorphological, immunohistochemical and molecular assessment, if applicable, is recommended at the time of diagnosis, and should include primary tumour histology and axillary node histology/cytology (if node involvement is suspected clinically)",
+   "grade": "I, A"
+  },
+  {
+   "text": "Tumours should be grouped into biological subtypes, defined by routine histology and IHC results as luminal A-like, luminal B-like, HER2-positive and triple-negative",
+   "grade": "I, A"
+  },
+  {
+   "text": "In cases of hormone receptor (HR)-positive/HER2-negative EBC with uncertainty about indications for adjuvant chemotherapy (ChT) (after consideration of all clinical and pathological factors), gene expression assays and endocrine response assessment in the preoperative setting can be used",
+   "grade": "II, B"
+  },
+  {
+   "text": "Programmed death-ligand 1 (PD-L1) expression levels should not be used to guide treatment decisions in EBC",
+   "grade": "I, E"
+  },
+  {
+   "text": "Germline testing and genetic counselling for PVs in BRCA1/2 should be offered to patients who met the respective national criteria and to those who are candidates for adjuvant olaparib therapy according to the OlympiA trial",
+   "grade": "I, A; ESCAT score: I-A"
+  },
+  {
+   "text": "Disease stage and final pathological assessment of surgical specimens should be made according to the World Health Organization classification of tumours and the eighth edition of the TNM staging system",
+   "grade": "V, A"
+  },
+  {
+   "text": "Minimum blood work-up (a full blood count, liver and renal function tests, alkaline phosphatase and calcium levels) is recommended before surgery and systemic (neo)adjuvant therapy",
+   "grade": "V, A"
+  },
+  {
+   "text": "clinical signs, symptoms or laboratory values suggesting the presence of metastases",
+   "grade": "III, A"
+  },
+  {
+   "text": "The complete medical and family history must be evaluated, including menopausal status (if in doubt, serum estradiol and follicle-stimulating hormone levels should be measured)",
+   "grade": "V, A"
+  },
+  {
+   "text": "[18F]2-fluoro-2-deoxy-D-glucose (FDG)–positron emission tomography (PET)–CT scanning may be an option for high-risk patients and when conventional CT/bone scan methods are inconclusive",
+   "grade": "II, B"
+  },
+  {
+   "text": "Where available, treatment should be carried out in specialised breast units/centres by a specialised MDT that can refer patients to other specialties",
+   "grade": "III, A"
+  },
+  {
+   "text": "Treatment strategy should be based on the tumour burden (size and location of the primary tumour, number of lesions and extent of LN involvement) and biology (pathology, including biomarkers and gene expression), as well as the age, menopausal status, general health status and patient preferences",
+   "grade": "I, A"
+  },
+  {
+   "text": "Age should be considered in relation to other factors and should not be the primary determinant for treatment decisions",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Fertility and fertility preservation should be discussed with younger premenopausal patients (irrespective of stage of disease) before the initiation of any systemic treatment",
+   "grade": "V, A"
+  },
+  {
+   "text": "Information on diagnosis and treatment choice should be given repeatedly (both verbally and in writing) in a comprehensive and easily understandable manner",
+   "grade": "V, A"
+  },
+  {
+   "text": "The use of reliable, patient-centred websites or similar sources of information is recommended",
+   "grade": "V, A"
+  },
+  {
+   "text": "Patients should be actively involved in all management decisions and should have equitable access to the full range of reproductive care options including pregnancy counselling, contraception and fertility preservation",
+   "grade": "V, A"
+  },
+  {
+   "text": "BCS with post-operative RT is the recommended local treatment option for the majority of patients with EBC (when compatible with patient preference and available resources)",
+   "grade": "I, A"
+  },
+  {
+   "text": "If mastectomy is indicated/preferred, breast reconstruction should be offered, except for primary inflammatory and other high-risk disease where delays in systemic/radiation treatment would compromise care",
+   "grade": "V, A"
+  },
+  {
+   "text": "ALND following positive SLNB with <3 involved SLNs is generally recommended only in case of suspected high axillary disease burden, or with impact on further adjuvant systemic treatment decisions",
+   "grade": "II, A"
+  },
+  {
+   "text": "Surgical planning following PST should consider the post-PST situation",
+   "grade": "II, A"
+  },
+  {
+   "text": "PMRT is recommended for high-risk EBC, including involved resection margins, ≥4 involved ALNs, T3-T4 tumours and in the presence of combinations of other risk factors",
+   "grade": "I, A"
+  },
+  {
+   "text": "PMRT should be considered in patients with intermediate-risk features (e.g. lymphovascular invasion, age), including those with 1-3 positive ALNs",
+   "grade": "I, A"
+  },
+  {
+   "text": "Nodal RT is recommended for patients with involved LNs (the extent of nodal volumes depends on risk factors including the number of involved LNs, N-stage and response to PST)",
+   "grade": "I, B"
+  },
+  {
+   "text": "If indicated, PMRT can be administered after immediate breast reconstruction",
+   "grade": "III, A"
+  },
+  {
+   "text": "Hypofractionated schedules are recommended: moderate (i.e. 15-16 fractions of ≤3 Gy per fraction daily for all indications of post-operative RT) and ultra-hypofractionated [i.e. 26 Gy in five daily fractions for whole-breast or chest wall (without reconstruction) irradiation]",
+   "grade": "I, A"
+  },
+  {
+   "text": "The use of dose-dense schedules of ChT, with granulocyte colony-stimulating factor (G-CSF) support, should be considered given their documented benefit over non-dose-dense schedules",
+   "grade": "I, B"
+  },
+  {
+   "text": "All luminal-like cancers should be treated with ET",
+   "grade": "I, A"
+  },
+  {
+   "text": "In cases of uncertainty about indications for adjuvant ChT (after consideration of all clinical and pathological factors), gene expression assays and/or endocrine response assessments may be used to guide decisions on adjuvant ChT",
+   "grade": "I, B"
+  },
+  {
+   "text": "Luminal B-like HR-positive, HER2-negative tumours should be treated with ChT followed by ET. Consider ChT in high clinical risk (e.g. multinode-positive, premenopausal node-positive, locally advanced) and 0-3 involved LNs with high-risk features (e.g. high-risk gene expression assay result)",
+   "grade": "I, A"
+  },
+  {
+   "text": "Premenopausal patients should receive either tamoxifen alone (luminal A-like, stage I) [I, A], or in case of a high risk of recurrence, ovarian suppression with either OFS–tamoxifen [I, A] or OFS–AI [I, A]"
+  },
+  {
+   "text": "Tamoxifen can be given for lower-risk tumours or if AIs are not tolerated",
+   "grade": "I, A"
+  },
+  {
+   "text": "Bisphosphonates are recommended in women without ovarian function (postmenopausal or undergoing OFS), especially if at high risk of relapse [I, B] or treatment-related bone loss [I, A]"
+  },
+  {
+   "text": "Extended ET beyond 5 years should be considered in high-risk EBC [I, A]; 7-8 years’ treatment duration seems sufficient for most patients at high risk [I, A]"
+  },
+  {
+   "text": "Following completion of (neo)adjuvant and locoregional therapy, 1 year of adjuvant olaparib is recommended for patients with gBRCA1/2m and HER2-negative, HR-positive EBC with multiple positive LNs after primary surgery or residual high-risk EBC after neoadjuvant ChT",
+   "grade": "I, A; ESMO-MCBS v1.1 score: A; ESCAT score: I-A"
+  },
+  {
+   "text": "ET should be given concomitantly with adjuvant olaparib in gBRCA1/2m carriers",
+   "grade": "I, A; ESMO-MCBS v1.1 score: A; ESCAT score I-A"
+  },
+  {
+   "text": "Olaparib and abemaciclib should not be combined due to overlapping toxicities but may be considered sequentially with olaparib first",
+   "grade": "V, A"
+  },
+  {
+   "text": "HER2-directed therapy (with initial concurrent ChT) should be given for 12 months, covering both the neoadjuvant and/or adjuvant phases of treatment [I, A]. Administration can be combined—if indicated—with RT and ET [I, A]. In selected low-risk situations, 6 months of anti-HER2 therapy may be non-inferior. Regular cardiac assessments are recommended (before, during and following therapy) with the option of additional assessments before the start of any ChT treatment [II, B]"
+  },
+  {
+   "text": "Dual blockade with HP (versus trastuzumab alone) combined with ChT achieves higher pCR rates and is recommended for neoadjuvant therapy",
+   "grade": "I, A; ESMO-MCBS v1.1 score: C"
+  },
+  {
+   "text": "Patients with residual invasive disease (non-pCR after neoadjuvant ChT and anti-HER2 therapy) should receive adjuvant treatment with T-DM1 for up to 14 cycles",
+   "grade": "I, A; ESMO-MCBS v1.1 score: A"
+  },
+  {
+   "text": "For patients with stage I (T1a-b N0) HER2-positive EBC, primary surgery may be carried out [III, B], followed by adjuvant administration of 12 weeks of paclitaxel plus 1 year of trastuzumab if clinical stage is confirmed by pathology [III, B; ESMO-MCBS v1.1 score: A]"
+  },
+  {
+   "text": "For patients with pathological stage II or III cancer treated with initial surgery, adjuvant ChT combined with 12 months of anti-HER2 therapy should be given",
+   "grade": "I, A; trastuzumab ESMO-MCBS v1.1 score: A; HP ESMO-MCBS v1.1 score: A"
+  },
+  {
+   "text": "In patients with node-positive disease, the addition of pertuzumab to trastuzumab should be strongly considered in the adjuvant setting irrespective of HR status",
+   "grade": "I, A; ESMO-MCBS v1.1 score: A; ESCAT score: 1A"
+  },
+  {
+   "text": "Patients with high-risk HR-positive tumours may be considered for extended treatment with neratinib (concurrent with ET) for 1 year after completion of 1 year of trastuzumab or trastuzumab-based therapy",
+   "grade": "I, B; ESMO-MCBS v1.1 score: no evaluable benefit"
+  },
+  {
+   "text": "HER2-negative tumours with 1%-9% ER and/or PgR expression (ER-/PgR-low) are a heterogeneous group, some of which behave biologically similarly to TNBCs; therapeutic strategies should be adjusted to this specific situation since this might lead to a higher response to ChT and to reduced efficacy of ET compared with classical HR-positive breast cancer",
+   "grade": "II, B"
+  },
+  {
+   "text": "TNBC tumours should be treated with ChT with or without an ICI (pembrolizumab) [I, A; ESMO-MCBS v1.1 score for pembrolizumab: A], except for some node-negative special histological subtypes such as secretory or adenoid cystic carcinomas or very low clinical risk (pT1a pN0) tumours [II, B]"
+  },
+  {
+   "text": "ChT should be administered for 12-24 weeks (4-8 cycles) regardless of whether an ICI is added",
+   "grade": "I, A"
+  },
+  {
+   "text": "For cT1c-4 N0, or any N-positive TNBC, neoadjuvant treatment is preferred",
+   "grade": "I, A"
+  },
+  {
+   "text": "cT2-4 N0 or any N-positive (stage II-III) TNBC should be treated with neoadjuvant ChT plus pembrolizumab unless there are risk factors for excessive ICI-associated immune toxicity",
+   "grade": "I, A; ESMO-MCBS v1.1 score: A"
+  },
+  {
+   "text": "Pembrolizumab should be administered every 3 weeks throughout the neoadjuvant phase [I, A] and for nine 3-week cycles during the adjuvant phase, regardless of pCR status [I, A; ESMO-MCBS v1.1 score: A]"
+  },
+  {
+   "text": "Patients receiving pembrolizumab should be monitored very closely for the risk of immune-related adverse events throughout treatment and following the ESMO CPG for the management of toxicities from immunotherapy",
+   "grade": "V, A"
+  },
+  {
+   "text": "An ICI should not be given solely as adjuvant therapy without prior neoadjuvant ICI treatment",
+   "grade": "V, D"
+  },
+  {
+   "text": "In patients with gBRCA1/2m and high-risk TNBC (non-pCR or pathological stage II-III), 1 year of adjuvant olaparib is recommended",
+   "grade": "I, A; ESMO-MCBS v1.1 score: A; ESCAT: I-A"
+  },
+  {
+   "text": "In patients with germline BRCA mutations with residual disease afterICI-containingneoadjuvant therapy, the concurrent adjuvant use of ICIs and olaparib can be considered on an individual basis",
+   "grade": "V, C"
+  },
+  {
+   "text": "Patients with residual disease who did not receive ICIs should be offered adjuvant capecitabine for 6-8 cycles",
+   "grade": "I, A"
+  },
+  {
+   "text": "The combination of olaparib and capecitabine should not be used in patients with gBRCA1/2m",
+   "grade": "I, E"
+  },
+  {
+   "text": "In patients with residual disease afterICI-containingneoadjuvant therapy, the concurrent adjuvant use of ICI and capecitabine can be considered on an individual basis",
+   "grade": "V, C"
+  },
+  {
+   "text": "Treatment of elderly patients should be adapted to biological (not chronological) age, with consideration of less aggressive regimens in frail patients. In patients suitable for standard ChT, a standard multidrug regimen should be used",
+   "grade": "II, B"
+  },
+  {
+   "text": "A geriatric assessment should be carried out before making treatment decisions",
+   "grade": "II, A"
+  },
+  {
+   "text": "As with premenopausal women with breast cancer, a gonadotropin-releasing hormone agonist (GnRHa) may be added in higher-risk male patients with breast cancer, and a combination of an AI and GnRHa should be considered in cases where tamoxifen is contraindicated",
+   "grade": "IV, B"
+  },
+  {
+   "text": "An AI must be administered with a gonadotropin-releasing hormone agonist when used as adjuvant ET in male patients with breast cancer",
+   "grade": "IV, A"
+  },
+  {
+   "text": "In male patients with breast cancer, ChT, ET, anti-HER2, ICI, CDK4/6 inhibitor and PARP inhibitor therapy indications and regimens should follow the same recommendations as those for breast cancer in female patients",
+   "grade": "IV, A"
+  },
+  {
+   "text": "DCIS should be preferentially treated with BCS and WBRT or, in cases of extensive or multicentric DCIS, mastectomy",
+   "grade": "I, A"
+  },
+  {
+   "text": "Both tamoxifen and AIs may be used after local BCT for DCIS to prevent local recurrence and to decrease the risk of developing a second primary breast cancer",
+   "grade": "I, B"
+  },
+  {
+   "text": "Following mastectomy for DCIS, tamoxifen or AIs might be considered to decrease the risk of contralateral breast cancer in patients with a high risk of new breast tumours",
+   "grade": "II, B"
+  },
+  {
+   "text": "Regular follow-up visits are recommended every 3 months in the first 3 years post-treatment (every 6 months for low-risk EBC), every 6 months from years 4-5 and annually thereafter. The interval of visits can be adapted to the risk of relapse and patient needs",
+   "grade": "V, A"
+  },
+  {
+   "text": "Annual bilateral (after BCT) or contralateral mammography (after mastectomy), plus US and breast MRI when needed, is recommended",
+   "grade": "II, A"
+  },
+  {
+   "text": "Breast cancer survivors should participate in national screening programmes for other cancers",
+   "grade": "V, B"
+  },
+  {
+   "text": "In asymptomatic patients, laboratory tests (e.g. blood counts, routine chemistry, tumour marker assessment) or other non-breast imaging for detection of relapse are not recommended [I, D] but may be considered on an individual basis [V, C]"
+  },
+  {
+   "text": "Symptom-directed investigations should be considered as indicated",
+   "grade": "V, B"
+  },
+  {
+   "text": "Regular bone density evaluation is recommended for patients on AIs or undergoing OFS",
+   "grade": "I, A"
+  },
+  {
+   "text": "In asymptomatic patients with normal cardiac function who have received potentially cardiotoxic treatment, cardiac follow-up should be carried out as clinically indicated",
+   "grade": "III, B"
+  },
+  {
+   "text": "For patients on tamoxifen, an annual gynaecological examination may be considered [V, C]; however, routine transvaginal US is not recommended [V, D]"
+  },
+  {
+   "text": "Premature menopause, infertility and potential sexual dysfunction should be discussed and addressed with each patient when appropriate, before the start of adjuvant therapy for EBC",
+   "grade": "V, A"
+  },
+  {
+   "text": "Patients should be encouraged to adopt a healthy lifestyle, exercise regularly, avoid being overweight and minimise alcohol intake",
+   "grade": "II, A"
+  },
+  {
+   "text": "Long-term survivorship considerations, including psychological needs and issues related to work, family and sexuality, should be addressed",
+   "grade": "V, A"
+  },
+  {
+   "text": "Regular (every 2 years) mammography screening is recommended in women aged 45-69 years",
+   "grade": "I, A"
+  },
+  {
+   "text": "2e. [18F]2-fluoro-2-deoxy-D-glucose (FDG)-positron emission tomography (PET)–CT scanning may be an option for high-risk patients and when conventional CT/bone scan methods are inconclusive",
+   "grade": "II, B; consensus = 100%"
+  },
+  {
+   "text": "BCS with post-operative RT is the recommended local treatment option for the majority of patients with early breast cancer (when compatible with patient preference and available resources)",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "ALND following positive SLNB with <3 involved SLNs is generally recommended only in the case of suspected high axillary disease burden, or with impact on further adjuvant systemic treatment decisions",
+   "grade": "II, A; consensus = 100%"
+  },
+  {
+   "text": "Bisphosphonates are recommended in women without ovarian function (postmenopausal or undergoing OFS), especially if at high risk of relapse [I, B; consensus = 100%] or treatment-related bone loss [I, A; consensus = 100%]."
+  },
+  {
+   "text": "6i.1 The combination of ICIs and olaparib may be considered on an individual basis",
+   "grade": "V, C"
+  },
+  {
+   "text": "In patients with germline BRCA mutations with residual disease after ICI-containing neoadjuvant therapy, the concurrent adjuvant use of ICIs and olaparib may be considered on an individual basis",
+   "grade": "V, C; consensus = 100%"
+  },
+  {
+   "text": "In asymptomatic patients, laboratory tests (e.g. blood counts, routine chemistry, tumour marker assessment) or other imaging are not recommended",
+   "grade": "I, D"
+  },
+  {
+   "text": "For patients on tamoxifen, an annual gynaecological examination is recommended [V, B]; however, routine transvaginal US is not recommended [V, D]"
+  },
+  {
+   "text": "For patients on tamoxifen, an annual gynaecological examination may be considered [V, C; consensus = 100%]; however, routine transvaginal US is not recommended [V, D]."
+  }
+ ]
+}

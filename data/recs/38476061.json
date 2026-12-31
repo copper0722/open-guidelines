@@ -1,0 +1,100 @@
+{
+ "pmid": "38476061",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11002621/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For critically ill patients on mechanical ventilation, we recommend the use of a mechanical ventilation weaning protocol",
+   "grade": "recommendation B, conditional recommendation, moderate certainty in the evidence"
+  },
+  {
+   "text": "Either PSV or the T-piece can be applied during SBT when planning to wean adult patients from mechanical ventilation",
+   "grade": "recommendation B, conditional recommendation, low certainty in the evidence"
+  },
+  {
+   "text": "Either PSV or the T-piece can be applied during SBT in adult patients at high risk for extubation failure",
+   "grade": "recommendation B, conditional recommendation, very low certainty in the evidence"
+  },
+  {
+   "text": "A CLT can be performed, at the discretion of the clinician, prior to extubation of adult patients receiving mechanical ventilation who are at high risk of developing post-extubation stridor (PES)",
+   "grade": "recommendation B, conditional recommendation, low certainty in the evidence"
+  },
+  {
+   "text": "To prevent PES and reintubation, we recommend that mechanically ventilated adult patients who have failed a CLT receive an administration of steroids before extubation",
+   "grade": "recommendation B, conditional recommendation, moderate level of evidence"
+  },
+  {
+   "text": "The RSBI can be computed at the discretion of the clinician",
+   "grade": "recommendation B, conditional recommendation, low certainty in the evidence"
+  },
+  {
+   "text": "We recommend IMT for critically ill adult patients on mechanical ventilation to increase the success rate of weaning from mechanical ventilation",
+   "grade": "recommendation B, conditional recommendation, low certainty in the evidence"
+  },
+  {
+   "text": "We recommend early rehabilitation for critically ill adult patients to increase the success rate of weaning from mechanical ventilation",
+   "grade": "recommendation B, conditional recommendation, low level of evidence"
+  },
+  {
+   "text": "For successful weaning from mechanical ventilation, we recommend HFNC over COT in adult patients undergoing planned extubation",
+   "grade": "recommendation B, conditional recommendation, moderate certainty in the evidence"
+  },
+  {
+   "text": "For successful weaning from mechanical ventilation, we recommend NIV over COT in adult patients undergoing planned extubation who are at high risk for weaning failure",
+   "grade": "recommendation B, conditional recommendation, moderate certainty in the evidence"
+  },
+  {
+   "text": "For adult patients undergoing planned extubation, either HFNC or NIV can be applied at the discretion of the clinician",
+   "grade": "recommendation E, expert consensus recommendation, very low certainty in the evidence"
+  },
+  {
+   "text": "For patients expected to require prolonged mechanical ventilation, it is recommended that early tracheostomy not be performed",
+   "grade": "recommendation I, conditional deferred, low certainty in the evidence"
+  },
+  {
+   "text": "(1) Either PSV or the T-piece can be applied during SBTs in adult patients being weaned from mechanical ventilation",
+   "grade": "recommendation B, conditional recommendation, low certainty in the evidence"
+  },
+  {
+   "text": "(2) Either PSV or the T-piece can be applied during SBTs of adult patients at high risk for extubation failure",
+   "grade": "recommendation B, conditional recommendation, very low certainty in the evidence"
+  },
+  {
+   "text": "In a recent guideline, the American Thoracic Society and American College of Chest Physicians suggested that the initial SBT be conducted with inspiratory pressure augmentation (5–8 cm H2O) rather than without (T-piece or continuous positive airway pressure) in acutely hospitalized patients ventilated for more than 24 hours",
+   "grade": "conditional recommendation, moderate quality of the evidence"
+  },
+  {
+   "text": "A CLT can be performed prior to extubation in adult patients who are at high risk of developing PES, at the discretion of the clinician",
+   "grade": "recommendation B, conditional recommendation, low certainty in the evidence"
+  },
+  {
+   "text": "We recommend performing a CLT prior to extubation in adult patients who are at high risk of developing PES, at the discretion of the clinician."
+  },
+  {
+   "text": "To prevent PES and reintubation, we recommend the administration of steroids before extubation of adult patients who have failed a CLT",
+   "grade": "recommendation B, conditional recommendation, moderate level of evidence"
+  },
+  {
+   "text": "The RSBI of adult patients being liberated from mechanical ventilation can be computed at the discretion of the clinician",
+   "grade": "recommendation B, conditional recommendation, low certainty in the evidence"
+  },
+  {
+   "text": "For critically ill adult patients on mechanical ventilation, we recommend the use of IMT to increase the success rate of weaning from mechanical ventilation",
+   "grade": "recommendation B, conditional recommendation, low certainty in the evidence"
+  },
+  {
+   "text": "We recommend early rehabilitation to increase the success rate of weaning critically ill adult patients from mechanical ventilation",
+   "grade": "recommendation B, conditional recommendation, low level of evidence"
+  },
+  {
+   "text": "(3) Either HFNC or NIV can be applied in adult patients undergoing planned extubation, at the discretion of the clinician",
+   "grade": "recommendation E, expert consensus recommendation, very low certainty in the evidence"
+  },
+  {
+   "text": "For patients expected to require prolonged mechanical ventilation, it is recommended that early tracheostomy not be performed for successful weaning from mechanical ventilation",
+   "grade": "recommendation I, conditional deferred, low certainty in the evidence"
+  }
+ ]
+}

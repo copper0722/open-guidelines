@@ -1,0 +1,33 @@
+{
+ "pmid": "39341492",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11867898/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In critically ill patients, we recommend a restrictive RBC transfusion strategy over a permissive RBC transfusion strategy",
+   "grade": "Strong Recommendation, Moderate Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with acute gastrointestinal bleeding, we recommend a restrictive RBC transfusion strategy over a permissive RBC transfusion strategy",
+   "grade": "Strong Recommendation, Moderate Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with acute coronary syndrome, we suggest against a restrictive RBC transfusion strategy",
+   "grade": "Conditional Recommendation, Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients undergoing cardiac surgery, we suggest a restrictive RBC transfusion strategy over a permissive RBC transfusion strategyduringthe perioperative period",
+   "grade": "Conditional Recommendation, Moderate Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with isolated elevation of serum troponin without other evidence of cardiac ischemia, we suggest a restrictive RBC transfusion strategy over a permissive RBC transfusion strategy",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In patients with septic shock and end-organ hypoperfusion, we suggest against adding permissive RBC transfusion thresholds to usual care",
+   "grade": "Conditional Recommendation, Low Certainty of Evidence"
+  }
+ ]
+}

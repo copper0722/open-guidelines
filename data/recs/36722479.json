@@ -1,0 +1,21 @@
+{
+ "pmid": "36722479",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10245801/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1: we suggest hemithyroidectomy plus isthmectomy, provided that clinically significant disease is not present in the contralateral thyroid lobe",
+   "grade": "weak recommendation, very low quality of evidence"
+  },
+  {
+   "text": "Recommendation 2: we suggest considering total thyroidectomy for patients with clinically significant disease in the contralateral thyroid lobe",
+   "grade": "weak recommendation, very low quality of evidence"
+  },
+  {
+   "text": "Recommendation 3: we suggest considering MIT as an alternative option to surgery for patients with a symptomatic, solid, benign, single, or dominant thyroid nodule",
+   "grade": "weak recommendation, very low quality of evidence"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "pmid": "32667444",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7405746/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1: we suggest against the routine use of hydroxychloroquine or chloroquine for treatment of COVID-19 patients",
+   "grade": "weak recommendation; Level of Evidence low"
+  },
+  {
+   "text": "Recommendation 2: we suggest against the routine use the hydroxychloroquine or chloroquine plus azithromycin combination for treatment of COVID-19 patients",
+   "grade": "weak recommendation; Level of Evidence very low"
+  },
+  {
+   "text": "Recommendation 3: we recommend against the use of oseltamivir for the treatment of COVID-19 in patients no suspected influenza coinfection",
+   "grade": "strong recommendation; Level of Evidence very low"
+  },
+  {
+   "text": "Recommendation 4: we suggest the use of empirical oseltamivir treatment in patients with severe acute respiratory syndrome or flu-like syndrome with risk factors for complications when a diagnosis of influenza cannot be ruled out",
+   "grade": "weak recommendation; Level of Evidence very low"
+  },
+  {
+   "text": "Recommendation 5: we suggest against the routine use lopinavir/ritonavir for treatment of COVID-19",
+   "grade": "weak recommendation; Level of Evidence low"
+  },
+  {
+   "text": "Recommendation 7: we suggest against the routine use tocilizumab for COVID-19 treatment",
+   "grade": "weak recommendation; Level of Evidence very low"
+  },
+  {
+   "text": "Recommendation 8: we recommend the routine use of venous thromboembolism prophylaxis in COVID-19 hospitalized patients",
+   "grade": "strong recommendation; Level of Evidence very low"
+  },
+  {
+   "text": "Recommendation 9: we suggest against the routine use therapeutic heparin doses for COVID-19 treatment",
+   "grade": "weak recommendation; Level of Evidence very low"
+  },
+  {
+   "text": "Recommendation 10: we suggest against the use prophylactic antibiotics in patients with a suspected or confirmed COVID-19 diagnosis",
+   "grade": "weak recommendation; Level of Evidence very low"
+  },
+  {
+   "text": "Recommendation 11: we recommend the use of antibiotics in COVID-19 patients with suspected bacterial coinfection (recommendation not rated)"
+  },
+  {
+   "text": "Recommendation 1 - we suggest against the routine use of hydroxychloroquine or chloroquine for treatment of COVID-19 patients (weak recommendation;"
+  },
+  {
+   "text": "Recommendation 2 - we suggest against the routine use the hydroxychloroquine or chloroquine plus azithromycin combination for treatment of COVID-19 patients (weak recommendation;"
+  },
+  {
+   "text": "Recommendation 3 - we recommend against the use of oseltamivir for the treatment of COVID-19 in patients with no suspected influenza coinfection (strong recommendation;"
+  },
+  {
+   "text": "Recommendation 4 - We suggest the use of empirical oseltamivir treatment in patients with Severe Acute Respiratory Syndrome (SARS) or flu-like syndrome with risk factors for complications when a diagnosis of influenza cannot be ruled out (weak recommendation;"
+  },
+  {
+   "text": "Recommendation 5 - we suggest against the routine use lopinavir/ritonavir for treatment of COVID-19 (weak recommendation;"
+  },
+  {
+   "text": "Recommendation 6 - we suggest against the routine use corticosteroids for COVID-19 patients’ treatment (weak recommendation;"
+  },
+  {
+   "text": "Recommendation 7 - we suggest against the routine use tocilizumab for COVID-19 treatment (weak recommendation;"
+  },
+  {
+   "text": "Recommendation 8 - we recommend the routine use of venous thromboembolism prophylaxis in COVID-19 hospitalized patients (strong recommendation;"
+  },
+  {
+   "text": "Recommendation 9 - we suggest against the routine use therapeutic heparin doses for COVID-19 treatment (weak recommendation;"
+  },
+  {
+   "text": "Recommendation 10 - we suggest against the use prophylactic antibiotics in patients with a suspected or confirmed COVID-19 diagnosis (weak recommendation;"
+  },
+  {
+   "text": "Recommendation 11 - we recommend the use of antibiotics in COVID-19 patients with suspected bacterial infection (non-rated recommendation)."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "pmid": "40541244",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180950/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend using alteplase in patients with AIS in any vascular territory with symptom onset up to 4.5 hours",
+   "grade": "moderate-quality evidence; strong recommendation"
+  },
+  {
+   "text": "We suggest using general anesthesia or conscious sedation in patients eligible for mechanical thrombectomy at the discretion of the responsible team",
+   "grade": "low certainty of evidence, conditional recommendation"
+  },
+  {
+   "text": "The MoH recommends using alteplase in patients with AIS in any vascular territory, with symptom onset up to 4.5 hours, according to the eligibility criteria described in the clinical protocol",
+   "grade": "moderate-quality evidence; strong recommendation"
+  },
+  {
+   "text": "The Brazilian MoH recommends the use of mechanical thrombectomy in patients with occlusion involving the intracranial internal carotid artery, the first segment of the middle cerebral artery (M1), or both, with symptom onset within 8 hours",
+   "grade": "moderate-quality evidence, strong recommendation"
+  }
+ ]
+}

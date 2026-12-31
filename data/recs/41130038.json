@@ -1,0 +1,43 @@
+{
+ "pmid": "41130038",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12589972/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The panel suggests that ceftazidime-avibactam may be preferred due to its narrower antimicrobial spectrum."
+  },
+  {
+   "text": "The panel suggests that the choice of combination should be based on the susceptibility profile: if the isolates present susceptibility to fluoroquinolones or TMP-SMX, or susceptibility increasing exposure (“I”) to meropenem, one of these agents should be preferentially used in combination with a polymyxin."
+  },
+  {
+   "text": "The panel recommends the use of a combination of two antimicrobials with in vitro activity (Table 4)."
+  },
+  {
+   "text": "The panel suggests meropenem as an option for combination, if ampicillin-sulbactam and tigecycline presented MICs > 64/32 mg/L and > 2 mg/L, respectively, and the MIC of meropenem is 16 or 32 mg/L."
+  },
+  {
+   "text": "The panel also recommends the use of combination in severely ill or immunocompromised patients."
+  },
+  {
+   "text": "The panel recommends that caution should be taken with the use of a beta-lactam or a fluoroquinolone in monotherapy in isolates with resistance to meropenem, because this phenotype indicates the hyperexpression of efflux pumps that also affects these other agents."
+  },
+  {
+   "text": "The panel recommends that a polymyxin combined with ceftazidime-avibactam plus aztreonam is the preferred regimen for severe systemic infections, particularly in critically ill or neutropenic patients."
+  },
+  {
+   "text": "The panel recommends that aztreonam (for class B carbapenemase-producing) or a fluoroquinolone (regardless of the mechanism) should be preferred, while aminoglycosides and polymyxins should be regarded as alternative agents, if other options did not present in vitro activity."
+  },
+  {
+   "text": "Although ceftazidime-avibactam alone or with aztreonam are recognized as first-line options for various CRPA infections caused by isolates producers of class A or Class B carbapenemases, respectively, their use in uLUTI should be judicious and reserved for patients with renal dysfunction infected by isolates resistant to aztreonam alone",
+   "grade": "in class B carbapenemase-producing isolates"
+  },
+  {
+   "text": "The panel suggests that cefepime may also be occasionally an option in less severe infections caused by AmpC-E isolates resistant to third-generation cephalosporins (Table 6); however, close monitoring of possible selection of fully derepressed AmpC is warranted."
+  },
+  {
+   "text": "The panel suggests that ceftazidime may be considered as a carbapenem-sparing option in non-critically ill patients with cUTIs, if other options are unavailable or not feasible for the patient."
+  }
+ ]
+}

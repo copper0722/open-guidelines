@@ -1,0 +1,154 @@
+{
+ "pmid": "34362780",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8355884/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that all patients are advised of the thrombotic risks of discontinuing antiplatelets or anticoagulants, as well as the haemorrhagic risks of continuing therapy",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "For all endoscopic procedures we recommend continuing aspirin (strong recommendation, low quality evidence), with the exception of ampullectomy (weak recommendation, low quality evidence)."
+  },
+  {
+   "text": "If considering aspirin discontinuation, this should be on an individual patient basis depending on the risks of thrombosis versus haemorrhage",
+   "grade": "weak recommendation, low quality evidence"
+  },
+  {
+   "text": "For low-risk endoscopic procedures we recommend continuing P2Y12 receptor antagonists as single or dual antiplatelet therapy (DAPT)",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "For low-risk endoscopic procedures we suggest that warfarin therapy should be continued",
+   "grade": "weak recommendation, low quality evidence"
+  },
+  {
+   "text": "It should be ensured that the international normalised ratio (INR) does not exceed the therapeutic range in the week prior to the procedure",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "For low-risk endoscopic procedures we suggest omitting the morning dose of direct oral anticoagulants (DOACs) on the day of the procedure",
+   "grade": "weak recommendation, low quality evidence"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients at low thrombotic risk, we recommend discontinuing P2Y12 receptor antagonists 7 days before the procedure",
+   "grade": "strong recommendation, moderate quality evidence"
+  },
+  {
+   "text": "In patients on DAPT, we recommend continuing aspirin",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients at low thrombotic risk, we recommend discontinuing warfarin for 5 days before the procedure",
+   "grade": "strong recommendation, high quality evidence"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients at high thrombotic risk, we recommend continuing aspirin and liaising with a consultant interventional cardiologist about the risk/benefit of discontinuing P2Y12 receptor antagonists",
+   "grade": "strong recommendation, high quality evidence"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients at high thrombotic risk, we recommend that warfarin should be temporarily discontinued and substituted with low molecular weight heparin (LMWH)",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients on DOACs, we recommend that the last dose of DOACs be taken 3 days before the procedure",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "For patients on dabigatran with a creatinine clearance (CrCl) (or estimated glomerular filtration rate (eGFR)) of 30–50 mL/min we recommend that the last dose be taken 5 days prior to the procedure",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "In any patient with rapidly deteriorating renal function a haematologist should be consulted",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "If antiplatelet or anticoagulant therapy is discontinued, then we recommend this should be resumed up to 2–3 days after the procedure depending on the perceived haemorrhagic and thrombotic risks",
+   "grade": "strong recommendation, moderate quality evidence"
+  },
+  {
+   "text": "For all patients on antiplatelets or anticoagulants we recommend advising that there is an increased risk of post-procedure haemorrhage compared with patients not on these drugs",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "We suggest that permanent discontinuation of aspirin for primary prophylaxis should be considered",
+   "grade": "weak recommendation, low quality evidence"
+  },
+  {
+   "text": "We suggest that aspirin for secondary prevention should not be routinely stopped."
+  },
+  {
+   "text": "If it is stopped, it should be recommenced as soon as haemostasis is achieved, or there is no further evidence of haemorrhage",
+   "grade": "strong recommendation, moderate quality evidence"
+  },
+  {
+   "text": "We recommend that DAPT is continued if possible in patients with coronary stents in situ and management should be in liaison with a consultant interventional cardiologist",
+   "grade": "strong recommendation, moderate quality evidence"
+  },
+  {
+   "text": "In the case of major haemorrhage we recommend continuing aspirin if the P2Y12 receptor antagonist is interrupted",
+   "grade": "strong recommendation, moderate quality evidence"
+  },
+  {
+   "text": "P2Y12 receptor antagonist therapy should be re-instated within 5 days, if still indicated",
+   "grade": "strong recommendation, moderate quality evidence"
+  },
+  {
+   "text": "We recommend withholding oral anticoagulant and correcting coagulopathy according to the severity of haemorrhage and the patient’s thrombotic risk in coordination with a consultant cardiologist/haematologist."
+  },
+  {
+   "text": "The correction of coagulopathy should not delay endoscopy or radiological intervention",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "In patients with haemodynamic instability who take vitamin K antagonists (VKAs), we recommend administering intravenous vitamin K and four-factor prothrombin complex concentrate (PCC) (strong recommendation, low quality evidence), or fresh frozen plasma if PCC is not available (weak recommendation, very low quality evidence)."
+  },
+  {
+   "text": "In patients with haemodynamic instability who take DOACs, we suggest considering the use of reversal agents: idarucizumab in dabigatran treated patients, and andexanet in anti-factor-Xa (anti-FXa) treated patients (weak recommendation, low quality evidence), or intravenous four-factor PCC if andexanet is not available (weak recommendation, very low quality evidence)."
+  },
+  {
+   "text": "We recommend restarting anticoagulation following acute GI haemorrhage in patients with an indication for long-term anticoagulation",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "In patients at low thrombotic risk, we suggest restarting anticoagulation as soon as possible after 7 days of anticoagulant interruption",
+   "grade": "weak recommendation, low quality evidence"
+  },
+  {
+   "text": "In those at high-thrombotic risk, an earlier resumption of anticoagulation with heparin bridging, preferably within 3 days, is recommended",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "For low-risk endoscopic procedures we recommend continuing P2Y12 receptor antagonists as single or DAPT",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "It should be ensured that the INR does not exceed the therapeutic range in the week prior to the procedure",
+   "grade": "low quality evidence, strong recommendation"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients at high thrombotic risk, we recommend that warfarin should be temporarily discontinued and substituted with LMWH",
+   "grade": "moderate quality evidence, strong recommendation"
+  },
+  {
+   "text": "For low-risk endoscopic procedures we suggest omitting the morning dose of DOACs on the day of the procedure",
+   "grade": "weak recommendation, low quality evidence"
+  },
+  {
+   "text": "For patients on dabigatran with a CrCl (or eGFR) of 30–50 mL/min we recommend that the last dose be taken 5 days prior to the procedure",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "If it is stopped, it should be recommenced as soon as haemostasis is achieved, or there is no further evidence of bleeding",
+   "grade": "strong recommendation, moderate quality evidence"
+  },
+  {
+   "text": "In patients with haemodynamic instability who take VKAs, we recommend administering intravenous vitamin K and four-factor PCC (strong recommendation, low quality evidence), or fresh frozen plasma if PCC is not available (weak recommendation, very low quality evidence)"
+  },
+  {
+   "text": "In patients with haemodynamic instability who take DOACs, we suggest considering the use of reversal agents: idarucizumab in dabigatran patients, and andexanet in anti-FXa treated patients (weak recommendation, low quality evidence), or intravenous four-factor PCC if andexanet is not available (weak recommendation, very low quality evidence)."
+  }
+ ]
+}

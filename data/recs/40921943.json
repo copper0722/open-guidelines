@@ -1,0 +1,477 @@
+{
+ "pmid": "40921943",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12417299/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "A FRAX assessment should be performed in any postmenopausal woman or man age ≥ 50 years, with a clinical risk factor for fragility fracture to guide BMD measurement and prompt timely referral and/or drug treatment where indicated",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Arithmetic adjustments to FRAX probabilities of major osteoporotic fracture (MOF: clinical spine, hip, forearm or humerus) and hip fracture (see Table 1) can be used in clinical practice to take account of additional clinical risk factors, such as high dose glucocorticoid use, discordantly low lumbar spine BMD, type 2 diabetes, and a history of falls",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "Vertebral fracture assessment (VFA) is indicated in postmenopausal women and men age ≥ 50 years if there is a history of ≥ 4 cm height loss, kyphosis, recent or current long-term oral glucocorticoid therapy, a BMD T-score ≤ − 2.5 at either the spine or hip, or in cases of acute onset back pain with risk factors for osteoporosis",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "T-scores in men and women derived from femoral neck BMD should use normative values for BMD derived from young healthy women from NHANES III",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "DXA scan results should be reported within 3 weeks of the scan, by healthcare professionals with specific training in DXA interpretation, and in accordance with national and international reporting standards",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Patients with osteoporosis and/or a fragility fracture should be investigated for underlying causes, including the need for routine blood tests",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "The use of quantitative ultrasound, IBEX bone health, and Radiofrequency Echographic Multi-Spectrometry are not recommended for the diagnosis of osteoporosis",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "QCT-measured femoral neck areal BMD in postmenopausal women and men aged ≥ 50 years can be used for opportunistic diagnosis of osteoporosis and to inform individual treatment decisions using FRAX",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "Computer Aided Diagnostics (CAD) may be considered to improve standard reporting of CTs performed on postmenopausal women and men aged ≥ 50 years to improve opportunistic identification of vertebral fractures",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "The WHO and the International Osteoporosis Foundation (IOF) recommend that the reference technology for the measurement of BMD is dual-energy X-ray absorptiometry (DXA) applied to the femoral neck, because of its higher predictive value for fracture;",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "However, fracture risk prediction is not improved by the use of measurements from multiple sites;",
+   "grade": "Evidence level IIa"
+  },
+  {
+   "text": "A diagnosis of osteoporosis can be made based on distal forearm (1/3 radius) T-score if neither spine nor hip can be reliably measured or interpreted, or if a patient exceeds the weight limit for the DXA table;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "Thus, femoral neck CT X-ray absorptiometry (CTXA) BMD measurements can be included in FRAX;",
+   "grade": "Evidence level IIa"
+  },
+  {
+   "text": "Oral glucocorticoid therapy increases fracture risk in a dose-dependent manner. The fracture risk conferred by the use of glucocorticoids is, however, not solely dependent upon bone loss and BMD-independent risks have been identified;",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "There are many secondary causes of osteoporosis (e.g., inflammatory bowel disease, endocrine disorders), but in most instances it is uncertain to what extent an increase in fracture risk is dependent on low BMD or other factors such as the use of glucocorticoids. By contrast, rheumatoid arthritis increases fracture risk independently of BMD and the use of glucocorticoids;",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "The IOF and the WHO recommend that the risk of fracture is expressed as an absolute risk, i.e., probability over a ten-year interval."
+  },
+  {
+   "text": "Although FRAX has a limited input of variables, relatively simple arithmetic procedures are available (Table 1) which can be applied to conventional FRAX estimates of probabilities of hip fracture and major osteoporotic fracture to adjust the probability assessment with knowledge of: high, moderate and low exposure to oral glucocorticoids; (Evidence level IIa), concurrent data on lumbar spine BMD; (Evidence level Ia), information on trabecular bone score (TBS); (Evidence level Ia)."
+  },
+  {
+   "text": "TBS values can be entered on the UK FRAX website, hip axis length; (Evidence level Ib), falls history; (Evidence level IIa), country of birth; (Evidence level Ib), type 2 diabetes mellitus; (Evidence level Ib), Parkinson’s disease; (Evidence level Ic), and recent major osteoporotic fracture (MOF); (Evidence level Ib)."
+  },
+  {
+   "text": "Pragmatically, the adjustment should be made for the most dominant factor, i.e. that which will have the greater impact on the estimated probability;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "Graphs and pictograms make numeric information easier to understand and should be used where available;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "Vertebral fracture assessment (VFA) should therefore be considered in high-risk individuals, using either lateral lumbar and thoracic spine radiographs or lateral spine DXA imaging;",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "There are many clinical risk factors for fracture in addition to those included in FRAX which can be used to trigger fracture risk assessment (see Table 3), including thoracic kyphosis and height loss (≥ 4 cm), either in comparison with recalled young adult height or a documented loss on serial measurements; (Evidence level IIa), and bariatric surgery resulting in malabsorption; (Evidence level Ia)."
+  },
+  {
+   "text": "An initial FRAX assessment, which provides the ten-year probability of a major osteoporotic fracture (MOF; clinical spine, hip, forearm or humerus) and/or hip fracture, can be used to identify patients at low, intermediate, high or very high risk of fracture",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Consider, particularly in older people, drug treatment in those with a prior and/or recent fragility fracture, with fracture risk assessment informing the choice of drug treatment",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Men and women with high and very high fracture risk (see Fig. 1) should have a DXA if a baseline measurement is needed against which to compare future BMD measurements",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Men and women with intermediate fracture risk (i.e., between the upper and lower assessment thresholds) should be referred for BMD measurement, if practical. Thereafter, fracture probability should be reassessed using FRAX",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "In men and women with intermediate fracture risk, if BMD measurement is unavailable, contraindicated, or impractical (e.g., in frail individuals), drug treatment should be offered if there is a history of fragility fracture and/or if fracture risk exceeds the intervention threshold",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Men and women with low fracture risk, without a prior fragility fracture, can be reassured that their fracture risk is low and offered lifestyle advice as appropriate",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "The choice of drug treatment should be informed by the level of fracture risk, additional clinical risk factors, cost-effectiveness of treatment, and patient preferences",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "FRAX and the link to the NOGG website should be incorporated into electronic patient health record systems",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "The use of FRAX without BMD has approximately the same performance as BMD without FRAX;",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "Indications for referral to an osteoporosis specialist may arise through several routes, for example, in the presence of single but important clinical risk factors, such as a recent vertebral fracture (within the last 2 years), ≥ 2 vertebral fractures (whenever they have occurred), a BMD T-score ≤ −3.5, high-dose glucocorticoids use (≥ 7.5 mg/day of prednisolone or equivalent over 3 months); (Evidence levels IIb and IV), or via a combination of clinical risk factors, resulting in very high fracture risk; (Evidence level IIb)."
+  },
+  {
+   "text": "The targeted use of BMD assessments with the NOGG strategy makes more efficient use of often limited resources than would DXA scanning of all individuals with risk factors;",
+   "grade": "Evidence level Ib"
+  },
+  {
+   "text": "This view arose after a post-hoc analysis in 1998 suggested reduced efficacy of alendronate in patients with BMD T-scores above − 2.5;",
+   "grade": "Evidence level Ib"
+  },
+  {
+   "text": "FRAX is not recommended as a tool to monitor treatment;",
+   "grade": "Evidence level IIb"
+  },
+  {
+   "text": "However, the use of FRAX is appropriate to re-evaluate current fracture probabilities when considering a change in patient management;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "To consume vitamin D from foods or be prescribed vitamin D supplements of at least 800 IU/day if they have identified vitamin D insufficiency or risk factors for vitamin D insufficiency. Those who are either housebound or living in residential or nursing care are more likely to require calcium and vitamin D supplementation to achieve recommended levels of intake",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "A falls assessment should be undertaken in all patients with osteoporosis and fragility fractures; those at risk should be offered exercise programmes to improve balance and/or that contain a combined exercise protocol",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Protein intakes higher than the recommended daily allowance (RDA) of 0.75 g/kg body weight/day are associated with higher BMD at the neck of femur and total hip in one RCT, and in observational studies, has been associated with a reduced risk of hip fractures; (Evidence levels Ib and IIa); however, in a meta-analysis of 30 interventional studies, no significant effects of protein supplementation on BMD were seen; (Evidence level Ia)."
+  },
+  {
+   "text": "Whilst the Scientific Advisory Committee on Nutrition (SACN) recommends a reference nutrient intake (RNI) of 400 IU daily of vitamin D for adults of all ages, in the context of osteoporosis, higher levels—specifically 800 up to 2000 IU daily may—be appropriate;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "Routine intermittent administration of large doses of vitamin D, e.g. ≥ 60,000 IU, is not advised, based on reports of an associated increased risk of fracture and falls;",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "In people with osteoporosis, repetitive forced spinal forward flexion exercises should be undertaken with care as this specific movement may be associated with an increased risk of new vertebral fractures;",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "Fracture risk assessment, patient suitability and preference should inform the choice of drug treatment. In most people at risk of fragility fracture, anti-resorptive therapy is the first-line option",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Offer oral bisphosphonates (alendronate or risedronate) or intravenous zoledronate as the most cost-effective interventions. Alternative options include denosumab, ibandronate, hormone replacement therapy, raloxifene, and strontium ranelate",
+   "grade": "Strong Recommendation"
+  },
+  {
+   "text": "Offer intravenous zoledronate as a first-line treatment option following a hip fracture",
+   "grade": "Strong Recommendation"
+  },
+  {
+   "text": "Consider offering younger postmenopausal women (age ≤ 60 years) with high fracture risk and low baseline risk for adverse malignant and thromboembolic events HRT as a first-line treatment option",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "Discuss continued use of HRT after the age of 60 years with the patient, with treatment based on an individual risk–benefit analysis",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "When HRT is discontinued, reassess fracture risk and consider an alternative treatment if indicated",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "Before starting denosumab, ensure that a long-term personalised osteoporosis management plan is in place and that both the patient and the primary care practitioner are made aware that denosumab treatment should not be stopped or delayed without discussion with a healthcare professional",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Avoid unplanned cessation of denosumab because it can lead to increased vertebral fracture risk; hence, it must not be stopped without considering an alternative therapy",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "If denosumab therapy is stopped, intravenous infusion of zoledronate is recommended 6 months after the last injection of denosumab, with subsequent monitoring of serum CTX guiding the timing of further treatment (Strong Recommendation). Where monitoring of serum CTX is not possible, consider a further intravenous infusion of zoledronate 6 months after the first dose of zoledronate (Conditional Recommendation)."
+  },
+  {
+   "text": "Consider teriparatide, abaloparatide or romosozumab as first-line treatment options in postmenopausal women at very high fracture risk, particularly in those with vertebral fractures",
+   "grade": "Conditional Recommendation"
+  },
+  {
+   "text": "Consider teriparatide as a first-line treatment option in men aged 50 years and older who are at very high fracture risk, particularly in those with vertebral fractures",
+   "grade": "Conditional Recommendation"
+  },
+  {
+   "text": "Consider as second-line treatment options, teriparatide in postmenopausal women and men age 50 years and older, and abaloparatide or romosozumab in postmenopausal women who are intolerant of bisphosphonate treatment, particularly in those with vertebral fractures",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "Consider raloxifene as an option for follow-on treatment after an anabolic drug in women",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "When other antiresorptive and anabolic treatments are contraindicated or not tolerated, strontium ranelate can be used to treat postmenopausal osteoporosis and men with severe osteoporosis, provided the risk–benefit in relation to cardiovascular and thromboembolic events is considered. Initiation by a specialist who is an expert in osteoporosis management is advised",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Offer calcium and/or vitamin D supplementation as an adjunct to anti-osteoporosis drug treatment, if dietary calcium is low and/or vitamin D insufficiency is a risk, respectively",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Approval for the use of alendronate in men with osteoporosis, and in men and women taking glucocorticoids, was granted on the basis of BMD bridging studies;",
+   "grade": "Evidence level Ib"
+  },
+  {
+   "text": "Although the daily dose of alendronate (10 mg) is licensed for use in men, this is considered equivalent to the weekly dose (70 mg) which is commonly prescribed off-licence;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "Approval for its use in men with osteoporosis was granted on the basis of a BMD bridging study;",
+   "grade": "Evidence level Ib"
+  },
+  {
+   "text": "Approval for teriparatide use in men with osteoporosis and in men and women with glucocorticoid-induced osteoporosis was granted on the basis of BMD bridging studies;",
+   "grade": "Evidence level Ib"
+  },
+  {
+   "text": "It is currently not approved for use in men, although it has been used successfully to increase BMD in men;",
+   "grade": "Evidence level Ib"
+  },
+  {
+   "text": "If bisphosphonate treatment is discontinued and no new fracture occurs, reassess using FRAX after 18 months for risedronate and ibandronate, 2 years for alendronate, and 3 years for zoledronate to inform whether treatment should be restarted",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Because pivotal clinical trials have mostly been limited to a duration of 3 years, recommendations for longer term use and for pauses in treatment are based on limited evidence from extension studies in postmenopausal women;",
+   "grade": "Evidence level IIa"
+  },
+  {
+   "text": "Post-hoc analyses from the alendronate and zoledronate extension studies suggest that women most likely to benefit from long-term bisphosphonate therapy are those with low hip BMD (T-score < − 2.0 in FLEX and ≤ − 2.5 in HORIZON), those with a prevalent vertebral fracture, and those who sustained one or more incident fractures during the initial 3 or 5 years of treatment;",
+   "grade": "Evidence level Ib"
+  },
+  {
+   "text": "Fracture risk assessment in patients receiving drug treatment should be performed using FRAX with BMD, with arithmetic adjustments to FRAX probabilities to take account of additional clinical risk factors. If the FRAX-derived fracture probability exceeds the intervention threshold, drug treatment should be continued",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "If biochemical markers of bone turnover indicate relapse from suppressed bone turnover and/or BMD has decreased following bisphosphonate withdrawal, consider resumption of drug treatment",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "After 10 years of bisphosphonate treatment, patient management should be considered on an individual basis",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "Reassessment of fracture risk in treated individuals can be performed using FRAX with femoral neck BMD;",
+   "grade": "Evidence level IIb"
+  },
+  {
+   "text": "During bisphosphonate or denosumab treatment, although ideally patients should minimise invasive dental procedures where possible, if indicated they can be carried out safely and successfully in most patients. When dental procedures are required, there are no data available to show whether treatment discontinuation reduces the risk of ONJ. Clinical judgment of the treating physician should guide the management plan of each patient based on individual benefit/risk assessment, ensuring patients continue to access routine dental care",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "During bisphosphonate or denosumab therapy, advise patients to report any unexplained thigh, groin, or hip pain, and if such symptoms develop, the femur should be imaged (by full length femur X-ray, isotope scanning or MRI)",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "All patients who develop an AFF should be referred to an osteoporosis specialist to guide management of future bone health",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Possible risk factors include steroid use and chemotherapy and/or local risk factors such as infection or trauma;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "This estimate appeared to double with prolonged duration of BP use (> 3 years, median duration 7 years), and declined with discontinuation; (Evidence level IV); (Evidence level IIa)."
+  },
+  {
+   "text": "In a nationwide cohort study from Denmark, use of alendronate in excess of 10 years was associated with a 30% lower risk of hip fracture and no increase in the risk of fractures of the subtrochanteric femur and femoral shaft, supporting an acceptable risk–benefit balance in terms of fracture outcomes;",
+   "grade": "Evidence level IIb"
+  },
+  {
+   "text": "Surgical treatment with intramedullary nailing is often recommended;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "However, in AFFs managed conservatively, there was no suggestion of improved fracture healing with teriparatide;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "The benefits versus risks of using bisphosphonates or denosumab after AFF should be carefully examined if these options are considered, taking into consideration prior unilateral or bilateral nailing, the use of an anabolic agent post AFF, together with the overall clinical situation and fracture risk",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "Oral bisphosphonates (alendronate or risedronate) or intravenous zoledronate are the most cost-effective first-line drug options for bone protection. Denosumab is an alternative option. Teriparatide can be a first-line drug option in those at very high fracture risk",
+   "grade": "Strong Recommendation"
+  },
+  {
+   "text": "Adequate calcium intake should be achieved through dietary intake if possible, with the use of supplements if necessary. An adequate vitamin D status should be maintained, using supplements if required",
+   "grade": "Strong Recommendation"
+  },
+  {
+   "text": "If glucocorticoid therapy is stopped, withdrawal of bone-protective therapy may be considered at the same time, provided on re-assessment of fracture risk using FRAX, the probabilities of both major osteoporotic fracture and of hip fracture lie below the intervention threshold",
+   "grade": "Strong Recommendation"
+  },
+  {
+   "text": "If glucocorticoids are continued long term, bone protection should be maintained in the majority of cases",
+   "grade": "Strong Recommendation"
+  },
+  {
+   "text": "Patients starting medium or low dose oral glucocorticoid therapy who have a FRAX probability near to, but below the intervention threshold, should have FRAX with BMD reassessed 12–18 months after starting glucocorticoid therapy",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "All men starting androgen deprivation therapy (ADT) should have their fracture risk assessed using FRAX, considering ADT use as a secondary cause of osteoporosis, with BMD measured where available",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Consider referring men, with high fracture risk requiring drug treatment, to secondary care for assessment and initiation of treatment with bisphosphonates or denosumab",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "Men with FRAX probability near to, but below the intervention threshold, and patients going on to additional systemic therapies (particularly those requiring glucocorticoids), should have FRAX with BMD reassessed 12–18 months after starting ADT",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "Those with FRAX probability near to but below the intervention threshold and patients going on to additional systemic therapies should have FRAX with BMD repeated after 12 to 18 months;",
+   "grade": "Evidence level IIa"
+  },
+  {
+   "text": "All women starting aromatase inhibitor (AI) therapy should have their fracture risk assessed using FRAX, considering AI use as a secondary cause of osteoporosis, including BMD measurement where practical",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Women with high fracture risk should be commenced on drug treatment to prevent osteoporosis and fracture, with bisphosphonates or denosumab",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Women with a FRAX probability near to, but below the intervention threshold, and patients going on to additional systemic therapies (particularly those requiring glucocorticoids), should have FRAX with BMD reassessed 12–24 months after starting AI therapy",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "If adjuvant high-dose bisphosphonate therapy is used as part of breast cancer management, consider assessing fracture risk at the end of this bisphosphonate therapy, particularly if AI therapy continues",
+   "grade": "Conditional Recommendation"
+  },
+  {
+   "text": "NICE guidance on the management of early breast cancer, which recognises the excess risk of osteoporosis with the use of AIs, recommends a baseline DXA scan to assess BMD at the time of initiation of AI therapy;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "Administer analgesia orally rather than parenterally whenever possible. Pain should be regularly reviewed, and analgesia titrated up or down according to pain intensity and side effects, with use of the weakest effective agent for the shortest possible time",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Avoid use of non-steroidal anti-inflammatory drugs (NSAIDs) in older people, but, if used, co-prescribe a proton-pump inhibitor, and monitor for gastrointestinal, renal and cardiovascular side-effects",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "It is recommended that exercise programmes following vertebral fracture include progressive muscle strengthening activity, including back extensor muscle strengthening and/or endurance exercise",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "When a patient is in pain, it may be advisable to initially perform exercise for back extensors in an unloaded position",
+   "grade": "Conditional recommendation"
+  },
+  {
+   "text": "Analgesia for acute pain is important to allow restoration of function and mobility but must be used safely;",
+   "grade": "Evidence level IIa"
+  },
+  {
+   "text": "In the presence of pain, it may be advisable to initially perform exercise for back extensors in an unloaded position, such as supine;",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "Hence, routine use of bracing for the treatment of acute or subacute vertebral fractures cannot be recommended",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "The current evidence does not support the routine use of percutaneous vertebroplasty or balloon kyphoplasty for the treatment of painful osteoporotic vertebral fractures, as these procedures do not show consistent patient benefit;",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "Multidisciplinary, coordinator-based FLS are recommended to systematically identify men and women with fragility fractures, facilitating timely assessment of fracture and falls risk, and where appropriate, tests to exclude secondary causes of osteoporosis, radiological investigation including BMD testing, and initiation of pharmacological and non-pharmacological interventions to reduce risk of falls and fractures",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "FLSs should include embedded local audit systems supported by a clinical fracture database to enable monitoring of care provided to fracture patients [e.g., Royal College of Physicians FLS-Database];",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "FLSs should employ a range of case-finding strategies to identify all inpatients and outpatients with fragility fractures",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Diagnostic imaging services should routinely evaluate the spine in all imaging of postmenopausal women, and men aged ≥ 50 years, in which the spine is visualised, and report vertebral fractures using standardised methods",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Patients recommended drug treatment for osteoporosis should be offered tailored information about osteoporosis and its treatments, and further medication reviews to support adherence and to discuss alternative treatments if unacceptable adverse events arise or adherence is difficult",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Primary care clinicians should always have in mind the possibility of vertebral fracture in postmenopausal women and men aged ≥ 50 years who present with acute onset back pain, especially thoracic pain, if they have risk factors for osteoporosis",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "FLS models which provide identification, assessment and treatment initiation, or a treatment recommendation to primary care, are more clinically effective and cost-effective in improving patient outcomes than approaches that provide identification and/or patient alerts, and/or patient education only;",
+   "grade": "Evidence Level Ia"
+  },
+  {
+   "text": "FLS that initiate pharmacological treatment, rather than making a treatment recommendation for primary care initiation, have higher rates of treatment initiation;",
+   "grade": "Evidence level Ia"
+  },
+  {
+   "text": "The Royal Osteoporosis Society recommends that radiology services should establish local processes to ensure that the spine is routinely evaluated for the presence of vertebral fracture in all available imaging and that reports identifying vertebral fractures should be standardised, using the words ‘vertebral fracture’, are actionable and indicate future management;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "When discussing pharmacological treatment, explanations should be offered for why drug treatment is recommended, the aims and benefits, common and/or severe side effects, the practicalities of taking the medicine and for how long it should be taken;",
+   "grade": "Evidence level IV"
+  },
+  {
+   "text": "The use of decision aids in osteoporosis to support communication of medicine risk–benefit has been shown to improve shared decision making, reduce decisional conflict and improve the accuracy of patient perceived fracture risk;",
+   "grade": "Evidence level Ib"
+  },
+  {
+   "text": "Training should be provided to Fracture Liaison Service personnel to achieve high-quality DXA performance and reporting",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Quality improvement training should be provided to healthcare personnel responsible for the delivery of Fracture Liaison and/or Osteoporosis Services",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Should recognise that fractures due to osteoporosis are a significant and growing public health issue with consequent high health and social care costs and ensure that fragility fractures are addressed explicitly in their local healthcare programmes",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Should ensure that local healthcare programmes address approaches to reduce the prevalence of avoidable risk factors for osteoporosis and fractures related to falls and poor bone health and, in so doing, make explicit the roles of both the NHS and other agencies",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Should ensure electronic patient health record systems have FRAX, and the link to the NOGG website, integrated to aid identification and treatment of those at risk of fragility fracture, and that electronic patient health record systems enable clear, and where possible automated, electronic communication between FLS and primary care teams",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Should put arrangements in place so that those at risk of osteoporotic fractures have the opportunity to receive appropriate investigation (e.g., fracture risk assessment, falls risk assessment, bone density measurement), lifestyle advice (e.g., about diet, exercise, and smoking) and bone protective drug therapy [NICE Quality Standards 149, 2017]. The latter includes the availability of parenteral drug therapies in primary care and community healthcare settings",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Should ensure that accurate, up-to-date consistent information about pharmacological drug interventions is widely available to postmenopausal women and men aged ≥ 50 years, their healthcare advocates and professional advisers, so that patients can make informed decisions about treatment and treatment adherence",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Integrated Care Systems (ICS) should specifically address the burden of fragility fractures on the local economy and ensure that Fracture Liaison Services are available for all patients who sustain a fragility fracture",
+   "grade": "Strong recommendation"
+  }
+ ]
+}

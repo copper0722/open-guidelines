@@ -1,0 +1,42 @@
+{
+ "pmid": "38221747",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10813828/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend a first centrifugation at 800–1,600×g at 4°C for 10 mins and a second centrifugation at 14,000–16,000×g at 4°C for 10 mins."
+  },
+  {
+   "text": "We recommend dividing plasma into small aliquots for downstream analysis to avoid multiple freeze–thaw cycles."
+  },
+  {
+   "text": "It is recommended to use plasma rather than serum for ctDNA analysis."
+  },
+  {
+   "text": "It is recommended to separate plasma immediately when collecting blood in an EDTA tube and not delay plasma separation more than 4–6 hrs."
+  },
+  {
+   "text": "It is recommended to avoid buffy coat contamination when separating plasma."
+  },
+  {
+   "text": "It is recommended to analyze cfDNA in terms of quantity and quality before downstream analysis."
+  },
+  {
+   "text": "It is recommended to conduct clinical interpretation in the context of the tumor type of the patient."
+  },
+  {
+   "text": "It is recommended to consider the possibility of false positives and clonal hematopoiesis of indeterminate potential when interpreting variants."
+  },
+  {
+   "text": "It is recommended that the report includes essential information for clinical decision-making and is concise."
+  },
+  {
+   "text": "It is recommended to report general associations of variants and therapeutic options rather than specific recommendations."
+  },
+  {
+   "text": "It is recommended to acknowledge the possibility of false negatives as a limitation when a variant is not detected."
+  }
+ ]
+}

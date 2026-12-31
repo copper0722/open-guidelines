@@ -1,0 +1,53 @@
+{
+ "pmid": "31272142",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6610190/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Statin is the primary pharmacological agent for hypercholesterolemia, and the dose should be adjusted based on the patient’s CVD risk to meet the targeted LDL-C level",
+   "grade": "I, A"
+  },
+  {
+   "text": "Therapeutic lifestyle modification and statin therapy should be considered",
+   "grade": "I, A"
+  },
+  {
+   "text": "In particular, nicotinic acid products are not currently available in South Korea and treatment to elevate HDL-C is no longer recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "For these patients, it is recommended to use statins because these drugs prevent the recurrence of cardiovascular events",
+   "grade": "I, A"
+  },
+  {
+   "text": "Adults with a blood LDL-C concentration of 190 mg/dL or higher are likely to develop a CVD in their lifetime, so statin should be used if the blood LDL-C remains > 190 mg/dL even after appropriate lifestyle modification",
+   "grade": "I, A"
+  },
+  {
+   "text": "For these patients, statin treatment should be started for primary prevention when LDL-C is > 100 mg/dL",
+   "grade": "I, A"
+  },
+  {
+   "text": "Statin does not have any preventive effects in patients with heart failure or in hemodialysis patients, so newly adding statin therapy is not recommended for patients beginning hemodialysis",
+   "grade": "III, B"
+  },
+  {
+   "text": "Regular measurement of muscle enzyme levels is not recommended for asymptomatic patients, as it has shown no benefits",
+   "grade": "III, A"
+  },
+  {
+   "text": "1) Pre-test: Prior to statin therapy, blood transaminase concentration (AST/ALT) should be measured",
+   "grade": "I, B"
+  },
+  {
+   "text": "Food and Drug Administration classifies this drug as class C; thus, for pregnant women, the drug should be used only when there are clear benefits",
+   "grade": "II, C"
+  },
+  {
+   "text": "Therefore, statin and niacin combination therapy is not recommended",
+   "grade": "III, A"
+  }
+ ]
+}

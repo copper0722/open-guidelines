@@ -1,0 +1,45 @@
+{
+ "pmid": "38284661",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017771/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For localized adenocarcinomas of the esophagus and esophagogastric junction of category cT2, preoperative chemotherapy may be administered and continued postoperatively",
+   "grade": "GoR 0, LoE 1b"
+  },
+  {
+   "text": "In patients, who are fit for surgery and present with locally advanced adenocarcinoma of the esophagus or esophagogastric junction (category cT3 or T4 with infiltration of neighboring structures considered resectable or category cN1‐3), perioperative chemotherapy or preoperative radiochemotherapy shall be given",
+   "grade": "GoR A, LoE 1a"
+  },
+  {
+   "text": "In patients, who are fit for surgery and present with a locally advanced SCC of the esophagus (category cT3 or T4 with infiltration of neighboring structures considered resectable or category cN1‐3), preoperative radiochemotherapy followed by complete resection shall be performed",
+   "grade": "GoR A, LoE 1a"
+  },
+  {
+   "text": "If residual tumor can still be detected histologically in the resected specimen (≥ypT1 or ≥ypN1) after neoadjuvant radiochemotherapy and R0 resection of esophageal squamous cell carcinoma or adenocarcinoma of the esophagus or esophagogastric junction, adjuvant immunotherapy with nivolumab should be performed for 1 year",
+   "grade": "GoR B, LoE 2"
+  },
+  {
+   "text": "In patients with resectable squamous cell carcinoma of the intrathoracic esophagus of category cT3/cT4, definitive radiochemotherapy can be performed as an alternative to surgical resection",
+   "grade": "GoR B, LoE 1a"
+  },
+  {
+   "text": "If HER2 status is negative and PD‐L1 CPS <5, a platinum (oxaliplatin or cisplatin)/fluoropyrimidine‐containing two‐ (or three‐) drug combination should be used as palliative first‐line therapy in adenocarcinoma of the esophagus and esophagogastric junction",
+   "grade": "GoR A, LoE 1a"
+  },
+  {
+   "text": "In case of negative HER2 status and an elevated PD‐L1 CPS (cut‐off for nivolumab PD‐L1 CPS ≥5, for pembrolizumab PD‐L1 CPS ≥10), a platinum (oxaliplatin or cisplatin)/fluoropyrimidine combination should be used together with one of the mentioned immune checkpoint inhibitors",
+   "grade": "GoR A, LoE 2"
+  },
+  {
+   "text": "For HER2‐overexpressing tumors (IHC3+ or IHC2+ and ISH+), first‐line cisplatin/fluoropyrimidine‐based chemotherapy should be supplemented with trastuzumab",
+   "grade": "GoR A, LoE 2"
+  },
+  {
+   "text": "In patients with metastatic or locally advanced squamous cell carcinoma of the esophagus that cannot be curatively treated and has a PD‐L1 CPS ≥10, platinum/fluoropyrimidine chemotherapy should be used in conjunction with pembrolizumab",
+   "grade": "GoR B, LoE 2"
+  }
+ ]
+}

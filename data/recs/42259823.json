@@ -1,0 +1,53 @@
+{
+ "pmid": "42259823",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13586304/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Management of patients with bronchiectasis should include standardized testing to identify the underlying cause of bronchiectasis, to evaluate disease severity and activity as well as risk of poor outcome, and to identify co-morbidities and associated treatable traits",
+   "grade": "Strong recommendation, moderate certainty of evidence stemming from narrative review of the evidence"
+  },
+  {
+   "text": "We recommend that patients with bronchiectasis should be taught airway clearance techniques",
+   "grade": "strong recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We suggest offering mucoactive treatments to patients with bronchiectasis where airway clearance has failed to control symptoms",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We suggest not to offer recombinant DNAse to patients with bronchiectasis",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We recommend that patients with breathlessness and/or impaired exercise capacity should be offered pulmonary rehabilitation",
+   "grade": "strong recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We recommend offering long term inhaled antibiotics to patients at high risk of exacerbations and chronic infection with Pseudomonas aeruginosa",
+   "grade": "Strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "We suggest offering long term inhaled antibiotics to patients at high risk of exacerbations and chronic infection with pathogens other than Pseudomonas aeruginosa",
+   "grade": "Conditional recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "We recommend offering long-term macrolides to patients at high risk of exacerbations despite standard care",
+   "grade": "Strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "The panel suggests NOT to offer long-term non-macrolide oral antibiotics as a first line treatment to adult patients with bronchiectasis and a high risk of exacerbations",
+   "grade": "conditional recommendation against the intervention, very low certainty of evidence"
+  },
+  {
+   "text": "We suggest offering eradication treatment to patients with a new isolation of Pseudomonas aeruginosa",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We suggest not to offer long term inhaled corticosteroids to patients with bronchiectasis who do not have coexisting COPD or asthma",
+   "grade": "conditional recommendation, low certainty of evidence"
+  }
+ ]
+}

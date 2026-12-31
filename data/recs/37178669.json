@@ -1,0 +1,192 @@
+{
+ "pmid": "37178669",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10186487/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "At first diagnosis of MBC, a biopsy should be carried out to confirm histology and assess/re-assess tumour biology including ER, PgR and HER2 status",
+   "grade": "I, B"
+  },
+  {
+   "text": "Genomic profiling and further diagnostic tests [e.g. on tumour tissue or circulating tumour DNA (ctDNA)] should only be carried out as part of routine clinical practice if the result will impact on treatment decisions, as guided by the ESCAT score, or if the patient can access appropriate clinical trials",
+   "grade": "V, B"
+  },
+  {
+   "text": "The imaging modality chosen at baseline should be applied for disease monitoring to ensure comparability",
+   "grade": "III, B"
+  },
+  {
+   "text": "Evaluation of response should generally occur every 2-4 months depending on disease dynamics, location, extent of metastasis and type of treatment",
+   "grade": "V, B"
+  },
+  {
+   "text": "If progression is suspected, additional tests should be carried out in a timely manner irrespective of planned intervals",
+   "grade": "V, B"
+  },
+  {
+   "text": "Repeat bone scans are a mainstay of evaluation for bone-only/predominant metastases, but image interpretation may be confounded by a possible flare during the first few months of treatment",
+   "grade": "III, C"
+  },
+  {
+   "text": "Impending fracture risk should be evaluated by CT or X-rays. The spine instability neoplastic score provides reproducible risk assessment for vertebral metastases. In the case of suspected cord compression, magnetic resonance imaging (MRI) is the modality of choice",
+   "grade": "I, A"
+  },
+  {
+   "text": "Symptomatic patients should always undergo brain imaging, preferably with MRI",
+   "grade": "II, B"
+  },
+  {
+   "text": "Pre- and perimenopausal women should be offered OFS or ovarian ablation in addition to all endocrine-based therapies",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "Patients with tumours that are endocrine resistant should be considered for chemotherapy",
+   "grade": "V, B"
+  },
+  {
+   "text": "Sequential single-agent chemotherapy is generally preferred over combination strategies. In patients where a rapid response is needed due to imminent organ failure, combination chemotherapy is preferred",
+   "grade": "II, A"
+  },
+  {
+   "text": "Rechallenge with anthracyclines or taxanes is feasible in patients with a disease-free interval (DFI) ≥12 months. If available, the use of liposomal anthracyclines or protein-bound paclitaxel may be considered for the rechallenge",
+   "grade": "II, B"
+  },
+  {
+   "text": "Bevacizumab, if available, can be added to a taxane or capecitabine in the first- or second-line chemotherapy setting",
+   "grade": "I, C; ESMO-MCBS v1.1 score: 2; consensus = 100%"
+  },
+  {
+   "text": "DPD genotyping or phenotyping may be considered before initiating fluoropyrimidine-based therapy. Based on genetic epidemiology studies, DPD genotyping or phenotyping may be considered upon unexpected or significant toxicities with fluoropyrimidine-based therapy",
+   "grade": "II, D: consensus = 100%"
+  },
+  {
+   "text": "Chemotherapy should generally be considered until disease progression or intolerable toxicity (except for anthracyclines where the cumulative limit needs to be taken into account)",
+   "grade": "I, B; consensus = 100%"
+  },
+  {
+   "text": "The optimal sequence of therapy for patients with MBC has not been established. Available options should be discussed with the patient",
+   "grade": "I, A"
+  },
+  {
+   "text": "Docetaxel should be given for at least six cycles, if tolerated, followed by maintenance pertuzumab–trastuzumab until progression",
+   "grade": "I, A"
+  },
+  {
+   "text": "An alternative taxane (paclitaxel, nab-paclitaxel) may be substituted for docetaxel",
+   "grade": "II, A"
+  },
+  {
+   "text": "If chemotherapy is contraindicated in patients with HER2-positive, HR-negative MBC, HER2-targeted therapy without chemotherapy (e.g. trastuzumab or trastuzumab–pertuzumab) may be used; if taxane chemotherapy is contraindicated, a less toxic chemotherapy partner (e.g. capecitabine or vinorelbine) may be considered",
+   "grade": "III, C, off label"
+  },
+  {
+   "text": "In selected cases of HER2-positive, HR-positive MBC where the patient is not suitable for first-line chemotherapy, ET (e.g. an AI) in combination with an HER2-targeted therapy, such as trastuzumab,, trastuzumab–pertuzumab, trastuzumab–lapatinib or lapatinib, may be recommended",
+   "grade": "II, B"
+  },
+  {
+   "text": "The use of single-agent ET without HER2-targeted therapy in HER2-positive, HR-positive MBC is not routinely recommended unless comorbidities (e.g. cardiac disease) preclude the safe use of HER2-directed therapies",
+   "grade": "III, C"
+  },
+  {
+   "text": "It is suggested that patients with metastatic recurrence within 12 months of receiving adjuvant trastuzumab–pertuzumab should follow the second-line therapy recommendations",
+   "grade": "II, B"
+  },
+  {
+   "text": "Tucatinib–capecitabine–trastuzumab or trastuzumab deruxtecan may be used in the second-line setting in selected patients with brain metastases",
+   "grade": "II, A"
+  },
+  {
+   "text": "Continued anti-HER2-based therapy is the current clinical standard for patients with HER2-positive tumours. If other anti-HER2 therapies have been exhausted, are not considered suitable or are not available, trastuzumab beyond progression should be considered,",
+   "grade": "III, A"
+  },
+  {
+   "text": "In the case of PD-L1 immune cell positivity (Ventana SP142), atezolizumab plus nab-paclitaxel should be the treatment of choice where the DFI is ≥12 months in countries where this indication is approved",
+   "grade": "II, A; ESMO-MCBS v1.1 score: 3; ESCAT score: I-A; EMA approved, not FDA approved"
+  },
+  {
+   "text": "In the case of a combined positive score (CPS) ≥10, pembrolizumab plus paclitaxel or nab-paclitaxel should be the treatment of choice, or carboplatin–gemcitabine where the DFI is ≥6 months",
+   "grade": "I, A; ESMO-MCBS v1.1 score: 3; ESCAT score: I-A; FDA approved, not EMA approved"
+  },
+  {
+   "text": "Sacituzumab govitecan (if available) may be considered as the preferred treatment after taxanes,",
+   "grade": "I, B; ESMO-MCBS v1.1 score: 4; FDA and EMA approved; consensus = 100%"
+  },
+  {
+   "text": "Patients with HER2-negative MBC and germline pathogenic or likely pathogenic variants in BRCA1 or BRCA2 should be offered treatment with a PARP inhibitor (olaparib or talazoparib), independent of HR status, as an alternative to chemotherapy,",
+   "grade": "I, A; ESMO-MCBS v1.1 score: 4; ESCAT score: I-A"
+  },
+  {
+   "text": "Prior treatment with anthracyclines–taxanes should not be required before offering patients with MBC and a gBRCAm treatment with a PARP inhibitor; nor should HR-positive patients be required to demonstrate complete endocrine resistance",
+   "grade": "I, D"
+  },
+  {
+   "text": "A PARP inhibitor can be offered to patients with gBRCAm MBC irrespective of prior treatment with anthracyclines–taxanes; patients with HR-positive tumours should not be required to demonstrate complete endocrine resistance",
+   "grade": "II, B; consensus = 100%"
+  },
+  {
+   "text": "Patients who may be considered for treatment with a PARP inhibitor should be offered genetic testing for pathogenic variants in BRCA1 and BRCA2 regardless of age, family history or breast cancer subtype",
+   "grade": "I, A"
+  },
+  {
+   "text": "For patients with newly diagnosed stage IV breast cancer and an intact primary tumour, therapeutic decisions should ideally be discussed in a multidisciplinary context",
+   "grade": "II, B"
+  },
+  {
+   "text": "Locoregional treatment of the primary tumour in the absence of symptomatic local disease does not lead to an OS benefit and is not routinely recommended",
+   "grade": "II, D"
+  },
+  {
+   "text": "In patients with local symptoms caused by the primary tumour or metastatic disease, the use of local treatment modalities should be evaluated",
+   "grade": "II, A"
+  },
+  {
+   "text": "Surgery of the primary tumour may be considered for patients who may benefit from salvage surgery (e.g. those with bone-only metastases, a good response to initial systemic therapy, HR-positive tumours, HER2-negative tumours, age <55 years and those with OMD) [II, B]. Surgery or radiotherapy (RT) of the primary tumour should be carefully considered for circumstances in which they provide added value for symptom palliation or prevention of complications [IV, C consensus = 100%]."
+  },
+  {
+   "text": "Patients with OMD should be discussed in a multidisciplinary context to individualise management",
+   "grade": "V, B"
+  },
+  {
+   "text": "Multimodality treatment approaches involving locoregional therapy (e.g. high conformal RT, image-guided ablation, selective internal RT and/or surgery) combined with systemic treatments are recommended, tailored to the disease presentation in the individual patient",
+   "grade": "V, B"
+  },
+  {
+   "text": "An orthopaedic evaluation is advised in the case of significant lesions in the long bones or vertebrae as well as in patients with metastatic spinal cord compression (MSCC) to discuss the possible role of surgery",
+   "grade": "IV, A"
+  },
+  {
+   "text": "RT is recommended for lesions at moderate risk of fracture and those associated with moderate to severe pain",
+   "grade": "I, A"
+  },
+  {
+   "text": "RT should be delivered after surgery for stabilisation or separation surgery for MSCC",
+   "grade": "III, B"
+  },
+  {
+   "text": "Bone-modifying agents (BMAs), e.g. bisphosphonates or denosumab, are recommended for patients with bone metastases, regardless of symptoms",
+   "grade": "I, A"
+  },
+  {
+   "text": "Zoledronate can be administered every 12 weeks in patients with stable disease after 3-6 monthly treatments",
+   "grade": "I, B"
+  },
+  {
+   "text": "Denosumab should be administered every 4 weeks and is more effective than zoledronate in delaying first and subsequent SREs",
+   "grade": "I, B"
+  },
+  {
+   "text": "Before the initiation of BMAs, patients should have a complete dental evaluation and ideally complete any required dental treatment. Calcium and vitamin D supplements should be prescribed",
+   "grade": "III, A"
+  },
+  {
+   "text": "The ideal sequence of therapies has not been defined but it seems reasonable to document tumour response with a systemic treatment before suggesting locoregional therapy",
+   "grade": "V, C"
+  },
+  {
+   "text": "All treatment should include formal patient education regarding side-effect management",
+   "grade": "I, A"
+  }
+ ]
+}

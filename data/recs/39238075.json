@@ -1,0 +1,137 @@
+{
+ "pmid": "39238075",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11441919/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1: We recommend ERCP combined with POC for patients with UBS, that could improve the diagnostic yields over ERCP alone",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 2: EUS-FNA/FNB could be considered an option for diagnostic tissue sampling of suspected biliary malignancies or regional metastatic lymph nodes, especially when the results of conventional ERCP-brushing/biopsy are negative or inconclusive",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendations 3: Patients with types II, and III, and IV pCCA with caudate lobe bile duct invasion require combined caudate lobe resection",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 4: In patients with iCCA, routine lymph node dissection is recommended to provide accurate lymph node staging and guide postoperative comprehensive treatment",
+   "grade": "strong recommendation, weak certainty of evidence"
+  },
+  {
+   "text": "Recommendation 5: In patients with resectable GBC, anatomical liver resection on the basis of TNM staging is suggested to ensure negative liver margins",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 6: In patients with cholangiocarcinoma, perioperative ERAS can help improve perioperative safety, shorten postoperative hospitalization time, and reduce the incidence of perioperative complications",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 7: Patients with cholangitis, serum bilirubin concentrations >200 μmol/L, and large liver resections (greater than 60%) are recommended to receive preoperative therapy to decrease bilirubin concentrations",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 8.1: For patients with borderline resectable and locally advanced BTC, preoperative chemotherapy or radiochemotherapy is suggested to permit surgical treatment and improve survival",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 8.2: For patients with resectable BTC, there is currently insufficient evidence to suggest that neoadjuvant chemotherapy could improve survival",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 9: Adjuvant chemotherapy is recommended after resection for patients with BTC",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 10.1: Patients with advanced BTC can receive suitable first-line systemic treatment regimens on the basis of the patient’s performance status (PS)",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 10.2: For patients with good PS (0–1), gemcitabine combined with cisplatin and durvalumab, gemcitabine combined with cisplatin and pembrolizumab, gemcitabine combined with cisplatin and S-1, gemcitabine combined with cisplatin, and gemcitabine combined with S-1 are recommended",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "The following could be considered: folinic acid + fluorouracil (FU) + irinotecan + oxaliplatin (mFOLFIRINOX); nanoparticle albumin-bound (nab)-paclitaxel plus gemcitabine; gemcitabine and cisplatin (GP) plus durvalumab with tremelimumab; nab-paclitaxel combined with GP; gemcitabine + oxaliplatin (GEMOX) combined with toripalimab and lenvatinib; and GEMOX combined with donafenib and tislelizumab",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 10.3: For patients with acceptable PS (1–2), the following can be considered: gemcitabine combined with oxaliplatin; capecitabine combined with oxaliplatin (strong recommendation, high certainty of evidence); especially for KRAS wild-type patients; gemcitabine combined with oxaliplatin and erlotinib (strong recommendation, high certainty of evidence); and gemcitabine combined with oxaliplatin and panitumumab (weak recommendation, moderate certainty of evidence)."
+  },
+  {
+   "text": "Recommendation 10.4: For patients with poor PS (>2), gemcitabine monotherapy; capecitabine monotherapy; 5-FU monotherapy; or S-1 monotherapy can be considered",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 11.1: Patients with advanced BTC can receive appropriate second-line systemic treatment regimens on the basis of their PS to improve survival",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 11.2: For patients with good PS (0–1) who receive GP chemotherapy as first-line therapy, 5-FU combined with oxaliplatin (strong recommendation, high certainty of evidence), 5-FU combined with liposomal irinotecan (strong recommendation, moderate certainty of evidence), regorafenib (weak recommendation, moderate certainty of evidence), and trametinib (weak recommendation, low certainty of evidence) could be considered, as well as S-1 and 5-FU (weak recommendation, low certainty of evidence)."
+  },
+  {
+   "text": "Recommendation 11.3: For patients with acceptable PS (1–2) who receive GP chemotherapy as first-line therapy, modified 5-FU combined with irinotecan or modified 5-FU combined with oxaliplatin could be considered",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 11.4: For patients with poor PS (>2) who receive gemcitabine as first-line therapy, irinotecan monotherapy may be considered, with efficacy not inferior to that of capecitabine combined with irinotecan chemotherapy (weak recommendation, moderate certainty of evidence); capecitabine monotherapy may be considered (weak recommendation, moderate certainty of evidence)."
+  },
+  {
+   "text": "Recommendation 12.1: For some patients with advanced BTC with specific genetic mutations, specific targeted drugs are recommended after standard treatment failure, which can improve survival",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 12.2: For the presence of NTRK gene fusion, entrectinib or lorlatinib can be chosen after standard treatment failure",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 12.3: For the presence of RET gene fusion, selpercatinib or pralsetinib can be selected after standard treatment failure",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 12.4: For the presence of FGFR2 gene fusion or rearrangement, after standard treatment failure, pemigatinib, infigratinib, futibatinib (strong recommendation, high certainty of evidence), erdafitinb (weak recommendation, moderate certainty of evidence), and derazantinib could be selected (weak recommendation, low certainty of evidence)."
+  },
+  {
+   "text": "Recommendation 12.5: For patients with BRAF-V600E, dabrafenib combined with trametinib could be chosen after standard treatment failure",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 12.6: For patients with IDH1 mutations, ivosidenib can be chosen after standard treatment failure",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 12.7: For HER2-positive patients, after standard treatment failure, the combination of pertuzumab and trastuzumab could be considered",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 13.1: In the first-line systemic treatment of advanced BTC, for patients with good PS, gemcitabine combined with cisplatin and durvalumab, or gemcitabine combined with cisplatin and pembrolizumab can be considered",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 13.2: For patients with dMMR/MSI-H, immunotherapy alone can be considered",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Recommendation 14: Adjuvant radiotherapy is recommended for eCCA or GBC after surgery in patients with high-risk factors (R1 resection and/or positive lymph nodes)",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 15: For patients with unresectable locally advanced BTC, radiochemotherapy is recommended and could improve prognosis and quality of life",
+   "grade": "strong recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 16.1: We recommend ERCP for biliary drainage of obstructive distal cholangiocarcinoma",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 16.2: Multidisciplinary collaborations could be performed to determine the optimal biliary drainage method (ERCP, PTCD, EUS-biliary drainage) for obstructive hCCA",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 17: RFA and PDT may be considered alternatives in the palliative treatment of unresectable eCCA, which may provide survival benefits",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  }
+ ]
+}

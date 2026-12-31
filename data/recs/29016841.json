@@ -1,0 +1,24 @@
+{
+ "pmid": "29016841",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5892164/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that cardiac perforation be defined together with cardiac tamponade. See “Cardiac tamponade/perforation.”"
+  },
+  {
+   "text": "We recommend that cardiac tamponade be defined together with cardiac perforation. See “Cardiac tamponade/perforation.”"
+  },
+  {
+   "text": "It is recommended that all clinical trials report the single procedure efficacy of catheter ablation. Success is defined as freedom from symptomatic or asymptomatic AF/AFL/AT of 30 seconds or longer at 12 months postablation. Recurrences of AF/AFL/AT during the first 3-month blanking period post-AF ablation are not considered a failure. Performance of a repeat ablation procedure at any point after the initial ablation procedure should be considered a failure of a single procedure strategy. It is acceptable for a clinical trial to choose to prespecify and use a multiprocedure success rate as the primary endpoint of a clinical trial. When a multiprocedure success is selected as the primary endpoint, efficacy should be defined as freedom from AF/flutter or tachycardia at 12 months after the final ablation procedure. In the case of multiple procedures, repeat ablation procedures can be performed at any time following the initial ablation procedure. All ablation procedures are subject to a 3-month post blanking window, and all ablation trials should report efficacy at 12 months after the final ablation procedure."
+  },
+  {
+   "text": "We recommend that the term “Maze” procedure is appropriately used only to refer to the biatrial lesion set of the Cox-Maze operation. It requires ablation of the RA and LA isthmuses. Less extensive lesion sets should not be referred to as a “Maze” procedure, but rather as a surgical AF ablation procedure. In general, surgical ablation procedures for AF can be grouped into three different groups: (1) a full biatrial Cox-Maze procedure; (2) PVI alone; and (3) PVI combined with left atrial lesion sets."
+  },
+  {
+   "text": "It is recommended that the minimum requirement for performance of a TEE in a clinical trial should be those requirements set forth in ACC/AHA/HRS 2014 Guidelines for AF Management pertaining to anticoagulation at the time of cardioversion. Prior to undergoing an AF ablation procedure a TEE should be performed in all patients with AF of > 48 hours' duration or of unknown duration if adequate systemic anticoagulation has not been maintained for at least 3 weeks prior to AF ablation. If a TEE is performed for this indication, it should be performed within 24 hours of the ablation procedure."
+  }
+ ]
+}

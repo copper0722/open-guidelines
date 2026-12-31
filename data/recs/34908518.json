@@ -1,0 +1,100 @@
+{
+ "pmid": "34908518",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8865713/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For infants, children, and adolescents with post-prematurity respiratory disease (PPRD) who do not have recurrent respiratory symptoms, we suggest that short-acting inhaled bronchodilator therapy not be routinely prescribed",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD who have recurrent respiratory symptoms (such as cough or wheeze), we suggest a trial of a short-acting inhaled bronchodilator with monitoring to assess for clinical improvement in symptoms",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD who do not have chronic cough and recurrent wheezing, we suggest that inhaled corticosteroids not be routinely prescribed",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD who have chronic cough or recurrent wheezing, we suggest a trial of inhaled corticosteroids with monitoring to assess for clinical improvement in symptoms",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD, we suggest against the routine use of diuretics",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants with PPRD who are discharged from the Neonatal Intensive Care Unit (NICU) on chronic diuretic therapy, we suggest discontinuation in a judicious manner",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants with PPRD who are otherwise ready to be discharged from the NICU, we suggest the use of polysomnography (PSG) for patients with persistent apnea, intermittent desaturation, or bradycardia at greater than 40 weeks’ postmenstrual age (PMA)",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD, we suggest the use of PSG and/or a sleep medicine referral for those with symptoms of sleep-disordered breathing (SDB), including persistent snoring, failure to thrive, or a persistent need for supplemental oxygen at 2 years of age",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "When PSG is indicated but not available, we recommend that overnight or 24-hour oximetry be performed to screen for SDB, followed by PSG and/or a sleep medicine referral for further evaluation if needed",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD, we suggest a swallow evaluation (videofluoroscopic swallow study [VFSS]) for those who are eating by mouth and have cough or persistent oxygen desaturation during feeding, suspected or confirmed vocal cord paralysis or other airway anomalies, failure to wean from oxygen therapy or ventilatory support as expected, persistent or worsening pulmonary hypertension, failure to thrive, or chronic pulmonary symptoms out of proportion to viral respiratory infections",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD, we suggest airway endoscopy for those with unexplained symptoms such as chronic cough, wheezing, ventilator dependence, persistent hypoxemia, or a history of patent ductus arteriosus (PDA) ligation with stridor and weak cry",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD who do not have symptoms suggestive of airway malacia, we suggest that dynamic airway imaging (computed tomography [CT] or magnetic resonance imaging [MRI]) not be used as a screening test for the routine diagnosis of tracheobronchomalacia (TBM)",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "We suggest that unsedated, dynamic airway imaging (CT or MRI) be used for the diagnosis or reevaluation of TBM in patients with PPRD who have recurrent symptoms suggestive of airway malacia as an alternative to bronchoscopy when the risks from anesthesia for bronchoscopy are judged to be greater than the risks from radiation or when bronchoscopy is not feasible or available (see Figure 1)",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD who do not have recurrent respiratory symptoms, we suggest that short-acting inhaled bronchodilator therapy not be routinely prescribed",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For a subgroup of patients with PPRD who have recurrent respiratory symptoms (such as cough or wheeze), we suggest a trial of short-acting inhaled bronchodilator with monitoring to assess for clinical improvement in symptoms",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants with PPRD who are discharged from the NICU on chronic diuretic therapy, we suggest discontinuation in a judicious manner",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants with PPRD who are otherwise ready to be discharged from the NICU, we suggest the use of PSG for patients with persistent apnea, intermittent desaturation, or bradycardia at greater than 40 weeks’ PMA",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD, we suggest the use of PSG and/or sleep medicine referral for those with symptoms of SDB, including persistent snoring, failure to thrive, or a persistent need for supplemental oxygen at 2 years of age",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "When a PSG is indicated but not available, we recommend that an overnight or 24-hour oximetry be performed to screen for SDB, followed by PSG and/or a sleep medicine referral for further evaluation if needed",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD, we suggest a swallow evaluation (VFSS) for those who are eating by mouth and have cough or persistent oxygen desaturation during feeding, suspected or confirmed vocal cord paralysis or other airway anomalies, failure to wean from oxygen therapy or ventilatory support as expected, persistent or worsening pulmonary hypertension, failure to thrive, or chronic pulmonary symptoms out of proportion to viral respiratory infections",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD, we suggest airway endoscopy for those with unexplained symptoms such as chronic cough, wheezing, ventilator dependence, persistent hypoxemia, or a history of PDA ligation with stridor and weak cry",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  },
+  {
+   "text": "We recommend unsedated CT because anesthesia is associated with increased risk and cost and affects dynamic airway collapse."
+  },
+  {
+   "text": "For infants, children, and adolescents with PPRD who do not have symptoms suggestive of airway malacia, we suggest that dynamic airway imaging (CT or MRI) not be used as a screening test for the routine diagnosis of TBM",
+   "grade": "conditional recommendation, very-low-certainty evidence"
+  }
+ ]
+}

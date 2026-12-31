@@ -1,0 +1,100 @@
+{
+ "pmid": "32448858",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12285864/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Statement E1: We recommend endoscopic resection for SESCC without distant or lymph node metastasis, excluding those with obvious submucosal invasion",
+   "grade": "Grade of recommendation: strong, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement E2: We recommend Lugol chromoendoscopy and/or image-enhanced endoscopy to define the extent of lesion before endoscopic treatment of SESCC",
+   "grade": "Grade of recommendation: strong, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement E3: We recommend endoscopic ultrasound to define the stage of SESCC before endoscopic treatment",
+   "grade": "Grade of recommendation: strong, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement E4: We suggest magnifying endoscopy with narrow band imaging for SESCC to assess the depth of invasion before endoscopic treatment",
+   "grade": "Grade of recommendation: weak, Level of evidence: low"
+  },
+  {
+   "text": "Statement E5: We recommend endoscopic submucosal dissection rather than endoscopic mucosal resection for en bloc and curative resection of SESCC confined to the mucosa",
+   "grade": "Grade of recommendation: strong, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement E6: We recommend oral steroid or local steroid injection therapy for patients who develop mucosal defects in >75% of the esophageal circumference after endoscopic submucosal dissection to prevent esophageal stricture",
+   "grade": "Grade of recommendation: strong, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement E7: No additional treatment is recommended after en bloc complete resection of SESCC invading no more than the lamina propria with no lymphovascular invasion because of a very low risk of lymph node metastasis (Grade of recommendation: strong, Level of evidence: moderate). As the risk of lymph node metastasis of a tumor invading into the muscularis mucosa without lymphovascular invasion is low, a close follow-up after en bloc complete endoscopic resection can be considered without additional treatment (Grade of recommendation: weak, Level of evidence: low). In case of a tumor with submucosal invasion, lymphovascular invasion, and/or positive vertical resection margin, additional treatment is recommended (Grade of recommendation: strong, Level of evidence: moderate)."
+  },
+  {
+   "text": "Statement G1: We recommend chromoendoscopy/image-enhanced endoscopy to determine the extent of lesion before endoscopic treatment of early gastric cancer",
+   "grade": "Grade of recommendation: strong, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement G2: Endoscopic ultrasonography before endoscopic resection of early gastric cancer may be helpful in determining the depth of invasion in some patients with early gastric cancer",
+   "grade": "Grade of recommendation: weak, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement G3: We recommend endoscopic resection for early gastric cancer of well or moderately differentiated tubular or papillary adenocarcinoma meeting endoscopically estimated tumor size ≤2 cm and endoscopically suspected mucosal cancer without ulcer",
+   "grade": "Grade of recommendation: strong, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement G4: We suggest endoscopic resection for early gastric cancer of well or moderately differentiated tubular or papillary adenocarcinoma meeting the following endoscopic findings: 1) mucosal cancer >2 cm without ulcer, or 2) mucosal cancer ≤3 cm with ulcer",
+   "grade": "Grade of recommendation: weak, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement G5: We suggest endoscopic resection for poorly differentiated tubular adenocarcinoma, poorly cohesive carcinoma, and signet ring cell carcinoma meeting the following endoscopic findings: endoscopically estimated tumor size ≤2 cm, endoscopically mucosal cancer, and no ulcer in the tumor",
+   "grade": "Grade of recommendation: weak, Level of evidence: low"
+  },
+  {
+   "text": "Statement G6: We recommend prophylactic hemostasis of visible vessels on the post-resection ulcer caused by endoscopic resection of early gastric cancer to lower the risk of delayed bleeding",
+   "grade": "Grade of ecommendation: strong, Level of evidence: low"
+  },
+  {
+   "text": "Statement G7: We recommend proton pump inhibitors to decrease the risk of symptoms and complications associated with iatrogenic ulcers caused by endoscopic resection of early gastric cancer",
+   "grade": "Grade of recommendation: strong, Level of evidence: high"
+  },
+  {
+   "text": "Statement G8: We recommend endoscopic closure as the first treatment option for perforation that occurred during endoscopic resection of early gastric cancer",
+   "grade": "Grade of recommendation: strong, Level of evidence: low"
+  },
+  {
+   "text": "Statement G9: We recommend surgical gastrectomy if histopathological evaluation after endoscopic resection of early gastric cancer meets the criteria for non-curative resection. An exception applies if cancer invasion is observed at the horizontal resection margin only",
+   "grade": "Grade of recommendation: strong, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement G10: We recommend additional endoscopic management rather than surgical gastrectomy if histopathological evaluation of endoscopically resected early gastric cancer specimen shows positive involvement at the horizontal resection margin without any other findings compatible with non-curative resection",
+   "grade": "Grade of recommendation: strong, Level of evidence: moderate"
+  },
+  {
+   "text": "Statement G11: We recommend Helicobacter pylori eradication treatment after endoscopic resection of early gastric cancer in H. pylori-infected patients",
+   "grade": "Grade of recommendation: strong, Level of evidence: high"
+  },
+  {
+   "text": "Statement G12: We recommend regular surveillance endoscopy every 6-12 months for patients who have had curative endoscopic resection of early gastric cancer based on absolute or expanded criteria for early detection of metachronous gastric cancer",
+   "grade": "Grade of recommendation: strong, Level of evidence: low"
+  },
+  {
+   "text": "Statement G13: We suggest regular abdominopelvic CT scan of 6-12 month interval for detection of extra-gastric recurrence after curative endoscopic resection of early gastric cancer based on absolute and expanded criteria",
+   "grade": "Grade of recommendation: weak, Level of evidence: low"
+  },
+  {
+   "text": "Statement C2: Endoscopic resection of submucosal colorectal cancer with a high risk of lymph node metastasis has a higher recurrence rate than surgical resection. Therefore, we recommend additional surgery if histological signs after endoscopic resection suggest a high risk of lymph node metastasis",
+   "grade": "Grade of recommendation: strong, Level of evidence: high"
+  },
+  {
+   "text": "Statement C3: We recommend endoscopic assessment of pit patterns and vascular patterns to estimate the depth of submucosal invasion before endoscopic resection of early colorectal cancer",
+   "grade": "Grade of recommendation: strong, Level of evidence: high"
+  },
+  {
+   "text": "Statement C4. En bloc and histologically complete resection should be achieved for endoscopic treatment of a suspected or established early colorectal cancer. We recommend endoscopic submucosal dissection for the treatment of endoscopically resectable early colorectal cancer which cannot be resected en bloc using endoscopic mucosal resection technique",
+   "grade": "Grade of recommendation: strong, Level of evidence: moderate"
+  }
+ ]
+}

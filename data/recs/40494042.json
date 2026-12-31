@@ -1,0 +1,166 @@
+{
+ "pmid": "40494042",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180976/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1A. If EOC is suspected, diagnostic work-up should include serum CA-125 measurement, pelvic US by an expert examiner and CT scan of the thorax, abdomen and pelvis",
+   "grade": "III, A"
+  },
+  {
+   "text": "1B. Pathological diagnosis should be made according to the 2020 WHO classification by an oncological pathologist, preferably an expert gynaecological pathologist",
+   "grade": "IV, A"
+  },
+  {
+   "text": "1C. All patients with high-grade, non-mucinous ovarian cancer should be tested for germline and/or somatic BRCA1/2-mut at diagnosis",
+   "grade": "I, A"
+  },
+  {
+   "text": "1D. Testing for HRD is recommended in advanced high-grade cancers",
+   "grade": "I, A"
+  },
+  {
+   "text": "2A. The revised 2014 FIGO staging system for EOC should be used",
+   "grade": "I, A"
+  },
+  {
+   "text": "3A. Surgical staging is recommended in presumed early-stage ovarian cancer for classification and recommendation of optimal systemic therapy",
+   "grade": "III, A"
+  },
+  {
+   "text": "3B. Adjuvant ChT in early-stage ovarian cancer is generally recommended for FIGO stage I-IIB (see exceptions below) [II, A], either paclitaxel–carboplatin [I, B] or carboplatin (six cycles) alone [I, A]"
+  },
+  {
+   "text": "3C. For patients receiving paclitaxel–carboplatin, a minimum of three cycles are recommended, except for patients with HGSOC, high-grade EC or stage IC-II any histotype, for whom six cycles are recommended",
+   "grade": "II, B"
+  },
+  {
+   "text": "3E. Adjuvant ChT is not recommended in completely staged patients with LGSOC stage IA, low-grade EC stage IA or expansile MC stage IA-IB",
+   "grade": "II, E"
+  },
+  {
+   "text": "4A. Patients with advanced EOC should be evaluated for PCS by a specialised team, with the aim of achieving complete cytoreduction (absence of all visible residual disease)",
+   "grade": "III, A"
+  },
+  {
+   "text": "4B. When complete cytoreductive surgery is feasible, PCS is recommended [III, A]; otherwise, obtaining adequate biopsy tissue for histology and molecular testing is recommended [III, A]"
+  },
+  {
+   "text": "4C. When complete cytoreductive surgery is not feasible, NACT for three cycles followed by ICS and three cycles of paclitaxel–carboplatin are recommended",
+   "grade": "I, A"
+  },
+  {
+   "text": "4D. Bevacizumab in the neoadjuvant setting, before ICS, can be considered",
+   "grade": "II, B"
+  },
+  {
+   "text": "4F. First-line systemic therapy decisions should be guided by BRCA1/2-mut (germline and/or somatic) and HRD status testing",
+   "grade": "I, A"
+  },
+  {
+   "text": "4H. The schedule of weekly ChT with paclitaxel (60 mg/m²)–carboplatin (AUC 2) can be considered as an alternative in frail patients",
+   "grade": "I, B"
+  },
+  {
+   "text": "4I. Bevacizumab improves PFS in patients with stage III-IV ovarian cancer and should be considered in addition to paclitaxel–carboplatin",
+   "grade": "I, A; ESMO-MCBS v1.1 score: 1"
+  },
+  {
+   "text": "4K. Maintenance treatment with PARPis, with or without bevacizumab, is recommended for patients with BRCA1/2-mutated or BRCA1/2-wt/HRD-positive tumours with no evidence of disease at the end of ChT or a complete or partial response to platinum–paclitaxel first-line ChT",
+   "grade": "I, A"
+  },
+  {
+   "text": "4M. Maintenance with anti-estrogen therapy after first-line platinum-based ChT can be considered in ER-positive LGSOC",
+   "grade": "IV, B"
+  },
+  {
+   "text": "5B. Patients with first relapse of ovarian cancer after >6 months of last platinum administration should be evaluated by a gynaecological oncology centre experienced in surgery for ovarian cancer to identify potential candidates for surgical cytoreduction",
+   "grade": "I, A"
+  },
+  {
+   "text": "5D. For patients requiring rapid response, the combination of a platinum-based doublet (PLD, gemcitabine or paclitaxel) with bevacizumab is preferred",
+   "grade": "V, A; carboplatin–gemcitabine–bevacizumab ESMO-MCBS v1.1 score: 3"
+  },
+  {
+   "text": "5E. Bevacizumab should be continued until disease progression (symptomatic) or the next line of treatment is started, as continuation of bevacizumab beyond progression has not been evaluated in the recurrent setting",
+   "grade": "I, A"
+  },
+  {
+   "text": "5F. PARPis should be continued until disease progression or the next line of treatment is started [I, A], as the benefit of continuing treatment beyond progression has not been demonstrated conclusively to date [III, B]"
+  },
+  {
+   "text": "5G. Platinum rechallenge following treatment with a non-platinum regimen (monotherapy or combination) could be considered if the tumour did not progress during prior platinum therapy",
+   "grade": "III, B"
+  },
+  {
+   "text": "5I. For patients not candidates to receive platinum, integrating palliative care early in the treatment pathway is strongly recommended",
+   "grade": "I, A"
+  },
+  {
+   "text": "5J. Single-agent non-platinum options that can be recommended include weekly paclitaxel, PLD, topotecan and gemcitabine",
+   "grade": "I, B"
+  },
+  {
+   "text": "5K. In patients with platinum intolerance who have relapsed >6 months from previous platinum, trabectedin–PLD may be considered",
+   "grade": "II, C; ESMO-MCBS v1.1 score: 2 for patients with platinum-sensitive disease; EMA approved, not FDA approved"
+  },
+  {
+   "text": "5L. Bevacizumab should be recommended in combination with weekly paclitaxel, PLD or topotecan in patients without contraindications to bevacizumab and not previously exposed to bevacizumab",
+   "grade": "I, A; ESMO-MCBS v1.1 score: 4"
+  },
+  {
+   "text": "5M. Hormonal therapy is recommended for relapsed LGSOC",
+   "grade": "II, A"
+  },
+  {
+   "text": "5N. For patients with recurrent LGSOC, treatment with the MEK inhibitor trametinib should be considered after prior platinum-based ChT and hormone therapy (not EMA or FDA approved)",
+   "grade": "I, A"
+  },
+  {
+   "text": "5O. Mirvetuximab soravtansine is recommended as a therapeutic option for patients with FRα expression (≥75% 2+ by IHC) and platinum-resistant relapse after 1-3 prior systemic regimens",
+   "grade": "I, A; ESMO-MCBS v1.1 score 3"
+  },
+  {
+   "text": "6B. BRCA1/2-mut carriers should be considered for follow-up beyond 5 years",
+   "grade": "III, B"
+  },
+  {
+   "text": "6C. Long-term BRCA1/2-mut survivors should be referred to high-risk breast cancer clinics for follow-up",
+   "grade": "I, A"
+  },
+  {
+   "text": "Pathological diagnosis should be made according to the 2020 World Health Organization classification by an oncological pathologist, preferably an expert gynaecological pathologist",
+   "grade": "IV, A; consensus = 100%"
+  },
+  {
+   "text": "All patients with high-grade, non-mucinous ovarian cancer should be tested for germline and/or somatic BRCA1/2-mut at diagnosis",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "For patients receiving paclitaxel–carboplatin, a minimum of three cycles are recommended, except for patients with high-grade serous carcinoma, high-grade EC or stage IC-II any histotype, for whom six cycles are recommended",
+   "grade": "II, B; consensus = 100%"
+  },
+  {
+   "text": "First-line systemic therapy decisions should be guided by BRCA1/2-mut (germline and/or somatic) and HRD status testing",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "Maintenance treatment with PARPis, with or without bevacizumab, is recommended for patients with BRCA1/2-mutated or BRCA1/2-wt/HRD-positive tumours with no evidence of disease at the end of ChT or a complete or partial response to platinum–paclitaxel first-line ChT",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "Maintenance with anti-estrogen therapy after first-line platinum-based ChT can be considered in ER-positive LGSOC",
+   "grade": "IV, B; consensus = 100%"
+  },
+  {
+   "text": "Mirvetuximab soravtansine is recommended as a therapeutic option for patients with FRα expression (≥75% 2+ by IHC) and platinum-resistant relapse after 1-3 prior systemic regimens",
+   "grade": "I, A; ESMO-MCBS v1.1 score 3; consensus = 100%"
+  },
+  {
+   "text": "BRCA1/2-mut carriers should be considered for follow-up beyond 5 years",
+   "grade": "III, B; consensus = 100%"
+  }
+ ]
+}

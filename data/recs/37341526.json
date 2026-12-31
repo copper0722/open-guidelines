@@ -1,0 +1,75 @@
+{
+ "pmid": "37341526",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755577/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In patients with ischemic stroke or TIA, angiography imaging (such as transcranial ultrasound, CTA, MRA, DSA) is recommended to evaluate the presence of intracranial atherosclerosis and the degree of stenosis",
+   "grade": "COR: I; LOE: A"
+  },
+  {
+   "text": "In patients with ischemic stroke or transient ischemic attack, moderate-intensity aerobic activity four times a week, at least 10 minutes each time, are recommended to lower risk of stroke, cardiovascular events, and cardiovascular mortality",
+   "grade": "COR: I; LOE: C-LD"
+  },
+  {
+   "text": "In patients with ischemic stroke or transient ischemic attack who have been inactive, standing for three minutes every 30 minutes or doing some light exercise may benefit their cardiovascular health",
+   "grade": "COR: IIa; LOE: B-NR"
+  },
+  {
+   "text": "Smoking is associated with ischemic stroke and subarachnoid hemorrhage. Therefore, smokers are recommended to quit smoking, and nonsmokers are recommended to avoid smoking",
+   "grade": "COR: I; LOE: B-NR"
+  },
+  {
+   "text": "Smokers are recommended to receive both counseling and nicotine replacement therapy to increase the success rate of smoking cessation",
+   "grade": "COR: I; LOE: A"
+  },
+  {
+   "text": "In patients with symptomatic ICAD, antiplatelet medications are recommended to prevent the recurrence of ischemic stroke",
+   "grade": "COR: I; LOE: A"
+  },
+  {
+   "text": "In patients with acute mild stroke or with a high-risk transient ischemic attack, it is reasonable to start aspirin plus clopidogrel within 24 hours of stroke onset for 21 to 90 days (COR: IIa, LOE: B-NR). Alternatively, aspirin plus ticagrelor for 30 days can also be considered (COR: IIb; LOE: B-NR)."
+  },
+  {
+   "text": "If long-term (>90 days) use of DAPT is needed, it is reasonable to use cilostazol plus aspirin or clopidogrel",
+   "grade": "COR: IIa; LOE: B-NR"
+  },
+  {
+   "text": "After the acute phase of ischemic stroke, it is recommended to start BP control with a target <140/90 mmHg",
+   "grade": "COR: I; LOE: B-NR"
+  },
+  {
+   "text": "When managing BP, it may be considered to monitor whether the lowering of BP will result in hypotension and cerebral hypoperfusion, so that the target BP can be adjusted accordingly",
+   "grade": "COR: IIb; LOE: B-NR"
+  },
+  {
+   "text": "In patients with acute ICAD occlusion, there is a high possibility of re-occlusion after initial recanalization by EVT. It is recommended to repeat angiography 10 to 20 minutes after initial recanalization to confirm whether the blood vessel remains patent",
+   "grade": "COR: I; LOE: C-EO"
+  },
+  {
+   "text": "If re-occlusion of the blood vessel occurs following initial recanalization by EVT, it is reasonable to use intra-arterial low-dose tirofiban (0.25-1.0 mg) to achieve successful recanalization after excluding intracranial hemorrhage",
+   "grade": "COR: IIa; LOE: B-NR"
+  },
+  {
+   "text": "If it is difficult to maintain vessel patent and re-occlusion occurs following EVT, angioplasty, and/or intracranial stenting may be considered for achieving successful recanalization after excluding intracranial hemorrhage",
+   "grade": "COR: IIb; LOE: B-NR"
+  },
+  {
+   "text": "Aggressive medical therapy is the standard treatment in patients with severe symptomatic intracranial arterial stenosis (70%-99%). Routine endovascular intervention is not recommended (COR: III; LOE: B-R). However, if ischemic stroke of nonperforating branches in the ICAD territory recurs after aggressive medical therapy, endovascular stenting therapy in the postacute phase may be considered (COR: IIb; LOE: B-NR)."
+  },
+  {
+   "text": "Vessel wall MR imaging may be considered to exclude nonatherosclerotic vasculitis that are contraindicated of interventional stenting therapy",
+   "grade": "COR: IIb; LOE: C-EO"
+  },
+  {
+   "text": "In patients with severe symptomatic ICAD, routine direct EC-IC bypass surgery is not recommended",
+   "grade": "COR: III; LOE: B-NR"
+  },
+  {
+   "text": "In patients with severe symptomatic ICAD, indirect bypass surgery can be considered if there is still recurrent ischemic event despite aggressive medical treatment",
+   "grade": "COR: IIb; LOE B-NR"
+  }
+ ]
+}

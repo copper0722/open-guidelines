@@ -1,0 +1,99 @@
+{
+ "pmid": "33583863",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7966209/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1.1 MT should be provided using an approved device",
+   "grade": "Grade A"
+  },
+  {
+   "text": "For ischemic stroke that appears to be caused by acute occlusion of the ICA or MCA M1 segment beyond 6 hours since the time last known well, MT within 16 hours of the time last known well is strongly recommended in patients with a premorbid mRS score of 0 or 1, an NIHSS score of ≥10, and ASPECTS of ≥7 on MRI DWI [Grade A]. In addition, MT within 24 hours of the time last known well time is recommended for patients with a mismatch between ischemic core volume (CT perfusion or MRI DWI) and neurological deficits or a hypoperfusion lesion on perfusion imaging [Grade B]."
+  },
+  {
+   "text": "Although substantial scientific evidence for MT is not available in patients with a large ischemic core having an ASPECTS of <6, mild neurological deficits with an NIHSS score of <6, acute occlusion of the MCA M2 segment or basilar artery (BA), or in patients with a premorbid mRS score of ≥2, MT may be considered if careful consideration of the individual patient’s condition shows that the efficacy benefits outweigh the safety risks",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Automated image analysis software capable of rapidly measuring ischemic core volume and detecting hypoperfusion lesions can be used for decision-making in MT when perfusion imaging would not be time-consuming",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "3.1 IV rt-PA should be given priority in eligible patients",
+   "grade": "Grade A"
+  },
+  {
+   "text": "Endovascular therapy (MT) should therefore be performed as soon as possible after the patient arrives",
+   "grade": "Grade A"
+  },
+  {
+   "text": "When IV rt-PA has been administered, the start of MT must not be delayed for the evaluation of thrombolysis effectiveness",
+   "grade": "Grade D"
+  },
+  {
+   "text": "Although a combined technique with a stent retriever and an aspiration catheter may be considered, it must be realized that this technique has not been shown to produce superior outcomes, involves complicated techniques, and incurs high costs",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "General anesthesia may be considered if medically required or if it can be provided without delaying the treatment",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "4.1 The site should have an environment that allows IV rt-PA and should be equipped with an angio-suite that allows MT to be performed at any time",
+   "grade": "Grade A"
+  },
+  {
+   "text": "For ischemic stroke appearing to be caused by acute occlusion of the ICA or MCA M1 segment beyond 6 hours since the time last known well, MT within 16 hours of onset or the time last known well is strongly recommended in patients with a premorbid mRS score of 0 or 1, an NIHSS score of ≥10, and ASPECTS of ≥7 on MRI DWI [Grade A]. In addition, MT within 24 hours of the time last known well is recommended for patients with a mismatch between ischemic core volume (head CT perfusion imaging or MRI DWI) and neurological deficits or a hypoperfusion lesion on perfusion imaging [Grade B]."
+  },
+  {
+   "text": "Although there is insufficient scientific evidence for MT within 6 hours of onset in patients with a large ischemic core having an ASPECTS of <6, with mild neurological deficits with an NIHSS score of <6, with acute occlusion of the MCA M2 segment or BA, or in patients with a premorbid mRS score of ≥2, MT may be considered if careful consideration of the individual patient’s condition shows that the efficacy benefits outweigh the safety risks",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Sites where MT is performed should organize a system that enables cerebrovascular assessment without delay",
+   "grade": "Grade A"
+  },
+  {
+   "text": "Given the ischemic core assessments common across these RCTs, starting MT within 6 hours of onset is strongly recommended in patients with occlusion of the ICA or MCA M1 segment who have ASPECTS of ≥6 on NCCT or DWI",
+   "grade": "Grade A"
+  },
+  {
+   "text": "Therefore, MT is strongly recommended for patients with occlusion of the ICA or MCA M1 segment 6–16 hours after last known well if the NIHSS score is ≥10 and ischemic core volume is ≤25 mL (which corresponds to DWI-ASPECTS of ≥7)",
+   "grade": "Grade A"
+  },
+  {
+   "text": "MT is recommended when these criteria are fulfilled",
+   "grade": "Grade B"
+  },
+  {
+   "text": "When advanced imaging does not delay the treatment, rapid evaluation of ischemic core volume and hypoperfusion lesions using automated software is beneficial for evaluating the efficacy and safety of treatment and can be used in decision-making for MT eligibility",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Although sufficient scientific evidence for treatment in these patients is lacking, MT may be considered after careful consideration when the efficacy benefits outweigh the safety risks, mainly within 6 hours of onset",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "When MT is selected, treatment must be started without delay, and recanalization must be achieved as quickly as possible with the optimal approach",
+   "grade": "Grade A"
+  },
+  {
+   "text": "When MT is selected, treatment must be started as soon as possible, and recanalization must be achieved as soon as possible with the optimal approach",
+   "grade": "Grade A"
+  },
+  {
+   "text": "When MT cannot be promptly administered, the patient must be transported to the nearest medical institution capable of providing MT",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Although this combined technique has been shown to have a benefit, and may be considered for first-line treatment, it must be realized that this technique has not been shown to produce superior outcomes, involves complicated techniques, and incurs high costs",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "In conclusion, although MT is generally administered under local anesthesia, general anesthesia may be considered if medically required or if it can be provided without delaying the treatment",
+   "grade": "Grade C1"
+  }
+ ]
+}

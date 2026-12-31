@@ -1,0 +1,225 @@
+{
+ "pmid": "26820988",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4830881/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation: Acute mesenteric ischaemia (AMI) should be suspected in patients with acute abdominal pain in whom there is no clear diagnosis, particularly when the pain is disproportionate to the physical examination findings and in the elderly with a history of cardiovascular comorbidities",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Non-occlusive mesenteric ischaemia (NOMI) should be suspected in critically ill patients with an unexpected deterioration in their clinical condition",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Recommendation: Unexplained abdominal pain after any invasive procedure, particularly involving vascular manipulation, should lead to suspicion and investigation of AMI",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "However, patients with advanced age, late presentation, peritonitis and signs of organ failure are unlikely to benefit from invasive procedures and should be considered for palliative care only",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Recommendations: A normal serum lactate level does not exclude AMI and should not be used for diagnosis",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Routine laboratory tests reflect disease progression in AMI, but should not be used for diagnostic purposes",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "The use of oral contrast will add significant delay to the MDCT and should be avoided",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Percutaneous angiography should not be used for initial diagnosis of AMI except where NOMI is suspected",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Recommendations: There is insufficient evidence to support the routine use of laparoscopy in AMI",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Recommendations: Supplementary oxygen should be given immediately",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Fluid volume status should be quickly assessed and fluid replacement should start promptly but should not delay diagnosis and intervention",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Crystalloids should be used for fluid replacement, hydroxyethyl starch should be avoided",
+   "grade": "LOE: Ia"
+  },
+  {
+   "text": "If vasopressor drugs are required after adequate volume replacement, preference should be given to those with minimal effect on the splanchnic circulation",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Cardiac glycosides should not be used as first line treatment of atrial fibrillation/flutter in AMI",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Recommendation: Broad spectrum antibiotics should be administered early in the course of AMI",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Recommendation: In cases where immediate surgical intervention is not required the decision to perform endovascular or open vascular surgery for EAMI should be determined by the personal experience and technical capabilities of the surgeon and the available resources",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "When EAMI is identified during a laparotomy an open embolectomy should be performed",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Recommendations: When bowel integrity has not been compromised, endovascular techniques should be performed as first line treatment for TAMI",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "When vascular expertise is not available it may be reasonable to resect the necrotic bowel first and transfer the patient for urgent interventional angiography or vascular surgery",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Recommendations: Systemic anticoagulation should be started as soon as possible in VAMI",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Endovascular intervention should be offered to patients with VAMI who deteriorate during medical therapy",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Recommendation: Patients with AMI and signs of peritonitis should undergo immediate surgery if comorbidities and clinical condition make curative treatment possible",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Patients considered unsalvageable should have palliative care",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Recommendation: Patients with AMI who have severe sepsis or septic shock should undergo life-saving damage control surgery (DCS)",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Recommendations: Necrotic bowel should be removed if the patient is considered salvageable",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "If any doubt remains about the viability of the bowel, a second-look procedure should be performed",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Restoration of bowel continuity following extensive resection will improve functional results and may avoid the need for long term TPN",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Recommendation: Anastomosis should be avoided in patients with shock or multiple organ dysfunction",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "If during a second look procedure there is still doubt about the viability of the bowel it should be exteriorised",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Recommendations: After DCS a planned second-look procedure should be performed within 48 h",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "A scheduled second-look should also be considered when there is concern about the possible progression of bowel ischemia and there should be a low threshold for an “on demand” second look procedure in AMI particularly when a bowel anastomosis has been performed",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Resection of non-viable bowel should be performed without delay",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Patients with proven CMI should be considered for elective revascularization",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Unless contraindicated, patients with emboli should be treated with life-long anticoagulation to reduce the risk of recurrence",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Patients with mesenteric artery thrombosis are at high risk of coronary thrombosis and they should be offered anticoagulants or antiplatelet therapy and a statin to reduce this risk",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "Where indicated, they should have a minimum of 6 months of anticoagulation",
+   "grade": "LOE: III"
+  },
+  {
+   "text": "Patients who have vascular stents or bypass procedures should have graft surveillance or stent follow up with duplex scanning or CT angiography to enable early detection and management of stenosis and occlusion",
+   "grade": "LOE: IV"
+  },
+  {
+   "text": "AMI secondary to an arterial embolism (EAMI) should be suspected in patients with atrial fibrillation who have a sudden onset of abdominal pain. AMI resulting from arterial thrombosis (TAMI) should be suspected in patients with evidence of atherosclerotic disease particularly with a recent history of postprandial syndrome. AMI due to venous thrombosis (VAMI) should be suspected in patients with hypercoagulable states. Non-occlusive mesenteric ischaemia (NOMI) should be suspected in critically ill patients with an unexpected deterioration in their clinical condition",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "Management decisions should not be based exclusively on clinical findings. However, patients with advanced age, late presentation, peritonitis and signs of organ failure are unlikely to benefit from invasive procedures and should be considered for palliative care only",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "A normal serum lactate level does not exclude AMI and should not be used for diagnosis",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "In cases of suspected AMI, multidetector computerised tomography scanning (MDCT) with intravenous contrast should be performed immediately. The use of oral contrast will add significant delay to the MDCT and should be avoided",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "There is insufficient evidence to support the routine use of laparoscopy in AMI",
+   "grade": "Level of evidence: IV"
+  },
+  {
+   "text": "Supplementary oxygen should be given immediately to all patients with AMI",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "Vasopressor drugs should be avoided in AMI. If vasopressor drugs are required after adequate volume replacement, preference should be given to those with minimal effect on the splanchnic circulation",
+   "grade": "Level of evidence: IV"
+  },
+  {
+   "text": "When bowel integrity has not been compromised, endovascular techniques should be performed as first line treatment for TAMI",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "Systemic anticoagulation should be started as soon as possible in VAMI",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "NOMI should be managed by correcting the underlying cause wherever possible and improving mesenteric perfusion by direct infusion of vasodilators. Infarcted bowel should be excised",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "Necrotic bowel should be removed if the patient is considered salvageable",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "Ischemic bowel should be reassessed after adequate fluid resuscitation and revascularization. If any doubt remains about the viability of the bowel, a second-look procedure should be performed",
+   "grade": "Level of evidence: IV"
+  },
+  {
+   "text": "The benefits of extensive small bowel resection should be balanced against the resultant quality of life, morbidity and mortality especially in elderly patients. Restoration of bowel continuity following extensive resection will improve functional results and may avoid the need for long term TPN",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "After DCS a planned second-look procedure should be performed within 48 h",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "To improve outcomes in AMI a prompt diagnosis should be achieved and revascularization performed within 12 h from the onset of symptoms. Resection of non-viable bowel should be performed without delay",
+   "grade": "Level of evidence: III"
+  },
+  {
+   "text": "All patients with AMI should be advised to make appropriate lifestyle changes to reduce the consequences of vascular disease. Diabetes and hypertension should be treated",
+   "grade": "Level of evidence: IV"
+  },
+  {
+   "text": "Patients with mesenteric venous thrombosis should be investigated for thrombophilia and treated accordingly. Where indicated, they should have a minimum of 6 months of anticoagulation",
+   "grade": "Level of evidence: III"
+  }
+ ]
+}

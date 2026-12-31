@@ -1,0 +1,478 @@
+{
+ "pmid": "32382828",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7316686/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend quantification of proteinuria by protein/creatinine ratio (UPCR) in either a first morning (AM) urine or 24-h urine sample at least once before defining a patient as SRNS and/or starting alternative immunosuppression. We suggest using this baseline value for assessment of subsequent response",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We suggest using the definitions listed in Table 1 for the diagnosis and management of SRNS",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest using the “confirmation period,” which is the time period between 4 and 6 weeks from start of oral PDN at standard doses, to assess the response to further treatment with glucocorticoids and initiate RAASi (grade C, weak recommendation). We also recommend performing genetic testing and/or a renal biopsy at this time (grade B, moderate recommendation)."
+  },
+  {
+   "text": "We suggest the submission of histological, clinical, and genetic data from all SRNS patients into patient registries and genetic databases to help improve our understanding of the disease and its treatment",
+   "grade": "ungraded"
+  },
+  {
+   "text": "We recommend performing a renal biopsy as well as obtaining genetic testing results (where available) as soon as possible, ideally within the 2-week confirmation period."
+  },
+  {
+   "text": "We recommend obtaining a careful family history for renal and extra-renal manifestations including asking about consanguinity. Where renal diseases are present in family members, the age at onset, clinical course including response to medications, renal function, and renal biopsy and genetic testing results should be obtained wherever possible",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We recommend careful physical examination of the patient including a meticulous search for extra-renal manifestations such as skeletal, neurological, eye, ear and urogenital abnormalities, and for secondary causes (mainly infectious) of NS (Table 2)",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We suggest that the blood, serum, and urine tests listed in Table 2 be performed to search for immunological or infectious causes of SRNS and to evaluate the degree of proteinuria, estimated GFR, and renal histology",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest offering urinalysis to siblings of SRNS patients even before genetic testing is done",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "We recommend, if available, that genetic testing be performed in all children diagnosed with primary SRNS",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest giving priority to genetic testing in familial cases (family history of proteinuria/hematuria or CKD of unknown origin), cases with extra-renal features, and those undergoing preparation for renal transplantation",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We recommend a kidney biopsy in all children diagnosed with SRNS, except in known infection or malignancy-associated secondary disease or potentially in patients with familial and/or syndromic cases or genetic causes of SRNS",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We suggest genetic testing before a kidney biopsy in children with SRNS, especially in priority cases (see above), provided the results will be readily available (within few weeks)",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We do not recommend performing genetic testing in patients with initial steroid sensitivity who subsequently develop steroid resistance later in their disease course (i.e., secondary steroid resistance)",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "We recommend comprehensive gene panel analysis (i.e., a next generation sequencing panel to include all currently known SRNS genes, which is currently the most cost-effective approach to genetic testing) (genes are listed in Table 3) unless the clinical phenotype is suggestive of a specific condition, in which case we suggest performing a single gene analysis instead",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest determining the pathogenicity of identified genetic variants according to the guidelines of the American College of Medical Genetics. Family segregation analysis may be performed in selected cases",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We recommend genetic counseling for patients and their families to help them interpret both anticipated and unanticipated genetic findings",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We recommend performing genetic testing according to current standards."
+  },
+  {
+   "text": "We recommend evaluation for subclinical tuberculosis according to country-specific guidelines (i.e., chest radiography, tuberculin test, quantiferon assay), if clinically suspected, or in case of residence in or travel from endemic areas",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "We suggest testing for hepatitis B, C, syphilis, and HIV: (i) to rule out secondary causes of NS and (ii) before immunosuppression, especially rituximab, given the endemicity of these infections in various countries",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We recommend starting RAASi with either angiotensin converting enzyme inhibitors (ACEi) or angiotensin receptor blockers (ARBs) once the diagnosis of SRNS is made (Fig. 2)",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest quantifying the change in first-morning proteinuria after starting RAASi therapy",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We suggest aiming for the maximum approved dosages given in Table S8 as tolerated",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "ACEi or ARBs should be used with caution in patients with CKD stage 4, and they should not be started or should be stopped in case of intravascular volume depletion, acute kidney injury (AKI), hyperkalemia, or frequent vomiting/diarrhea",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We suggest using RAASi with non-renal metabolism (i.e., ramipril and ARBs) since they do not accumulate in renal failure",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "In female adolescents, contraception should be ensured in order to avoid the teratogenic effects of RAASi",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We recommend aiming for the maximum approved dosages as tolerated since dose-dependent antiproteinuric effects of ACEi with reductions of ~ 30% are expected."
+  },
+  {
+   "text": "We recommend that CNI (cyclosporine or tacrolimus) should be the first-line immunosuppressive therapy in children with SRNS and started once the diagnosis is confirmed (Fig. 2)",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest tapering PDN treatment once diagnosis of SRNS is established and discontinuing PDN therapy after 6 months",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We recommend withholding or delaying CNI treatment in patients with an eGFR < 30 ml/min/1.73 m², AKI, and/or uncontrolled hypertension",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We recommend withholding CNI and stopping PDN treatment in patients with evidence for a monogenic form of SRNS",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "When CNIs are not available or unaffordable, we suggest using cyclophosphamide (CPH) [intravenous or po] with or without high-dose steroids",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We recommend making patients and families aware of potential side effects of immunosuppressive medication as given in Table 4",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We suggest a starting CsA dose of 3–5 mg/kg/day (max starting 250 mg/day) given orally twice daily",
+   "grade": "grade B, weak recommendation"
+  },
+  {
+   "text": "We suggest titrating the CsA dosage in at least daily intervals aiming for CsA whole blood trough levels between 80 and 120 ng/ml based on assays validated against tandem mass spectrometry",
+   "grade": "grade B, weak recommendation"
+  },
+  {
+   "text": "We suggest a TAC starting dose of 0.1–0.2 mg/kg/day (max starting 5 mg/day) given orally twice daily",
+   "grade": "grade B, weak recommendation"
+  },
+  {
+   "text": "We suggest titrating the TAC dose aiming for trough levels between 4 and 8 ng/ml. We also suggest titration intervals of at least 3 days",
+   "grade": "grade B, weak recommendation"
+  },
+  {
+   "text": "We suggest monitoring CsA/TAC trough levels at least weekly until target levels are reached, and then every 1–3 months together with serum creatinine as a safety parameter (grade D, weak recommendation) (Table 2)."
+  },
+  {
+   "text": "We recommend reducing CNI dosage or its withdrawal if eGFR decreases below 30 ml/min/1.73 m²",
+   "grade": "grade X, strong"
+  },
+  {
+   "text": "We suggest a minimum treatment period of 6 months to determine the response to CNIs",
+   "grade": "grade B, weak recommendation"
+  },
+  {
+   "text": "We recommend that CNIs should be stopped if partial remission is not achieved at 6 months",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "If relapses occur after CNI discontinuation, we suggest restarting patients on CNIs for a trial together with 4 weeks of high-dose oral PDN. Alternately MMF or may be considered",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "If partial remission is achieved, we suggest continuing CNI at the same dosage for a minimum of 12 months",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "If immunosuppression is considered in a child with SRNS and an eGFR < 30 ml/min/1.73 m², we suggest that MMF rather than CNIs be used due to the risk for nephrotoxicity with CNI",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest considering the use of MMF to maintain remission in children with SRNS in remission following CNI if they develop a steroid sensitive relapse",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "In patients with SRNS who have attained full remission on CNI therapy for at least 12 months, we suggest considering conversion to MMF as an alternative immunosuppressive agent rather than continuing CNIs",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest a MMF starting dose of 1200 mg/m² per day, and performing therapeutic drug monitoring in SRNS patients aiming for a mycophenolic acid exposure (AUC) > 50 μg × h/ml based on the results in SSNS patients."
+  },
+  {
+   "text": "If there is an unexplained drop in eGFR or increase in proteinuria during follow-up, we suggest considering a repeat kidney biopsy for assessment of CNI nephrotoxicity",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest considering a renal biopsy in those patients who have prolonged CNI exposure (> 2 years) or when being restarted on CNI-treatment for a second course",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We do not recommend prolonged (> 6 months) routine PDN treatment in conjunction with CNI and RAASi",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "We suggest tapering PDN after CNI initiation as follows: 40 mg/m² QOD for 4 weeks, 30 mg/m² QOD for 4 weeks, 20 mg/m² QOD for 4 weeks, 10 mg/m² QOD for 8 weeks, and discontinuing thereafter",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "Patients with SRNS who fail to achieve at least partial remission with CNIs (and who do not have genetic or syndromic disease) should be approached for participation in a clinical trial evaluating novel potential therapies for SRNS",
+   "grade": "ungraded"
+  },
+  {
+   "text": "If a clinical trial is not available, the use of rituximab may be considered",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest administering two rituximab infusions at a dose of 375 mg/m² per infusion in order to reduce the CD19 cell count below 5 per microliter or 1% (usually 1–2 infusions within 2 weeks)",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "Rituximab should not be given in the presence of tuberculosis, hepatitis B, or JC virus infections. In case of clinical suspicion and endemic background, patients should undergo screening by a chest X-ray, tuberculosis skin or blood test, HBs-Ag serology in case of elevated liver enzymes, and spinal fluid examination in case of neurological symptoms suggesting JC virus infection before commencing rituximab",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "In rituximab-resistant or rituximab-intolerant patients, the use of ofatumumab and extracorporeal blood purification therapies such as plasma exchange, immunoadsorption, or lipid apheresis may be considered",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We recommend that screening for all known podocytopathy genes be offered to enable decisions on further immunosuppression",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We recommend counseling patients and parents regarding the high risk of progression to ESKD in patients with hereditary forms and/or multidrug-resistant SRNS",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We recommend discontinuing ineffective immunosuppressive therapies, and continuing non-immunosuppressive management, including RAASi and other supportive measures",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "In patients with non-genetic disease, we suggest exploring available options for novel therapies being assessed in clinical trials",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "A decision to continue or discontinue immunosuppression should follow parental counseling regarding the anticipated benefits of remission (symptomatic relief; potentially lower risk of disease progression) versus the potential risks (therapy related toxicity; infections) and cost of therapy",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We suggest that excessive salt intake should be avoided in children with SRNS (Table S11)",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "When available, a dietician should provide advice to patients and families on suitable low-salt foods and on the high-salt foods to avoid",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We do not recommend routine fluid restriction in SRNS patients",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest a balanced fluid intake taking into account the urine output, volume status, and serum sodium",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest considering treatment with loop diuretics (e.g., furosemide) in patients with severe edema. In patients with refractory edema, the addition of metolazone, thiazides, or potassium sparing diuretics may also be considered",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "Diuretics should not be given to patients with signs of intravascular volume depletion including prolonged capillary refill time, tachycardia, hypotension, and oliguria due to the risk of thrombosis and AKI",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We suggest treating patients with refractory edema (pericardial/pleural effusions, anasarca, genital edema) and/or symptomatic hypovolemia or with prerenal crisis (oliguria due to intravascular volume depletion) with human albumin infusions",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "We suggest a starting dose of 20–25% albumin of 0.5–1 g/kg body weight given intravenously over a period of 4–8 h, and adding furosemide (1–2 mg/kg given i.v.) in the middle and/or at the end of the infusion",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "Children receiving albumin infusions should initially be monitored with blood pressure and heart rate measurements every 30 min, and the infusion slowed or ceased if they develop any symptoms suggestive of vascular overload",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We suggest restricting albumin infusions to patients with severe edema (pericardial/pleural effusions, anasarca, genital edema), symptomatic hypovolemia, or with prerenal crisis."
+  },
+  {
+   "text": "We recommend supporting physical activity and a healthy nutrition in children with SRNS and adapting to the patient’s ability and stage of CKD. We recommend advising against smoking",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "We recommend monitoring for complications of the persistent NS and medication side effects (see Table 4)",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest that immunoglobulin substitution be considered in cases of low serum IgG levels AND recurrent and/or severe infections",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We do not recommend routine antibiotic prophylaxis in children with SRNS",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest antibiotic prophylaxis with cotrimoxazole in patients treated with rituximab for a period of 3 up-to 6 months depending on B cell recovery and immunosuppressive co-medication",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We recommend reviewing the child’s vaccination status at disease onset and completing all vaccinations without delay, especially for encapsulated bacteria (pneumococcal, meningococcal, Haemophilus influenzae) and, if possible, varicella-zoster virus",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We suggest administering inactivated influenza vaccine annually",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We recommend following national vaccination guidelines for the administration of inactive and live attenuated vaccines in immunocompromised patients",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "Live vaccines should not be given in SRNS patients on daily immunosuppressive medication including CNIs, MMF, and PDN",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We recommend treating susceptible patients (i.e., those not or inadequately immunized to varicella and exposed to chickenpox) with varicella-zoster immunoglobulin (VZIG)",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "If VZIG is not available, we suggest treatment with oral acyclovir (10 mg/kg QID for 7 days) within 7–10 days of exposure",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "We recommend varicella vaccine should be administered to unimmunized patients in remission and not on immunosuppressive medications",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We recommend mobilizing patients as much as possible and not placing central venous lines, except for a specific and transient need",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We suggest preventive anticoagulation with low molecular weight heparin or oral anticoagulants in those patients with a previous history of venous thromboembolic events, and consideration of treatment for those with additional risk factors (indwelling central venous lines, known hereditary thrombophilic predisposition, acute illnesses with hospitalization, infection or risk of dehydration)",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest thrombophilic screening in SRNS patients with additional risk factors including central venous lines, persistent nephrotic range proteinuria, and positive family history for thrombophilic predisposition (Table 2)",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest extending the thrombophilic screening in patients with high-risk (previous thrombotic events or known hereditary thrombotic predisposition) by screening for hereditary deficiencies of anticoagulant proteins (e.g., protein C, protein S, and antithrombin) and single-nucleotide polymorphisms in the prothrombin (factor II G20210A) and factor V genes (factor V G1691A)."
+  },
+  {
+   "text": "We also suggest considering preventive anticoagulation with low-molecular weight heparin in SRNS patients at high thrombotic risk for the short term, with vitamin K antagonists for the long term."
+  },
+  {
+   "text": "We suggest considering age-dependent lipid-lowering treatment in children with persistent multidrug-resistant NS and persistently high fasting LDL-cholesterol (> 130 mg/dl; > 3.4 mmol/l)",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We recommend substituting levothyroxine (T4) in case of hypothyroidism",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We recommend treatment of hypertension and CKD-associated complications such as anemia, metabolic acidosis, and hyperparathyroidism, according to current guidelines",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We recommend continuing immunosuppressive therapy with CNI or MMF after remission over a period of at least 1 year."
+  },
+  {
+   "text": "We recommend adherence to CNIs be monitored using serum trough levels according to the monitoring schedule shown in Table 2",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "We suggest administering oral PDN 60 mg/m² daily until remission is achieved or for a maximum period of 4 weeks, with subsequent taper when remission is achieved",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "In case of no response, frequent relapses, or side effects of medications, we recommend following the refractory SRNS protocol (see “Second-line approaches”)",
+   "grade": "ungraded"
+  },
+  {
+   "text": "We suggest giving oral PDN (60 mg/m² daily) until remission is achieved or for a maximum period of 4 weeks, with subsequent taper when remission is achieved. Alternatively, we suggest restarting the immunosuppressive agent, which was able to prevent, relapses",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "In cases of no complete response within 4 weeks, frequent relapses or side effects of medications, we recommend following the refractory SRNS protocol (see “Second-line approaches”)",
+   "grade": "ungraded"
+  },
+  {
+   "text": "We recommend that urine protein excretion should be measured prior to transplantation in patients with residual native kidney function to facilitate accurate post-transplant surveillance for recurrence",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We recommend that the anticipated recurrence risk after renal transplantation should be discussed with the family in renal replacement therapy planning",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "If transplant will occur before resolution of NS in the setting of ESKD, we suggest considering medical or surgical nephrectomies prior to transplantation",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We recommend that genetic testing be performed before transplantation to inform SRNS recurrence risk",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We recommend kidney transplant be offered to children with ESKD secondary to SRNS regardless of genetic or non-genetic cause of SRNS",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest that the risks and benefits of a repeat transplant in a patient with a history of SRNS recurrence should be discussed within the transplant team and with the patient and family in planning for a repeat-transplant",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We recommend candidate living-related allograft donors undergo genetic testing as part of evaluation in the setting of genetic SRNS if available",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We recommend a donor candidate with a pathogenic or likely pathogenic variant in a dominant gene, with or without symptoms, be excluded as a potential donor",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "A heterozygous carrier of a recessive SRNS genetic variant may be considered a potential donor, after genetic counseling (except for carriers of pathological variations in COL4A5, COL4A3, and COL4A4)",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "An asymptomatic carrier of a variant of unknown significance may be considered as a transplant donor following extensive evaluation and counseling where other organ donation options are not available",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We recommend that the expected risk of recurrence and premature allograft failure be included in the consideration of donor candidacy",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We recommend, discouraging living related donation for recipients who have had disease recurrence in the first transplant",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "Deceased donor transplant may be offered to potential recipients with a history of prior allograft loss to recurrence of NS, particularly if dialysis is difficult to sustain, or associated with life-threatening events, serious infections, poor growth, and/or low quality of life",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest prophylactic plasmapheresis or immunoadsorption or lipid apheresis and perioperative rituximab for use in children with a history of allograft loss due to NS recurrence in a prior transplant",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest in a previously anuric patient, post-transplant UPCR ≥ 100 mg/mmol (1 mg/mg) may be indicative of early recurrence, infection, or other diagnoses and requires evaluation",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest in a patient with prevalent proteinuria at the time of transplant, an increase of UPCR ≥ 100 mg/mmol (1 mg/mg) may be indicative of early recurrence, infection or other diagnoses and requires evaluation",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest that early onset acute tubular necrosis (ATN) or graft non-function/dysfunction should be regarded as first signs of recurrence",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest that an allograft biopsy is not required to diagnose rapid recurrence of NS as defined in Table 1, but allograft biopsy is recommended for the exclusion of differential diagnosis in the setting of subnephrotic proteinuria, recurrence after 48 h, or in the setting of delayed graft function",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest that a diagnostic evaluation precede adjustments of immunosuppression therapy in the setting of late NS recurrence (> 3 months post-transplant) including assessment of infection, donor-specific antibodies serologies, and histopathology including electron microscopy",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We recommend implementing NS recurrence-specific therapy as soon as possible after diagnosis is established",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We suggest applying increasing doses of CNI, intravenous MPDN pulses, and/or plasmapheresis (or immunoadsorption) with or without rituximab",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest initiating RAASi when no complete remission is achieved following recurrence targeted therapy",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest in patients, treated with rituximab, to administer a second dose of rituximab (375 mg/m²) in the setting of incomplete B cell depletion and/or recurrence of proteinuria."
+  }
+ ]
+}

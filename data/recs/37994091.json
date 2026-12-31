@@ -1,0 +1,85 @@
+{
+ "pmid": "37994091",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10792381/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Concomitant AF surgery can be performed without increasing the risk of early mortality and is recommended at the time of rheumatic mitral valve (MV) surgery",
+   "grade": "class of recommendation I; level of evidence B"
+  },
+  {
+   "text": "Concomitant AF surgery can effectively restore the sinus rhythm and is recommended for rheumatic MV surgery",
+   "grade": "class of recommendation I; level of evidence A"
+  },
+  {
+   "text": "Concomitant AF surgery for degenerative MV disease is recommended to restore sinus rhythm because it does not increase the risk of operative mortality or major complications",
+   "grade": "class of recommendation I; level of evidence A"
+  },
+  {
+   "text": "Concomitant AF surgery is safe and recommended during AV surgery without an MV procedure",
+   "grade": "class of recommendation I; level of evidence B"
+  },
+  {
+   "text": "Concomitant AF surgery is recommended to effectively restore sinus rhythm during AV surgery without an MV procedure",
+   "grade": "class of recommendation I; level of evidence B"
+  },
+  {
+   "text": "Concomitant AF surgery is recommended for patients with preexisting AF undergoing isolated coronary artery bypass grafting (CABG)",
+   "grade": "class of recommendation I; level of evidence B"
+  },
+  {
+   "text": "For non-prohibited-risk patients, a biatrial Cox-maze procedure, rather than isolated PVI, is recommended",
+   "grade": "class of recommendation I; level of evidence C"
+  },
+  {
+   "text": "The balance of risk benefits should be considered for patients with a CHA2DS2-VASc between 7 and 9, a history of myocardial infarction, and a higher EuroSCORE",
+   "grade": "class of recommendation I; level of evidence C"
+  },
+  {
+   "text": "For patients with preexisting AF undergoing isolated CABG, surgical occlusion or exclusion of the LAA may be considered",
+   "grade": "class of recommendation IIb; level of evidence C"
+  },
+  {
+   "text": "Stand-alone SA, including a hybrid procedure for paroxysmal or persistent AF, is reasonable for patients for whom one or more attempts at catheter ablation have failed, those with histories of stroke, and those who prefer a surgical approach considering easy LAA closure in a minimally invasive procedure",
+   "grade": "class of recommendation IIa; level of evidence B"
+  },
+  {
+   "text": "To reduce AF recurrence, biatrial rather than right-atrial ablation should be considered during ASD repair",
+   "grade": "class of recommendation I; level of evidence A"
+  },
+  {
+   "text": "For symptomatic atrial tachyarrhythmia patients who undergo an atriopulmonary connection (APC) type Fontan operation, conversion to total cavopulmonary connection (TCPC) or extracardiac Fontan surgery should be considered in the management of atrial tachyarrhythmia",
+   "grade": "class of recommendation I; level of evidence C"
+  },
+  {
+   "text": "SA should be added to Ebstein repair in patients with a history of AF",
+   "grade": "class I; level of evidence C"
+  },
+  {
+   "text": "SA guided by preoperative and intraoperative electrophysiological mapping, performed at an experienced center, is recommended in patients with VT refractory to AAD therapy after failure of catheter ablation by experienced electrophysiologists",
+   "grade": "class of recommendation I; level of evidence B"
+  },
+  {
+   "text": "SA is recommended in patients with recurrent sustained monomorphic VT or frequent implantable cardioverter-defibrillator (ICD) shock events for whom anti-arrhythmic medications are ineffective or for whom catheter ablation is not successful",
+   "grade": "class of recommendation I; level of evidence C"
+  },
+  {
+   "text": "SA during cardiac surgery (bypass or valve surgery) may be considered in patients with clinically documented VT or ventricular fibrillation after catheter ablation failure",
+   "grade": "class of recommendation IIb; level of evidence C"
+  },
+  {
+   "text": "SA may be considered in patients with sustained monomorphic VT after MI who have heart failure or thromboembolism associated with a left ventricular aneurysm, dyskinesia, or akinesia",
+   "grade": "class of recommendation IIb; level of evidence C"
+  },
+  {
+   "text": "SA may be considered in patients with sustained monomorphic VT originating from the left ventricular assist device (LVAD) insertion site",
+   "grade": "class of recommendation IIb; level of evidence C"
+  },
+  {
+   "text": "SA may be considered in patients with sustained monomorphic VT associated with cardiac tumors",
+   "grade": "class of recommendation IIb; level of evidence C"
+  }
+ ]
+}

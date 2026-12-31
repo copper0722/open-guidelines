@@ -1,0 +1,125 @@
+{
+ "pmid": "32409571",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7337369/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Vigilance should be maintained for CVST. The possibility of CVST should be considered in patients presented with headache, papilloedema or increased intracranial pressure with unknown cause. The screening for CVST is reasonable in patients presented with unexplained seizures (including eclampsia), focal brain injury, different levels of unconsciousness, cognitive disorders, psychosis or dural arteriovenous fistula.",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "Routine blood tests consisting of a complete blood count, chemistry panel, prothrombin time, activated partial thromboplastin time, plasma protein and connective tissue disease or cancer markers are recommended in patients with suspected CVST.",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "Screening for potential prothrombotic factors (eg, antithrombin III, protein C or protein S deficiency, factor V Leiden, prothrombin mutation, anticardiolipin antibody, lupus anticoagulant) is recommended in patients with undetermined aetiology, recurrent CVST or a family history of venous thrombosis, to identify the root cause and select appropriate preventive and therapeutic strategies.",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "An elevated D-dimer level is considered to support the diagnosis of CVST, but a normal D-dimer level should not exclude CVST, especially in patients presented with isolated headache or chronic symptoms.",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "CT/CTV and MRI/MRV are recommended in the initial imaging evaluation of patients with suspected CVST. MRI/MRV is able to diagnose most of CVST, and is recommended as the best non-invasive imaging in the follow-up of CVST. Contrast-enhanced (CE) MRV is more reliable than time-of-flight MRV.",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "CE-3D-MPRAGE and 3D-T1-SPACE are sensitive in detecting isolated cortical venous thrombosis and non-thrombotic sinus stenosis. These techniques may be considered in the differentiation of CVST from other conditions (eg, dural sinus stenosis).",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "DSA is recommended if the initial imaging evaluation by MRV or CTV is inconclusive or endovascular therapy is being considered. The shortage of DSA in detecting isolated cortical venous thrombosis, and the risks of increased intracranial pressure caused by invasive and improper operation should be considered.",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "Venous pressure measurements via retrograde venography may be performed in patients with intracranial hypertension and dural venous stenosis. Endovascular therapy may be considered in patients with significantly increased pressure gradient between the proximal and distal segment to the stenosis.",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "A follow-up CTV/MRV is recommended in patients with CVST with persistent or evolving symptoms despite the initial imaging results.",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "The risk factors and causes of CVST are complicated and diverse. It is recommended to screen for the risk factors contributed to prothrombotic conditions and exclude the possibility of infections associated with CVST.",
+   "grade": "Class I, Level of Evidence B"
+  },
+  {
+   "text": "Anticoagulation therapy should be initiated in patients with CVST immediately. (Class I, Level of Evidence B) The safety and efficacy of LMWH is slightly superior to UFH. (Class IIa, Level of Evidence B) LMWH is recommended for the acute management of CVST. The therapeutic dosage of LMWH is 0.4–0.6 mL, injected subcutaneously twice a day. If UFH is used, the initial treatment should at least double the activated partial thromboplastin time, lasting for 1–4 weeks. CVST with minor intracranial haemorrhage or intracranial hypertension is not an absolute contradiction to anticoagulation therapy. (Class IIb, Level of Evidence B)"
+  },
+  {
+   "text": "Oral anticoagulants should be initiated after the acute stage of CVST. The most commonly used agent is warfarin, with a target international normalised ratio (INR) of 2–3. The duration of treatment depends on the tendency to thrombosis and the risk of recurrence. (Class IIa, Level of Evidence C). Warfarin is recommended to maintain 3–6 months to prevent the recurrence of CVST and other venous thromboembolic events. (Class IIa, Level of Evidence C) It is undetermined whether recanalisation of the occluded veins or dural sinuses can be considered as an indication for withdrawal of oral anticoagulants. (Class III, Level of Evidence C)"
+  },
+  {
+   "text": "Current evidence is not sufficient to recommend the application of intrasinus thrombolysis or mechanical thrombectomy in severe CVST. However, mechanical thrombectomy can be considered in patients with severe CVST after adequate anticoagulation has failed and there is a need to prevent or treat brain herniation.",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "Venous pressure measurements via retrograde venography may be performed in patients with intracranial hypertension and dural venous stenosis. Intrasinus stenting may be considered if the pressure gradient between proximal and distal segment to the stenosis is beyond 8–10 mm Hg.",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "The long-term antithrombotic treatment after the sinus stenting is not clear. According to clinical practice in arterial stenting, it is reasonable to use dual antiplatelet therapy for the first 3 months followed by single antiplatelet therapy for maintenance.",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "LMWH is recommended in women with CVST during pregnancy. The safety of LMWH is superior to UFH. Subcutaneous injection of LMWH is recommended throughout the pregnancy (0.4 mL, twice a day), followed by LMWH or warfarin with a target INR of 2–3 for at least 6 weeks postpartum. The total duration of treatment is no less than 6 months.",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "It is recommended to seek and treat the potential causes. Administration of appropriate and adequate antibiotics should be initiated immediately in patients with infection and CVST, as well as surgical removal of sources of infection.",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "Patients with CVST with factor V Leiden gene mutation, protein C or protein S deficiency may benefit from long-term therapy with oral anticoagulants.",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "It is recommended to reduce or avoid the use of oral contraceptives, especially in female patients with a previous history of CVST.",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "Pregnancy is not contraindicated in female patients with a history of CVST, but patients should be informed of the high risk of recurrent CVST or loss of pregnancy.",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "Patients with severe intracranial hypertension and impending cerebral herniation should be treated immediately. Use of decompressive craniectomy, ventriculoperitoneal shunt or haematoma evacuation may be considered.",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "Patients with increased intracranial pressure and progressive visual loss should be treated early to save the vision. Decompressive surgery includes optic nerve sheath fenestration and ventriculoperitoneal shunt.",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "It is reasonable to initiate short-term dehydration therapy with mannitol or furosemide, to gain time for surgery in patients with intracranial hypertension, progressive visual loss or cerebral herniation. Excessive dehydration is prohibited as it can lead to blood concentration and aggravation of CVST. Acetazolamide may be considered in certain patients to reduce intracranial pressure by decreasing the secretion of cerebrospinal fluid.",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "In patients with a first seizure and parenchymal lesion, antiepileptic therapy should be initiated immediately. (Class I, Level of Evidence B) In patients with a first seizure without parenchymal lesion, early initiation of antiepileptic drugs may be beneficial. (Class III, Level of Evidence C) Prophylactic use of antiepileptic drugs in patients with CVST is not beneficial. (Class III, Level of Evidence C)"
+  },
+  {
+   "text": "The treatment of dural arteriovenous fistula induced by CVST can refer to the general principles of dural arteriovenous fistula. More attention should be given to the establishment and protection of cerebral venous drainage.",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "In patients with clinical deterioration despite adequate anticoagulation therapy, and without severe intracranial haemorrhage, direct intrasinus thrombolysis can be carefully performed under close supervision. (Class IIb, Level of Evidence C) Current evidence does not support the use of systemic thrombolysis in CVST. (Class III, Level of Evidence C)"
+  },
+  {
+   "text": "Current evidence does not support the routine use of antiplatelet drugs or de-fibrin therapy in CVST, unless it is indicated for other underlying diseases.",
+   "grade": "Class III, Level of Evidence C"
+  },
+  {
+   "text": "Routine use of steroid in CVST is not beneficial, unless it is indicated for other underlying diseases.",
+   "grade": "Class III, Level of Evidence B"
+  },
+  {
+   "text": "It is recommended to use antibiotics in patients with CVST and infection for 3–8 weeks.",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "Long-term oral anticoagulants may be considered in patients with recurrent CVST and severe thrombophilia, with a target INR of 2–3.",
+   "grade": "Class IIa, Level of Evidence C"
+  }
+ ]
+}

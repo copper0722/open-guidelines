@@ -1,0 +1,221 @@
+{
+ "pmid": "36318966",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10070073/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "HCQ remains the antimalarial of choice in women planning a pregnancy with rheumatic disease in need of treatment, and should be continued during pregnancy at dose of ≤400 mg/day",
+   "grade": "GRADE 1B, SOA 100%"
+  },
+  {
+   "text": "Where possible, the dose of prednisolone should be <20 mg/day and tapered to the minimum effective dose to control maternal disease, in conjunction with steroid-sparing drugs compatible with pregnancy",
+   "grade": "GRADE 1C, SOA 99.5%"
+  },
+  {
+   "text": "MTX at any dose should be avoided in pregnancy and stopped at least one month in advance of planned conception, when it should be switched to another pregnancy-compatible drug to ensure maintenance of maternal disease suppression",
+   "grade": "GRADE 1A, SOA 98%"
+  },
+  {
+   "text": "In women treated with low-dose (≤25 mg/week) MTX within one month prior to conception, folic acid supplementation (5 mg/day) should be continued up to 12 weeks of pregnancy",
+   "grade": "GRADE 1B, SOA 99.5%"
+  },
+  {
+   "text": "In unintended pregnancy on low-dose MTX (≤25 mg/week), there is minimal risk to the foetus; the drug should be stopped immediately, folic acid supplementation (5 mg/day) continued, and a careful evaluation of foetal risk with early referral to a foetal medicine department considered",
+   "grade": "GRADE 1C, SOA 100%"
+  },
+  {
+   "text": "Although only minute amounts of MTX are excreted into breastmilk, MTX cannot be recommended in breastfeeding because of theoretical risks and insufficient data on outcomes",
+   "grade": "GRADE 2C, SOA 99%"
+  },
+  {
+   "text": "SSZ is compatible throughout pregnancy, with folic acid 5 mg/day recommended in the periconception period and during the first trimester",
+   "grade": "GRADE 1B, SOA 100%"
+  },
+  {
+   "text": "LEF may not be a human teratogen but there remains insufficient evidence to support use at the time of conception or during pregnancy",
+   "grade": "GRADE 1B, SOA 98%"
+  },
+  {
+   "text": "Women on LEF considering pregnancy should stop and undergo a standard cholestyramine washout procedure, and switch to alternative medication compatible with pregnancy",
+   "grade": "GRADE 1B, SOA 98.8%"
+  },
+  {
+   "text": "If unintended conception occurs on LEF, the drug should be stopped immediately and a standard cholestyramine washout procedure given, with early referral to a foetal medicine department considered",
+   "grade": "GRADE 1B, SOA 99%"
+  },
+  {
+   "text": "CYC is a known teratogen and gonadotoxic, and therefore should only be considered in pregnancy in cases of severe life/organ-threatening maternal disease when there is appreciable risk of maternal and foetal morbidity and mortality without this therapy",
+   "grade": "GRADE 1B, SOA 99.5%"
+  },
+  {
+   "text": "MMF remains contraindicated during pregnancy, and should be avoided in women planning pregnancy or switched to a pregnancy-compatible alternative at least 6 weeks before attempting to conceive",
+   "grade": "GRADE 1B, SOA 100%"
+  },
+  {
+   "text": "Women considered to have low risk of disease flare on withdrawal of TNFi in pregnancy could stop INF at 20 weeks, ADA and GOL at 28 weeks, and ETA at 32 weeks so that a full-term infant can have a normal vaccination schedule, with rotavirus vaccination at 8 weeks as per the UK schedule",
+   "grade": "GRADE 1B, SOA 99.5%"
+  },
+  {
+   "text": "INF, ADA, ETA or GOL may be continued throughout pregnancy to maintain maternal disease control; in these circumstances, live vaccines should be avoided in infants until they are 6 months of age",
+   "grade": "GRADE 1B, SOA 100%"
+  },
+  {
+   "text": "If a TNFi is stopped in pregnancy, it can be restarted as soon as practical post-partum in the absence of infections or surgical complications, regardless of breastfeeding status, to ensure control of maternal disease",
+   "grade": "GRADE 1C, SOA 100%"
+  },
+  {
+   "text": "Limited evidence has not shown RTX to be teratogenic; however, there remains insufficient evidence to be confident that it is compatible with pregnancy. Consider stopping the drug at conception",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "RTX may be considered to manage severe maternal disease in pregnancy if no other pregnancy-compatible drugs are suitable",
+   "grade": "GRADE 2C, SOA 99.7%"
+  },
+  {
+   "text": "If RTX is used to treat severe maternal disease in the third trimester, it is currently recommended to avoid all live vaccines in the infant vaccination schedule until 6 months of age",
+   "grade": "GRADE 2C, SOA 98.7%"
+  },
+  {
+   "text": "Limited evidence has not shown IL-6i to be teratogenic; however, there remains insufficient evidence to be confident that they are compatible with pregnancy. Consider stopping the drug at conception. Any exposure, however, during pregnancy is unlikely to be harmful",
+   "grade": "GRADE 2C, SOA 99.7%"
+  },
+  {
+   "text": "IL-6i may be considered to manage severe maternal disease in pregnancy if no other pregnancy-compatible drugs are suitable",
+   "grade": "GRADE 2C, SOA 100%"
+  },
+  {
+   "text": "If IL-6i are used to treat severe maternal disease in the third trimester, it is currently recommended to avoid all live vaccines in the infant vaccination schedule until 6 months of age",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "Limited evidence has not shown IL-1i to be teratogenic; however, there remains insufficient evidence to be confident that they are compatible with pregnancy. Consider stopping the drug at conception. Any exposure, however, during pregnancy is unlikely to be harmful",
+   "grade": "GRADE 2C, SOA 99.8%"
+  },
+  {
+   "text": "IL-1i may be considered to manage severe maternal disease in pregnancy if no other pregnancy-compatible drugs are suitable",
+   "grade": "GRADE 2C, SOA 100%"
+  },
+  {
+   "text": "If IL-1i are used to treat severe maternal disease in the third trimester, it is currently recommended to avoid all live vaccines in the infant vaccination schedule until 6 months of age",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "Limited evidence has not shown ABA to be teratogenic; however, there remains insufficient evidence to be confident that it is compatible with pregnancy. Consider stopping the drug at conception. Any exposure, however, during pregnancy is unlikely to be harmful",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "ABA may be considered to manage severe maternal disease in pregnancy if no other pregnancy-compatible drugs are suitable",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "If ABA is used to treat severe maternal disease in the third trimester, it is currently recommended to avoid all live vaccines in the infant vaccination schedule until 6 months of age",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "Limited evidence has not shown BEL to be teratogenic; however, there remains insufficient evidence to be confident that it is compatible with pregnancy. Consider stopping the drug at conception. Any exposure, however, during pregnancy is unlikely to be harmful",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "BEL may be considered to manage severe maternal disease in pregnancy if no other pregnancy-compatible drugs are suitable",
+   "grade": "GRADE 2C, SOA 99.5%"
+  },
+  {
+   "text": "If BEL is used to treat severe maternal disease in the third trimester, it is currently recommended to avoid all live vaccines in the infant vaccination schedule until 6 months of age",
+   "grade": "GRADE 2C, SOA 98.8%"
+  },
+  {
+   "text": "Limited evidence has not shown IL-17i to be teratogenic; however, there remains insufficient evidence to be confident that they are compatible with pregnancy. Consider stopping the drug at conception. Any exposure, however, during pregnancy is unlikely to be harmful",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "IL-17i may be considered to manage severe maternal disease in pregnancy if no other pregnancy-compatible drugs are suitable",
+   "grade": "GRADE 2C, SOA 99%"
+  },
+  {
+   "text": "If IL-17i are used to treat severe maternal disease in the third trimester, it is currently recommended to avoid all live vaccines in the infant vaccination schedule until 6 months of age",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "Limited evidence has not shown UST to be teratogenic; however, there remains insufficient evidence to be confident that it is compatible with pregnancy. Consider stopping the drug at conception. Any exposure, however, during pregnancy is unlikely to be harmful",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "UST may be considered to manage severe maternal disease in pregnancy if no other pregnancy-compatible drugs are suitable",
+   "grade": "GRADE 2C, SOA 98.8%"
+  },
+  {
+   "text": "If UST is used to treat severe maternal disease in the third trimester, it is currently recommended to avoid all live vaccines in the infant vaccination schedule until 6 months of age",
+   "grade": "GRADE 2C, SOA 99.3%"
+  },
+  {
+   "text": "There are insufficient data to make a recommendation on JAKi use during pregnancy and they should be stopped at least two weeks before planned conception",
+   "grade": "GRADE 2C, SOA 99.5%"
+  },
+  {
+   "text": "There are insufficient data to recommend JAKi in breastfeeding and, given they are likely to transfer into breastmilk, they should be avoided",
+   "grade": "GRADE 2C, SOA 99.5%"
+  },
+  {
+   "text": "Men who take SSZ may have reduced fertility. There is little evidence to suggest that SSZ should be stopped pre-conception, unless conception is delayed by >12 months when stopping SSZ should be considered along with other causes of infertility",
+   "grade": "GRADE 1C, SOA 99.0%"
+  },
+  {
+   "text": "Due to the adverse effect of CYC on male fertility, semen cryopreservation is recommended for men prior to paternal exposure",
+   "grade": "GRADE 1C, SOA 99.5%"
+  },
+  {
+   "text": "Pre-conception counselling should be addressed by all healthcare professionals, with referral to professionals with relevant expertise as appropriate, to optimize disease control before pregnancy; with advice on the timing of pregnancy, and drug therapy before, during and after pregnancy, including contraception",
+   "grade": "GRADE 1A, SOA 99.5%"
+  },
+  {
+   "text": "If a woman is planning pregnancy, avoid pregnancy-incompatible drugs",
+   "grade": "GRADE 1A, SOA 100%"
+  },
+  {
+   "text": "The risks and benefits to the mother and foetus of drug treatment to control maternal disease should be discussed and clearly documented by all healthcare professionals involved in the patient’s care",
+   "grade": "GRADE 1A, SOA 99.5%"
+  },
+  {
+   "text": "Immunomodulatory drugs that are contraindicated in pregnancy should be switched to a pregnancy-compatible alternative in advance of conception to ensure maintenance of disease control on the new medication",
+   "grade": "GRADE 1A, SOA 100%"
+  },
+  {
+   "text": "When no pregnancy-compatible drugs are suitable, control of severe/life-threatening maternal disease should take priority over concerns for potential foetal outcomes",
+   "grade": "GRADE 1B, SOA 99.0%"
+  },
+  {
+   "text": "All biologic DMARDs may be continued throughout pregnancy if required to control active/severe maternal disease",
+   "grade": "GRADE 1B, SOA 98.5%"
+  },
+  {
+   "text": "Where possible, the minimum effective dose of immunomodulatory drug or corticosteroid should be used to maintain maternal disease suppression, and stopping the drug during pregnancy may be considered in women at low risk of disease flare on withdrawal of therapy",
+   "grade": "GRADE 1B, SOA 100%"
+  },
+  {
+   "text": "Some drugs may reduce male fertility, but paternal drug exposure in humans has not convincingly been associated with adverse foetal development or pregnancy outcome. Although the evidence is weak, men who take rheumatological medicines should be reassured about the safety of conceiving",
+   "grade": "GRADE 2C, SOA 98.4%"
+  },
+  {
+   "text": "HCQ remains the antimalarial of choice in women planning a pregnancy with rheumatic disease in need of treatment, and should be continued during pregnancy at a dose of ≤400 mg/day",
+   "grade": "GRADE 1B, SOA 100%"
+  },
+  {
+   "text": "In unintended pregnancy on low-dose (≤25 mg/week) MTX, there is minimal risk to the foetus; the drug should be stopped immediately, folic acid supplementation (5 mg/day) continued, and a careful evaluation of foetal risk with early referral to a foetal medicine department considered",
+   "grade": "GRADE 1C, SOA 100%"
+  },
+  {
+   "text": "Limited evidence has not shown IL-6 inhibitors (IL-6i) to be teratogenic; however, there remains insufficient evidence to be confident that they are compatible with pregnancy. Consider stopping the drug at conception. Any exposure, however, during pregnancy is unlikely to be harmful",
+   "grade": "GRADE 2C, SOA 99.7%"
+  },
+  {
+   "text": "Limited evidence has not shown IL-1 inhibitors (IL-1i) to be teratogenic; however, there remains insufficient evidence to be confident that they are compatible with pregnancy. Consider stopping the drug at conception. Any exposure, however, during pregnancy is unlikely to be harmful",
+   "grade": "GRADE 2C, SOA 99.8%"
+  },
+  {
+   "text": "Men who take SSZ may have reduced fertility. There is little evidence to suggest that SSZ should be stopped pre-conception, unless conception is delayed by more than 12 months when stopping SSZ should be considered along with other causes of infertility",
+   "grade": "GRADE 1C, SOA 99.0%"
+  }
+ ]
+}

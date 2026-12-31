@@ -1,0 +1,35 @@
+{
+ "pmid": "27646018",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5179596/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "However, the panel found insufficient evidence to endorse any specific model or to unambiguously define specific patient subgroups to which PMRT should not be administered",
+   "grade": "type: no recommendation; evidence quality: low; strength of recommendation: weak"
+  },
+  {
+   "text": "The decision to use PMRT should be made in a multidisciplinary fashion through discussion among providers from all treating disciplines early in a patient’s treatment course (soon after surgery or before or soon after the initiation of systemic therapy), either in the context of a formal tumor board or by referral",
+   "grade": "type: informal consensus; evidence quality: insufficient; strength of recommendation: strong"
+  },
+  {
+   "text": "Decision making must fully involve the patient, whose values as to what constitutes sufficient benefit and how to weigh the risk of complications against this in light of the best information the treating physicians can provide regarding PMRT in her situation must be respected and incorporated into the final treatment choice",
+   "grade": "type: informal consensus; evidence quality: insufficient; strength of recommendation: strong"
+  },
+  {
+   "text": "In such cases where clinicians and patients elect to omit axillary dissection, the panel recommends that these patients receive PMRT only if there is already sufficient information to justify its use without needing to know that additional axillary nodes are involved",
+   "grade": "type: informal consensus; evidence quality: weak; strength of recommendation: moderate"
+  },
+  {
+   "text": "The panel recommends entering eligible patients in clinical trials that examine this question",
+   "grade": "type: informal consensus; evidence quality: low; strength of recommendation: weak"
+  },
+  {
+   "text": "The panel recommends treatment generally be administered to both the IMNs and the supraclavicular-axillary apical nodes in addition to the chest wall or reconstructed breast when PMRT is used for patients with positive axillary lymph nodes."
+  },
+  {
+   "text": "The panel recommends strongly that input from all clinicians as well as the patient is needed to yield the best results from PMRT."
+  }
+ ]
+}

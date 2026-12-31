@@ -1,0 +1,76 @@
+{
+ "pmid": "31469325",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6727169/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In patients with severe immunocompromise, such as those with neutropenia or hematological malignancy or recipients of hematological stem cell or solid organ transplants presenting with unexplained lung infiltrates suspected of IPA, we recommend the use of serum GM testing",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "In patients suspected of invasive fungal diseases, including those with a negative serum GM but strong risk factors for invasive aspergillosis or positive serum GM but confounding factors for false-positive GM results (e.g., those patients undergoing chemotherapy or at risk for mucositis, in which cross-reactive epitopes from other fungi or bacteria can penetrate the intestinal mucosa, causing positivity of the test), we recommend BAL testing with GM",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "In patients with severe immunocompromise, such as those with hematological malignancy or recipients of hematological stem cell or solid organ transplants, who are suspected of having IPA, we recommend the use of blood or serum Aspergillus PCR testing",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "In patients with severe immunocompromise, such as those with hematological malignancy or recipients of hematological stem cell or solid organ transplants who are suspected of having IPA, we recommend the inclusion of Aspergillus PCR in BAL testing as part of the evaluation",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "In patients with severe immunocompromise, such as those with hematological malignancy or recipients of hematological stem cell or solid organ transplants who are strongly suspected of having IPA but in whom the result of PCR testing for Aspergillus is negative, we suggest consideration of biopsy and/or additional testing with or without additional PCR or GM testing",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "In critically ill patients in whom there is clinical concern for IC, we suggest not relying solely on results of serum BDG testing alone for diagnostic decision-making",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "We recommend the use of Histoplasma antigen in urine or serum for rapid diagnosis of suspected disseminated and acute pulmonary histoplasmosis when timely diagnosis and treatment are of paramount importance to outcome",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "We suggest the use of Histoplasma serologies in immunocompetent patients with suspected pulmonary histoplasmosis. Adding Histoplasma antigen to serological testing might improve the diagnostic yield",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "In patients with appropriate geographic exposure and illness compatible with infection or pneumonia due to blastomycosis, we suggest using more than one diagnostic test, including direct visualization and culture of sputum BAL or other biopsy material, urine antigen testing, and serum antibody testing. The current evidence cannot support a single best test as being sensitive enough to be ordered in isolation from other testing. The approach should be tailored on the basis of severity of illness, the clinical context, and the availability of tests",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "In patients with suspected blastomycosis, we suggest that serum antibody testing specifically directed against the anti–BAD-1 (anti–Blastomyces adhesin 1) antigen for blastomycosis be used together with clinical and epidemiological data to establish the diagnosis",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "In patients with suspected blastomycosis, particularly in immunocompromised patients, we suggest that urinary antigen testing for blastomycosis be used together with clinical and epidemiological data to establish the diagnosis",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "In patients with appropriate geographic exposure and illness compatible with infection or pneumonia due to coccidioidomycosis, we suggest using more than one diagnostic test, including direct visualization and culture of sputum BAL or other biopsy material, urine and serum antigen testing, and serology (serum antibody testing). The current evidence cannot support a single best test. The approach should be tailored on the basis of severity of illness, the clinical context, and the availability of tests",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "In patients with suspected coccidioidomycosis, particularly in immunocompromised patients, we suggest performing urinary and serum antigen testing to aid in establishing the diagnosis",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "In patients with suspected community-acquired pneumonia (CAP) from the endemic area for coccidioidomycosis, we suggest initial serological testing with close clinical follow-up and serial testing",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Technical remark: If the result is negative but IPA is still suspected, we suggest biopsy with histopathology and culture and/or repeat BAL GM testing",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "In patients with severe immunocompromise, such as those with hematological malignancy or recipients of hematological stem cell or solid organ transplants who are strongly suspected of having IPA but in whom the result of PCR testing for Aspergillus is negative, we recommend consideration of biopsy and/or additional testing with or without additional PCR or GM testing",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "We suggest the use of Histoplasma serologies in immunocompetent patients with suspected pulmonary histoplasmosis."
+  }
+ ]
+}

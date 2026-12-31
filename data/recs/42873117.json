@@ -1,0 +1,85 @@
+{
+ "pmid": "42873117",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834897/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In all patients with MF, the American Society of Hematology (ASH) guideline panel suggests extended molecular genetic testing compared with limited testing for MPN driver mutations",
+   "grade": "conditional recommendation based on moderate certainty in the evidence on effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For patients with pre-MF and no indication for cytoreduction, the ASH guideline panel suggests against routine use of pegylated interferons",
+   "grade": "conditional recommendation based on very low certainty in the evidence on effects ⨁◯◯◯"
+  },
+  {
+   "text": "Mutation-Enhanced International Prognostic Score System for patients aged ≤70 years with primary MF [MIPSS70]/MIPSS70+ version 2.0, high/very high) overt MF (primary and post-ET/PV MF) without symptomatic splenomegaly and/or disease-related symptoms, the ASH guideline panel suggests against the initiation of JAKis",
+   "grade": "conditional recommendation based on very low certainty in the evidence on effects ⨁◯◯◯"
+  },
+  {
+   "text": "MIPSS70/MIPSS70+ version 2.0, very low/low/intermediate) overt MF (primary and post-ET/PV MF) with symptomatic splenomegaly and/or disease-related symptoms, the ASH guideline panel suggests the use of JAKis",
+   "grade": "conditional recommendation based on very low certainty in the evidence on effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients who are JAKi-naïve with MF (primary, post-ET/PV MF) whose primary indication for treatment is disease-related anemia, the ASH guideline panel suggests either JAKi therapy (momelotinib or pacritinib) or non-JAKi anemia-directed therapies",
+   "grade": "conditional recommendation based on low certainty in the evidence on effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For patients with MF who experience JAKi-associated anemia that prevents the use of an optimal dose of first-line JAKi for symptoms and spleen control, the ASH guideline panel suggests switching to momelotinib or pacritinib",
+   "grade": "conditional recommendation based on low certainty in the evidence on effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For patients with MF who experience JAKi-associated anemia but maintain adequate symptoms and spleen control on the current dose of first-line JAKi, the ASH guideline panel suggests implementing anemia optimization strategies",
+   "grade": "conditional recommendation based on low certainty in the evidence on effects ⨁⨁◯◯"
+  },
+  {
+   "text": "MIPSS70/+ version 2.0, high/very high) receiving JAKi therapy, and responding to therapy, the ASH guideline panel suggests early referral for allogeneic hematopoietic cell transplantation (HCT) consultation compared with delayed referral after failure of response to JAKi therapy",
+   "grade": "conditional recommendation based on low certainty in the evidence on effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For patients with JAKi-naïve MF with planned transplantation, the ASH guideline panel suggests against the routine use of pretransplantation JAKis, except for those patients with marked splenomegaly or disease-related symptoms",
+   "grade": "conditional recommendation based on very low certainty in the evidence on effects ⨁◯◯◯"
+  },
+  {
+   "text": "In all other patients with MF, the ASH guideline panel suggests a shared decision-making process that incorporates MF subtype, thrombotic risk factors (eg, age of >60 years, cardiovascular risk factors) and bleeding risk factors (eg, extreme thrombocytosis, acquired von Willebrand disease, thrombocytopenia, previous bleeding history)",
+   "grade": "conditional recommendation based on very low certainty in the evidence on effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients with overt MF and transfusional iron overload, the ASH guideline panel suggests against routine iron chelation therapy",
+   "grade": "conditional recommendation based on very low certainty in the evidence on effects ⨁◯◯◯"
+  },
+  {
+   "text": "In all patients with MF, the ASH guideline panel suggests extended molecular genetic testing compared with limited testing for MPN driver mutations",
+   "grade": "conditional recommendation based on moderate certainty in the evidence on effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For patients with JAKi-naïve higher-risk (DIPSS/+ int-2/high, MIPSS70/+ version 2.0, high/very high) overt MF (primary and post-ET/PV MF) without symptomatic splenomegaly and/or disease-related symptoms, the ASH guideline panel suggests against the initiation of JAKis",
+   "grade": "conditional recommendation based on very low certainty in the evidence on effects ⨁◯◯◯"
+  },
+  {
+   "text": "MIPSS70/+ version 2.0, very low/low/intermediate) overt MF (primary and post-ET/PV MF) with symptomatic splenomegaly and/or disease-related symptoms, the ASH guideline panel suggests the use of JAKis",
+   "grade": "conditional recommendation based on very low certainty in the evidence on effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients with JAKi-naïve MF (primary, post-ET/PV MF) whose primary indication for treatment is disease-related anemia, the ASH guideline panel suggests either JAKi therapy (momelotinib or pacritinib) or non-JAKi anemia-directed therapies",
+   "grade": "conditional recommendation based on low certainty in the evidence on effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For MF patients who experience JAKi-associated anemia but maintain adequate symptoms and spleen control on the current dose of first-line JAKi, the ASH guideline panel suggests implementing anemia optimization strategies",
+   "grade": "conditional recommendation based on low certainty in the evidence on effects ⨁⨁◯◯"
+  },
+  {
+   "text": "MIPSS70/+ version 2.0, high/very high) receiving JAKi therapy, and responding to therapy, the ASH guideline panel suggests early referral for allo-HCT consultation compared with delayed referral after failure of response to JAKi therapy",
+   "grade": "conditional recommendation based on low certainty in the evidence on effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For patients with JAKi-naïve MF with planned HCT the ASH guideline panel suggests against the routine use of pretransplantation JAKis, except for those patients with marked splenomegaly or disease-related symptoms",
+   "grade": "conditional recommendation based on very low certainty in the evidence on effects ⨁◯◯◯"
+  },
+  {
+   "text": "In all other patients with MF, the panel suggests a shared decision-making process that incorporates MF subtype, thrombotic risk factors (eg, age of >60 years, cardiovascular risk factors), and bleeding risk factors (eg, extreme thrombocytosis, acquired von Willebrand disease, thrombocytopenia, a previous bleeding history)",
+   "grade": "conditional recommendation based on very low certainty in the evidence on effects ⨁◯◯◯"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "pmid": "39215473",
+ "licence": "CC BY-NC-SA 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12155459/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend clinical remission as an intermediate target (6 months) of treatment in children defined as; Decrease in CD PCDAI score to <10 or <7.5 points (excluding height items) or wPCDAI <12.5 points. Decrease in UC PUCAI score to <10 points."
+  },
+  {
+   "text": "We recommend growth restoration as a long-term treatment target (>1 year). Should this not be achieved, IBD activity should be evaluated. Other causes impacting growth should also be considered. Adequate nutritional support should be provided."
+  },
+  {
+   "text": "We recommend endoscopic healing as a long-term treatment target (6–12 months) measured by CD SES-CD score <3 points or the absence of ulcerations (e.g., SES-CD ulceration subscores=0/1); UC Mayo endoscopic subscore=0–1 points or UCEIS ≤1 points."
+  },
+  {
+   "text": "We recommend exclusive enteral nutrition (EEN) for the induction of remission in children with luminal CD."
+  },
+  {
+   "text": "We recommend partial enteral nutrition (PEN) with CDED to induce clinical remission in pediatric CD patients."
+  },
+  {
+   "text": "We recommend anti-TNFα treatment (infliximab or adalimumab) in children with active CD who do not achieve clinical remission with corticosteroids."
+  },
+  {
+   "text": "We recommend against the use of 5-ASA to induce clinical remission in children with CD."
+  },
+  {
+   "text": "We recommend against monotherapy with thiopurines to induce remission in children with active CD."
+  },
+  {
+   "text": "We recommend the use of anti-TNFα for the induction and maintenance of remission in CD patients with fistulizing perianal disease. This should be combined with antibiotics, surgical treatment, or both."
+  },
+  {
+   "text": "We recommend testing for thiopurine methyltransferase (TPMT) through genotyping or enzymatic activity in pediatric CD patients. This should be initiated when available and affordable before thiopurine treatment for dose determination. Alternatively, azathioprine can be initiated at low doses and gradually increased. This must be accompanied by monitoring for potential side effects, including bone marrow suppression, pancreatitis, and hepatitis, both clinically and biochemically."
+  },
+  {
+   "text": "We recommend combining infliximab and immunomodulators in children with moderate-to-severe inflammatory CD. This therapy can be maintained for at least 6 months to maintain clinical remission."
+  },
+  {
+   "text": "We recommend methotrexate over thiopurines in male children with CD who require immunomodulators in conjunction with anti-TNF medication."
+  },
+  {
+   "text": "We recommend adalimumab monotherapy over a combination with an immunomodulator in anti-TNFα naïve patients. Adalimumab can be combined with an immunomodulator following the failure of infliximab."
+  },
+  {
+   "text": "We recommend against the use of corticosteroids to maintain remission in patients with UC. Corticosteroid-sparing medications should be used in corticosteroid-dependent children or in cases of frequently relapsing disease."
+  },
+  {
+   "text": "We recommend using infliximab to induce and maintain remission in chronically active UC patients who fail to respond to 5-ASA or oral corticosteroids or are corticosteroid-dependent."
+  },
+  {
+   "text": "We recommend the combination of infliximab with thiopurines for the initial 6–12 months of therapy in male children with UC."
+  }
+ ]
+}

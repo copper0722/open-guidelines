@@ -1,0 +1,57 @@
+{
+ "pmid": "28742762",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5540357/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "5.10: We suggest that donor candidates be informed that the future risk of developing kidney failure necessitating treatment with dialysis or transplantation is slightly higher because of donation; however, average absolute risk in the 15 years following donation remains low.",
+   "grade": "2C"
+  },
+  {
+   "text": "10.6: We suggest that donor candidates should be informed that blood pressure may rise with aging, and that donation may accelerate a rise in blood pressure and need for antihypertensive treatment over expectations with normal aging.",
+   "grade": "2D"
+  },
+  {
+   "text": "15.9: We suggest that women with childbearing potential be counseled about the effects donation may have on future pregnancies, including the possibility of a greater likelihood of being diagnosed with gestational hypertension or preeclampsia.",
+   "grade": "2C"
+  },
+  {
+   "text": "17.3: We suggest that “mini-open” laparoscopy or hand-assisted laparoscopy by trained surgeons should be offered as optimal approaches to donor nephrectomy. However, in some circumstances, such as for donors with extensive previous surgery and/or adhesions, and at centers where laparoscopy is not routinely performed, open nephrectomy (flank or laparotomy) may be acceptable.",
+   "grade": "2D"
+  },
+  {
+   "text": "17.7: We suggest laparoscopic procurement of the right rather than the left living donor kidney may be performed if the surgeon has adequate training and experience.",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend using serum creatinine and a GFR estimating equation for initial assessment",
+   "grade": "Recommendation 1.4.3.1, Grade 1A"
+  },
+  {
+   "text": "We suggest using additional tests (such as cystatin C or a clearance measurement) for confirmatory testing in specific circumstances when eGFR based on serum creatinine is less accurate",
+   "grade": "Recommendation 1.4.3.2: Grade 2B"
+  },
+  {
+   "text": "We suggest measuring GFR using an exogenous filtration marker under circumstances where more accurate ascertainment of GFR will impact on treatment decisions",
+   "grade": "Recommendation 1.4.3.8, Grade 2B"
+  },
+  {
+   "text": "We recommend a higher threshold value of GFR (≥90 mL/min per 1.73 m²) to routinely accept a donor candidate, and lower threshold value of GFR (<60 mL/min per 1.73 m²) to routinely decline a donor candidate, and a wide intermediate range of GFR (60-89 mL/min per 1.73 m²) in which transplant programs can individualize decisions based on other risk factors."
+  },
+  {
+   "text": "We recommend an AER threshold of less than 30 mg/d to routinely accept a donor candidate, which corresponds to normal to mildly increased."
+  },
+  {
+   "text": "We recommend an intermediate range of AER 30 to 100 mg/d corresponding to the lower range for moderately increased AER, in which to individualize decisions based on other risk factors."
+  },
+  {
+   "text": "Metabolic testing should consist of one or two 24-hour urine collections obtained on a random diet and analyzed at minimum for total volume, pH, calcium, oxalate, uric acid, citrate, sodium, potassium and creatinine.",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "We recommend that all donor candidates, irrespective of their relationship with the intended recipient, should be evaluated using uniform criteria."
+  }
+ ]
+}

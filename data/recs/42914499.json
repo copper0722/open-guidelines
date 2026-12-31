@@ -1,0 +1,63 @@
+{
+ "pmid": "42914499",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728246/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Neuroimaging (CT or MRI) can be considered before starting systemic therapy for advanced disease",
+   "grade": "IV, B; consensus = 100%"
+  },
+  {
+   "text": "Use of the recent WHO classification is encouraged; attention should be given to established subtypes with well-defined treatment algorithms, such as clear-cell RCC and papillary RCC",
+   "grade": "IV, B; consensus = 100%"
+  },
+  {
+   "text": "Genetic assessment is recommended for younger patients (<45), those with multiple or bilateral lesions, those with first- or second-degree relatives who have had RCC and those with related disorders associated with known predisposing conditions",
+   "grade": "IV, A; consensus = 100%"
+  },
+  {
+   "text": "Belzutifan [ESMO-MCBS v2.0 score: 3] may reduce the need for surgeries and can be considered for patients with germline von Hippel–Lindau variants and localised RCC",
+   "grade": "III, A; consensus = 100%"
+  },
+  {
+   "text": "Is recommended as first-line treatment for IMDC intermediate- and poor-risk disease",
+   "grade": "I, A"
+  },
+  {
+   "text": "Axitinib–avelumab [ESMO-MCBS v2.0 score: 3] is an option for patients for whom other recommended options are not available",
+   "grade": "I, B; consensus = 100%"
+  },
+  {
+   "text": "Cessation of ICIs can be considered after 2 years [IV, B]. Treatment breaks from VEGFR TKI therapy do not appear to have any detrimental effect on efficacy [I, C; consensus = 100%]."
+  },
+  {
+   "text": "VEGFR-targeted agents that have not been previously used should be considered",
+   "grade": "I, B"
+  },
+  {
+   "text": "The use of further PD-(L)1-targeted therapy after progression on first-line PD-1-targeted therapy is not recommended",
+   "grade": "I, D; consensus = 100%"
+  },
+  {
+   "text": "Lenvatinib–pembrolizumab and cabozantinib–nivolumab have impressive response rates but are not proven to be superior to single-agent therapy due to a lack of randomised trials. They may be considered as alternatives to single-agent therapy",
+   "grade": "III, B"
+  },
+  {
+   "text": "Upfront cytoreductive nephrectomy should usually be avoided in advanced RCC. It should only be considered for selected patients with intermediate-risk disease after multidisciplinary team review",
+   "grade": "II, B; consensus = 100%"
+  },
+  {
+   "text": "In patients with oligometastatic disease who have undergone complete resection (M1 and no evidence of disease), adjuvant pembrolizumab [ESMO-MCBS v2.0 score: A] can be offered [II, B; consensus = 100%]."
+  },
+  {
+   "text": "Stereotactic radiotherapy is recommended for patients with brain metastases",
+   "grade": "III, B"
+  },
+  {
+   "text": "Whole-brain radiotherapy is associated with cognitive dysfunction and should be avoided",
+   "grade": "III, D; consensus = 100%"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "pmid": "40789831",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12464052/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest using a treatment consent form to establish an informed consent process for the use of opioid analgesics."
+  },
+  {
+   "text": "We strongly recommend the use of peripheral μ-opioid receptor antagonists for opioid-induced constipation that does not improve with general laxatives.【1B】"
+  },
+  {
+   "text": "We weakly recommend the use of weak opioid analgesics for patients with OA with severe pain when non-opioid analgesics are ineffective or contraindicated.",
+   "grade": "2B"
+  },
+  {
+   "text": "We weakly recommend the use of opioid analgesics for herpes zoster-related pain.",
+   "grade": "2D"
+  },
+  {
+   "text": "We weakly recommend the use of tramadol for PHN.",
+   "grade": "2C"
+  },
+  {
+   "text": "We weakly recommend the use of strong opioid analgesics for PHN.",
+   "grade": "2D"
+  },
+  {
+   "text": "We weakly recommend the use of tramadol for PDN.",
+   "grade": "2D"
+  }
+ ]
+}

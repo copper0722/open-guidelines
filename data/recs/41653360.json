@@ -1,0 +1,33 @@
+{
+ "pmid": "41653360",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009044/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Surgery has a role as salvage therapy and should be contemplated if necessary",
+   "grade": "III, B"
+  },
+  {
+   "text": "Various studies have supported the use of oral capecitabine (825 mg/m2 BID on RT days, 5 days per week) as an alternative to 5-FU",
+   "grade": "III, B"
+  },
+  {
+   "text": "Higher doses may be needed for advanced tumors and can be up to 55–60 Gy for T3-4 or node-positive disease",
+   "grade": "III, B"
+  },
+  {
+   "text": "Local excision of T1 tumors is a treatment option, considering the few patients included in CRT trials, favorable outcomes, and a low risk of complications",
+   "grade": "IV, C"
+  },
+  {
+   "text": "The routine use of PET/CT imaging is not recommended given the false positivity associated with ocal inflammation from RT",
+   "grade": "III, C"
+  },
+  {
+   "text": "In cases with a clinical complete response, re-evaluation with clinical examination should be performed every 3–6 months for a period of 2 years and every 6–12 months until completing 5 years after treatment",
+   "grade": "III, C"
+  }
+ ]
+}

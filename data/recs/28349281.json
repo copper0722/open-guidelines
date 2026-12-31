@@ -1,0 +1,85 @@
+{
+ "pmid": "28349281",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5809573/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Accurate preoperative endoscopic diagnosis is essential in endoscopic resection in regard to lesions with a maximum diameter of 2 cm or greater, and whether resection by EMR, piecemeal EMR, or ESD is indicated is determined after taking the operator’s skill in performing endoscopic resection into consideration.",
+   "grade": "Recommendation/Evidence level 1B"
+  },
+  {
+   "text": "While ESD is used in cases of “early-stage malignant tumors,” accurate preoperative endoscopic diagnosis and the level of skill of the operator in regard to endoscopic resection should be considered before deciding to proceed.",
+   "grade": "Recommendation/Evidence level 1B"
+  },
+  {
+   "text": "The efficacy and safety of laparoscopic surgery for rectal cancer has not been established. Ideally, appropriately planned clinical trials should be implemented.",
+   "grade": "Recommendation/Evidence level 1B"
+  },
+  {
+   "text": "If symptoms exist as a result of the primary tumor, which are difficult to control using other therapies, and the resection is not significantly invasive, primary tumor resection and early systemic chemotherapy is recommended.",
+   "grade": "Recommendation/Evidence level 1C"
+  },
+  {
+   "text": "The efficacy of resecting peritoneal dissemination has not been proven. Some cases of long-term survival have been reported in which localized dissemination (P1, P2) was resected alongside the primary tumor, suggesting that if the resection is not significantly invasive, then the peritoneal dissemination should be resected at the same time as the primary tumor",
+   "grade": "recommendation/evidence level 2D"
+  },
+  {
+   "text": "The efficacy and safety of adjuvant chemotherapy subsequent to distant metastatic lesion resection in cases of colorectal cancer have not yet been established. Ideally, appropriately planned clinical trials should be implemented.",
+   "grade": "Evidence level C"
+  },
+  {
+   "text": "Resection should be performed for cases in which chemotherapy has successfully made localized metastasis to the liver or lungs operable",
+   "grade": "recommendation/evidence level 2D"
+  },
+  {
+   "text": "Resection should be considered for local recurrence of rectal cancer when R0 resection is considered possible",
+   "grade": "recommendation/evidence level 2D"
+  },
+  {
+   "text": "The efficacy and safety of preoperative chemotherapy for resectable liver metastases has not been established. It should be evaluated in properly designed clinical trials",
+   "grade": "evidence level D"
+  },
+  {
+   "text": "There are few reports indicating the efficacy of heat coagulation therapy, and as such, it is not recommended as a first choice of treatment",
+   "grade": "recommendation/evidence level 1C"
+  },
+  {
+   "text": "Even in patients 70 years old or older, postoperative adjuvant chemotherapy is recommended if their PS is good, if the function of major organs is adequate, and if there are no complications that may be a risk for performing chemotherapy",
+   "grade": "recommendation/evidence level 1A"
+  },
+  {
+   "text": "The usefulness of postoperative adjuvant chemotherapy for Stage II colorectal cancer has not been proven, and it is recommended not to routinely administer adjuvant chemotherapy to all patients with Stage II colorectal cancer",
+   "grade": "recommendation/evidence level 1A"
+  },
+  {
+   "text": "As long as there are no contraindications, usage in combination with bevacizumab, cetuximab or panitumumab is recommended",
+   "grade": "recommendation level/evidence level 1A"
+  },
+  {
+   "text": "In the USA and Europe, although preoperative chemoradiotherapy has lowered local recurrence rates in comparison with TME-only, reports suggest that it has not contributed to improved survival rates. In Japan, where surgical methods differ from the USA and Europe, the efficacy of preoperative chemoradiotherapy has not been established in regard to rectal cancers in which the lower margin of the tumor is closer to the anus than the peritoneal reflection",
+   "grade": "evidence level B"
+  },
+  {
+   "text": "In cases of locally advanced and locally recurrent rectal cancer determined likely to become R0 resectable as a result of tumor shrinkage following treatment, it is recommended that chemoradiotherapy, with the aim of resection, be used as opposed to radiotherapy alone",
+   "grade": "recommendation/evidence level 1B"
+  },
+  {
+   "text": "Chemoradiotherapy should also be taken into consideration where the objective is relief of symptoms",
+   "grade": "recommendation/evidence level 1C"
+  },
+  {
+   "text": "It has been suggested that the efficacy of surveillance is its contribution to improving prognosis by allowing the early detection of recurrence, and as such, regular postoperative surveillance is desirable",
+   "grade": "recommendation/evidence level 1A"
+  },
+  {
+   "text": "Metachronous colorectal cancer occurs more frequently in cases of colorectal cancer resection than in the general population, and as such, regular laparoscopic examination of the colon is recommended",
+   "grade": "recommendation/evidence level 1B"
+  },
+  {
+   "text": "There is no indication that post-surgical surveillance targeting multiple cancers is effective. The appropriate course of action is to educate the patient regarding the need for regular cancer examinations and recommend periodic checkups",
+   "grade": "recommendation/evidence level 2C"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "pmid": "26966724",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4778754/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1-1. The IPSS is recommended for an objective assessment of symptoms at initial contact, for follow-up of symptom evolution for those on watchful waiting, and for evaluation of response to treatment.",
+   "grade": "level of evidence, B; level of recommendation, strong"
+  },
+  {
+   "text": "3-1. Uroflowmetry can be conducted selectively in patients with LUTS.",
+   "grade": "level of evidence, C; level of recommendation, strong"
+  },
+  {
+   "text": "3-2. Measurement of PVR can be conducted selectively in patients with LUTS.",
+   "grade": "level of evidence, C; level of recommendation, strong"
+  },
+  {
+   "text": "3-3. Uroflowmetry and measurement of PVR can be conducted in patients with LUTS and in those who need the specific evaluation of urologists.",
+   "grade": "level of evidence, B; level of recommendation, strong"
+  },
+  {
+   "text": "5-1. PSA should be measured in patients aged 40 years or older with LUTS.",
+   "grade": "level of evidence, A; level of recommendation, strong"
+  },
+  {
+   "text": "6-1. Watchful waiting is preferred for men with mild LUTS symptoms.",
+   "grade": "level of evidence, B; level of recommendation, strong"
+  },
+  {
+   "text": "6-2. Men with LUTS should be advised about lifestyle modification before and during treatment.",
+   "grade": "level of evidence, B; level of recommendation, strong"
+  },
+  {
+   "text": "7-1. Medication therapy is recommended as a primary treatment in patients with moderate or severe symptoms. But surgical intervention is an appropriate treatment as an alternative for patients with moderate to severe LUTS and for patients who develop acute urinary retention (AUR) or other BPH-related complications (bladder stone, bladder diverticulum, renal failure, hematuria).",
+   "grade": "level of evidence, B; level of recommendation, strong"
+  },
+  {
+   "text": "7-2. 5-Alpha-reductase inhibitors should be offered to men with moderate to severe LUTS and enlarged prostate volume by DRE/prostate ultrasound or elevated serum PSA as BPH progression.",
+   "grade": "level of evidence, A; level of recommendation, strong"
+  },
+  {
+   "text": "7-3. Cholinergic receptor antagonists might be considered in men with moderate to severe LUTS with predominant storage symptoms. However, caution is warranted for their use in men with BOO.",
+   "grade": "level of evidence, A; level of recommendation, strong"
+  },
+  {
+   "text": "7-4. Alpha1-blockers should be offered to men with moderate to severe LUTS.",
+   "grade": "level of evidence, A; level of recommendation, strong"
+  },
+  {
+   "text": "9-1. TWOC should be considered first before surgical treatment in BPH patients with AUR.",
+   "grade": "level of evidence, A; level of recommendation, strong"
+  },
+  {
+   "text": "10-1. TURP is considered the primary surgical treatment option in BPH patients.",
+   "grade": "level of evidence, C; level of recommendation, strong"
+  },
+  {
+   "text": "10-2. Not only open prostatectomy but also endoscopic surgery is considered the primary treatment option, especially for prostate volume of 70 g or higher.",
+   "grade": "level of evidence, A; level of recommendation, strong"
+  },
+  {
+   "text": "11-1. We can recommend intermittent or indwelling catheterization for patients inappropriate for surgical treatments.",
+   "grade": "level of evidence, B; level of recommendation, strong"
+  },
+  {
+   "text": "11-2. We can recommend transurethral microwave thermotherapy (TUMT) or transurethral needle ablation (TUNA) as minimally invasive surgical therapies for patients inappropriate for surgical treatments. However, patients should be aware of significant retreatment rates and less improvement in symptoms and quality of life in the aspect of long-term effects compared with transurethral resection of prostate.",
+   "grade": "level of evidence, A; level of recommendation, strong"
+  },
+  {
+   "text": "11-3. In some patients inappropriate for surgical treatments, intraprostatic injection of botulinum toxin or emergent materials are being tried and positive results are being reported but should be performed only in clinical trials.",
+   "grade": "level of evidence, A; level of recommendation, strong"
+  },
+  {
+   "text": "12-2. IPSS, DRE, PSA, uroflowmetry, PVR volume, and transrectal ultrasonography are recommended at follow-up visits for monitoring of disease progression.",
+   "grade": "level of evidence, C; level of recommendation, strong"
+  },
+  {
+   "text": "13-1. If patients with LUTS do not improve with primary medication, the patients should be referred to a urologist.",
+   "grade": "level of evidence, B; level of recommendation, strong"
+  },
+  {
+   "text": "13-2. If patients with LUTS worsen with objective findings such as urinary tract infection, hematuria, and repetitive urinary retention, the patients should be referred to a urologist.",
+   "grade": "level of evidence, A; level of recommendation, strong"
+  },
+  {
+   "text": "13-3. If patients with LUTS have abnormal results on a serum PSA test or DRE, the patients should be referred to a urologist for differential diagnosis of prostate cancer.",
+   "grade": "level of evidence, A; level of recommendation, strong"
+  }
+ ]
+}

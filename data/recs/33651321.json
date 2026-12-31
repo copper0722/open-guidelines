@@ -1,0 +1,131 @@
+{
+ "pmid": "33651321",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057998/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Physical protection is the best prevention of melanoma, and regular use of sunscreen reduces the incidence of cutaneous melanoma",
+   "grade": "level of evidence 1, grade of recommendation A"
+  },
+  {
+   "text": "Dermatoscopy by an experienced physician is recommended for the diagnosis of pigmented lesions",
+   "grade": "Level of evidence 1b, grade of recommendation A"
+  },
+  {
+   "text": "Reflectance confocal microscopy can be helpful in lesions difficult to diagnose by visual inspection and dermatoscopy",
+   "grade": "Level of evidence 2b, grade of recommendation B"
+  },
+  {
+   "text": "Determination of C-KIT and NRAS status is recommended in BRAF wild-type patients",
+   "grade": "Level of evidence 2, grade of recommendation C"
+  },
+  {
+   "text": "In pT1b–pT4b melanoma, ultrasound (US) for locoregional lymph-node metastasis, and/or computed tomography (CT) or positron emission tomography (PET) scans and brain magnetic resonance imaging (MRI), is recommended for proper tumor assessment",
+   "grade": "Level of evidence 3, grade of recommendation A"
+  },
+  {
+   "text": "Excisional biopsy with a 2 mm lateral margin and deep subcutaneous margin is indicated for any suspicious lesion",
+   "grade": "Level of evidence 1a, grade of recommendation A"
+  },
+  {
+   "text": "The deep margin should extend to the fascia, whereas lateral margins will depend on Breslow thickness: 0.5 cm for in situ melanomas, 1 cm for tumors with thickness of up to 2 mm, and 2 cm for > 2 mm",
+   "grade": "Level of evidence 1b, grade of recommendation A"
+  },
+  {
+   "text": "Sentinel lymph-node biopsy is recommended for melanomas with Breslow > 0.8 mm of thickness or < 0.8 mm with ulceration, i.e., melanomas with stage ≥ IB of the AJCC 8th edition classification",
+   "grade": "Level of evidence 2a, grade of recommendation A"
+  },
+  {
+   "text": "However, the procedure is recommended in the case of clinically detected regional lymph-node metastases",
+   "grade": "Level of evidence 4, grade of recommendation C"
+  },
+  {
+   "text": "With the advent of effective systemic therapies, this strategy could only be considered in highly selected cases",
+   "grade": "Level of evidence 4, grade of recommendation C"
+  },
+  {
+   "text": "However, it increases the risk of regional toxicity—particularly lymphedema—with no impact on overall survival, so it is not longer routinely recommended",
+   "grade": "Level of evidence 2b, grade of recommendation B"
+  },
+  {
+   "text": "Although in all these pivotal clinical trials, lymphadenectomy was required as an inclusion criteria, the impact of avoiding a lymphadenectomy on the results of adjuvant treatment is unknown, leaving the decision whether or not performing it before in the context of a discussion with the patient",
+   "grade": "Level of evidence 3, grade of recommendation C"
+  },
+  {
+   "text": "Finally, stage IIIA AJCC v7 patients were included in COMBI-AD and Keynote 054 trials with the inclusion criteria of sentinel lymph nodes > 1 mm; regulatory approvals of FDA, EMA, and AEMPS admit to extend the use of adjuvant systemic treatment to with anti-PD-1 antibodies all stage III, including stage IIIA, but there is no clear evidence of its use in IIIA with < 1 mm",
+   "grade": "Level of evidence 3, grade of recommendation B–C"
+  },
+  {
+   "text": "One-third of patients with resected metastasis may become long-term survivors",
+   "grade": "Level of evidence 2b, grade of recommendation B"
+  },
+  {
+   "text": "This option, unlike that occurs with targeted therapy against BRAF, is not based on any biomarker such as the expression of the programmed death-ligand 1 (PD-L1) (Level of evidence I, grade of recommendation B) or tumor mutational burden (TMB) (Level of evidence IV, grade of recommendation C)."
+  },
+  {
+   "text": "The combination of BRAF and MEK inhibitors should be the therapy of choice when targeted therapy is considered, unless absolute contraindication for MEK inhibitors is present",
+   "grade": "Level of evidence 1, grade of recommendation A"
+  },
+  {
+   "text": "When selecting the combination, patient preferences, drug availability, and efficiency criteria should be taken into account",
+   "grade": "Level of evidence 4, grade of recommendation C"
+  },
+  {
+   "text": "Meanwhile, the decision should be based on patient’s profile (comorbidities, ECOG, symptoms, and life expectancy) and on melanoma characteristics (tumor burden, site of metastasis, and level of LDH) (Level of evidence 2, grade of recommendation B)."
+  },
+  {
+   "text": "With all the aforementioned, it can be advised that in those patients where the first months of treatment can be administered safely (for example, those who will not progress quickly, or where immediate response is not required due to involvement of an organ or its function) would be good candidates for immunotherapy, reserving targeted therapy for later lines",
+   "grade": "Level of evidence 2, grade of recommendation B"
+  },
+  {
+   "text": "Finally, chemotherapy (Dacarbazine and Temozolomide) can be considered for patients who exhausted other options",
+   "grade": "Level of evidence 2, grade of recommendation D"
+  },
+  {
+   "text": "First, a stepwise and multidisciplinary approach is highly recommended to design an individualized plan for every patient",
+   "grade": "Level of evidence 4, grade of recommendation A"
+  },
+  {
+   "text": "Among locoregional strategies, surgery must be considered to treat symptomatic and large brain metastasis, especially in the case of solitary brain metastasis and when a pathological and/or molecular diagnosis is needed",
+   "grade": "Level of evidence 4, grade of recommendation B"
+  },
+  {
+   "text": "Adjuvant SRS yields the same overall survival but with fewer declines in cognitive function, so SRS on the surgical cavity and not WBRT is recommended after excision of brain metastases",
+   "grade": "Level of evidence 1b, grade of recommendation A"
+  },
+  {
+   "text": "Aforementioned results make reasonable advising nivolumab plus ipilimumab as the preferred first-line treatment for patients with asymptomatic brain metastasis not amenable to surgery or SRS, irrespective of BRAF status, whenever possible",
+   "grade": "Level of evidence 3, grade of recommendation A"
+  },
+  {
+   "text": "Physical examination has proven to be an effective procedure for early recurrence detection and should be performed in all melanoma patients during follow-up",
+   "grade": "Level of evidence 2, grade of recommendation A"
+  },
+  {
+   "text": "Total body photography, sequential digital dermatoscopy imaging, and reflectance confocal microscopy, must be helpful in patients with a high number of moles or presence of clinical atypical nevi",
+   "grade": "Level of evidence 3, grade of recommendation A"
+  },
+  {
+   "text": "For stage I–IIA melanomas, the frequency of physical exams should be, at least, annually, life-long, but it depends on the risk factors of each patient",
+   "grade": "Level of evidence 3, grade of recommendation A"
+  },
+  {
+   "text": "For patients with stage IIB–IV melanomas, physical examinations should be performed every 3–6 months during the first 2 years, and then every 3–6 months for 3 years, and after 5 years, they could be done annually",
+   "grade": "Level of evidence 3, grade of recommendation A"
+  },
+  {
+   "text": "In patients with stage IIC–III melanomas, lymph-node sonography of regional areas must be performed regularly, and it should be performed every 4 months during the first 2 years, and every 6 months during the next 3 years, especially in patients with positive sentinel lymph nodes without lymph-node dissection",
+   "grade": "Grade of recommendation A; level of evidence 1"
+  },
+  {
+   "text": "Some studies in IIC–III melanoma patients have demonstrated that an extensive follow-up including CT body scan and brain MRI detects almost 50%, and 8% of recurrences, so imaging follow up every 3 months is recommended",
+   "grade": "Grade of recommendation B; level of evidence 3"
+  },
+  {
+   "text": "Routine follow-up with PET–CT is not recommended, although some studies have demonstrated a higher sensitivity for detecting distant metastases in the extremities",
+   "grade": "Grade of recommendation C; level of evidence 4"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "pmid": "43249628",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13915580/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend vaccination with the influenza vaccine for adult SOTrs"
+  },
+  {
+   "text": "We suggest vaccination with the high-dose influenza vaccine (over the standard-dose vaccine) for adult SOTrs"
+  },
+  {
+   "text": "We suggest vaccination with the adjuvanted influenza vaccine (over nonadjuvanted vaccination) for adult SOTrs"
+  },
+  {
+   "text": "We recommend vaccination with a pneumococcal vaccine for adult SOTrs"
+  },
+  {
+   "text": "We recommend vaccination with a PCV (over PPV) for adult SOTrs; PPV can be used if PCV is not available"
+  },
+  {
+   "text": "We suggest against double-dose pneumococcal vaccination for adult SOTrs"
+  },
+  {
+   "text": "We suggest administering a booster dose of a higher-valency PCV for adult SOTrs who have already been vaccinated before transplantation"
+  },
+  {
+   "text": "We recommend SARS-CoV-2 vaccine for adult SOTrs, using an mRNA vaccine"
+  },
+  {
+   "text": "We suggest vaccination with one of the RSV vaccines for all adult SOTrs aged 50 years and above"
+  },
+  {
+   "text": "We recommend vaccination with diphtheria toxoid vaccine for adult SOTrs"
+  },
+  {
+   "text": "We recommend primary HBV vaccination for all adult SOTrs who have not been vaccinated before transplantation"
+  },
+  {
+   "text": "We recommend vaccination with the HPV vaccine for adult SOTrs, with an upper age limit in line with national recommendations"
+  },
+  {
+   "text": "We recommend administering two doses of the quadrivalent conjugate meningococcal vaccine (ACYW-135) 8–12 weeks apart for all adult SOTrs up to the age of 24 years"
+  },
+  {
+   "text": "We suggest administering two doses of the quadrivalent conjugate meningococcal vaccine (ACYW-135) 8–12 weeks apart for adult SOTrs who plan to travel to high-risk areas"
+  },
+  {
+   "text": "We recommend administering two doses of the quadrivalent conjugate meningococcal vaccine (ACYW-135) 8–12 weeks apart for adult SOTrs with a risk factor for Neisseria meningitidis infection (e.g., splenectomy, complement inhibitors or deficiency, or being part of a community experiencing a serogroup A, C, Y, or W-135 outbreak)"
+  },
+  {
+   "text": "We suggest administering the monovalent meningococcal serotype B (MenB) vaccine for adult SOTrs with a risk factor for Neisseria meningitidis infection (e.g., splenectomy, complement inhibitors or deficiency, or being part of a community experiencing a serogroup B outbreak)"
+  },
+  {
+   "text": "We recommend administering a booster dose of IPV in adult SOTrs who completed primary vaccination and are residing in, or travelling to, regions with poliovirus circulation"
+  },
+  {
+   "text": "We recommend administering a booster dose of a tetanus toxoid–containing vaccine every 10 years in adult SOTrs"
+  },
+  {
+   "text": "We recommend against vaccination with the Bacille Calmette-Guérin (BCG) vaccine for adult SOTrs"
+  },
+  {
+   "text": "We suggest primary post-transplant MMR vaccination with two doses for carefully selected adult liver and kidney SOTrs with low levels of immunosuppression in case they have not received pretransplant vaccination and never had measles, based on the epidemiological situation"
+  },
+  {
+   "text": "We recommend against primary post-transplant MMR vaccination in nonimmune adult SOTrs of other solid organ transplants and in liver/kidney transplant recipients on high levels of immunosuppression because of the possible risk of vaccine-associated disease and lack of evidence of seroprotection"
+  },
+  {
+   "text": "We recommend against post-transplant varicella vaccination in adult SOTrs"
+  },
+  {
+   "text": "We recommend vaccination with the recombinant HZ vaccine (two doses, 2 months apart) for adult SOTrs"
+  },
+  {
+   "text": "We recommend against vaccination with the live HZ vaccine in adult SOTrs"
+  },
+  {
+   "text": "We suggest vaccination with a nonlive cholera vaccine for adult SOTrs who are at particular risk of exposure; e.g., living in or travelling to regions with significant cholera incidence"
+  },
+  {
+   "text": "We suggest vaccination with the inactivated Japanese encephalitis vaccine for adult SOTrs if a risk of exposure is anticipated"
+  },
+  {
+   "text": "We suggest vaccination against mpox with the modified vaccinia Ankara (MVA) vaccine for adult SOTrs who are at risk of mpox infection"
+  },
+  {
+   "text": "We suggest vaccination with the inactivated tick-borne encephalitis (TBE) vaccine for adult SOTrs if a risk of exposure is anticipated"
+  },
+  {
+   "text": "We suggest vaccination with the polysaccharide typhoid vaccine for adult SOTrs who are travelling to typhoid fever-endemic regions"
+  },
+  {
+   "text": "We recommend against vaccination with the yellow fever vaccine for adult SOTrs"
+  },
+  {
+   "text": "No recommendation can be made regarding vaccination with a booster dose of influenza vaccine during the same influenza season (over a single standard dose) for adult SOTrs because of low certainty of evidence",
+   "grade": "no recommendation, low certainty of evidence"
+  },
+  {
+   "text": "We suggest administering a dose of a PCV (compared with no booster dose) for adult SOTrs who have already been vaccinated before transplantation."
+  },
+  {
+   "text": "Because of the high risk of lower respiratory tract disease owing to RSV infection in adult lung transplant recipients, RSV vaccination can be considered regardless of age",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "One Td-booster after transplantation should be administered if no Td-booster was given pretransplant",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "No recommendation can be made regarding administration of the Hib vaccine for adult SOTrs because of inconclusive evidence",
+   "grade": "no recommendation, low certainty of evidence"
+  },
+  {
+   "text": "2. In adult SOTrs who did not complete the primary HBV vaccination series pretransplant, we suggest administering the next doses of the interrupted series ≥12 months after transplantation",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "3. In adult SOTrs who did not complete the pretransplant primary HBV vaccination series with the AS04-adjuvanted HBV vaccine, we suggest administering a total of four doses of this vaccine, with preferably at least one dose ≥12 months after transplantation",
+   "grade": "conditional recommendation, expert opinion"
+  },
+  {
+   "text": "4. In adult SOTrs who lose protective levels of antibodies after successful pretransplant or post-transplant vaccination, we suggest administering one booster dose of the AS04-adjuvanted recombinant HBV vaccine or a single 40 µg booster dose of alum-adjuvanted HBV vaccine",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "5. In adult SOTrs who are nonresponders to pretransplant HBV vaccination, we suggest administering at least one booster dose of the AS04-adjuvanted HBV vaccine or a 40 µg booster dose of the alum-adjuvanted vaccine",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "6. In adult SOTrs who are nonresponders to primary post-transplant HBV vaccination, we suggest administering at least one additional dose of the AS04-adjuvanted recombinant HBV vaccine or a 40 µg dose of the recombinant HBV vaccine",
+   "grade": "conditional recommendation, expert opinion"
+  },
+  {
+   "text": "HBV vaccines from different manufacturers are considered interchangeable; a vaccine series can be completed with a different HBV vaccine",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Repeated boosters are advised for pretransplant vaccinated SOTrs undertaking a longer residence in countries with active circulation of poliovirus, either wild-type or circulating vaccine-derived virus",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "We recommend against vaccination with the BCG vaccine for adult SOTrs",
+   "grade": "strong recommendation against, low certainty of evidence"
+  },
+  {
+   "text": "We suggest primary post-transplant measles-mumps-rubella (MMR) vaccination with two doses for carefully selected adult liver and kidney SOTrs with low levels of immunosuppression in case they have not received pretransplant vaccination and never had measles, based on the epidemiological situation",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "No recommendation can be made for a post-transplant MMR booster vaccination in adult SOTrs who have been vaccinated before transplantation but have lost seroprotective antibodies",
+   "grade": "no recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Serological evaluation after primary post-transplant MMR vaccination in eligible liver and kidney transplant recipients is advised after two doses; a third dose may be needed to generate adequate seroprotection levels",
+   "grade": "expert opinion, very low level of evidence"
+  },
+  {
+   "text": "We suggest vaccination with the inactivated TBE vaccine for adult SOTrs if a risk of exposure is anticipated",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In immunocompetent adults, the duration of protective immunity after vaccination with the unconjugated polysaccharide typhoid vaccine is 2–3 years. Although no data are available on waning immunity in SOTrs after administration of this vaccine, the guideline panel advises revaccination of SOTrs in cases of repeated travel to endemic regions after 1 year",
+   "grade": "expert opinion"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "pmid": "30082906",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7096894/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that all patients undergo lymphodepletion if possible (omission of lymphodepletion might need to be considered in patients with lymphopenia)."
+  },
+  {
+   "text": "We recommend that all patients have frequent physical examinations and laboratory monitoring with complete blood counts, comprehensive metabolic panels, coagulation testing, and serum ferritin and C-reactive protein measurements during the post-infusion period associated with a high risk of CRS (as defined in pivotal studies and by emerging data for each product),, (Box 1)."
+  },
+  {
+   "text": "We recommend creation of a flag or banner in the electronic health system to alert care providers of patients who are CAR T cell recipients."
+  },
+  {
+   "text": "We recommend that delirium screening with CAPD or other neurological assessments be performed at least twice per day among admitted patients and at least daily among outpatients during the high-risk period for CRES (the 4 weeks after CAR T cell infusion) (Table 1)."
+  },
+  {
+   "text": "We recommend that recipients of CAR T cell therapy with CNS disease or a history of seizures receive anti-seizure prophylaxis with levetiracetam (10 mg/kg, up to a maximum of 500 mg per dose) every 12 hours for 30 days following infusion (or through the CRES-risk period as described during pivotal studies and with subsequent emerging data),, (Box 1)."
+  },
+  {
+   "text": "We recommend careful assessment of immune reconstitution after lymphodepletion and CAR T cell infusion; the findings should guide decisions regarding antimicrobial prophylaxis and re-vaccination."
+  },
+  {
+   "text": "We recommend that programmes seek immune effector cell (IEC) accreditation by the FACT as a voluntary means of ensuring adherence to quality standards (Table 1)."
+  }
+ ]
+}

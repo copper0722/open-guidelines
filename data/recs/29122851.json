@@ -1,0 +1,81 @@
+{
+ "pmid": "29122851",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5754852/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1: Initial investigation for potential liver disease should include bilirubin, albumin, alanine aminotransferase (ALT), alkaline phosphatase (ALP) and γ-glutamyltransferase (GGT), together with a full blood count if not already performed within the previous 12 months.",
+   "grade": "level 2b, grade B"
+  },
+  {
+   "text": "Research Recommendation 1: Further evidence is required to establish the cost-effectiveness of case finding for non-alcoholic fatty liver disease (NAFLD) in high-risk groups before it can be recommended.",
+   "grade": "level 5, grade D"
+  },
+  {
+   "text": "Recommendation 3: The extent of liver blood test abnormality is not necessarily a guide to clinical significance. This is determined by the specific analyte which is abnormal (outside the reference range) and the clinical context.",
+   "grade": "level 5, grade D"
+  },
+  {
+   "text": "Recommendation 4: Patients with abnormal liver blood tests should be considered for investigation with a liver aetiology screen irrespective of level and duration of abnormality. Abnormal refers to an analyte which is outside the laboratory reference range",
+   "grade": "level 2b, grade B"
+  },
+  {
+   "text": "Recommendation 5: In adults a standard liver aetiology screen should include abdominal ultrasound scan (USS), hepatitis B surface antigen, hepatitis C antibody (with follow-on polymerase chain reaction (PCR) if positive), anti-mitochondrial antibody, anti-smooth muscle antibody, antinuclear antibody, serum immunoglobulins, simultaneous serum ferritin and transferrin saturation.",
+   "grade": "level 2b, grade C"
+  },
+  {
+   "text": "Recommendation 6: In children, ferritin and transferrin saturation may not be indicated, but autoantibody panel should include anti-liver kidney microsomal antibody and coeliac antibodies. Alpha-1-antitrypsin level and caeruloplasmin (age >3 years) should be included, and abnormalities discussed with an appropriate inherited metabolic disease specialist.",
+   "grade": "level 2b, grade C"
+  },
+  {
+   "text": "First-line testing should use either fibrosis-4 (FIB-4) or NAFLD Fibrosis Score (NFS) – see table 3 (level 2b, grade B). Calculation facilities for FIB-4 and NFS should be incorporated in all primary care computer systems. (level 5, grade D)"
+  },
+  {
+   "text": "We recommend that hepatologists at a local level champion this idea and discuss it with commissioners of health to deal with the burden of liver disease in their area."
+  },
+  {
+   "text": "Recommendation 8: Consider referral to alcohol services for all adults with alcohol-related liver disease (ARLD) with evidence of alcohol dependency as defined by an AUDIT score of >19.",
+   "grade": "level 3b, grade C"
+  },
+  {
+   "text": "Recommendation 9: Harmful drinkers should undergo risk stratification with clinical assessment and Fibroscan/ARFI elastography. Adults should be referred to secondary care if there is evidence of advanced liver disease (features of cirrhosis or portal hypertension on imaging or from blood tests) and/or Fibroscan reading is >16 kPa (if available).",
+   "grade": "level 2b, grade B"
+  },
+  {
+   "text": "Recommendation 10: Adults with abnormal liver blood tests, even with a negative extended liver aetiology screen and no risk factors for NAFLD, should be referred/discussed to a gastroenterologist with an interest in liver disease/hepatologist for further evaluation (figure 1).",
+   "grade": "level 4, grade C"
+  },
+  {
+   "text": "Recommendation 1: Initial investigation for potential liver disease should include bilirubin, albumin, ALT, ALP and GGT, together with a full blood count if not already performed within the previous 12 months.",
+   "grade": "level 2b, grade B"
+  },
+  {
+   "text": "Research Recommendation 1: Further evidence is required to establish the cost-effectiveness of case finding for NAFLD in high-risk groups before it can be recommended.",
+   "grade": "level 5, grade D"
+  },
+  {
+   "text": "Recommendation 5: In adults a standard liver aetiology screen should include abdominal USS, hepatitis B surface antigen, hepatitis C antibody (with follow-on polymerase chain reaction if positive), anti-mitochondrial antibody, anti-smooth muscle antibody, antinuclear antibody, serum immunoglobulins, simultaneous serum ferritin and transferrin saturation.",
+   "grade": "level 2b, grade C"
+  },
+  {
+   "text": "Alpha-1-antitrypsin level and caeruloplasmin (age >3 years) should be included, and abnormalities discussed with an appropriate inherited metabolic disease specialist.",
+   "grade": "level 2b, grade C"
+  },
+  {
+   "text": "First-line testing should use either FIB-4 or NAFLD Fibrosis Score – see table 3 (level 2b, grade B). Calculation facilities for FIB-4 and NFS should be incorporated in all primary care computer systems. (level 5, grade D)"
+  },
+  {
+   "text": "We recommend that hepatologists at a local level champion this idea and discuss it with commissioners of health to deal with the burden of liver disease in their area figures 1 and 2."
+  },
+  {
+   "text": "Recommendation 8: Consider referral to alcohol services for all adults with ARLD with evidence of alcohol dependency as defined by an AUDIT score of >19.",
+   "grade": "level 3b, grade C"
+  },
+  {
+   "text": "Adults should be referred to secondary care if there is evidence of advanced liver disease (features of cirrhosis or portal hypertension on imaging or from blood tests) and/or Fibroscan reading is >16 kPa (if available).",
+   "grade": "level 2b, grade B"
+  }
+ ]
+}

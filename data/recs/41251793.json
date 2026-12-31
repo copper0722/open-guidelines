@@ -1,0 +1,45 @@
+{
+ "pmid": "41251793",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009053/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The major sources of sodium are processed and ultra-processed foods through the use of added salt and sodium-containing additives",
+   "grade": "grade B, moderate"
+  },
+  {
+   "text": "We suggest using a diet recall of a typical 24-h period or a food frequency questionnaire to identify the main dietary sources of sodium",
+   "grade": "grade C, weak"
+  },
+  {
+   "text": "We suggest using a 3-day prospective diet diary for an in-depth analysis of sodium intake",
+   "grade": "grade C, weak"
+  },
+  {
+   "text": "We do not recommend the routine measurement of serum sodium or urinary sodium to estimate the sodium intake or sodium balance in children with kidney diseases",
+   "grade": "grade C, weak"
+  },
+  {
+   "text": "Medications can be a significant source of sodium",
+   "grade": "ungraded"
+  },
+  {
+   "text": "4.7 In patients with a high energy requirement and/or a poor appetite, higher sodium foods may be permitted on an individual basis, and with careful monitoring of their fluid status and blood pressure",
+   "grade": "grade D, weak"
+  },
+  {
+   "text": "Educate the family to reduce sodium intake from early childhood to avoid developing a taste preference for higher sodium foods",
+   "grade": "grade C, moderate"
+  },
+  {
+   "text": "Consider reducing sodium intake from non-dietary sources, including medications and the dialysis prescription, to avoid nutritional compromise",
+   "grade": "grade C, moderate"
+  },
+  {
+   "text": "Avoid salt substitutes in children with impaired kidney function",
+   "grade": "grade B, moderate"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "pmid": "30916199",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6424031/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Therefore, all patients with a prolonged QT interval should receive beta-blockers, although protection is incomplete for patients with LQTS2 and 3",
+   "grade": "class I intervention"
+  },
+  {
+   "text": "Recommendations about competitive sports in this disease are quite restrictive: athletes with symptomatic or asymptomatic CPVT should not participate in competitive sports",
+   "grade": "except class IA"
+  },
+  {
+   "text": "Asymptomatic athletes with severe aortic stenosis (stage C) should not participate in competitive sports, except for those with low static and dynamic components",
+   "grade": "class IA"
+  },
+  {
+   "text": "Athletes with significant mitral stenosis should not participate in competitive sports, with the possible exception of sports with low static and dynamic components",
+   "grade": "class IA"
+  },
+  {
+   "text": "Athletes with mitral regurgitation and significant LV dilation (LVDD ≥ 65 mm or ≥ 35.3 mm/m [men] or ≥ 40 mm/m [women]), pulmonary hypertension and LV ejection fraction < 60% or LVSD > 40 mm should not participate in any competitive sport, with the possible exception of low static and dynamic component sports",
+   "grade": "class IA"
+  }
+ ]
+}

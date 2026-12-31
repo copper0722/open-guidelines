@@ -1,0 +1,240 @@
+{
+ "pmid": "31154395",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6691863/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "There are multiple causes of cholangiopathy. We recommend that cholestatic liver biochemistry with typical cholangiographic features in the absence of other identifiable causes of secondary sclerosing cholangitis is usually sufficient for a diagnosis of PSC",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that MRCP should be the principal imaging modality for the investigation of suspected PSC. ERCP should be reserved for patients with biliary strictures requiring tissue acquisition (eg, cytological brushings) or where therapeutic intervention is indicated",
+   "grade": "strength of recommendation: STRONG; quality of evidence: HIGH"
+  },
+  {
+   "text": "We recommend that liver biopsy is normally reserved for possible small duct PSC, assessment of suspected possible overlap variants or instances where the diagnosis is unclear",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend risk stratification based on non-invasive assessment. Clinical scores are an emerging theme but no single method can be recommended at present to predict individual patient prognosis. Given the unpredictable disease course and the serious nature of the complications of PSC, patients should receive lifelong follow-up",
+   "grade": "strength of recommendation: STRONG; quality of evidence: VERY LOW"
+  },
+  {
+   "text": "We recommend that ursodeoxycholic acid (UDCA) is not used for the routine treatment of newly diagnosed PSC (strength of recommendation: STRONG; quality of evidence: GOOD). For patients already established on UDCA therapy, there may be evidence of harm in patients taking high dose UDCA 28–30 mg/kg/day (strength of recommendation: WEAK; quality of evidence: LOW)."
+  },
+  {
+   "text": "We recommend that UDCA is not used for the prevention of colorectal cancer or cholangiocarcinoma",
+   "grade": "strength of recommendation: STRONG; quality of evidence: HIGH"
+  },
+  {
+   "text": "We recommend that corticosteroids and immunosuppressants are not indicated for the treatment of classic PSC (strength of recommendation: STRONG; quality of evidence: HIGH). In those patients with additional features of autoimmune hepatitis (AIH) or IgG4-related sclerosing cholangitis (IgG4-SC), corticosteroids may be indicated (strength of recommendation: STRONG; quality of evidence: MODERATE)."
+  },
+  {
+   "text": "We recommend that endoscopic screening for oesophageal varices should be done in line with international guidelines where there is evidence of cirrhosis and/or portal hypertension",
+   "grade": "strength of recommendation: STRONG; quality of evidence: HIGH"
+  },
+  {
+   "text": "We recommend that colitis should be sought in all patients with PSC using colonoscopy and colonic biopsies",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that patients with suspected PSC undergoing ERCP should receive prophylactic antibiotics",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that non-invasive investigations such as MRCP, dynamic liver MRI and/or contrast CT should be performed in patients who have new or changing symptoms or evolving abnormalities in laboratory investigations",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that patients with PSC should ordinarily not undergo ERCP until there has been expert multidisciplinary assessment to justify endoscopic intervention",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that in patients undergoing ERCP for dominant strictures, pathological sampling of suspicious strictures is mandatory",
+   "grade": "strength of recommendation: STRONG; quality of evidence: STRONG"
+  },
+  {
+   "text": "We recommend that in patients undergoing ERCP for dominant strictures, biliary dilatation is preferred to the insertion of biliary stents",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We suggest that provision of care should involve a partnership between patients, primary care and hospital-led specialty medicine with consideration made with regard to patient risk assessment, symptom burden and how local services are configured",
+   "grade": "strength of recommendation: WEAK; quality of evidence: LOW"
+  },
+  {
+   "text": "We recommend that patients with symptomatic, evolving or complex disease should be referred for expert multidisciplinary assessment. Patients with early, stable disease can be managed in general clinics",
+   "grade": "strength of recommendation: STRONG; quality of evidence: LOW"
+  },
+  {
+   "text": "We suggest that patients with PSC meeting inclusion criteria should be offered referral to a centre participating in clinical trials",
+   "grade": "strength of recommendation: WEAK; quality of evidence: LOW"
+  },
+  {
+   "text": "PSC is a well-recognised indication for liver transplantation. We recommend that eligibility and referral should be assessed in line with the national guidelines",
+   "grade": "strength of recommendation: STRONG; quality of evidence: HIGH"
+  },
+  {
+   "text": "We recommend that all patients with PSC should have a risk assessment for osteoporosis. Once osteoporosis is detected, treatment and follow-up should be in accordance with national guidelines",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "Poor nutrition and fat-soluble vitamin deficiency are relatively common in advanced PSC and we suggest that clinicians should have a low threshold for empirical replacement",
+   "grade": "strength of recommendation: WEAK; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that in patients with fatigue, alternative causes should be actively sought and treated",
+   "grade": "strength of recommendation: STRONG; quality of evidence: LOW"
+  },
+  {
+   "text": "We suggest that cholestyramine (or similar) is first-line medical treatment for pruritus. Rifampicin and naltrexone are second-line treatments",
+   "grade": "strength of recommendation: WEAK; quality of evidence: LOW"
+  },
+  {
+   "text": "We suggest that an elevated CA19.9 may support a diagnosis of suspected cholangiocarcinoma but has a low diagnostic accuracy. Routine measurement of serum CA19.9 is not recommended for surveillance for cholangiocarcinoma in PSC",
+   "grade": "strength of recommendation: WEAK; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that where cholangiocarcinoma is suspected, contrast-enhanced, cross-sectional imaging remains the initial preferred investigation for diagnosis and staging (strength of recommendation: STRONG; quality of evidence: HIGH). Confirmatory diagnosis relies on histology with the approach to tissue sampling guided by MDM review. Options include ERCP-guided biliary brush cytology/fluorescence in situ hybridisation (FISH)/endobiliary biopsy/cholangioscopy/endoscopic ultrasound (EUS)-guided biopsy and/or percutaneous biopsy (strength of recommendation: STRONG; quality of evidence: HIGH)."
+  },
+  {
+   "text": "We suggest that an annual ultrasound scan of the gallbladder should be performed in patients with PSC. If polyps are identified, treatment should be directed by specialist hepatopancreaticobiliary (HPB) MDM",
+   "grade": "strength of recommendation: WEAK; quality of evidence: LOW"
+  },
+  {
+   "text": "We recommend that patients with PSC who have coexistent colonic inflammatory bowel disease (IBD) should have annual colonoscopic surveillance from the time of diagnosis of colitis in line with the British Society of Gastroenterology (BSG) guidelines (strength of recommendation: STRONG; quality of evidence: HIGH). We suggest that those without IBD may benefit from less frequent 5-year colonoscopy or earlier in the advent of new symptoms (strength of recommendation: WEAK; quality of evidence: VERY LOW)."
+  },
+  {
+   "text": "We suggest that in the presence of cirrhosis, hepatocellular carcinoma surveillance should be carried out in accordance with international guidelines",
+   "grade": "strength of recommendation: WEAK; quality of evidence: LOW"
+  },
+  {
+   "text": "We recommend that because pregnancy in cirrhotic patients carries a higher risk of maternal and fetal complications, patients should have preconception counselling and specialist monitoring",
+   "grade": "strength of recommendation: STRONG; quality of evidence: LOW"
+  },
+  {
+   "text": "We recommend that patients with PSC should be encouraged to participate in patient support groups",
+   "grade": "strength of recommendation: STRONG; quality of evidence: VERY LOW"
+  },
+  {
+   "text": "We recommend that elevated serum IgG4 levels support the diagnosis of clinically suspected IgG4-related disease (IgG4-RD) but cannot be relied on for making a definite diagnosis, or distinguishing IgG4-SC from PSC",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that in patients with suspected IgG4-SC, attempts should be made to obtain a confirmatory histological diagnosis",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that other organ involvement (in particular, pancreatic manifestations of IgG4-RD) may provide important information to distinguish IgG4-SC from PSC",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that IgG4-SC should be diagnosed according to the recommendations of the international consensus guidelines",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that patients with active IgG4–SC should be given corticosteroids as first-line treatment",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that all patients with IgG4-SC, including those with multiorgan involvement in IgG4-RD, should be considered for continued immunosuppressive therapy",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We recommend that patients with complex IgG4-SC and those with suspected malignancy should be referred to a specialist MDM for review",
+   "grade": "strength of recommendation: STRONG; quality of evidence: LOW"
+  },
+  {
+   "text": "We recommend that cholestatic liver biochemistry with typical cholangiographic features in the absence of other identifiable causes of secondary sclerosing cholangitis is usually sufficient for a diagnosis of PSC",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "Recommendation 2: We recommend that MRCP should be the principal imaging modality for the investigation of suspected PSC."
+  },
+  {
+   "text": "ERCP should be reserved for patients with biliary strictures requiring tissue acquisition (eg, cytological brushings) or where therapeutic intervention is indicated",
+   "grade": "strength of recommendation: STRONG; quality of evidence: HIGH"
+  },
+  {
+   "text": "We recommend management of PSC with additional features of AIH according to the EASL guidelines on the management of AIH."
+  },
+  {
+   "text": "Recommendation 4: We recommend risk stratification based on non-invasive assessment."
+  },
+  {
+   "text": "Given the unpredictable disease course and the serious nature of the complications of PSC, patients should receive lifelong follow-up",
+   "grade": "strength of recommendation: STRONG; quality of evidence: VERY LOW"
+  },
+  {
+   "text": "Recommendation 5: We recommend that UDCA is not used for the routine treatment of newly diagnosed PSC",
+   "grade": "strength of recommendation: STRONG; quality of evidence: GOOD"
+  },
+  {
+   "text": "For patients already established on UDCA therapy, there may be evidence of harm in patients taking high dose UDCA 28–30 mg/kg/day",
+   "grade": "strength of recommendation: WEAK; quality of evidence: LOW"
+  },
+  {
+   "text": "Recommendation 7: We recommend that corticosteroids and immunosuppressants are not indicated for the treatment of classic PSC",
+   "grade": "strength of recommendation: STRONG; quality of evidence: HIGH"
+  },
+  {
+   "text": "In those patients with additional features of AIH or IgG4-SC, corticosteroids may be indicated",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "We suggest that care provision should involve a partnership between patients, primary care and hospital-led specialty medicine."
+  },
+  {
+   "text": "Recommendation 16: We recommend that patients with symptomatic, evolving or complex disease should be referred for expert multidisciplinary assessment."
+  },
+  {
+   "text": "Patients with early, stable disease can be managed in general clinics",
+   "grade": "strength of recommendation: STRONG; quality of evidence: LOW"
+  },
+  {
+   "text": "We recommend that eligibility and referral should be assessed in line with the national guidelines",
+   "grade": "strength of recommendation: STRONG; quality of evidence: HIGH"
+  },
+  {
+   "text": "Recommendation 19: We recommend that all patients with PSC should have a risk assessment for osteoporosis."
+  },
+  {
+   "text": "Once osteoporosis is detected, treatment and follow-up should be in accordance with national guidelines",
+   "grade": "strength of recommendation: STRONG; quality of evidence: MODERATE"
+  },
+  {
+   "text": "Recommendation 22: We suggest that cholestyramine (or similar) is first-line medical treatment for pruritus."
+  },
+  {
+   "text": "Recommendation 23: We suggest that an elevated CA19.9 may support a diagnosis of suspected cholangiocarcinoma but has a low diagnostic accuracy."
+  },
+  {
+   "text": "Routine measurement of serum CA19.9 is not recommended for surveillance for cholangiocarcinoma in PSC",
+   "grade": "strength of recommendation: WEAK; quality of evidence: MODERATE"
+  },
+  {
+   "text": "Recommendation 25: We recommend that where cholangiocarcinoma is suspected, contrast-enhanced, cross-sectional imaging remains the initial preferred investigation for diagnosis and staging",
+   "grade": "strength of recommendation: STRONG; quality of evidence: HIGH"
+  },
+  {
+   "text": "Recommendation 26: We suggest that an annual ultrasound scan of the gallbladder should be performed in patients with PSC."
+  },
+  {
+   "text": "If polyps are identified, treatment should be directed by specialist HPB MDM",
+   "grade": "strength of recommendation: WEAK; quality of evidence: LOW"
+  },
+  {
+   "text": "Recommendation 27: We recommend that patients with PSC who have coexistent colonic IBD should have annual colonoscopic surveillance from the time of diagnosis of colitis in line with the BSG guidelines",
+   "grade": "strength of recommendation: STRONG; quality of evidence: HIGH"
+  },
+  {
+   "text": "We suggest that those without IBD may benefit from less frequent 5-year colonoscopy or earlier in the advent of new symptoms",
+   "grade": "strength of recommendation: WEAK; quality of evidence: VERY LOW"
+  },
+  {
+   "text": "Recommendation 28: We suggest that in the presence of cirrhosis, HCC surveillance should be carried out in accordance with international guidelines",
+   "grade": "strength of recommendation: WEAK; quality of evidence: LOW"
+  }
+ ]
+}

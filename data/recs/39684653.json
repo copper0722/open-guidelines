@@ -1,0 +1,157 @@
+{
+ "pmid": "39684653",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641270/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend using sodium–glucose co-transporter type 2 inhibitor (SGLT2i) in chronic kidney disease (CKD) patients with type 2 diabetes mellitus (T2D) or semaglutide to prevent or slow down the progression of CKD beyond the antihyperglycemic properties of these drugs",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend using SGLT2i, which has proven efficacy in CKD patients with T2D: empagliflozin, dapagliflozin, and canagliflozin",
+   "grade": "1A"
+  },
+  {
+   "text": "All mentioned drugs may be continued in patients with eGFR below respective thresholds until dialysis or renal transplantation, if tolerated, for renal and cardiovascular benefits",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend adding SGLT2i or semaglutide to renin–angiotensin system inhibitor (RASi) (angiotensin II receptor blocker—ARB or angiotensin-converting enzyme inhibitor—ACEi) as the first-line nephroprotective agent whenever possible, especially in patients with proteinuria or urinary albumin/creatinine ratio ≥ 30 mg/g",
+   "grade": "1A"
+  },
+  {
+   "text": "Two- or three-drug regimens (metformin, SGLT2i, and/or GLP1RA) may be applied as an initial treatment or at any time during T2D with CKD",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Patients should be carefully monitored to detect possible side effects of these drugs (with particular attention paid to hypoglycemia)",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest discontinuing pioglitazone in CKD patients with T2D, experiencing hip fracture during treatment, or with painless hematuria until bladder cancer is excluded."
+  },
+  {
+   "text": "We recommend linagliptin, which is only minimally excreted in the urine (less than 10 percent), as a drug of first choice due to the lack of need to adjust its dose to eGFR."
+  },
+  {
+   "text": "We suggest that patients with CKD and T2D with hypertension should be treated to the same target office blood pressure (BP) as other patients with hypertension, i.e., to 130–139/70–79 mmHg and perhaps lower (120–129/70–79 mmHg) if tolerated",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "We suggest BP measurements in both the recumbent/sitting and standing positions to identify patients with orthostatic hypotension and, consequently, to individualize target office BP in patients with orthostatic hypotension",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Antihypertensive drugs should be started in most CKD patients with T2D and hypertension without unnecessary delay, together with lifestyle modifications",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "We recommend using renin–angiotensin system inhibitors (RASi) (angiotensin receptor blockers—ARB or angiotensin-converting enzyme inhibitors—ACEI) as first-line antihypertensive therapy in hypertensive patients with CKD and T2D",
+   "grade": "1B"
+  },
+  {
+   "text": "A combined antihypertensive therapy should be used in most hypertensive patients with CKD and T2D",
+   "grade": "1A"
+  },
+  {
+   "text": "We suggest adding dihydropyridine calcium channel blocker (CCB) and/or a thiazide-like or thiazide diuretic to RASi",
+   "grade": "1B"
+  },
+  {
+   "text": "In patients with eGFR > 30 mL/min/1.73 m², all thiazide-like or thiazide diuretics might be used; in patients with eGFR ≤ 30 mL/min/1.73 m², chlorthalidone should be preferably used",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest monitoring serum sodium and potassium concentrations in patients treated with diuretics",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "In CKD patients with T2D, resistant hypertension, and no tendency towards hyperkalemia (i.e., current serum potassium concentration ≤ 4.5 mmol/L and lack of clinically meaningful, symptomatic hyperkaliemia incident in the past), we suggest using steroidal mineralocorticoid antagonist (MRA)—spironolactone",
+   "grade": "2B"
+  },
+  {
+   "text": "In case of hyperkalemia with serum potassium concentration > 5.5 mmol/L after initiating ARB or ACEI and/or spironolactone or finerenone or following their dose increases, we suggest dose reduction or discontinuation of these agents, further monitoring of serum potassium concentration, and a possible resumption of ARB or ACEI and/or spironolactone or finerenone treatment at a lower dose with subsequent dose increase to maximum tolerated in combination with the measures mentioned above to lower serum potassium concentration",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "In CKD patients with T2D and resistant hypertension with a tendency to hyperkaliemia (i.e., serum potassium concentration > 4.5 mmol/L or clinically meaningful, symptomatic hyperkaliemia incident in the past) or other contraindications to spironolactone, other antihypertensive drugs should be added to achieve target office BP: doxazosin, central α1-receptor agonists, β-adrenergic antagonists (in patients with no competing indications, nebivolol, bisoprolol or carvedilol should be preferred) and loop diuretics",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "We recommend using a RASi (ARB or ACEi) (if not contraindicated) in patients with CKD and T2D with proteinuria or urinary albumin/creatinine ratio ≥ 300 mg/g [1A] or urinary albumin/creatinine ratio ≥ 30 mg/g [2C], and we suggest using a RASi (if not contraindicated) in CKD and T2D patients with urinary albumin/creatinine ratio < 30 mg/g [expert opinion]."
+  },
+  {
+   "text": "We also recommend using RASi (ARB or ACEi) in patients with T2D and moderately increased albuminuria, i.e., urinary albumin/creatinine ratio ≥ 30 mg/g."
+  },
+  {
+   "text": "ARB should be considered as the preferred therapeutic option [1A], and ACEi may be used in the case of ARB intolerance [2C]."
+  },
+  {
+   "text": "We recommend using losartan and irbesartan as preferred nephroprotective agents [1A], but it is possible to use other ARBs [2D]."
+  },
+  {
+   "text": "We recommend using ARBs, whose beneficial effects on renal outcomes have been proven, i.e., irbesartan and losartan."
+  },
+  {
+   "text": "We recommend using ARB or ACEi in maximally tolerated doses (according to individual tolerance and summaries of product characteristics with possible reduction accordingly with eGFR decline)",
+   "grade": "2C"
+  },
+  {
+   "text": "Doses of ARB or ACEi should be carefully up-titrated with their tolerance monitoring",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "We recommend continuing ARB or ACEi also in advanced CKD (patients with eGFR < 30 mL/min/1.73 m²) and T2D",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend reducing the dose or preferably temporarily only, discontinuing ARB or ACEi in symptomatic hypotension or, despite medical treatment, uncontrolled hyperkalemia (see also Statement 3.6)",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "We suggest that ARB or ACEi for nephroprotection should be accompanied by dietary salt intake restriction",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest measuring serum creatinine and potassium concentrations within 7–14 days after initiating ARB or ACEi therapy and increasing the dose of ARB or ACEi",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "For patients with an increase of 30% and more of baseline, we suggest discontinuing ARB or ACEi and evaluating the causes of serum creatinine concentration increase (including diagnostic procedures to detect renal artery stenosis)",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "We recommend not using a combination of ARB and ACEi",
+   "grade": "1A"
+  },
+  {
+   "text": "We recommend using a combination of ARB or ACEi with non-steroidal MRA—finerenone in CKD patients with T2D and with eGFR ≥ 25 mL/min/1.73 m², serum potassium concentration ≤ 4.8 mmol/L, and urinary albumin/creatinine ratio ≥ 30 mg/g",
+   "grade": "1A"
+  },
+  {
+   "text": "Such treatment should be carried out with frequent monitoring of serum potassium concentration",
+   "grade": "2D"
+  },
+  {
+   "text": "Concomitant use of spironolactone and non-steroidal MRA—finerenone is contraindicated",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "In patients already treated with finerenone with resistant hypertension, we suggest replacing finerenone with spironolactone",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "We recommend measuring venous serum or blood bicarbonate concentration [HCO3⁻] in all CKD patients with T2D."
+  },
+  {
+   "text": "Metabolic acidosis should be diagnosed when the venous serum or blood [HCO3⁻] is lower than 22 mmol/L",
+   "grade": "2B"
+  },
+  {
+   "text": "We suggest the administration of sodium bicarbonate in CKD patients with TD2 and metabolic acidosis to prevent CKD progression to achieve venous serum or venous blood [HCO3⁻] in the range of 24–28 mmol/L",
+   "grade": "2B"
+  }
+ ]
+}

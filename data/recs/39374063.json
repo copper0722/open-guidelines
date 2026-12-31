@@ -1,0 +1,37 @@
+{
+ "pmid": "39374063",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11773994/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Methods should be used that directly demonstrate HSV in swabs taken from the base of the anogenital lesion or the rectal mucosa in the case of proctitis. MSM presenting with proctitis should have a rectal swab taken for the detection of HSV",
+   "grade": "1B"
+  },
+  {
+   "text": "Virus typing to differentiate between HSV-1 and HSV-2 should be obtained in all patients with newly diagnosed genital herpes",
+   "grade": "1B"
+  },
+  {
+   "text": "Alternatively, clinical samples with low antibody indexes can be retested using a different assay, ideally with a higher specificity,",
+   "grade": "2B"
+  },
+  {
+   "text": "Local epidemiological data and patient demographic characteristics should guide testing and result interpretation",
+   "grade": "2B"
+  },
+  {
+   "text": "Patients who are still distressed by the diagnosis after a year should be considered for more intensive counselling interventions",
+   "grade": "2D"
+  },
+  {
+   "text": "The efficacy of suppressive antiviral therapy in people living with HIV may be less than in HIV-negative people. It is recommended that intermittent cessation of suppressive antiviral therapy for genital herpes should occur, especially in those in whom there is also sustained HIV viral suppression and rising CD4 cell counts. In some people living with HIV with less frequent outbreaks of genital herpes, episodic treatment may be substituted. In others, where the pre-treatment pattern of recurrences resumes, suppressive treatment may need to restart",
+   "grade": "2D"
+  },
+  {
+   "text": "If these options do not adequately control disease then the first option should be to double the dose. If control is still not achieved, then famciclovir 500 mg orally twice a day can be tried",
+   "grade": "2C"
+  }
+ ]
+}

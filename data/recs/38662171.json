@@ -1,0 +1,77 @@
+{
+ "pmid": "38662171",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11467015/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Certain findings, such as the presence of heterogeneity, increased perfusion, restricted diffusion, and widespread contrast enhancement, suggest the presence of a higher-grade component and a guided biopsy should be considered when complete resection is not feasible",
+   "grade": "Level IV-B"
+  },
+  {
+   "text": "In contrast with G3 gliomas (formerly called anaplastic gliomas), G2 gliomas must not present anaplasia or mitotic activity",
+   "grade": "Level IV-B"
+  },
+  {
+   "text": "LGG should be evaluated using the most recent WHO Classification of Tumors of the Central Nervous System published in 2021",
+   "grade": "Level IV-A"
+  },
+  {
+   "text": "It is important to identify patients who may benefit from postoperative therapy, considering specific clinicopathological factors related to the high risk of recurrence.",
+   "grade": "Level I-A"
+  },
+  {
+   "text": "The biopsy can be stereotactic or open, although frameless neuro-navigated biopsy is an option to be considered",
+   "grade": "Level IV-B"
+  },
+  {
+   "text": "The administered dose should be between 45 and 54 Gy, except for very high-risk tumors, such as IDH wild type, which may require doses of up to 60 Gy",
+   "grade": "Level I-B"
+  },
+  {
+   "text": "Second surgery should always be considered in recurrent low-grade glioma patients whose lesions are resectable",
+   "grade": "Level IV-C"
+  },
+  {
+   "text": "Adjuvant treatment should be contemplated in subjects who have not previously received it",
+   "grade": "Level II-C"
+  },
+  {
+   "text": "For patients resistant to both temozolomide and nitrosurea-based treatments such as lomustine of PCV, there is limited evidence of benefit with either bevacizumab or conventional chemotherapy regimens, and participation in clinical trials should be encouraged wherever possible",
+   "grade": "Level III–V"
+  },
+  {
+   "text": "Molecular profiling using NGS can help identify potential clinical trial options and should be offered especially as encouraging preliminary activity has been reported in clinical trials with IDH inhibitors in the refractory setting, FGFR inhibitors, panRAF inhibitors and NTRK inhibitors in patients with grade 2 gliomas",
+   "grade": "Level II-B"
+  },
+  {
+   "text": "In selected cases, if the new lesion is outside the target of the previous RT or the recurrence is small, it can be pondered",
+   "grade": "Level V-C"
+  },
+  {
+   "text": "If possible, every brain tumor follow-up protocol should include the same technique to reduce variability in imaging interpretation",
+   "grade": "Level III-C"
+  },
+  {
+   "text": "The National Comprehensive Cancer Network (NCCN) establishes that an MRI should be obtained for grade 2 gliomas every 3–6 months for 5 years, and then at least every 6 months or as clinically indicated",
+   "grade": "Level II-A"
+  },
+  {
+   "text": "In those patients treated only with surgery or those who received RT or CT alone, an MRI should be performed as often as every 3–4 months until tumor progression",
+   "grade": "Level II-B"
+  },
+  {
+   "text": "Therefore, the recommended follow-up is every 3–4 months after the first relapse",
+   "grade": "Level II-B"
+  },
+  {
+   "text": "However, in patients with IDHmut, repeating MRI in 12–16 weeks is also reasonable, inasmuch as longer intervals may be required to understand the nature of changes",
+   "grade": "Level III-B"
+  },
+  {
+   "text": "For individuals who experience clinical changes (seizures, higher corticosteroid dosage, or clinical suspicion of tumor progression), an unscheduled MRI should be performed",
+   "grade": "Level III-B"
+  }
+ ]
+}

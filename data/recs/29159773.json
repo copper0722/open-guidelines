@@ -1,0 +1,157 @@
+{
+ "pmid": "29159773",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5882649/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "(1) Periodic follow-up is recommended for LSIL",
+   "grade": "Grade A"
+  },
+  {
+   "text": "(2) Wide local excision, simple vulvectomy, or laser vaporization may be considered, depending on the case, or laser vaporization may be combined with either of the first two for HSIL or dVIN",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(1) Radical vulvectomy is recommended in cases where the focus of disease is localized to the vulva or perineum when the diameter of the tumor is >2 cm and the stromal invasion is >1 mm deep",
+   "grade": "Grade B"
+  },
+  {
+   "text": "(2) Resection of vulvar tumors and inguinal lymph nodes through separate incisions is recommended",
+   "grade": "Grade B"
+  },
+  {
+   "text": "(1) Wide local excision is recommended in cases where the diameter of the tumor is ≤2 cm and the stromal invasion is ≤1 mm deep",
+   "grade": "Grade B"
+  },
+  {
+   "text": "(2) Radical local excision can be considered with an excision margin of 2 cm in cases where the diameter of the tumor is ≤2 cm but the stromal invasion is >1 mm deep; or the diameter of the tumor is >2 cm but the lesion is localized laterally to the vulva or to the perineum",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(1) Pelvic exenteration is considered if there is no apparent lymph node metastasis and complete excision is anticipated",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(2) Preoperative CCRT or chemotherapy is also considered in order to avoid QOL decline associated with pelvic exenteration",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(1) Inguinal lymphadenectomy can be omitted in cases where the tumor is ≤2 cm in diameter and the depth of the stromal invasion is ≤1 mm",
+   "grade": "Grade B"
+  },
+  {
+   "text": "(3) Ipsilateral lymphadenectomy alone can be considered in cases of a tumor located laterally in which the tumor is ≤2 cm in diameter",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(4) Postoperative radiation therapy for the groin and pelvis is recommended in cases that are positive for metastasis in the inguinal lymph nodes, where radical vulvectomy and inguinal lymphadenectomy have been conducted",
+   "grade": "Grade B"
+  },
+  {
+   "text": "(5) It is recommended at a minimum that the enlarged lymph nodes be resected if possible, to conduct a histological examination for possible metastasis",
+   "grade": "Grade B"
+  },
+  {
+   "text": "In view of the current status of experience in the procedure in Japan, this action should be considered as an experimental approach",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(1) Postoperative irradiation of the primary site may be considered if the excision margin is <8 mm, or advanced vascular space invasion is confirmed",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(2) Postoperative irradiation of the groin and pelvis is recommended, if two or more metastases or extracapsular invasion of lymph node metastasis is confirmed in the inguinal lymph nodes",
+   "grade": "Grade B"
+  },
+  {
+   "text": "(3) Omission of postoperative irradiation may be considered, when one metastasis alone of the inguinal lymph nodes has occurred without extracapsular invasion",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(4) Definitive radiation therapy may be considered in inoperable cases",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(5) Preoperative irradiation may be considered as a means of preserving the function of adjacent organs in locally advanced cases",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(6) Concurrent chemotherapy with a single platinum-based drug or combination of this drug may be considered",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(1) Preoperative chemotherapy may be considered for locally advanced cases",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(2) Systemic chemotherapy may be considered for cases of progression or recurrence of distant metastasis",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(1) Re-excision is considered for postoperative localized recurrence",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(2) CCRT is considered for local recurrence unresectable or infiltrating adjacent organs, if unirradiated",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(3) Systemic chemotherapy is considered for recurrences in the pelvis, with distant metastasis or with multiple lesions",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(4) Best supportive care (BSC) is considered if no other effective treatments are left",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Laser vaporization may be considered for more conservative therapy",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(3) Loop electrosurgical excision procedure (LEEP) is not recommended due to the risk of injury to the urinary bladder or rectum",
+   "grade": "Grade D"
+  },
+  {
+   "text": "(1) Brachytherapy may be performed alone or in combination with external beam irradiation for stage I vaginal cancer with tumor thickness of ≤5 mm",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(2) External beam irradiation may be performed in combination with brachytherapy or alone for stage I vaginal cancer with tumor thickness >5 mm, or for vaginal cancer in stages II to IVA",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(1) Surgical therapy may be considered in clinical stages I and II if the tumor is located in the upper third of the vagina",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(3) Pelvic exenteration may also be considered in clinical stage IVA disease",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(1) Wide local excision with sufficient excision margin is recommended for intraepithelial lesions unaccompanied by invasive carcinomas",
+   "grade": "Grade B"
+  },
+  {
+   "text": "(2) A mapping biopsy may be considered for lesions without a clear gross boundary",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(3) Surgery following the practice for ordinary invasive vulvar cancer is recommended for lesions accompanied by invasive carcinomas",
+   "grade": "Grade B"
+  },
+  {
+   "text": "(4) Radiation therapy may be considered in inoperable cases, or in cases of recurrence",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "(1) Excision of the primary lesion is recommended if distant metastasis is not confirmed.",
+   "grade": "Grade B"
+  },
+  {
+   "text": "(2) SLN biopsy with cooperation of dermatologists may be useful for determining the disease stage",
+   "grade": "Grade C1"
+  }
+ ]
+}

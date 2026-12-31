@@ -1,0 +1,69 @@
+{
+ "pmid": "38447639",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11317816/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In critically ill adult patients (excluding patients with thermal injuries and ARDS), intravenous albumin is not suggested for first-line volume replacement or to increase serum albumin levels",
+   "grade": "Conditional Recommendation, Moderate Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In critically ill adult patients with thermal injuries or ARDS, intravenous albumin is not suggested for volume replacement or to increase serum albumin level",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In critically ill adult patients, intravenous albumin in conjunction with diuretics is not suggested for removal of extravascular fluid",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In pediatric patients with infection and hypoperfusion, intravenous albumin is not recommended to reduce mortality",
+   "grade": "Strong Recommendation, Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In preterm neonates (≤ 36 weeks) with low serum albumin levels and respiratory distress, intravenous albumin is not suggested to improve respiratory function",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In preterm neonates (≤ 32 weeks or ≤ 1,500 g) with or without hypoperfusion, intravenous albumin is not suggested for volume replacement",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In patients undergoing kidney replacement therapy, intravenous albumin is not suggested for prevention or treatment of intradialytic hypotension or for improving ultrafiltration",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In adult patients undergoing cardiovascular surgery, intravenous albumin is not suggested for priming the cardiovascular bypass circuit or volume replacement",
+   "grade": "Conditional Recommendation, Moderate Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In pediatric patients undergoing cardiovascular surgery, intravenous albumin is not suggested for priming the cardiovascular bypass circuit or volume replacement",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In patients with cirrhosis and ascites undergoing large-volume paracentesis (> 5L), intravenous albumin is suggested to prevent paracentesis-induced circulatory dysfunction",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In patients with cirrhosis and spontaneous bacterial peritonitis, intravenous albumin is suggested to reduce mortality",
+   "grade": "Conditional Recommendation, Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In patients with cirrhosis and extraperitoneal infections, intravenous albumin is not suggested to reduce mortality or kidney failure",
+   "grade": "Conditional Recommendation, Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In hospitalized patients with decompensated cirrhosis with hypoalbuminemia (< 30 g/L), repeated intravenous albumin to increase albumin levelsto> 30 g/L is not suggested to reduce infection, kidney dysfunction,or death",
+   "grade": "Conditional Recommendation, Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "In outpatients with cirrhosis and uncomplicated ascites despite diuretic therapy, intravenous albumin is not routinely suggested to reduce complications associated with cirrhosis",
+   "grade": "Conditional Recommendation, Low Certainty of Evidence of Effect"
+  },
+  {
+   "text": "The Surviving Sepsis Campaign guidelines published in 2021 recommend albumin in addition to crystalloids when patients require large volumes of crystalloids",
+   "grade": "Weak Recommendation, Moderate-Quality Evidence"
+  }
+ ]
+}

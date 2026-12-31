@@ -1,0 +1,125 @@
+{
+ "pmid": "33303485",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733213/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "All patients should be screened for breathlessness routinely at all inpatient and outpatient clinical encounters",
+   "grade": "III, B*"
+  },
+  {
+   "text": "Routine screening for breathlessness should include a unidimensional scale of choice and activities that patients have stopped or reduced because of breathlessness",
+   "grade": "III, B*"
+  },
+  {
+   "text": "Patients identified as having chronic breathlessness should have a fuller assessment which includes potential causes, pattern and severity of breathlessness, distress due to breathlessness and functional impairment",
+   "grade": "IV, B*"
+  },
+  {
+   "text": "For patients with episodic breathlessness, clinicians should ask about the intensity, frequency, duration and impact of these episodes along with potential triggers",
+   "grade": "IV, B*"
+  },
+  {
+   "text": "Clinicians should identify and treat any potentially reversible condition(s) contributing to breathlessness",
+   "grade": "II, A*"
+  },
+  {
+   "text": "Consider use of a hand-held fan directed to the face and inform patients of the potential mechanisms and benefit. This may be useful alone in people without hypoxaemia, or as an adjunct to those requiring oxygen supplementation for hypoxaemia",
+   "grade": "II, B"
+  },
+  {
+   "text": "Advise patients on relevant breathing retraining techniques and/or refer to specialist services such as a physiotherapist",
+   "grade": "II, B"
+  },
+  {
+   "text": "Consider a trial of a mobility aid to assess possible impact on breathing during ambulation and functional activities",
+   "grade": "II, B"
+  },
+  {
+   "text": "Consider a therapeutic trial of acupressure or acupuncture according to patient preference",
+   "grade": "II, C"
+  },
+  {
+   "text": "In opioid-naïve patients, a starting daily dose of scheduled morphine 10–30 mg over 24 hours can be used, with individual titration depending on the patient’s symptoms",
+   "grade": "II, B"
+  },
+  {
+   "text": "In opioid-tolerant patients, an increase in the baseline dose of opioid by 25%–50% may be considered",
+   "grade": "V, C"
+  },
+  {
+   "text": "In opioid-tolerant patients with severe exertional breathlessness associated with defined triggering situations leading to significant functional impairment and/or distress despite standard treatments, consider prophylactic use of opioids prior to the episodes. Patients should use prophylactic doses sparingly (e.g. ≤2×/day) and only with close monitoring given that the long-term safety risk is not known",
+   "grade": "II, C"
+  },
+  {
+   "text": "All patients starting opioids should be offered prophylaxis for constipation with laxatives and, as needed, antiemetics",
+   "grade": "I, A"
+  },
+  {
+   "text": "Patients on opioids for breathlessness should be educated on safe opioid use and monitored longitudinally with various risk mitigation strategies",
+   "grade": "III, A*"
+  },
+  {
+   "text": "Because of significant risk of sedation and delirium, benzodiazepines should not be used for breathlessness as first-line pharmacological therapy",
+   "grade": "III, D"
+  },
+  {
+   "text": "Benzodiazepines may be used with caution in patients with cancer for the relief of breathlessness with associated anxiety if opioids are not effective",
+   "grade": "V, C"
+  },
+  {
+   "text": "In the last days of life, benzodiazepines may be considered for palliative sedation in patients with refractory breathlessness despite other treatments",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Corticosteroids may be considered for palliation of cancer-related breathlessness refractory to other treatments",
+   "grade": "II, C"
+  },
+  {
+   "text": "Palliative oxygen is not recommended in patients with resting SpO2 ≥90%",
+   "grade": "II, D"
+  },
+  {
+   "text": "High-flow oxygen therapy may be considered in selected patients for treatment of breathlessness, especially if they have hypoxaemic respiratory failure",
+   "grade": "II, B"
+  },
+  {
+   "text": "A therapeutic trial for NIV can be considered in patients with cancer with severe chronic breathlessness, especially in patients with acute hypercapnic respiratory failure",
+   "grade": "II, B"
+  },
+  {
+   "text": "Sertraline is not recommended for chronic breathlessness",
+   "grade": "II, D"
+  },
+  {
+   "text": "The use of other antidepressants for breathlessness should only be limited to the clinical trials context at this time",
+   "grade": "V, C"
+  },
+  {
+   "text": "The use of cannabinoids for chronic breathlessness is not recommended given the insufficient evidence and potential adverse event profile",
+   "grade": "IV, D"
+  },
+  {
+   "text": "Patients with cancer with chronic breathlessness should be referred to specialist multimodal breathlessness services if available",
+   "grade": "I, A"
+  },
+  {
+   "text": "Timely referral to palliative care services should be considered in centres in which holistic breathlessness services are not available",
+   "grade": "II, B"
+  },
+  {
+   "text": "The oncology team should routinely assess the psychological status, information needs, and support network for carer(s) of breathless individuals with cancer",
+   "grade": "III, B*"
+  },
+  {
+   "text": "A properly implemented caregiver needs-assessment tool may be helpful",
+   "grade": "II, B"
+  },
+  {
+   "text": "Consider making referrals to specialist breathlessness services for patients suffering from breathlessness and their carers",
+   "grade": "I, A"
+  }
+ ]
+}

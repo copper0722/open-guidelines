@@ -1,0 +1,117 @@
+{
+ "pmid": "37129716",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10425520/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Abdomen–pelvis contrast-enhanced computerized tomography (CT) scan with image acquisitions of the arterial and portal phases is indicated for evaluating tumor extension",
+   "grade": "III, A"
+  },
+  {
+   "text": "It is strongly recommended to perform the mutational analysis, in either localized or metastatic lesions, when medical treatment is indicated, as these analyses provide prognostic and predictive information for response to approved tyrosine kinase inhibitors (TKIs)",
+   "grade": "II, A"
+  },
+  {
+   "text": "Thus, routine determination of KIT/PDGFRA genotype is not recommended in imatinib-resistant GIST patients given the heterogeneity of resistance mutations",
+   "grade": "II, D"
+  },
+  {
+   "text": "Likewise, there are no current validated data supporting the use of circulating tumor DNA to take clinical decisions, although it can be assessed with investigational purposes",
+   "grade": "III, C"
+  },
+  {
+   "text": "Abdomen–pelvis contrast-enhanced CT-scan with image acquisitions of the arterial and portal phases is indicated for evaluating tumor extension",
+   "grade": "III, A"
+  },
+  {
+   "text": "A core needle biopsy is recommended for the initial diagnosis",
+   "grade": "III, A"
+  },
+  {
+   "text": "It is strongly recommended to perform the mutational analysis in all GIST cases requiring medical treatment",
+   "grade": "II, A"
+  },
+  {
+   "text": "Performing a biopsy in imatinib-resistant GIST patients with the only objective of the determination of KIT/PDGFRA genotype is not recommended",
+   "grade": "II, D"
+  },
+  {
+   "text": "There are no validated data supporting the use of circulating tumor DNA for clinical purposes",
+   "grade": "III, C"
+  },
+  {
+   "text": "We recommend using the latter as it has been the basis for the indication of adjuvant imatinib in all contemporary clinical trials (Table 2)",
+   "grade": "I, A"
+  },
+  {
+   "text": "Molecular testing for KIT and PDGFRA is mandatory if adjuvant treatment is indicated",
+   "grade": "II, A"
+  },
+  {
+   "text": "However, no data support this practice in the adjuvant setting and the only available retrospective series suggests that the use of 400 mg daily already provides benefit in this molecular subset",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Patients with imatinib-resistant mutations, such as PDGFRA D842V, should not receive adjuvant treatment",
+   "grade": "II, E"
+  },
+  {
+   "text": "Neoadjuvant treatment can be considered in imatinib-sensitive GIST patients",
+   "grade": "II, B"
+  },
+  {
+   "text": "Use of the NIH modified risk criteria to determine the risk of relapse for the indication of adjuvant imatinib",
+   "grade": "I, A"
+  },
+  {
+   "text": "Clinicians might consider the use of adjuvant imatinib in intermediate-risk patients with KIT exon 11 mutations involving the codons 557 and/or 558",
+   "grade": "III, B"
+  },
+  {
+   "text": "Neoadjuvant imatinib can be considered in certain cases with high volume, need of a function-sparing surgery, or risk of bleeding",
+   "grade": "II, B"
+  },
+  {
+   "text": "On the one hand, it can be indicated as a debulking procedure during imatinib response to reduce the number of resistant clones and delay tumor progression",
+   "grade": "IV, C"
+  },
+  {
+   "text": "On the other hand, surgery can be also considered in the case of unifocal progression",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Nonetheless, these patients are metastatic, and therefore, it is important to avoid mutilating procedures, which in turn may leave some room for these alternative procedures discussed on an individual basis by multidisciplinary teams in sarcoma-expert centers",
+   "grade": "IV, D"
+  },
+  {
+   "text": "Tumor genotyping before starting imatinib therapy is highly recommended, as it predicts outcomes and guides treatment decisions",
+   "grade": "II, A"
+  },
+  {
+   "text": "Imatinib treatment should be continued indefinitely until disease progression or drug intolerance",
+   "grade": "I, A"
+  },
+  {
+   "text": "However, scattered data suggest that multikinase inhibitors with anti-VEGFR function, such as sunitinib and regorafenib, are effective in these patients",
+   "grade": "III, B"
+  },
+  {
+   "text": "Surgery in metastatic disease can be considered on an individual basis within a multidisciplinary tumor board",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Continuous dose of sunitinib 37.5 mg once daily can be considered given its better tolerance",
+   "grade": "III, B"
+  },
+  {
+   "text": "Avapritinib 300 mg daily is recommended for the treatment of GIST patients with the PDGFRA D842V, regardless the line of treatment",
+   "grade": "III, A"
+  },
+  {
+   "text": "Follow-up recommendations are based on expert opinions and are tailored to the risk of relapse, which depend on tumor localization, size, mitosis, and tumor rupture for localized and resected GIST",
+   "grade": "IV, C"
+  }
+ ]
+}

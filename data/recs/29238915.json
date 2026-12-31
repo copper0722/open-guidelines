@@ -1,0 +1,48 @@
+{
+ "pmid": "29238915",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5785608/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Molecular screening for LS should be performed in women with Amsterdam or Bethesda criteria and women with EC before 50 years",
+   "grade": "II, A"
+  },
+  {
+   "text": "Prophylactic surgery with hysterectomy and bilateral salpingo-oophorectomy should be offered in women with LS mutations who have completed childbearing",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Routine screening of asymptomatic women at average or increased risk of EC is not recommended",
+   "grade": "II, A"
+  },
+  {
+   "text": "Annual endometrial sampling [II, A], TVUS with endometrial aspiration and serum CA 125 are usually recommended to be performed every year [IV, B]."
+  },
+  {
+   "text": "In intermediate and high-risk group, LND is recommended to guide surgical staging and adjuvant therapy",
+   "grade": "II, C"
+  },
+  {
+   "text": "In non-endometrioid early stages, complete staging and maximal surgical debulking is recommended",
+   "grade": "IV, A"
+  },
+  {
+   "text": "A complete staging with maximal surgical debulking is recommended in patients with good performance status and resectable tumor",
+   "grade": "III, B"
+  },
+  {
+   "text": "Palliative surgery could be considered in patients with good performance status and metastasic disease",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Fertility preservation could be offered in reproductive age patients with low-risk EC, but there is no standard option",
+   "grade": "V, A"
+  },
+  {
+   "text": "Endocrine therapy is recommended as a therapeutic alternative for those patients with G1–2 tumors, hormone receptor positive and no rapid progressive disease",
+   "grade": "IV, A"
+  }
+ ]
+}

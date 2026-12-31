@@ -1,0 +1,84 @@
+{
+ "pmid": "39215938",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11466906/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "If PET/CT is not available, chest and abdominal CT can be used instead",
+   "grade": "II, B"
+  },
+  {
+   "text": "Cystoscopy and proctoscopy are only recommended if bladder or rectal invasion is suspected",
+   "grade": "IV, D"
+  },
+  {
+   "text": "Therefore, PALN dissection may be considered to reduce the risk of undetected occult metastases when imaging shows no PALN involvement",
+   "grade": "II, B"
+  },
+  {
+   "text": "T1a1 disease: conization with negative margins should be considered [IV, C]. Sentinel lymph node (SLN) biopsy is worth considering in LVSI-positive cases [IV, B]."
+  },
+  {
+   "text": "T1a2 disease: conization with clear margins or a simple hysterectomy (HT) is deemed sufficient [IV, B]. While SLN biopsy can be contemplated for LVSI-negative patients, it is recommended for those with LVSI-positive cases [IV, B]."
+  },
+  {
+   "text": "For patients diagnosed with stage IB1, IB2, or IIA1, surgery stands as the most suitable choice [I, A]. The initial surgical step should involve LN staging [IV, A]. SLN mapping and any suspicious nodes should be removed intraoperatively [III, A]."
+  },
+  {
+   "text": "If any LN involvement is detected intraoperatively, refrain from further surgical procedures, opting instead for definitive concurrent chemoradiotherapy (CRT) [III, A]. In these cases, consider para-aortic lymph node dissection (PALND) for staging purposes [IV, C]."
+  },
+  {
+   "text": "If both sides reveal negative SLN in pelvic level I, LN dissection can be confined to level I",
+   "grade": "IV, B"
+  },
+  {
+   "text": "When SLN is not detected on either side, LN dissection should include the usual areas: obturator fossa, external iliac regions, common iliac regions, and presacral region",
+   "grade": "III, A"
+  },
+  {
+   "text": "Based on the LACC trial findings, laparotomy remains the recommended approach for radical parametrectomy procedures due to the higher risk of relapse associated with minimally invasive surgery (MIS)",
+   "grade": "I, A"
+  },
+  {
+   "text": "When surgery is not feasible, consider definitive CRT and brachytherapy (BT)",
+   "grade": "IV, B"
+  },
+  {
+   "text": "In T1a1/T1a2/T1b1 tumors both conization and simple trachelectomy can be recommended, regardless of LVSI presence [IV, B], while in T1b1, radical trachelectomy remains an option [IV, B] but is strongly advised in LVSI-positive cases [III, B]."
+  },
+  {
+   "text": "LN staging is recommended following the principles of early-stage management.",
+   "grade": "III, B"
+  },
+  {
+   "text": "Pelvic exenteration is recommended for central pelvic recurrence where there is no involvement of the pelvic sidewall, extrapelvic nodes, or peritoneal disease",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Reirradiation for central recurrences could be considered in selected cases. This must be performed only in specialized centers",
+   "grade": "IV, C"
+  },
+  {
+   "text": "In patients with pelvic sidewall involvement, extended pelvic surgery can be considered in specialized centers",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Patients who are not candidates for extensive surgery should be treated with systemic chemotherapy",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Cisplatin/paclitaxel is less toxic than cisplatin/topotecan and is considered the regimen of choice",
+   "grade": "II, B"
+  },
+  {
+   "text": "Platinum-based ChT combined with pembrolizumab is recommended for medically fit patients with recurrent/metastatic PD-L1 positive CC, assessed as CPS of 1 or more",
+   "grade": "I, A"
+  },
+  {
+   "text": "The addition of bevacizumab is recommended when the risk of significant gastrointestinal/genitourinary fistula has been carefully assessed and discussed with the patient",
+   "grade": "I, A"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "pmid": "39519457",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547346/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In contrast, according to the 2020 recommendations of the Swiss Pediatric Oncology Group (SPOG), SF values as low as <10 µg/L justify the diagnosis of ID in most age groups, whereas the 2019 standards published by the American Academy of Pediatrics (AAP) define this value as <7 µg/L",
+   "grade": "although the AAP recommendations for children aged 0–3 years set this level at 10–12 µg/L"
+  },
+  {
+   "text": "Delayed (>120–180 s) umbilical cord clamping should be used in all newborns",
+   "grade": "1A"
+  },
+  {
+   "text": "No indication for widespread iron supplementation in healthy breastfed infants and young children with normal birth weights. However, prophylactic iron supplementation may be recommended in neonates and infants born prematurely and at high risk of ID/IDA, if a low intake of iron-rich complementary foods is observed",
+   "grade": "1B"
+  },
+  {
+   "text": "Infants who are artificially fed up to 6 months of age should be given appropriate iron-fortified infant formulas with an iron content of 4–8 mg/L",
+   "grade": "2C"
+  },
+  {
+   "text": "Newborns and infants with low birth weights (2000–2500 g) should receive iron preparations at a dose of 2 mg/kg BW/day, starting at 2–6 weeks of age, until 6 months of age, regardless of whether they are pre-term or full-term newborns/infants",
+   "grade": "1B"
+  },
+  {
+   "text": "Newborns and infants with a birth weight of <2000 g should receive iron preparations at a dose of 2–3 mg/kg BW, according to the ESPGHAN guidelines for enteral nutrition in preterm infants",
+   "grade": "1B"
+  },
+  {
+   "text": "Follow-on formulas should be enriched with iron; there is insufficient evidence to determine the optimal iron concentration in follow-on formulas",
+   "grade": "2B"
+  },
+  {
+   "text": "From 6 months of age, all infants and young children should be given iron-rich solid foods, including meat products and/or iron-fortified foods",
+   "grade": "1C"
+  },
+  {
+   "text": "Unmodified cow’s milk should not be given before the age of 12 months, and in older children, its intake should be limited to <500 mL per day",
+   "grade": "1A"
+  },
+  {
+   "text": "Intermittent iron administration (at a total weekly dose of 50–100 mg) is recommended for girls with heavy/prolonged menstrual bleeding and a history of at least two episodes of ID/IDA requiring iron treatment. Similar treatment applies to children and adolescents permanently at risk of developing ID/IDA due to adherence to a low heme iron diet, practicing competitive sports, obesity, etc., with a history of at least two episodes of ID/IDA requiring iron treatment. In view of the low quality of evidence, the optimal dosage and duration of prophylactic supplementation cannot be determined",
+   "grade": "2B"
+  }
+ ]
+}

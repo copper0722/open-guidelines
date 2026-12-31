@@ -1,0 +1,221 @@
+{
+ "pmid": "31278206",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6709778/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend H. pylori eradication to reduce the risk of gastric adenocarcinoma development in patients who have GA",
+   "grade": "evidence level: high quality; grade of recommendation: high; level of agreement: 100%"
+  },
+  {
+   "text": "We suggest that H. pylori eradication may be of some benefit to reduce the risk of developing gastric adenocarcinoma in those who already have H. pylori-associated GIM, dysplasia or cancer",
+   "grade": "evidence level: high quality; grade of recommendation: weak; level of agreement: 100%"
+  },
+  {
+   "text": "We do not recommend the use of biomarkers as a screening tool in areas with a low incidence of gastric adenocarcinoma, such as the UK",
+   "grade": "evidence level: low quality; grade of recommendation: weak; level of agreement: 93%"
+  },
+  {
+   "text": "We recommend that patients at higher risk for gastric adenocarcinoma, including GA and GIM, should undergo a full systematic endoscopy protocol of the stomach with clear photographic documentation of gastric regions and pathology. We suggest a minimum examination time of 7 min",
+   "grade": "evidence level: moderate quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "GAand GIM may be detectable by white light endoscopy (WLE); however, the accuracy is poor. Therefore, we do not recommend establishing a diagnosis or risk stratification using WLE alone",
+   "grade": "evidence level: moderate quality; grade of recommendation: strong; level of agreement: 93%"
+  },
+  {
+   "text": "We recommend image-enhanced endoscopy (IEE) as the best imaging modality to accurately detect and risk-stratify GA and GIM",
+   "grade": "evidence level: moderate quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that endoscopic appearances on WLE suggestive of GA or GIM require escalation to high-resolution IEE and, where available, magnification endoscopy",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that the location and extent of GA and GIM should be clearly documented with photographic evidence. Endoscopic grading should be documented as distal gastric (affecting antrum or incisura—low risk) or proximal gastric (affecting the corpus with or without the antrum and incisura—high risk)",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 93%"
+  },
+  {
+   "text": "We recommend that endoscopic appearances on WLE of gastric dysplasia and early gastric cancer (differences in colour, loss of vascularity, slight elevation or depression, nodularity, thickening, and abnormal convergence or flattening of folds) require escalation to IEE and, where available, magnification endoscopy",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend IEE as the best imaging modality to accurately diagnose and stage gastric dysplasia and early gastric cancer",
+   "grade": "evidence level: moderate quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that patients with image-enhanced features of CAG should undergo biopsies for confirmation of endoscopic diagnosis; biopsies are directed at mucosal sites within Sydney protocol areas where enhanced imaging discloses GIM. Biopsy samples should be collected in separate containers and labelled as either ‘directed' or ‘random’ to corroborate endoscopic staging assessment",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 93%"
+  },
+  {
+   "text": "We suggest that a baseline endoscopy with biopsies should be considered in individuals aged ≥50 years, with laboratory evidence of pernicious anaemia, defined by vitamin B12 deficiency and either positive gastric parietal cell or intrinsic factor antibodies. As GA affects the corpus in pernicious anaemia, biopsies should be taken from the greater and lesser curves",
+   "grade": "evidence level: low quality; grade of recommendation: weak; level of agreement: 93%"
+  },
+  {
+   "text": "We recommend endoscopic surveillance every 3 years should be offered to patients diagnosed with extensive GA or GIM, defined as that affecting the antrum and body",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We do not recommend surveillance in patients with GA or GIM limited just to the gastric antrum unless there are additional risk factors, such as a strong family history of gastric cancer or persistent H. pylori infection, then we suggest 3-yearly surveillance",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 93%"
+  },
+  {
+   "text": "We recommend that patients with non-visible, low-grade dysplasia (LGD) should undergo a second endoscopy with enhanced imaging and extensive biopsy sampling, followed by a repeat endoscopy within 1 year if no visible neoplasia is detected. If there is persistent, non-visible LGD, endoscopy should be repeated annually thereafter",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that patients with non-visible, high-grade dysplasia (HGD) should undergo an immediate second endoscopy with enhanced imaging and extensive biopsy sampling. We recommend ongoing surveillance at 6-monthly intervals for persistent, non-visible HGD. HGD should be discussed at the regional upper GI cancer multidisciplinary team and referred to a clinician with the appropriate expertise",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that all gastric dysplasia and early gastric adenocarcinoma should be resected en bloc (an endoscopic mucosal resection (EMR) technique can achieve en bloc excision for lesions ≤10 mm in size, but only an endoscopic submucosal dissection (ESD) technique can ensure en bloc excision for lesions >10 mm in size)",
+   "grade": "evidence level: high quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We do not recommend the use of non-steroidal anti-inflammatory drugs (NSAIDs) or cyclo-oxygenase-2 (COX-2) inhibitors to reduce the risk of progression of premalignant lesions of the stomach",
+   "grade": "evidence level: moderate; grade of recommendation: strong; level of agreement 100%"
+  },
+  {
+   "text": "We do not recommend the use of antioxidants as a means to reduce the prevalence of premalignant gastric lesions",
+   "grade": "evidence level: moderate; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We suggest endoscopic screening should be considered in individuals aged ≥50 years with multiple risk factors for gastric adenocarcinoma (male, smokers, pernicious anaemia)—in particular, in those with a first-degree relative with gastric cancer",
+   "grade": "evidence level: low quality; grade of recommendation: weak; level of agreement: 100%"
+  },
+  {
+   "text": "We do not recommend endoscopic screening for gastric adenocarcinoma in the UK population",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that the number of gastric polyps (or estimated number), location of polyps and size of the largest polyp should be clearly documented",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that gastric polyps other than fundic gland polyps (FGPs) should be biopsied for histopathological assessment",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that photographic documentation should be undertaken for all polyps or representative polyps, if numerous",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that if adenomas or hyperplastic polyps are present, the background mucosa should be endoscopically assessed for GA, GIM, H. pylori and synchronous neoplasia",
+   "grade": "evidence level: moderate quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that all adenomas should be resected when clinically appropriate and safe to do so",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that a follow-up gastroscopy should be performed at 12 months after complete endoscopic excision of adenomas, then ongoing surveillance gastroscopy annually thereafter, when appropriate",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 93%"
+  },
+  {
+   "text": "We suggest that hyperplastic polyps >1 cm, pedunculated morphology and those causing symptoms (obstruction, bleeding) should be resected. If present, H. pylori should be eradicated before re-evaluation for endoscopic therapy",
+   "grade": "evidence level: low quality; grade of recommendation: weak; level of agreement: 100%"
+  },
+  {
+   "text": "We suggest that enhanced endoscopic imaging is used to aid characterisation of gastric polyps when there is diagnostic uncertainty following white light examination",
+   "grade": "evidence level: low quality; grade of recommendation: weak; level of agreement: 93%"
+  },
+  {
+   "text": "We do not recommend testing and treating for H. pylori to reduce the incidence of gastric cancer in low-incidence areas such as the UK",
+   "grade": "evidence level: high quality; grade of recommendation: high; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend H. pylori eradication to reduce the risk of gastric adenocarcinoma development in patients who have H. pylori-associated GA",
+   "grade": "evidence level: high quality; grade of recommendation: high; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that patients at higher risk for gastric adenocarcinoma, including GA and GIM, should undergo a full systematic endoscopy protocol of the stomach with clear photographic documentation of gastric regions and pathology."
+  },
+  {
+   "text": "We suggest a minimum examination time of 7 min",
+   "grade": "evidence level: moderate quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that when either GA or GIM is recognised on WLE, a full systematic endoscopic examination of the whole stomach is performed, taking no less than 7 min, with full photographic documentation of antrum, pylorus, incisura, lesser curve, greater curve, fundus and cardia."
+  },
+  {
+   "text": "Therefore, we do not recommend establishing a diagnosis or risk stratification using WLE alone",
+   "grade": "evidence level: moderate quality; grade of recommendation: strong; level of agreement: 93%"
+  },
+  {
+   "text": "We recommend IEE as the best imaging modality to accurately detect and risk-stratify GA and GIM",
+   "grade": "evidence level: moderate quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that the location and extent of GA and GIM should be clearly documented with photographic evidence."
+  },
+  {
+   "text": "Endoscopic grading should be documented as distal gastric (affecting antrum or incisura—low risk) or proximal gastric (affecting the corpus with or without the antrum and incisura—high risk)",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 93%"
+  },
+  {
+   "text": "We recommend that patients with image-enhanced features of CAG should undergo biopsies for confirmation of endoscopic diagnosis; biopsies are directed at mucosal sites within Sydney protocol areas where enhanced imaging discloses GIM."
+  },
+  {
+   "text": "Biopsy samples should be collected in separate containers and labelled as either ‘directed’ or ‘random’ to corroborate endoscopic staging assessment",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 93%"
+  },
+  {
+   "text": "We suggest that a baseline endoscopy with biopsies should be considered in individuals aged ≥50 years, with laboratory evidence of pernicious anaemia, defined by vitamin B12 deficiency and either positive gastric parietal cell or intrinsic factor antibodies."
+  },
+  {
+   "text": "As GA affects the corpus in pernicious anaemia, biopsies should be taken from the greater and lesser curves",
+   "grade": "evidence level: low quality; grade of recommendation: weak; level of agreement: 93%"
+  },
+  {
+   "text": "We recommend that patients with non-visible LGD should undergo an immediate second endoscopy with enhanced imaging and extensive biopsy sampling, followed by a repeat endoscopy within 1 year if no visible neoplasia is detected."
+  },
+  {
+   "text": "If there is persistent, non-visible LGD, endoscopy should be repeated annually thereafter",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that patients with non-visible HGD should undergo an immediate second endoscopy with enhanced imaging and extensive biopsy sampling."
+  },
+  {
+   "text": "We recommend ongoing surveillance at 6-monthly intervals for persistent, non-visible HGD."
+  },
+  {
+   "text": "HGD should be discussed at the regional upper GI cancer MDT and referred to a clinician with the appropriate expertise",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We also suggest, where possible, as with Barrett’s oesophagus surveillance, that endoscopy is undertaken on a dedicated screening list."
+  },
+  {
+   "text": "We suggest surveillance for HGD and LGD only if resection is not possible or appropriate, or if the dysplasia is not visible, or is the preference of the patient."
+  },
+  {
+   "text": "We suggest therefore that a follow-up endoscopy is undertaken 6 months after ESD or EMR of neoplasia, and if no lesions are identified, annually thereafter."
+  },
+  {
+   "text": "We recommend that all gastric dysplasia and early gastric adenocarcinoma should be resected en bloc (an EMR technique can achieve en bloc excision for lesions ≤10 mm in size, but only an ESD technique can ensure en bloc excision for lesions >10 mm in size)",
+   "grade": "evidence level: high quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We suggest that, where possible, all cases considered for resection should be discussed in an MDT with the appropriate expertise, including pathologists and therapeutic endoscopists."
+  },
+  {
+   "text": "We do not recommend the use of NSAIDs or COX-2 inhibitors to reduce the risk of progression of premalignant lesions of the stomach",
+   "grade": "evidence level: moderate; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that the number of gastric polyps (or estimated number), location of polyps and size of largest polyp should be clearly documented",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "We recommend that gastric polyps other than FGPs should be biopsied for histopathological assessment",
+   "grade": "evidence level: low quality; grade of recommendation: strong; level of agreement: 100%"
+  },
+  {
+   "text": "If present, H. pylori should be eradicated before re-evaluation for endoscopic therapy",
+   "grade": "evidence level: low quality; grade of recommendation: weak; level of agreement: 100%"
+  }
+ ]
+}

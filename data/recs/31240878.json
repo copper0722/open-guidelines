@@ -1,0 +1,21 @@
+{
+ "pmid": "31240878",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6660343/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that at least 20 samples and at least three runs be included and performed to evaluate the NGS testing performance parameters, such as accuracy, precision, and limit of detection (LoD), for each type of sample and variant (Fig. 2)."
+  },
+  {
+   "text": "We recommend that 5% VAF, a minimum coverage of 250 reads for each position, and a mean coverage of 500 reads should be the threshold for a gene panel for hematologic malignancies."
+  },
+  {
+   "text": "We recommend that at least three samples be used for each type of variant and triplicates for both within-run and between-run precisions should be arranged during validation design."
+  },
+  {
+   "text": "We recommend a 5% VAF for each type of variant as adequate for the diagnosis of hematologic malignancies; however, 1% VAF should be used for the MRD panel."
+  }
+ ]
+}

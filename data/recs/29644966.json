@@ -1,0 +1,194 @@
+{
+ "pmid": "29644966",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5928844/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend serologic testing with enzyme-linked immunotransfer blot (EITB) as a confirmatory test in patients with suspected NCC (strong, moderate). Enzyme-linked immunosorbent assay (ELISA) tests using crude antigens should be avoided because of poor sensitivity and specificity",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We recommend both a brain magnetic resonance imaging (MRI) and a non-contrast computed tomography (CT) scan for classifying patients with newly diagnosed NCC",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We suggest screening for latent tuberculosis infection in patients likely to require prolonged corticosteroids",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We suggest screening or empiric therapy for Strongyloides stercoralis in patients likely to require prolonged corticosteroids",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend that all patients with NCC undergo a fundoscopic examination before initiation of anthelminthic therapy",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We suggest that patients with NCC who has probably acquired NCC in a non-endemic area have their household members be screened for tapeworm carriage",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend that patients treated with albendazole for more than 14 days be monitored for hepatotoxicity and leucopenia",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "No additional monitoring is needed for patients receiving combination therapy with albendazole and praziquantel beyond that recommended for albendazole monotherapy",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "In the absence of elevated intracranial pressure, we recommend the use of antiparasitic drugs in all patients with VPN",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We recommend albendazole (15 mg/kg/day) combined with praziquantel (50 mg/kg/day) for 10–14 days rather than albendazole monotherapy for patients with more than two viable parenchymal cysticerci",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We suggest retreatment with antiparasitic therapy for parenchymal cystic lesions persisting for 6 months after the end of the initial course of therapy",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend adjunctive corticosteroid therapy begun before antiparasitic drugs rather than no adjunctive therapy in all patients treated with antiparasitic therapy",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We recommend antiepileptic drugs in all NCC patients with seizures",
+   "grade": "strong, low"
+  },
+  {
+   "text": "In patients with few seizures before antiparasitic therapy, resolution of the cystic lesion on imaging studies, and no seizures for 24 consecutive months, we suggest that tapering off and stopping antiepileptic drugs be considered",
+   "grade": "weak, moderate"
+  },
+  {
+   "text": "We suggest that MRI be repeated at least every 6 months until resolution of the cystic component",
+   "grade": "strong, low"
+  },
+  {
+   "text": "We recommend that patients with multiple enhancing lesions and seizures be initially treated with antiepileptic drugs, antiparasitic therapy, and corticosteroids as outlined in the section on viable parenchymal cysticerci",
+   "grade": "weak, moderate"
+  },
+  {
+   "text": "We recommend antiepileptic drugs for all patients with SEL and seizures",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We suggest albendazole therapy rather than no antiparasitic therapy for all patients with SEL",
+   "grade": "weak, moderate"
+  },
+  {
+   "text": "We recommend that patients with SEL treated with antiparasitic drugs should also be treated with corticosteroids initiated before antiparasitic therapy",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We suggest that MRI be repeated at least every 6 months until resolution of cystic lesions for patients with SEL",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We suggest brain MRI in patients with seizures or hydrocephalus and only CPN on CT",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend symptomatic therapy alone instead of antiparasitic drugs in patients with calcified parenchymal lesions",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We suggest that corticosteroids not be routinely used in patients with isolated CPN and perilesional edema",
+   "grade": "weak, low"
+  },
+  {
+   "text": "In patients with refractory epilepsy and CPN, we suggest evaluation for surgical removal of seizure foci",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend MRI with three-dimensional (3D) volumetric sequencing to identify intraventricular and subarachnoid cysticerci in patients with hydrocephalus and suspected NCC",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "In cases in which surgical removal of fourth ventricular cysticerci is possible, we recommend surgical removal rather than medical therapy and/or shunt surgery",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We suggest shunt surgery for hydrocephalus rather than cyst removal when surgical removal is technically difficult",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend corticosteroids to decrease brain edema in the perioperative period (fact, no grade)."
+  },
+  {
+   "text": "We suggest antiparasitic drugs with corticosteroid therapy after shunt insertion to decrease subsequent shunt failure in patients in whom surgical removal of isolated intraventricular cysts is not possible (weak, low) but neither after successful removal of intraventricular cysts",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend that patients with subarachnoid cysts be treated with antiparasitic drugs",
+   "grade": "strong, low"
+  },
+  {
+   "text": "We suggest that antiparasitic therapy be continued until there is radiologic resolution of viable cysticerci on MRI and resolution of other evidence of cysticerci",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend anti-inflammatory therapy (such as high-dose corticosteroids) for SAN initiated before antiparasitic drugs",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We suggest that methotrexate be considered as a steroid-sparing agent in patients requiring prolonged courses of anti-inflammatory therapy",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend that patients with hydrocephalus from SAN be treated with shunt surgery in addition to medical therapy",
+   "grade": "strong, low"
+  },
+  {
+   "text": "We suggest that some patients may benefit from surgical debulking over shunt surgery alone",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend corticosteroid treatment of patients with SN with evidence of spinal cord dysfunction (e.g., paraparesis or incontinence) or as adjunctive therapy along with antiparasitic therapy",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We suggest that both medical (antiparasitic drugs plus anti-inflammatory drugs) and surgical approaches be considered for SN",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We suggest that intraocular cysticerci should be treated with surgical removal rather than with antiparasitic drugs",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We suggest that antihelminthic therapy should be deferred until after pregnancy",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We recommend serologic testing with EITB as a confirmatory test in patients with suspected NCC (strong, moderate). Enzyme-linked immunosorbent assay tests using crude antigens should be avoided because of poor sensitivity and specificity",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We recommend both a brain MRI and a non-contrast CT scan for classifying patients with newly diagnosed NCC",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We suggest screening or empiric therapy for S. stercoralis in patients likely to require prolonged corticosteroids",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We suggest that the patient with NCC, who has probably acquired NCC in a non-endemic area have their household members be screened for tapeworm carriage",
+   "grade": "weak, low"
+  },
+  {
+   "text": "We suggest that the choice of antiepileptic drugs be guided by local availability, cost, drug interactions, and side effects."
+  },
+  {
+   "text": "We recommend MRI with 3D volumetric sequencing to identify intraventricular and subarachnoid cysticerci in patients with hydrocephalus and suspected NCC",
+   "grade": "strong, moderate"
+  },
+  {
+   "text": "We recommend that patients with subarachnoid cysts should be treated with antiparasitic drugs",
+   "grade": "strong, low"
+  },
+  {
+   "text": "Our expert panel suggests that the duration of therapy should be individualized."
+  }
+ ]
+}

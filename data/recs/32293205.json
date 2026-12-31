@@ -1,0 +1,69 @@
+{
+ "pmid": "32293205",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7159433/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For patients with suspected sarcoidosis and mediastinal and/or hilar lymphadenopathy for whom it has been determined that tissue sampling is necessary, we suggest endobronchial ultrasound (EBUS)-guided lymph node sampling, rather than mediastinoscopy, as the initial mediastinal and/or hilar lymph node sampling procedure",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with sarcoidosis who do not have ocular symptoms, we suggest a baseline eye examination to screen for ocular sarcoidosis",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with sarcoidosis who have neither renal symptoms nor established renal sarcoidosis, we suggest baseline serum creatinine testing to screen for renal sarcoidosis",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with sarcoidosis who have neither hepatic symptoms nor established hepatic sarcoidosis, we suggest baseline serum alkaline phosphatase testing to screen for hepatic sarcoidosis",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with sarcoidosis who do not have symptoms or signs of hypercalcemia, we recommend baseline serum calcium testing to screen for abnormal calcium metabolism",
+   "grade": "strong recommendation, very low-quality evidence"
+  },
+  {
+   "text": "If assessment of vitamin D metabolism is deemed necessary in a patient with sarcoidosis, such as to determine if vitamin D replacement is indicated, we suggest measuring both 25- and 1,25-OH vitamin D levels before vitamin D replacement",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "We suggest that patients with sarcoidosis undergo baseline complete blood cell count testing to screen for hematological abnormalities",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with extracardiac sarcoidosis who do not have cardiac symptoms or signs, we suggest performing baseline ECG to screen for possible cardiac involvement",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with extracardiac sarcoidosis and suspected cardiac involvement, we suggest cardiac magnetic resonance imaging (MRI), rather than positron emission tomography (PET) or TTE, to obtain both diagnostic and prognostic information",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with extracardiac sarcoidosis and suspected cardiac involvement who are being managed in a setting in which cardiac MRI is not available, we suggest dedicated PET, rather than TTE, to obtain diagnostic and prognostic information",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with sarcoidosis in whom PH is suspected and a transthoracic echocardiogram is suggestive of PH, we suggest right heart catheterization to definitively confirm or exclude PH",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with suspected sarcoidosis and mediastinal and/or hilar lymphadenopathy for whom it has been determined that tissue sampling is necessary, we suggest EBUS-guided lymph node sampling, rather than mediastinoscopy, as the initial mediastinal and/or hilar lymph node sampling procedure",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with extracardiac sarcoidosis and suspected cardiac involvement, we suggest cardiac MRI, rather than cPET or TTE, to obtain both diagnostic and prognostic information",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with extracardiac sarcoidosis and suspected cardiac involvement who are being managed in a setting in which cardiac MRI is not available, or when CMR results are inconclusive, we suggest dedicated cPET, rather than a TTE, to obtain diagnostic and prognostic information",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "For patients with sarcoidosis in whom PH is suspected and a transthoracic echocardiogram is suggestive of PH, we suggest right heart catheterization to definitively confirm or exclude SAPH",
+   "grade": "conditional recommendation, very low-quality evidence"
+  }
+ ]
+}

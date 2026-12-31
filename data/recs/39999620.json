@@ -1,0 +1,75 @@
+{
+ "pmid": "39999620",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11903820/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "12) It is recommended to maintain primary antifungal prophylaxis for the duration of intense immunosuppression (strong recommendation, high-quality evidence, GRADE)., The decision to discontinue antifungal prophylaxis should be individualized, taking into account neutrophil recovery (> 0.5 × 10⁹/L) and tapering of the dose of immunosuppressive drugs used in graft-versus-host disease.,"
+  },
+  {
+   "text": "13) For patients at high-risk for invasive lung aspergillosis who do not receive primary antifungal prophylaxis against filamentous fungi, serum-based galactomannan antigen testing, within a serial measurement protocol (two or three times per week), is recommended for early detection and/or diagnosis of invasive lung aspergillosis",
+   "grade": "strong recommendation, high-quality evidence, GRADE"
+  },
+  {
+   "text": "14) For patients at high-risk for invasive lung aspergillosis, serum galactomannan antigen testing is recommended for diagnosing invasive lung aspergillosis",
+   "grade": "strong recommendation, high-quality evidence, GRADE"
+  },
+  {
+   "text": "16) For patients at high-risk for invasive lung aspergillosis, tests that detect specific antibodies and/or Aspergillus spp. precipitation are not recommended for diagnosing invasive lung aspergillosis",
+   "grade": "strong recommendation, moderate-quality evidence, GRADE"
+  },
+  {
+   "text": "20) For patients at high-risk for invasive lung aspergillosis with clinical findings of hemoptysis, it is recommended to perform arterial phase CT angiography to identify the possible site of vessel erosion",
+   "grade": "strong recommendation, moderate-quality evidence, GRADE"
+  },
+  {
+   "text": "26. For patients at high-risk for invasive lung aspergillosis, using optical targets (Calcofluor white™, Uvitex 2B, Blancophor™), or Grocott's Methenamine Silver (GMS) or Periodic Acid-Schiff (PAS) staining during direct microscopic examination of respiratory tract and/or tissue samples from the affected site according to institutional protocols is recommended (strong recommendation, high-quality evidence, GRADE)."
+  },
+  {
+   "text": "27. It is recommended to submit fluid and tissue specimens in adequate quantities for simultaneous histopathological/cytological and microbiological examination",
+   "grade": "strong recommendation, high-quality evidence, GRADE"
+  },
+  {
+   "text": "29. For patients at high-risk for invasive lung aspergillosis, it is recommended to detect Aspergillus spp. DNA using PCR from respiratory tract specimens (bronchoalveolar lavage and/or biopsy) and/or whole blood",
+   "grade": "strong recommendation, moderate-quality evidence, GRADE"
+  },
+  {
+   "text": "33. A joint interpretation of clinical, imaging, microbiology, and pathology criteria is recommended for diagnosing invasive lung aspergillosis",
+   "grade": "strong recommendation, high-quality evidence, GRADE"
+  },
+  {
+   "text": "34. It is recommended that invasive lung aspergillosis be considered in patients with the “halo sign” in the high-resolution CT scan of the chest",
+   "grade": "strong recommendation, moderate-quality evidence, GRADE"
+  },
+  {
+   "text": "35. In patients at high-risk for invasive lung aspergillosis, isolation of an Aspergillus species from respiratory tract specimens (induced sputum, tracheal aspirates, bronchoalveolar lavage) and/or biopsy of the involved site is highly suggestive of invasive lung aspergillosis",
+   "grade": "strong recommendation, high-quality evidence, GRADE"
+  },
+  {
+   "text": "36. For patients at high-risk for invasive lung aspergillosis, it is recommended that Aspergillus species recovered from respiratory tract specimens (induced sputum, tracheal aspirates, bronchoalveolar lavage) and/or biopsy of the affected site be identified to complex level. All isolates from the A. fumigati section/complex should be identified to species level",
+   "grade": "strong recommendation, high-quality evidence, GRADE"
+  },
+  {
+   "text": "38. Consider using proteomic techniques (MALDI-TOF MS, matrix-assisted laser desorption/ionization time-of-flight mass spectrometry), if available, for identifying Aspergillus species",
+   "grade": "conditional recommendation, moderate-quality evidence, GRADE"
+  },
+  {
+   "text": "39. Antifungal susceptibility testing of Aspergillus isolates during initial infection is not routinely recommended. Performing antifungal susceptibility testing, using a reference method, is reserved for the setting of suspected failure and/or refractoriness to antifungal therapy, or for epidemiological purposes",
+   "grade": "strong recommendation, moderate-quality evidence, GRADE"
+  },
+  {
+   "text": "40. Start empirical antifungal treatment against filamentous fungi for patients with prolonged neutropenia (> 10-days), no prior antifungal prophylaxis against filamentous fungi, with clinical signs/symptoms of invasive lung aspergillosis, and suggestive findings of invasive aspergillosis on chest CT scan, and without availability and/or timely access to clinical laboratory diagnostic tools",
+   "grade": "strong recommendation, moderate-quality evidence, GRADE"
+  },
+  {
+   "text": "51. It is recommended that treatment of invasive lung aspergillosis continue for 6–12 weeks, depending largely on the degree and duration of immunosuppression and evidence of disease improvement",
+   "grade": "strong recommendation, low-quality evidence, GRADE"
+  },
+  {
+   "text": "55. For patients who have successfully treated invasive lung aspergillosis and will undergo a new period of immunosuppression, it is recommended to initiate secondary antifungal prophylaxis to prevent recurrence",
+   "grade": "strong recommendation, moderate-quality evidence, GRADE"
+  }
+ ]
+}

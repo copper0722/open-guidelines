@@ -1,0 +1,64 @@
+{
+ "pmid": "38822976",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11466990/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Standard nutritional risk screening with a validated tool performed at regular intervals is recommended in all cancer patients under treatment with life expectancy >3 to 6 months",
+   "grade": "V, B"
+  },
+  {
+   "text": "When necessary, nutritional support is recommended in all patients receiving anticancer treatment with an expected survival of more than a few months",
+   "grade": "V, B"
+  },
+  {
+   "text": "In patients with expected survival of less than a few weeks, comfort-directed care is recommended",
+   "grade": "V, B"
+  },
+  {
+   "text": "DC should be the first step of nutritional support offered to cachectic or at-risk patients who are able to eat",
+   "grade": "II, B"
+  },
+  {
+   "text": "ONS can be supplied as part of DC to improve energy intake and induce weight gain",
+   "grade": "II, B"
+  },
+  {
+   "text": "EN to maintain nutritional status is recommended if oral feeding is expected to be insufficient for more than a few days",
+   "grade": "I, A"
+  },
+  {
+   "text": "If EN is predicted to be required for more than 1 month, PEG rather than NTF is recommended",
+   "grade": "II, C"
+  },
+  {
+   "text": "Total energy expenditure (TEE) should be 25–30 kcal/kg day, adapting it to the evolution of nutritional status",
+   "grade": "V, B"
+  },
+  {
+   "text": "Protein intake is recommended to be 1–2 g/kg day",
+   "grade": "V, B"
+  },
+  {
+   "text": "Vitamins and minerals should be supplied similarly to the recommended daily amount. The use of high doses of micronutrients in the absence of specific deficiencies is discouraged",
+   "grade": "I, A"
+  },
+  {
+   "text": "There is insufficient evidence to warrant recommendation of branched-chain amino acids (aa) or other aa or their metabolites to improve lean mass [II, C]. Supplementation with HMB is recommended to improve muscle mass and function [II, B]. The use of glutamine is optional in patients with CACS [II, C]."
+  },
+  {
+   "text": "Immunonutrition may be used in the perioperative period of an upper GI cancer patient undergoing surgery, but there is not enough evidence for CACS",
+   "grade": "I, A"
+  },
+  {
+   "text": "Corticosteroids may be used to increase appetite in patients with an estimated life expectancy of weeks to a few months",
+   "grade": "I, B"
+  },
+  {
+   "text": "The progesterone analog, megestrol acetate, may be used to increase appetite and weight gain in CACS",
+   "grade": "I, B"
+  }
+ ]
+}

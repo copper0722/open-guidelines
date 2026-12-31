@@ -1,0 +1,217 @@
+{
+ "pmid": "42874295",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13683429/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The combination of ECochG with otoacoustic emissions should be considered in cases of suspected MD to improve diagnostic sensitivity, particularly when performed during symptomatic episodes.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: moderate"
+  },
+  {
+   "text": "Pure-tone and speech audiometry combined with the glycerol test may be used to document hearing fluctuation and contribute to the diagnosis of MD.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "The dissociation between abnormal caloric testing and normal vHIT findings should be used as a complementary marker in the diagnostic evaluation of MD.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: moderate"
+  },
+  {
+   "text": "VEMPs (cVEMP and oVEMP) should be included in the functional assessment of patients with MD to characterize the stage and extent of vestibular impairment.",
+   "grade": "Strength of recommendation: strong; Level of evidence: high"
+  },
+  {
+   "text": "Vestibular recruitment observed during caloric testing may be considered an indicator of unilateral MD activity.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "A basic laboratory screening panel should be performed in all patients with suspected MD to exclude secondary causes and treatable comorbidities. Suggested tests include CBC, CRP, ESR, fasting glucose, HbA1c, 3- or 5-h glucose-insulin curve with 100 g of glucose, TSH and FT4, electrolytes (Na, K, Ca, Mg, Zn), lipid profile, serum cortisol, ferritin, vitamin B12, and VDRL/FTA-ABS (syphilis screening), selected according to clinical suspicion.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: moderate"
+  },
+  {
+   "text": "Targeted immunologic/autoimmune investigation (ANA, anti-DNA, anti-Ro/La, anti-TPO, ANCA, antiphospholipid antibody panel, and, when available, auditory antibodies such as anti-HSP70/anti-68 kDa) should be ordered only when clinical findings or patient history are suggestive of systemic autoimmune disease, or when disease progression is atypical or refractory.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "Laboratory tests should not be used in isolation to establish the diagnosis of MD. Diagnostic evaluation should prioritize integration of medical history, serial audiometry, vestibular testing, and imaging, with laboratory investigations serving as a complementary tool for decision-making (etiologic assessment, differential diagnosis, and etiology-based therapeutic intervention).",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "In patients with unilateral symptoms and asymmetric hearing, gadolinium-enhanced MRI should be ordered to exclude vestibular schwannoma.",
+   "grade": "Strength of recommendation: strong; Level of evidence: moderate"
+  },
+  {
+   "text": "In cases with atypical symptoms or incomplete clinical diagnosis, gadolinium-enhanced MRI (3D-FLAIR/3D-REAL IR sequences) should be used for visualization of endolymphatic hydrops as a supportive imaging biomarker.",
+   "grade": "Strength of recommendation: strong; Level of evidence: high"
+  },
+  {
+   "text": "Before invasive interventions (surgical planning or intralabyrinthine procedures), gadolinium-enhanced MRI should be performed to confirm laterality and exclude contralateral disorders that may alter management.",
+   "grade": "Strength of recommendation: strong; Level of evidence: moderate"
+  },
+  {
+   "text": "For monitoring the risk of bilateral disease, MRI combined with high-resolution CT should be considered to evaluate endolymphatic hydrops and vestibular aqueduct morphology in patients at increased risk (e.g., early contralateral abnormalities, family history, and prolonged disease course).",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "MRI + CT should be employed for phenotypic subtyping when anatomic endotyping may influence treatment decision-making (e.g., expected bilateral involvement or choice for surgery).",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "Salt, caffeine, and alcohol restriction should not be recommended as specific therapeutic interventions for MD.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: high"
+  },
+  {
+   "text": "Adequate water intake (approximately 35 mL/kg/day) may be considered a complementary strategy for endolymphatic homeostasis modulation.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: moderate"
+  },
+  {
+   "text": "General lifestyle measures ‒ including sleep hygiene, stress management, regular physical activity, and a fractionated low-glycemic-index diet ‒ should be encouraged as part of a comprehensive management approach.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "Vestibular suppressants (antihistamines, anticholinergics, and benzodiazepines) and antiemetics should be used as first-line treatment during acute attacks, administered in a stepwise manner for the shortest possible duration.",
+   "grade": "Strength of recommendation: strong; Level of evidence: moderate"
+  },
+  {
+   "text": "Prolonged use of vestibular suppressants and antiemetics after symptom resolution should be avoided because of the risk of delaying or impairing vestibular compensation.",
+   "grade": "Strength of recommendation: strong; Level of evidence: low"
+  },
+  {
+   "text": "Calcium channel blockers may be used during the acute phase in selected cases, especially in the presence of the migraine-associated phenotype, contraindications to first-line medications, or failure of initial therapy.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "Systemic or intratympanic corticosteroids may be used during acute attacks associated with sudden hearing deterioration or suspected immune-mediated mechanisms, acknowledging that the available evidence is limited and heterogeneous.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "Vestibular rehabilitation should be used as an adjunctive conservative treatment for patients with unilateral or bilateral MD who present with chronic dizziness, postural instability, or persistent functional impairment, preferably outside acute attacks.",
+   "grade": "Strength of recommendation: strong; Level of evidence: moderate"
+  },
+  {
+   "text": "Vestibular rehabilitation should be considered after ablative or destructive procedures (intratympanic gentamicin therapy, labyrinthectomy, or endolymphatic sac surgery) to optimize functional recovery, reduce postural instability, and accelerate vestibular adaptation.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "Vestibular rehabilitation programs should be individualized according to disease stage, predominant phenotype (vertigo attacks, residual vestibular hypofunction, chronic imbalance), main functional limitations, and psychiatric comorbidities. Programs may include adaptation, habituation, and substitution exercises and, when indicated, integration with psychotherapy (particularly cognitive behavioral therapy).",
+   "grade": "Strength of recommendation: moderate; Level of evidence: moderate"
+  },
+  {
+   "text": "Betahistine may be used as prophylactic therapy in MD with the aim of reducing recurrence and severity of vertigo symptoms, acknowledging that the evidence supporting efficacy is limited and heterogeneous.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "Betahistine should generally be administered at conventional doses of 24–48 mg/day, although higher doses (up to 144 mg/day) may be considered in selected cases when well tolerated, despite no clear evidence of increased efficacy.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "Oral diuretics may be considered an option for reducing the frequency of vertigo episodes in patients with MD when conservative measures (guidance on sleep, hydration, diet, and symptomatic treatment) are insufficient.",
+   "grade": "Strength of recommendation: weak; Level of evidence: moderate"
+  },
+  {
+   "text": "Diuretics should not be prescribed with the sole purpose of improving hearing or tinnitus. Hearing benefits are inconsistent and unproven.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "Diuretics should be prescribed on an individual basis with active monitoring (blood pressure, serum electrolytes, renal function, blood glucose, and drug-drug interactions); their use should be avoided in high-risk situations (severe renal failure, uncorrected hypo- or hyperkalemia, active gout, and severe hyponatremia depending on the type of diuretic).",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "Systemic corticosteroids should not be routinely used in classic MD; their use should be considered only in selected cases, such as sudden hearing loss or suspected immune-mediated phenotype.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "Complementary pharmacologic therapies (benzodiazepines, antidepressants, calcium channel blockers, or anticonvulsants) should be used only in selected cases, according to the predominant clinical phenotype, associated comorbidities, and persistence of symptoms despite first-line treatment.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "Intratympanic corticosteroids (dexamethasone or methylprednisolone) should be used as rescue therapy for vertigo control in patients with MD refractory to conventional medical treatment, particularly when hearing preservation is a priority.",
+   "grade": "Strength of recommendation: strong; Level of evidence: high"
+  },
+  {
+   "text": "Intratympanic gentamicin should be used for vertigo control in selected cases of refractory MD when symptom control is the primary goal and the risk of hearing loss is considered acceptable, especially in patients with limited functional hearing. Detailed counseling and strict audiologic monitoring are required before treatment.",
+   "grade": "Strength of recommendation: strong; Level of evidence: high"
+  },
+  {
+   "text": "Methylprednisolone should preferably be used in patients with refractory MD, based on evidence suggesting similar or slightly superior efficacy in vertigo control.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: high"
+  },
+  {
+   "text": "Intratympanic gentamicin may be used for vertigo control in patients with definite unilateral MD refractory to medical treatment, provided that the contralateral ear maintains adequate function.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: moderate"
+  },
+  {
+   "text": "Gentamicin should be administered using low-dose or response-titrated protocols, with treatment discontinuation once satisfactory vertigo control is achieved or any clinically significant hearing deterioration occurs.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "In patients for whom hearing preservation is a priority (e.g., only-hearing ear or high auditory demands), intratympanic corticosteroids should be considered as the initial alternative to gentamicin because of their superior auditory safety profile.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: moderate"
+  },
+  {
+   "text": "ESD is indicated for patients with definite MD who experience recurrent, disabling vertigo attacks refractory to medical treatment, particularly when hearing preservation and avoidance of ablative procedures are desired.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: moderate"
+  },
+  {
+   "text": "VN should be considered in patients with definite unilateral MD and disabling vertigo refractory to medical treatment for at least 6-months, particularly when functional hearing is present in the affected ear and central compensatory capacity is adequate.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "Compared with surgical labyrinthectomy and intratympanic gentamicin, VN may be preferred when hearing preservation is desirable and feasible, as it provides superior vertigo control with a greater likelihood of maintaining functional hearing, despite higher surgical morbidity.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "VN should be performed only in specialized centers, by teams experienced in skull base surgery, using intraoperative neurophysiologic monitoring, and after detailed patient counseling regarding potential risks (facial paresis, cerebrospinal fluid leak, meningitis, prolonged imbalance) and the longer functional recovery period.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "Labyrinthectomy is recommended for patients with definite unilateral MD and disabling vertigo refractory to medical treatment and less invasive therapies (including intratympanic gentamicin and ESD), when hearing in the affected ear is poorly functional.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "Before indicating any ablative procedure, the risk of progression to bilateral disease should be thoroughly assessed and discussed with the patient, considering that labyrinthectomy may result in severe functional impairment if contralateral disease develops.",
+   "grade": "Strength of recommendation: strong; Level of evidence: moderate"
+  },
+  {
+   "text": "In patients with MD and no useful hearing, combined labyrinthectomy and CI (simultaneous or staged) should be considered, as it enables effective vertigo control associated with significant hearing gains and improved quality of life.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "After labyrinthectomy, early mobilization and structured vestibular rehabilitation, preferably initiated during the first postoperative week, are recommended to accelerate central vestibular compensation and reduce persistent imbalance, especially in older patients.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "TSCP may be considered a surgical option in patients with advanced MD refractory to medical treatment, showing high vertigo control rates (96%–100%) and lower postoperative morbidity compared with VN or labyrinthectomy.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: moderate"
+  },
+  {
+   "text": "Combned approaches, such as the combination of ESD and TSCP, may be considered in selected cases of advanced MD to balance vertigo control and hearing preservation, although validation in large-scale prospective studies is still lacking.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  },
+  {
+   "text": "PSAPs should be considered first-line hearing rehabilitation for patients with MD who have mild-to-moderate sensorineural hearing loss and preserved functional hearing, even in the presence of hearing fluctuation, provided that specific fitting strategies and continuous audiologic follow-up are implemented.",
+   "grade": "Strength of recommendation: strong; Level of evidence: moderate"
+  },
+  {
+   "text": "In patients with MD using PSAPs, specific programming strategies are recommended, including multiple programs, slow-acting compression, directional microphones, and assistive listening devices, to mitigate the effects of hearing fluctuation, recruitment, and impaired speech perception in noise.",
+   "grade": "Strength of recommendation: strong; Level of evidence: low"
+  },
+  {
+   "text": "CI should be offered to patients with unilateral or bilateral MD who have severe-to-profound sensorineural hearing loss and unsatisfactory functional performance with PSAPs, since CI is safe and effective, with hearing outcomes and complication rates comparable to those observed in other etiologies.",
+   "grade": "Strength of recommendation: strong; Level of evidence: moderate"
+  },
+  {
+   "text": "CI may be associated with improvement or partial resolution of vestibular symptoms and tinnitus in patients with MD, although these effects are not universal and may be related to the natural course of the disease, peripheral and central mechanisms, or placebo effects; these aspects should be clearly discussed with the patient preoperatively.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "In patients with unilateral MD, refractory vertigo, and nonfunctional hearing, combined labyrinthectomy and CI, preferably performed during the same surgical stage, may be considered for simultaneous control of vertigo attacks and hearing rehabilitation; the risk of cochlear ossification should be weighed if CI is not performed immediately.",
+   "grade": "Strength of recommendation: moderate; Level of evidence: low"
+  },
+  {
+   "text": "Active middle ear implants are not routinely recommended for patients with MD because of fluctuating and progressive hearing loss. Bone conduction devices may be considered in selected cases of unilateral profound sensorineural hearing loss, with counseling regarding the risk of future contralateral involvement.",
+   "grade": "Strength of recommendation: weak; Level of evidence: low"
+  }
+ ]
+}

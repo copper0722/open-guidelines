@@ -1,0 +1,55 @@
+{
+ "pmid": "26153218",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4929861/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Laboratories providing testing for HFE-associated HH should test for p.C282Y",
+   "grade": "1A"
+  },
+  {
+   "text": "According to local practice, p.H63D can be a considered an optional complementary test that can be offered sequentially or simultaneously to p.C282Y testing",
+   "grade": "2C"
+  },
+  {
+   "text": "Testing for p.S65C should not be offered; if detected as an incidental finding, it should not be reported",
+   "grade": "1B"
+  },
+  {
+   "text": "It is recommended that testing laboratories are accredited according to international standards (ISO 15189 or equivalent)."
+  },
+  {
+   "text": "It is recommended that genetic testing for suspected rare forms of hemochromatosis should be performed by specialist centers."
+  },
+  {
+   "text": "Population screening for the p.C282Y variant is not currently recommended",
+   "grade": "1B"
+  },
+  {
+   "text": "It is considered to be good practice to confirm elevated TS before HFE genetic diagnosis testing",
+   "grade": "1B"
+  },
+  {
+   "text": "Testing adult siblings (brothers and sisters) of p.C282Y homozygotes is recommended owing to the increased risk of p.C282Y homozygosity and related increased morbidity",
+   "grade": "1B"
+  },
+  {
+   "text": "Testing adult offspring of p.C282Y homozygotes is recommended owing to increased risk of p.C282Y homozygosity and related increased morbidity",
+   "grade": "1C"
+  },
+  {
+   "text": "Testing asymptomatic parents of p.C282Y homozygotes is not recommended systematically but rather as a clinical decision depending on their age, sex and ferritin, all three influencing the probability to develop severe iron overload",
+   "grade": "1C"
+  },
+  {
+   "text": "Systematic testing of adult first-degree relatives of p.C282Y heterozygotes is not currently recommended, in the absence of evidence of benefit",
+   "grade": "2C"
+  },
+  {
+   "text": "Genetic testing of first-degree relatives of rare HFE-related and non-HFE related HH should be performed by specialist/reference centers/laboratories",
+   "grade": "2C"
+  }
+ ]
+}

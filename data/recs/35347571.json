@@ -1,0 +1,100 @@
+{
+ "pmid": "35347571",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8986698/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Currently, its use is relegated to refractory emesis or when modern agents or steroids are contraindicated",
+   "grade": "Level of Evidence V, Grade of Recommendation B"
+  },
+  {
+   "text": "In combination with 5-HT3-RAs and steroids, NK1-RAs offer better control in acute and delayed emesis in highly emetic chemotherapy regimens",
+   "grade": "Level of Evidence I, Grade of Recommendation A"
+  },
+  {
+   "text": "Lower doses or shorter duration (“dexa sparing” schedules) can be used for non-cisplatin regimens based on patient characteristics",
+   "grade": "Level of Evidence I, Grade of Recommendation A"
+  },
+  {
+   "text": "Other drugs such as benzodiazepines or cannabinoids have a different mechanism of action, and their use is controversial, generally relegated to delayed, anticipatory emesis or in the rescue treatment",
+   "grade": "Level of Evidence II, Grade of Recommendation C"
+  },
+  {
+   "text": "The addition of olanzapine to the triplet should be considered when the occurrence of nausea associated with HEC is an issue.",
+   "grade": "Level of Evidence I, Grade of Recommendation A"
+  },
+  {
+   "text": "Low doses or with shorter duration can be planned for non-cisplatin regimens based on patient characteristics.",
+   "grade": "Level of evidence 2, Grade of Recommendation A"
+  },
+  {
+   "text": "To prevent carboplatin-induced acute emesis, a combination of an NK1-RA, 5-HT3-RA and dexamethasone is recommended",
+   "grade": "Level of Evidence II, Grade of Recommendation B"
+  },
+  {
+   "text": "The use of antiemetic prophylaxis against delayed CINV for low emetogenic CT is not recommended",
+   "grade": "Level of Evidence II, Grade of Recommendation B"
+  },
+  {
+   "text": "No antiemetic treatment should be routinely administered before or after minimally emetogenic antineoplastic agents in patients without a history of nausea and vomiting.",
+   "grade": "Level of Evidence IV, Grade of Recommendation D"
+  },
+  {
+   "text": "If a patient experiences acute or delayed nausea or vomiting after low or minimally emetogenic drug, prophylactic antiemetic treatment might be considered for subsequent chemotherapy administrations using the regimen for the next higher emetic level",
+   "grade": "Level of Evidence II, Grade of Recommendation B"
+  },
+  {
+   "text": "Patients receiving moderately or highly emetic multiday chemotherapy should receive a 5-HT3-RA plus dexamethasone for acute emesis and dexamethasone for delayed emesis",
+   "grade": "Level of Evidence II, Grade of Recommendation A"
+  },
+  {
+   "text": "Single-agent antiemetic therapy with 5HT3-RA should be started before anticancer therapy and continue daily for the duration of the treatment",
+   "grade": "Level of Evidence II, Grade of Recommendation B"
+  },
+  {
+   "text": "Patients must have received appropriate antiemetic treatment",
+   "grade": "Level of Evidence I, Grade of Recommendation A"
+  },
+  {
+   "text": "There is evidence to suggest that refractory emesis may respond to a switch from one 5-HT3-RA to another",
+   "grade": "Level of Evidence II, Grade of Recommendation C"
+  },
+  {
+   "text": "After a course refractory to antiemetic treatment, an attempt can be made to adjust the scheme for the next cycle to a higher risk group",
+   "grade": "Level of Evidence V, Grade of Recommendation C"
+  },
+  {
+   "text": "If the patient received an oral regimen, the physician could consider giving agents intravenously, although there is no evidence that this will improve efficacy",
+   "grade": "Level of Evidence V, Grade of Recommendation C"
+  },
+  {
+   "text": "As rescue therapy, a drug with a different mechanism of action can be used (i.e. lorazepam, alprazolam, olanzapine, prochlorperazine, or haloperidol) (Level of Evidence V, Grade of Recommendation C). Olanzapine has shown superiority over metroclopramide in a recent randomized trial (Level of Evidence II, Grade of Recommendation B)."
+  },
+  {
+   "text": "Behavioral interventions, such as progressive muscle relaxation and systematic desensitization training, should be considered effective methods for the prevention and treatment of this type of emesis",
+   "grade": "Evidence level II, Recommendation grade B"
+  },
+  {
+   "text": "Patients on highly emetogenic radiotherapy (total body irradiation) should receive an oral 5-TH3-RA ± dexamethasone each day of radiotherapy treatment.",
+   "grade": "Level of Evidence II, Grade of Recommendation B"
+  },
+  {
+   "text": "Subjects receiving moderately emetic radiotherapy (upper abdomen, craniospinal locations) should receive an oral 5-HT3-RA each day of treatment and optional short-course of oral dexamethasone",
+   "grade": "Level of Evidence II, Grade of recommendation A"
+  },
+  {
+   "text": "Those who are receiving low emetic radiotherapy (thorax, cranium, head and neck, and pelvis) should receive prophylaxis or rescue with one of the following drugs: an oral 5-HT3-RA, dexamethasone (preferred in SNC RT), or a D2-RA",
+   "grade": "Level of Evidence IV, Grade of Recommendation D"
+  },
+  {
+   "text": "Patients receiving minimally emetic radiotherapy (extremities, breast) should not receive antiemetics routinely, but breakthrough treatment with a D2-RA or a 5-HT3-RA may be prescribed if patient presents radiation-induced emesis",
+   "grade": "Level of Evidence IV, Grade of Recommendation D"
+  },
+  {
+   "text": "During periods when prophylactic antiemetic therapy for chemotherapy has ended and ongoing radiotherapy continues, patients should receive prophylactic therapy appropriate for the emetogenic risk of the radiotherapy until the next course of chemotherapy, rather than receiving breakthrough therapy",
+   "grade": "Level of Evidence II, Grade of recommendation A"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "pmid": "38914755",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11467085/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "CRC screening is recommended for average-risk population from 50 to 74 years, since it decreases CRC incidence and mortality",
+   "grade": "III, B"
+  },
+  {
+   "text": "Healthy lifestyle is recommended, avoiding red and processed meat, smoking, alcohol and sedentarism",
+   "grade": "III, B"
+  },
+  {
+   "text": "A healthy lifestyle increasing physical activity should be encouraged for cancer survivors",
+   "grade": "III, A"
+  },
+  {
+   "text": "Following a healthy diet and keeping a healthy body composition should be recommended by oncologists",
+   "grade": "III, B"
+  }
+ ]
+}

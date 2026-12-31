@@ -1,0 +1,18 @@
+{
+ "pmid": "33846857",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116237/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend starting antibacterial prophylaxis in high-risk patients with the start of the cytostatic regimen (B-IIu)."
+  },
+  {
+   "text": "We advise physicians to inform patients about potential FQ side effects and discuss the risks and benefits of alternative strategies, i.e., standard-dose TMP-SMX (more acute side effects), an oral third-generation cephalosporin (lack of evidence), or no antibiotic prophylaxis (increased risk of fever and hospitalization)."
+  },
+  {
+   "text": "We therefore recommend atovaquone as first alternative to TMP-SMX as PcP prophylaxis in patients with underlying hematologic or oncologic malignancies."
+  }
+ ]
+}

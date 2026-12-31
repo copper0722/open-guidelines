@@ -1,0 +1,77 @@
+{
+ "pmid": "40199514",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12146613/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For early-stage glottic cancer, both surgical treatment and radiation therapy can be considered as initial treatment.",
+   "grade": "Strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "For early-stage supraglottic cancer, both surgical treatment and radiation therapy can be considered as initial treatment.",
+   "grade": "Strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "Conservative laryngeal surgery (transoral surgery or open partial laryngectomy) can be considered as a surgical treatment option for early-stage supraglottic cancer.",
+   "grade": "Conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "Total laryngectomy can be selected as an initial treatment in locally advanced laryngeal cancer to achieve better locoregional control and survival.",
+   "grade": "Conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "(A) Larynx-preservation therapy (concurrent chemoradiation therapy or larynx-preservation surgery) can be applied depending on the patient’s condition (T stage, age, underlying diseases, social activities, etc.).",
+   "grade": "Conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "(B) Larynx-preservation surgery can be performed in selected T3–T4 cancers without extensive tongue base invasion, bilateral cricoarytenoid unit impairment, or inferior extension to the cricoid cartilage, although the risk of postoperative morbidity such as dysphagia and aspiration should be carefully considered.",
+   "grade": "Conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "If lymph node metastasis is clinically negative in early-stage (T1–T2) laryngeal cancer involving the supraglottis, prophylactic neck dissection including levels II–III can be considered.",
+   "grade": "Conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "If lymph node metastasis is clinically negative in advanced stage (T3–T4) laryngeal cancer, prophylactic neck dissection including levels II–III should be considered.",
+   "grade": "Conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "If ipsilateral lymph node metastasis is clinically evident, comprehensive neck dissection or selective neck dissection including at least levels II, III, and IV should be performed.",
+   "grade": "Strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "If ipsilateral lymph node metastasis is clinically apparent in laryngeal cancer involving the supraglottis, contralateral prophylactic neck dissection including levels II-IV should be considered.",
+   "grade": "Conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "(A) Adjuvant therapy (radiation therapy or chemoradiation therapy) following radical surgery can be considered for patients with advanced stage (III–IV) disease and/or risk factors such as vascular invasion, perineural invasion, or multiple nodal metastases.",
+   "grade": "Conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "(B) Adjuvant chemoradiotherapy should be considered for patients with laryngeal cancer and positive surgical margins or extranodal extension.",
+   "grade": "Conditional recommendation, high-quality evidence"
+  },
+  {
+   "text": "Swallowing rehabilitation may be useful for dysphagia after surgical or nonsurgical treatment for laryngeal cancer.",
+   "grade": "Conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "(A) Total laryngectomy should be considered for most patients with locally recurrent cancer when larynx-preserving strategy is not feasible due to patent and tumor characteristics.",
+   "grade": "Strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "(B) Open partial laryngectomy can be considered for selected patients with locally recurrent laryngeal cancer in whom one or two cricoarytenoid units can be preserved.",
+   "grade": "Conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "(C) Transoral surgery may be considered for well-selected patients with localized and limited recurrent tumors, providing precise preoperative assessment to ensure adequate exposure and complete resectability.",
+   "grade": "Conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "Elective neck dissection can be considered in selected patients with locally recurrent laryngeal cancer who are at high risk for regional recurrence, including those with supraglottic or transglottic involvement and advanced rT category.",
+   "grade": "Conditional recommendation, very low-quality evidence"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "pmid": "39442262",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11539123/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Pure-tone and speech audiometry are the gold standard for hearing assessment and should be indicated for patients with adequate conditions to undergo them.",
+   "grade": "Strong Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "Protocols for incorporating noise into CI evaluations can be used, especially for patients with preserved low-frequency hearing but poor outcomes with hearing aids.",
+   "grade": "Weak Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Tympanometry may be useful, especially in young children, to distinguish between conductive hearing losses. But in children under 6-months of age, it should be performed with a 1000 Hz probe.",
+   "grade": "Weak Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Hearing loss in children should be diagnosed as early as possible to initiate appropriate treatment and provide the best language development possible.",
+   "grade": "Strong Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "Children with a normal neonatal screening should be routinely monitored for hearing, cognitive development, communication, and school performance.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Speech therapy evaluation is essential for indicating CI surgery and should be conducted by an experienced professional.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "The inclusion of social workers, psychologists, and educators should be considered and encouraged to assist in the assessment of cognitive function, patient development, and real motivation to undergo CI surgery.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Polymerase chain reaction testing to diagnose congenital CMV infection should only be performed in the first month of life, and serology is not recommended.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Genetic testing is recommended for children with profound bilateral congenital hearing loss due to the high diagnostic yield, especially in the search for GJB2 gene mutations.",
+   "grade": "Strong Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "Imaging is recommended for CI candidates for diagnosis, planning, and even contraindication to CI surgery.",
+   "grade": "Strong Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "There is a relationship between sensorineural hearing loss and vestibular dysfunction in children and adults; therefore, preoperative vestibular assessment (history-taking and physical examination) should be conducted before CI surgery, complemented with objective vestibular function tests, if necessary, to define the ear to be implanted and to be used for a comparative analysis of vestibular function postoperatively.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Due to an increased risk of falls in older people due to weaknesses in other systems, preoperative vestibular assessment for CI should be performed in these patients.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Children undergoing CI surgery have experienced vestibular deterioration postoperatively, especially in the cVEMP and caloric tests, suggesting that the otolith organs are more affected and that low-frequency tests are more sensitive than high-frequency tests for the analysis of the impact of CI on the vestibular system.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Adults undergoing CI surgery have experienced vestibular deterioration postoperatively in the cVEMP and caloric tests, which can be used for this group.",
+   "grade": "Strong Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "NHS programs should diagnose hearing loss as early as possible and refer the infant to a specialized center to confirm the diagnosis, investigate the etiology, and initiate appropriate treatment. Ideally, the entire process should occur until 3-months of age to reduce the period of auditory deprivation.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Adequate diagnosis, with TBABR or ASSR, assists in the use of PSAPs as early as possible at 3-months of age.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Bilateral CI should be performed before 12-months of age in children with a diagnosis of bilateral profound sensorineural hearing loss.",
+   "grade": "Strong Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "Infants with a pure tone average better than 65 dB HL should continue with hearing aids, while infants with a pure tone average poorer than 80 dB HL should proceed to CI.",
+   "grade": "Weak Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Multidisciplinary CI teams should often closely monitor infants with hearing thresholds between 65- and 80-dB HL.",
+   "grade": "Weak Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "In children with bilateral sensorineural hearing loss, simultaneous bilateral CI should be performed if possible.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "In children with bilateral sensorineural hearing loss, if sequential CI is selected, the second CI should be implanted within a few months of the first implant (up to 6-months), in addition to the use of a PSAP on the non-implanted ear until surgery.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Bimodal stimulation can be used in children and adults, with monitoring of the hearing thresholds on the ear using a PSAP due to the risk of progressive hearing deterioration.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "The indication of CI in children with congenital hearing loss and adults should be preceded by the use of a PSAP, but in children with a genetic diagnosis of profound deafness and patients with hearing loss caused by bacterial meningitis, the use of a conventional hearing aid is not necessary.",
+   "grade": "Strong Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "Adults and children over 12-years of age should have an established language code before being referred for CI surgery.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "CI can be used in children and adults for the rehabilitation of profound unilateral sensorineural hearing loss, especially in the presence of refractory disabling tinnitus.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "When performing CI surgery for electric-acoustic stimulation, it is recommended to use strategies in the surgical technique to preserve the patient's residual hearing.",
+   "grade": "Strong Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "Although there are other techniques to access the RW, an approach via posterior tympanotomy is the most recommended for CI surgery.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Electrodes should be placed within the ST of the cochlea. Therefore, insertion through the RW is preferable if possible.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Using a subperiosteal pocket may be an option to accommodate the internal component.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Monopolar electrocautery should not be used after the internal device enters the surgical field or when performing CI surgery on a second side.",
+   "grade": "Moderate Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Intraoperative facial nerve monitoring (IFNM) is routinely recommended and is essential in patients with inner ear malformations due to a major risk of affecting the anatomy of this nerve.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Hearing preservation in CI surgery should be encouraged for better device performance, reducing the risk of vestibular trauma.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "The use of topical corticosteroids in the RW is associated with better hearing preservation.",
+   "grade": "Moderate Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Patients with cochlear malformations, such as CC deformity, should not use perimodiolar electrodes.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Patients who will receive a CI should be vaccinated against pneumococcus before surgery.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Postoperative antibiotic prophylaxis is recommended for patients undergoing CI surgery.",
+   "grade": "Strong Recommendation –Low-Quality Evidence"
+  },
+  {
+   "text": "CI users with AOM should receive age- and weight-appropriate antibiotic therapy.",
+   "grade": "Moderate Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Even for patients with mutations affecting the auditory nerve, CI can still be recommended due to better hearing outcomes for most patients.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Lesion site is not the only determinant of CI outcome. Not only clinical factors, such as type and duration of deafness, should be considered, but also molecular and physiologic factors that may suggest the status of the cochlea, synapse, spiral ganglion, and auditory nerve to provide the best outcomes for patients.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "The possibility of performing surgery on only one ear can be discussed with the family of patients with auditory neuropathy to rehabilitate and await future gene therapy. However, it is necessary to properly monitor the patient for surgery on the contralateral ear if the child does not develop adequate language with only one ear implanted.",
+   "grade": "Weak Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "CI should not be indicated for patients with the following inner ear malformations: Michel deformity; rudimentary otocyst; cochlear hypoplasia type I; and cochlear aplasia.",
+   "grade": "Moderate Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Patients with EVA should be referred for clinical and genetic evaluation for the diagnosis of Pendred syndrome.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Patients with CC malformations, IP-II, and IP-III, in addition to EVA, have an increased association of lateral wall anomalies of the IAC and, therefore, an increased risk of gusher; thus, the surgeon should be prepared to adequately control this complication.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "CI surgery may be indicated to children with suspected cochlear nerve hypoplasia or aplasia as long as the family’s expectations are adequately met.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Children with suspected unilateral cochlear nerve hypoplasia or aplasia and with a normal contralateral ear should not undergo bilateral CI surgery.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "In children with cochlear nerve aplasia with no functional outcomes from CI surgery, ABI may be indicated.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "MRI is essential for patients with suspected cochlear ossification. Gadolinium should be used in patients with a recent history of meningitis, particularly bacterial meningitis.",
+   "grade": "Strong Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "Patients with signs of complete cochlear ossification on T2-weighted MRI sequences should not undergo CI surgery.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Patients with advanced otosclerosis are at increased risk of ossification of the RW membrane and basal turn, and the surgeon should order MRI as a mandatory test to prevent complications during the insertion of electrode array.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Remodeling of the otic capsule in otosclerosis alters the properties of electric current conduction in the cochlea, which may impair CI use over time. More frequent mapping aimed at adjusting and optimizing stimulation parameters is recommended due to increased electrode impedance and risk of facial nerve stimulation.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "The use of perimodiolar electrodes reduces the risk of facial nerve stimulation compared with lateral wall electrodes.",
+   "grade": "Moderate Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "In the case of profound hearing loss caused by cholesteatoma, subtotal petrosectomy should preferably be performed first, and CI in a second stage.",
+   "grade": "Moderate Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "The presence of a CI does not allow MRI to be performed for cholesteatoma recurrence, and CT is recommended for patient follow-up.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "In patients with profound sensorineural hearing loss and tinnitus, CI can be used as an option for auditory rehabilitation and tinnitus improvement.",
+   "grade": "Moderate Recommendation – High-Quality Evidence"
+  },
+  {
+   "text": "CI may be indicated in patients with hearing loss due to sporadic VS undergoing surgery or radiotherapy when there is anatomic and functional preservation of the cochlear nerve. In cases of unilateral deafness, especially in cases of disabling tinnitus, the risks and benefits should be considered, as well as the additional care required for postoperative imaging follow-up.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "In patients undergoing translabyrinthine tumor resection, if CI is chosen for hearing rehabilitation, it should preferably be performed simultaneously to tumor resection.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Patients with surgical wound infection should be evaluated and treated as quickly as possible with local dressings and broad-spectrum antibiotics to avoid CI exposure that will lead to explantation surgery.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Patients with infections such as surgical wound dehiscence or cholesteatoma who require device replacement should undergo two-stage surgery, maintaining the electrode array inside the cochlea to avoid ossification.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Middle ear infection should also be treated with antibiotics due to the risk of causing cochlear damage, ossification, meningitis, and implant failure.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Although encouraged, the use of IFNM in CI surgery does not replace the surgeon’s need for knowledge of anatomy, being more relevant for patients with malformations.",
+   "grade": "Strong Recommendation – Low-Quality Evidence"
+  },
+  {
+   "text": "Immediate facial palsy can be caused by mechanical trauma or thermal injury to the facial nerve during surgery and requires immediate facial nerve decompression.",
+   "grade": "Strong Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Delayed facial palsy can be caused by inflammation, edema, or viral reactivation in the facial nerve and may be treated with corticosteroids.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Facial nerve stimulation can cause paresthesia, facial twitching, and pain and may be resolved by reprogramming or deactivating part of the electrodes.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  },
+  {
+   "text": "Internal device failure can be caused by trauma, infection, electrode migration, electrode misplacement, or issues related to electronic equipment. It requires rehospitalization and revision surgery to replace the device, which can be performed immediately after explantation of the failed internal component.",
+   "grade": "Moderate Recommendation – Moderate-Quality Evidence"
+  }
+ ]
+}

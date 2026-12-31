@@ -1,0 +1,72 @@
+{
+ "pmid": "41592868",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13425172/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For individuals with suspected cardiac amyloidosis, the ASH guideline panel recommends the use of serum and urine immunofixation electrophoresis (SIFE and UIFE, respectively) and serum free light chain (FLC) values with ratio (sFLC) assay to increase clinical suspicion of cardiac AL amyloidosis",
+   "grade": "strong recommendation based on moderate certainty in the evidence about effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For individuals with unexplained proteinuria, the ASH guideline panel suggests performing paraprotein testing (SIFE/UIFE/sFLC) to increase clinical suspicion of AL amyloidosis",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For individuals with positivity in any of the following studies: SIFE, UIFE, or sFLC; abnormal cardiac biomarkers; and nondiagnostic echocardiography (ECHO), the ASH guideline panel suggests performing cardiac magnetic resonance imaging (CMR) rather than not performing CMR to increase clinical suspicion of cardiac amyloidosis",
+   "grade": "conditional recommendation based on moderate certainty in the evidence about effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For individuals with positivity in any of the following studies: SIFE, UIFE, or sFLC; and abnormal cardiac biomarkers; and ECHO consistent with amyloidosis, the ASH guideline panel suggests against performing CMR and instead performing tissue biopsy to diagnose cardiac AL amyloidosis",
+   "grade": "conditional recommendation based on a very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For individuals with a suspicion of AL amyloidosis, the ASH guideline panel recommends against the use of bone scintigraphy (pyrophosphate [PYP], 3,3-diphosphono-1,2-propanodicarboxylic acid [DPD], hydroxymethylene diphosphonate [HMDP]) for the diagnosis of AL cardiac amyloidosis",
+   "grade": "strong recommendation based on moderate certainty in the evidence about effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For patients without evidence of a plasma cell disorder (normal sFLC assay and no monoclonal proteins on SIFE and UIFE) and suspicion of cardiac amyloidosis, the ASH guideline panel recommends the use of bone scintigraphy (PYP, DPD, HMDP) for the diagnosis of cardiac transthyretin (TTR) amyloidosis (ATTR)",
+   "grade": "strong recommendation based on moderate certainty in the evidence about effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For individuals with suspected AL cardiac amyloidosis with abnormal cardiac biomarkers, diagnostic echocardiogram, and positivity in any of the following studies: SIFE, UIFE, or sFLC, the ASH guideline panel suggests either starting with performing both fat-pad sampling and bone marrow (BM) biopsy or with endomyocardial biopsy",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For individuals with suspected light chain renal amyloidosis and positivity in any of the following studies SIFE, UIFE, or sFLC, the ASH guideline panel suggests starting with performing both abdominal fat-pad sampling and BM biopsy over renal biopsy",
+   "grade": "conditional recommendation based on moderate certainty in the evidence about effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For individuals with a monoclonal gammopathy and generalized small or large fiber peripheral neuropathy or autonomic neuropathy suspected of having AL amyloidosis, the ASH guideline panel suggests performing both fat-pad sampling and BM biopsy over nerve biopsy",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "If endomyocardial biopsy or renal biopsy are more feasible than fat-pad sampling and BM biopsy, these symptomatic target tissues should be preferentially biopsied",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For individuals with plasma cell dyscrasias (multiple myeloma and smoldering multiple myeloma), the ASH guideline panel suggests performing Congo Red staining on BM biopsies that may have already been performed",
+   "grade": "conditional recommendation based on a very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For individuals with proven AL amyloidosis and no cardiac symptoms, the ASH guideline panel recommends performing cardiac biomarker testing (hsTroponin and BNP or NT-proBNP) and cardiac imaging rather than not performing these tests to define the presence and extent of cardiac involvement at diagnosis",
+   "grade": "strong recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For individuals with suspected cardiac amyloidosis, the ASH guideline panel recommends the use of SIFE and UIFE and sFLC assay to increase clinical suspicion of cardiac AL amyloidosis",
+   "grade": "strong recommendation based on moderate certainty in the evidence about effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For individuals with a suspicion of AL amyloidosis, the ASH guideline panel recommends against the use of bone scintigraphy (PYP, DPD, HMDP) for the diagnosis of AL cardiac amyloidosis",
+   "grade": "strong recommendation based on moderate certainty in the evidence about effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For individuals with proven AL amyloidosis and with no cardiac symptoms, the ASH guideline panel recommends performing cardiac biomarker testing (hsTroponin, and BNP or NT-proBNP) and cardiac imaging rather than not performing these tests to define the presence and extent of cardiac involvement at diagnosis",
+   "grade": "strong recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "The panel recommends that GLS be performed to evaluate for cardiac involvement in patients with AL amyloidosis."
+  }
+ ]
+}

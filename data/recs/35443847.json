@@ -1,0 +1,480 @@
+{
+ "pmid": "35443847",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9615334/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Intravenous thrombolysis should be initiated as quickly as possible",
+   "grade": "at least within 1 h of patient arrival; Grade A, LOE High"
+  },
+  {
+   "text": "If the onset time is unknown, intravenous thrombolysis may be considered for patients in whom ischemic changes on diffusion-weighted imaging are not evident on fluid-attenuated inversion recovery imaging",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "Intravenous recombinant tissue-type plasminogen activator other than alteplase is not recommended at present time because of the lack of sufficient evidence in Japan",
+   "grade": "Grade D, LOE Moderate"
+  },
+  {
+   "text": "(Clinical Question) Even in patients with mild ischemic stroke, intravenous thrombolysis may be reasonable after careful consideration of the indications",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "In patients with ischemic stroke due to acute occlusion of the internal carotid artery or the M1 segment middle cerebral artery more than 6 h from the last known well time, after the judgment of indication based on neurological symptoms and quantitative evaluation of imaging, mechanical thrombectomy within 16 h of the last known well time is recommended (Grade A, LOE Moderate). In addition, the initiation of the same treatment within 16 to 24 h is reasonable (Grade B, LOE Moderate)."
+  },
+  {
+   "text": "In patients with acute ischemic stroke due to large artery occlusion in the anterior circulation who have broad extent of ischemia with ASPECTS < 6, mild symptoms with NIHSS score < 6, occlusion of the M2 segment middle cerebral artery, or mRS score ⩾ 2 before the onset, mechanical thrombectomy within 6 h of onset may be reasonable",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with acute ischemic stroke due to the basilar artery occlusion, mechanical thrombectomy may be reasonable if the effectiveness is judged to outweigh the safety after careful consideration on a case-by-case basis",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with ischemic stroke due to acute occlusion of the internal carotid artery or the M1 segment or the proximal M2 segment middle cerebral artery, mechanical thrombectomy without intravenous thrombolysis within 4.5 h of onset may be considerable",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "In patients with acute ischemic stroke in the early phase of onset (within 48 h), oral administration of aspirin 160 to 300 mg/day is recommended",
+   "grade": "Grade A, LOE High"
+  },
+  {
+   "text": "In patients with mild non-cardioembolic stroke in the early phase of onset up to the subacute phase (within 1 month as a rough indication), treatment with dual antiplatelet therapy (aspirin and clopidogrel) is recommended",
+   "grade": "Grade A, LOE High"
+  },
+  {
+   "text": "In patients with non-cardioembolic stroke within 48 h of onset, cilostazol 200 mg/day as single antiplatelet therapy or dual antiplatelet therapy with low-dose aspirin may be considered",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "In patients with non-cardioembolic stroke, ozagrel sodium 160 mg/day may be considered",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "In patients with non-cardioembolic and non-lacunar stroke within 48 h after onset, intravenous administration of argatroban (selective thrombin inhibitor) may be considered",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "In patients with acute ischemic stroke, the use of unfractionated heparin, low-molecular-weight heparin (unapproved in Japan), or heparinoid (not covered by Japanese Health Care Insurance System) may be considered",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "In patients with acute ischemic stroke who have non-valvular atrial fibrillation (NVAF), direct oral anticoagulant (DOAC) may be considered at an appropriate timing after considering the risk of hemorrhagic infarction",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with acute major ischemic stroke due to cardioembolic stroke or atherothrombotic infarction and who have intracranial hypertension, intravenous hypertonic glycerol (10%) may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with acute ischemic stroke, mannitol (20%) may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with acute ischemic stroke, extracorporeal circulation is not recommended",
+   "grade": "Grade D, LOE Low"
+  },
+  {
+   "text": "In patients with acute ischemic stroke, therapeutic hypothermia is not recommended",
+   "grade": "Grade D, LOE Low"
+  },
+  {
+   "text": "In patients with acute ischemic stroke, the start of HMG-CoA reductase inhibitor (statin) may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with acute ischemic stroke, who were using statin before stroke onset, discontinuation of oral statin is not recommended",
+   "grade": "Grade D, LOE Low"
+  },
+  {
+   "text": "Even in patients with acute ischemic stroke, who have undergone intravenous thrombolysis or intra-arterial revascularization, statin therapy may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with acute ischemic stroke, neural regenerative therapy is not recommended",
+   "grade": "Grade D, LOE Low"
+  },
+  {
+   "text": "In patients with unilateral hemispheric large infarct in the territory of the middle cerebral artery—if they met the following criteria: (a) 18 to 60 years, (b) NIHSS score exceeds 15, (c) NIHSS Item 1a score is ⩾1, (d) infarct in the territory of the middle cerebral artery occupies at least 50% in CT or the range of infarct exceeds 145 cm³ in diffusion-weighted image, and (e) within 48 h after onset—decompressive craniectomy with duraplasty is recommended",
+   "grade": "Grade A, LOE High"
+  },
+  {
+   "text": "In patients with infarct in the territory of the middle cerebral artery who are aged 60 years or older, meeting the criteria for indication of decompressive craniectomy except age, decompressive craniectomy may be considered",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "In patients with cerebellar infarction who have moderate consciousness disorder due to hydrocephalus, ventricular drainage may be considered (Grade C, LOE Low). In addition, in patients presenting severe consciousness disorder such as coma due to compression of the brain stem, posterior fossa decompression is reasonable (Grade B, LOE Low)."
+  },
+  {
+   "text": "In patients with acute ischemic stroke, urgent surgical therapy including carotid endarterectomy (CEA), bypass surgery, and surgical clot removal by craniotomy may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients of suspected transient ischemic attack (TIA), evaluation of the mechanism as soon as possible after admission and immediate initiation of treatment for stroke prevention is recommended (Grade A, LOE High). The use of risk prediction score (e.g. ABCD2 score) is reasonable to predict risk of stroke and determine treatment strategy (Grade B, LOE Moderate)."
+  },
+  {
+   "text": "In TIA patients within 48 h after onset, aspirin 160 to 300 mg/day is recommended for prevention of recurrence during the acute phase (Grade A, LOE High). In high-risk TIA patients with ABCD2 score ⩾ 4, dual antiplatelet therapy (aspirin and clopidogrel) limited to the acute phase is reasonable (Grade B, LOE High)."
+  },
+  {
+   "text": "In patients with post-acute TIA, management in accordance with prevention of stroke for patients with ischemic stroke is recommended",
+   "grade": "Grade A, LOE Moderate"
+  },
+  {
+   "text": "Administration of antiplatelet drugs is recommended for the prevention of recurrent non-cardioembolic stroke",
+   "grade": "Grade A, LOE High"
+  },
+  {
+   "text": "Coadministration of aspirin and dipyridamole is not recommended in Japan",
+   "grade": "Grade D, LOE Moderate"
+  },
+  {
+   "text": "Long-term dual antiplatelet therapy is not recommended because it is not demonstrated to have a significant effect of stroke prevention compared to single antiplatelet therapy, but rather increases hemorrhagic complications (Grade D, LOE High). However, in patients with non-cardioembolic stroke who have stenosis/occlusion of a major extracranial or intracranial artery or two or more vascular risk factors, dual antiplatelet therapy including cilostazol is reasonable (Grade B, LOE Moderate)."
+  },
+  {
+   "text": "In patients with history of ischemic stroke or TIA who undergo a procedure or minor surgery where bleeding is easily controlled (e.g. tooth extraction or cataract surgery), continuation of aspirin is recommended (Grade A, LOE Moderate). In addition, continuation of other antiplatelet drugs is reasonable (Grade B, LOE Low). In patients at high risk for thromboembolism who undergo gastrointestinal endoscopy with high risk of bleeding, replacement with aspirin or cilostazol may be considered (Grade C, LOE Low)."
+  },
+  {
+   "text": "In patients with symptomatic severe carotid artery stenosis (NASCET 70–99%), in addition to the best medical treatment including antiplatelet therapy, CEA by an operator at an institution experienced in surgery and perioperative management is recommended (Grade A, LOE High). In patients of severe stenosis with post stenotic collapsing (near occlusion), CEA may be also considered (Grade C, LOE Moderate)."
+  },
+  {
+   "text": "In elderly patients with carotid artery stenosis for whom carotid revascularization should be considered, CEA rather than carotid artery stenting (CAS) is reasonable",
+   "grade": "Grade B, LOE High"
+  },
+  {
+   "text": "(Clinical Question) In patients with symptomatic mild carotid artery stenosis, who are refractory to medical therapy, and imaging examination indicates ulcer or unstable plaque, although its effectiveness is not well established, CEA may be reasonable",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with symptomatic severe carotid artery stenosis who have no risk factors for CEA, in addition to the best medical therapies including antiplatelet therapy, CAS by an operator experienced at an institution in surgery and perioperative management may be reasonable",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "In patients with minor stroke or TIA due to symptomatic occlusion or stenosis of internal carotid artery or middle cerebral artery, after carefully considering its indication based on the timing of onset, age, mRS, and quantitative assessment of cerebral circulation, extracranial-intracranial bypass by an experienced operator with very few perioperative complications is reasonable",
+   "grade": "Grade B, LOE Moderate"
+  },
+  {
+   "text": "In patients with ischemic stroke or TIA and NVAF, anticoagulant therapy with a DOAC or warfarin for prevention of stroke recurrence is recommended",
+   "grade": "Grade A, LOE Moderate"
+  },
+  {
+   "text": "In patients younger than 70 years who undergo warfarin therapy for NVAF, prothrombin time-international normalized ratio (PT-INR) 2.0 to 3.0 is recommended (Grade A, LOE Moderate). In patients aged 70 years or older, PT-INR 1.6 to 2.6 is reasonable (Grade B, LOE Low)."
+  },
+  {
+   "text": "In patients with ischemic stroke or TIA and NVAF who can be treated with DOACs, DOAC rather than warfarin is recommended",
+   "grade": "Grade A, LOE Moderate"
+  },
+  {
+   "text": "It is recommended to select a DOAC and adjust its dosage considering the renal function, age, body weight, and concomitant drugs",
+   "grade": "Grade A, LOE Low"
+  },
+  {
+   "text": "In patients with ischemic stroke or TIA after mechanical valve replacement, it is recommended to maintain PT-INR between 2.0 to 3.0 with warfarin (Grade A, LOE Moderate). DOAC should not be used (Grade E, LOE Moderate)."
+  },
+  {
+   "text": "In patients with ischemic stroke or TIA who have rheumatic mitral stenosis and atrial fibrillation, it is recommended to maintain PT-INR between 2.0 to 3.0 with warfarin",
+   "grade": "Grade A, LOE Low"
+  },
+  {
+   "text": "In patients with ischemic stroke or TIA who have cardiomyopathy or heart failure and atrial fibrillation, anticoagulant therapy is recommended",
+   "grade": "Grade A, LOE Low"
+  },
+  {
+   "text": "In patients with ischemic stroke or TIA who undergo usual tooth extraction or gastrointestinal endoscopy, continuation of DOAC or warfarin (PT-INR within the therapeutic range) without withdrawal is reasonable (Grade B, LOE Low). If gastrointestinal endoscopy with high risk of bleeding is performed, continuation of warfarin (PT-INR within the therapeutic range) is reasonable. In patients with NVAF, it is also reasonable to consider temporal switching to DOAC. In patients using DOAC, it is reasonable to continue DOAC until the day before the procedure, discontinue it on the morning of the procedure, and then resume it on the morning after the procedure after confirming that there is no bleeding (Grade B, LOE Low)."
+  },
+  {
+   "text": "In patients who experience ischemic stroke or TIA, antihypertensive therapy for prevention of recurrence is recommended",
+   "grade": "Grade A, LOE High"
+  },
+  {
+   "text": "In patients with non-cardiogenic stroke or TIA, proactive administration of HMG-CoA reductase inhibitors (statins) for prevention of recurrent non-cardiogenic stroke or TIA is recommended",
+   "grade": "Grade A, LOE Moderate"
+  },
+  {
+   "text": "In patients with non-cardiogenic stroke or TIA and coronary artery disease, a target value of LDL-cholesterol <70 mg/dL for stroke prevention may be reasonable",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "Treatment of obesity and metabolic syndrome for prevention of stroke recurrence may be considerable",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with cryptogenic stroke or embolic stroke of undetermined source, dabigatran and rivaroxaban are not recommended",
+   "grade": "Grade D, LOE Moderate"
+  },
+  {
+   "text": "In patients with cryptogenic stroke who do not have a history of hypertension or posterior circulation infarcts not involving the brainstem, warfarin may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with cryptogenic stroke and embolic stroke of undetermined source who have aortic atheromatous lesion, warfarin (PT-INR ⩾ 1.5) instead of aspirin may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with paradoxical embolic stroke (definite or suspected), it is recommended to consider a policy for prevention of stroke recurrence based on reliable pathophysiological diagnosis by stroke specialist (Grade A, LOE Low). In addition, it is also recommended to decide treatment policy through a process of shared decision-making involving stroke specialist, cardiologist, and patients (Grade A, LOE Low)."
+  },
+  {
+   "text": "In patients with embolic stroke of undetermined source suspected of involving PFO, either antiplatelet therapy or anticoagulation for prevention of stroke recurrence is reasonable (Grade B, LOE Moderate). In patients with venous thromboembolism, anticoagulant therapy is recommended (Grade A, LOE Low). Even in patients without venous thromboembolism, anticoagulant therapy rather than antiplatelet therapy may be considered (Grade C, LOE Moderate)."
+  },
+  {
+   "text": "In patients younger than 60 years old with cryptogenic stroke suspected of involving PFO (including definitive paradoxical embolism), percutaneous PFO closure is reasonable (Grade B, LOE High). Especially, in patients with high-risk PFO (e.g. large shunt or atrial septal aneurysm), percutaneous PFO closure is recommended (Grade A, LOE High)."
+  },
+  {
+   "text": "In patients with sequela of ischemic stroke such as dizziness, ibudilast may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with ischemic stroke, treatment of elevated hematocrit level is not recommended",
+   "grade": "Grade D, LOE Low"
+  },
+  {
+   "text": "In patients with ischemic stroke, treatment of elevated fibrinogen level may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with chronic ischemic stroke, neural regenerative therapy is not recommended",
+   "grade": "Grade D, LOE Low"
+  },
+  {
+   "text": "In patients with hypertension, antihypertensive therapy for prevention of ICH is recommended",
+   "grade": "Grade A, LOE High"
+  },
+  {
+   "text": "In patients who require prophylactic treatment for thromboembolism, the selection of antithrombotic drugs considering the risk of ICH is reasonable",
+   "grade": "Grade B, LOE High"
+  },
+  {
+   "text": "In patients with acute ICH, it is reasonable to lower elevated blood pressure to systolic blood pressure <140 mm Hg as early as possible and maintain this limit for 7 days (Grade B, LOE Moderate). Maintaining a lower systolic blood pressure limit of >110 mm Hg may be reasonable (Grade C, LOE Low)."
+  },
+  {
+   "text": "Intensive antihypertensive therapy to reduce systolic blood pressure by >90 mm Hg is not recommended to avoid acute kidney injury",
+   "grade": "Grade D, LOE Moderate"
+  },
+  {
+   "text": "Continuous intravenous infusion of calcium antagonist or nitrate is reasonable as antihypertensive drugs for acute ICH (Grade B, LOE Low). The appropriate use of nicardipine among calcium antagonists may be reasonable (Grade C, LOE Low)."
+  },
+  {
+   "text": "Early switching to oral antihypertensive drugs, if possible, may be reasonable",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with hypertensive ICH, administration of tranexamic acid may be considered",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "In patients of acute hypertensive ICH without abnormality in coagulation system and without antithrombotic therapy, blood products including coagulation factors should not be administered",
+   "grade": "Grade E, LOE High"
+  },
+  {
+   "text": "In patients with acute ICH who have intracranial hypertension, intravenous hypertonic glycerol may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with progressive increase of intracranial pressure due to hematoma or edema, and with worsening of clinical findings associated with compression on surrounding tissues, intravenous administration of mannitol may be considered",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "In patients with acute ICH who had brain edema, administration of corticosteroid is not recommended",
+   "grade": "Grade D, LOE High"
+  },
+  {
+   "text": "In patients with intracranial hypertension due to acute ICH, it may be considerable to elevate head and upper body position by 30°",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients at high risk of ICH recurrence, more intensive antihypertensive therapy with a target value of <120/80 mm Hg may be reasonable",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "It is reasonable to consider complication of microbleeds, use of antithrombotic drugs, and age, to select patients at high risk of ICH recurrence",
+   "grade": "Grade B, LOE Moderate"
+  },
+  {
+   "text": "In patients with minor hemorrhage of hematoma volume <10 mL or mild neurological symptoms, regardless of location of hematoma, surgical treatment should not be performed (Grade E, LOE Moderate). In addition, in patients with deep coma (Japan Coma Scale 300), hematoma evacuation is not recommended (Grade D, LOE Low)."
+  },
+  {
+   "text": "In patients with intracerebral or intraventricular hemorrhage who are considered for surgical treatment, neuroendoscopic surgery or stereotactic hematoma evacuation may be considered",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "Putaminal hemorrhage: In patients with moderate neurological symptoms, hematoma volume ⩾ 31 mL, and severe compression findings due to hematoma, hematoma evacuation may be considered (Grade C, LOE Moderate). In patients with consciousness disorder of about Japan Coma Scale 20 to 30, stereotactic hematoma evacuation is reasonable (Grade B, LOE Moderate), and craniotomy with hematoma evacuation or neuroendoscopic surgery may be also considered (Grade C, LOE Moderate)."
+  },
+  {
+   "text": "Thalamic hemorrhage: Hematoma evacuation as treatment in acute phase is not recommended",
+   "grade": "Grade D, LOE Low"
+  },
+  {
+   "text": "Lobar hemorrhage: In patients with hematoma located at a depth of ⩽1 cm from brain surface, surgery may be considered",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "Brainstem hemorrhage: hematoma evacuation in the acute phase is not recommended",
+   "grade": "Grade D, LOE Low"
+  },
+  {
+   "text": "In patients suspected of obstructive hydrocephalus due to intraventricular hemorrhage, ventricular drainage is reasonable (Grade B, LOE Moderate). Intraventricular administration of fibrinolytic drugs for hematoma evacuation may be also considered (Grade C, LOE Moderate)."
+  },
+  {
+   "text": "For unruptured cerebral arteriovenous malformation (AVM), medical therapy for symptoms may be considered rather than surgical intervention (Grade C, LOE Moderate). In some cases, intervention by surgical excision, endovascular embolization, or radiosurgery alone or by the combination thereof may be considered (Grade C, LOE Low)."
+  },
+  {
+   "text": "Re-hemorrhage often occurs in cerebral AVM with hemorrhage. In such case, surgical excision, stereotactic radiosurgery, or endovascular embolization alone or by the combination thereof may be considered together with the treatment of acute ICH by taking the bleeding risk and surgical risk into consideration",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "If the risk of surgical excision is high and the lesion is small (⩽10 mL in volume or ⩽3 cm in maximum diameter), stereotactic radiosurgery may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "For Spetzler-Martin Grade I and II AVMs, surgical excision may be considered (Grade C, LOE Low). For Spetzler-Martin Grade III AVMs, surgical excision or a combination of endovascular embolization and subsequent surgical excision may be considered (Grade C, LOE Low). For Spetzler-Martin classification Grade IV and V AVMs, conservative therapy may be considered (Grade C, LOE Low)."
+  },
+  {
+   "text": "For cerebral AVMs with convulsion, surgical excision and stereotactic radiosurgery may be considered to suppress epileptic seizure",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "For asymptomatic dAVF without reflux to cortical veins in cerebral angiography, conservative observation with regular follow-up using MRI may be considered",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "For symptomatic dAVF or dAVF with reflux to cortical veins in cerebral angiography, active treatment with endovascular therapy, surgical excision, or stereotactic radiosurgery alone or a combination thereof may be considered depending on the site or hemodynamics",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "Although endovascular therapy is the first choice for the transverse/sigmoid sinus dAVF, combination with surgical excision and stereotactic radiosurgery may be considered if occlusion cannot be achieved",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "For the cavernous sinus dAVF, endovascular embolization may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "For the dAVF at the anterior cranial fossa, tentorium, or craniocervical junction, surgical excision may be considered (Grade C, LOE Low). If surgical excision is difficult, a combination of surgical excision and endovascular therapy or endovascular therapy alone may be considered (Grade C, LOE Low)."
+  },
+  {
+   "text": "For asymptomatic solitary cavernous hemangioma, it is reasonable to perform conservative observation (Grade B, LOE Moderate). If it is located in a non-eloquent area enabling easy approach, surgical excision may be considered to prevent future hemorrhage (Grade C, LOE Low)."
+  },
+  {
+   "text": "For symptomatic cavernous hemangioma (hemorrhage, poorly controlled convulsion, and progressive neurologic symptoms) where the lesion is located near the brain surface including the brain stem, surgical excision may be considered",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "For symptomatic cavernous hemangioma located in a surgically unresectable deep region including the brain stem, stereotactic radiosurgery may be considered with a low radiation dose to prevent re-hemorrhage",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "Other vascular malformations, such as cavernous hemangioma, may be complicated with symptomatic developmental venous anomaly including cases with hemorrhagic onset. In such cases, it is not recommended to surgically resect developmental venous anomaly responsible for normal venous reflux",
+   "grade": "Grade D, LOE Low"
+  },
+  {
+   "text": "Stereotactic radiosurgery is not recommended for developmental venous anomaly because of the low therapeutic effect and the high risk for complications",
+   "grade": "Grade D, LOE Low"
+  },
+  {
+   "text": "If severe visual disturbance/visual field defect, oculomotor nerve palsy, or consciousness disorder is noted due to pituitary apoplexy, it may be considerable to perform surgical excision (Grade C, LOE Low). It may be considerable to perform surgical excision in the early phase of onset (Grade C, LOE Low)."
+  },
+  {
+   "text": "In ICH associated with metastatic brain tumor, surgical therapy may be considered if the tumor and hematoma cause the mass effect and the cancerous foci outside the brain are controlled",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "It is reasonable to administer prothrombin complex concentrate to patients with ICH taking a vitamin K antagonist (warfarin) with the PT-INR of ⩾2.0 (Grade B, LOE Moderate). In such cases, it is reasonable to administer vitamin K together to avoid a re-increase in PT-INR (Grade B, LOE Low)."
+  },
+  {
+   "text": "It is reasonable to administer idarucizumab to patients with ICH taking a direct thrombin inhibitor (dabigatran; Grade B, LOE Low). Platelet transfusion is evenly not recommended for patients with ICH taking antiplatelet agents (Grade D, LOE Moderate)."
+  },
+  {
+   "text": "Administration of protamine sulfate may be considered for patients with ICH during infusion of unfractionated heparin",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "For ICH during thrombolytic therapy, it may be considered to evaluate coagulation factor disorder and correct it with the use of appropriate blood product, and so on",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "Antithrombotic therapy should be basically discontinued to patients with ICH receiving antithrombotic therapy. If blood pressure is high, it may be considered to lower the systolic blood pressure to <140 mm Hg",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "It may be considered to inhibit absorption by oral activated charcoal or enhance diuretic excretion by fluid loading to patients with ICH shortly after the last dose of DOACs",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "After ICH, during antithrombotic medication, it is reasonable to resume the use of antithrombotic agents taking the re-hemorrhage risk into consideration",
+   "grade": "Grade B, LOE Moderate"
+  },
+  {
+   "text": "For patients on hemodialysis, it may be considered to avoid hemodialysis during the initial 24 h after onset of ICH (Grade C, LOE Low). In addition, it may be considered to select peritoneal dialysis or continuous hemofiltration (and continuous hemodiafiltration) rather than hemodialysis and switch continuous hemofiltration through intermittent hemofiltration or continuous hemodiafiltration to maintain hemodialysis while observing the stabilization of neurologic symptoms (Grade C, LOE Low)."
+  },
+  {
+   "text": "Nafamostat mesylate may be considered as an anticoagulant during hemodialysis, and it has a shorter half-life and a lower risk of hemorrhagic complications than unfractionated heparin",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "To prevent the onset of subarachnoid hemorrhage, smoking cessation, blood pressure control, and alcohol savings or avoidance is recommended",
+   "grade": "Grade A, LOE Moderate"
+  },
+  {
+   "text": "In aneurysmal subarachnoid hemorrhage, rapid and appropriate diagnosis and treatment by specialists are recommended since delayed diagnosis leads to poor outcome",
+   "grade": "Grade A, LOE Low"
+  },
+  {
+   "text": "When the diagnosis of aneurysmal subarachnoid hemorrhage is made, it is reasonable to keep the patient at rest and avoid invasive tests or procedures immediately after onset to avoid rebleeding",
+   "grade": "Grade B, LOE Moderate"
+  },
+  {
+   "text": "Microsurgical repair with open surgery or endovascular treatment should be performed to prevent rebleeding from the ruptured aneurysms",
+   "grade": "Grade A, LOE Low"
+  },
+  {
+   "text": "In patients with WFNS Grade IV, the adequacy of open surgery or endovascular treatment may be determined, considering the patient’s age and the location of the aneurysm",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "In patients with WFNS Grade V, open surgery or endovascular treatment may be considered when their neurological conditions improve after admission",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "If the patient is admitted after 72 h of onset, open surgery may be performed after the delayed vasospasm period has passed",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "For microsurgical repair of aneurysms, neck clipping is recommended using specialized clips",
+   "grade": "Grade A, LOE Low"
+  },
+  {
+   "text": "In patients with unclippable aneurysms, it may be reasonable to perform aneurysm trapping or proximal parent artery occlusion with surgical revascularization as necessary",
+   "grade": "Grade C, LOE Low"
+  },
+  {
+   "text": "It is reasonable to avoid hyponatremia during perioperative period in acute phase of aneurysmal subarachnoid hemorrhage (Grade B, LOE Low). It may be reasonable to maintain circulating blood volume and serum protein concentration within the normal ranges (Grade C, LOE Low)."
+  },
+  {
+   "text": "When ischemic complications are suspected after endovascular treatment is completed, it may be reasonable to promptly search for the cause and treat it",
+   "grade": "Grade C, LOE Moderate"
+  },
+  {
+   "text": "If surgical or endovascular treatment is not performed, it is recommended to prevent rebleeding with conservative treatment as much as possible",
+   "grade": "Grade A, LOE Low"
+  },
+  {
+   "text": "Prevention of vasospasm-induced delayed cerebral ischemia, managements of cardiopulmonary function and nutrition, and prevention of infection are recommended",
+   "grade": "Grade A, LOE Low"
+  },
+  {
+   "text": "In chronic stage, it is recommended to prevent hydrocephalus with suitable procedures",
+   "grade": "Grade A, LOE Low"
+  },
+  {
+   "text": "It is reasonable to remove subarachnoid clots with a cisternal drainage after open surgery (Grade B, LOE Moderate). Lumbar drainage or external ventricular drainage may be reasonable after endovascular treatment (Grade C, LOE Low)."
+  },
+  {
+   "text": "Triple H (hypervolemia, hemodilution, and hypertension) therapy may be considered to improve impaired cerebral hemodynamics (Grade C, LOE Low). Alternatively, hyperdynamic therapy may be considered to maintain normal circulating blood volume and enhance cardiac function (Grade C, LOE Low)."
+  },
+  {
+   "text": "Endovascular treatments such as selective intra-arterial administration of vasodilators or percutaneous transluminal angioplasty may be considered",
+   "grade": "Grade C, LOE Moderate"
+  }
+ ]
+}

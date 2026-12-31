@@ -1,0 +1,21 @@
+{
+ "pmid": "42507345",
+ "licence": "CC BY-NC-SA 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13516006/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that only healthcare providers perform pulse checks, limiting the assessment to <10 s and conducting them simultaneously with breathing assessment."
+  },
+  {
+   "text": "We recommend a relative chest compression depth target of approximately one-third chest depth for all paediatric age groups."
+  },
+  {
+   "text": "We recommend ventilation rates at the lower age-specific normal respiratory ranges, which are similar to suggested ventilation rates for paediatric respiratory insufficiency with a perfusing rhythm and pulse rate of >60/min (rescue breathing)."
+  },
+  {
+   "text": "We recommend that all reversible causes be evaluated for all paediatric cardiac arrest patients and assessed post-ROSC to identify potential risks of cardiac arrest recurrence."
+  }
+ ]
+}

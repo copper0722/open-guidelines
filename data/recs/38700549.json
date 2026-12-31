@@ -1,0 +1,81 @@
+{
+ "pmid": "38700549",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11133165/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The panel suggests that appendectomy rather than nonoperative treatment should be used for acute appendicitis during pregnancy",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "The panel agreed that the balance of effects favored appendectomy over nonoperative treatment and therefore suggests appendectomy for pregnant patients with acute appendicitis regardless of trimester",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "They recommended operative treatment when pregnant patients have complicated appendicitis or an appendicolith (strong recommendation) and suggested operative treatment in uncomplicated cases (conditional recommendation)."
+  },
+  {
+   "text": "The panel suggests that laparoscopic appendectomy rather than open appendectomy should be used for acute appendicitis when the fundus of the uterus is below the umbilicus",
+   "grade": "expert opinion due to low quality of evidence"
+  },
+  {
+   "text": "The panel suggests that laparoscopic or open appendectomy should be used for acute appendicitis when the fundus of the uterus is above the umbilicus, at the surgeon’s discretion."
+  },
+  {
+   "text": "The panel additionally suggests the open establishment of pneumoperitoneum when the laparoscopic approach is utilized",
+   "grade": "expert opinion due to low quality of evidence"
+  },
+  {
+   "text": "While the panel agreed that the balance of effects appeared to not significantly favor either, it voted to conditionally recommend in favor of LA when the fundus of the uterus is below the umbilicus given the evidence supporting superior outcomes in the non-pregnant population",
+   "grade": "conditional recommendation, expert opinion"
+  },
+  {
+   "text": "The panel suggests that laparoscopic cholecystectomy should be used rather than nonoperative treatment for the management of biliary disease during pregnancy",
+   "grade": "conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "For acute cholecystitis during pregnancy, the panel suggests laparoscopic cholecystectomy rather than nonoperative treatment",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "For biliary colic during the third trimester of pregnancy, the panel suggests either nonoperative treatment or laparoscopic cholecystectomy may be considered",
+   "grade": "conditional recommendation, expert opinion due to low quality of evidence"
+  },
+  {
+   "text": "This led to a conditional recommendation for laparoscopic cholecystectomy for acute cholecystitis during pregnancy",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Nonetheless, the panel suggests that for patients in the third trimester of pregnancy who present with biliary colic, nonoperative management or operative management may be considered",
+   "grade": "conditional recommendation, expert opinion"
+  },
+  {
+   "text": "For pregnant patients, the panel suggests laparoscopic cholecystectomy rather than nonoperative treatment for biliary disease (very low certainty evidence) and for acute cholecystitis specifically (low certainty evidence, conditional recommendations)."
+  },
+  {
+   "text": "For biliary colic in the 3rd trimester, the panel suggests either operative or nonoperative management may be considered",
+   "grade": "conditional recommendation, expert opinion"
+  },
+  {
+   "text": "The panel suggests ERCP rather than common bile duct exploration for the treatment of symptomatic choledocholithiasis during pregnancy",
+   "grade": "any trimester, conditional recommendation, expert opinion due to low quality of evidence"
+  },
+  {
+   "text": "The panel suggests ERCP for the treatment of symptomatic choledocholithiasis during pregnancy."
+  },
+  {
+   "text": "Indications for emergent surgical intervention should be the same in the pregnant and non-pregnant IBD patient",
+   "grade": "conditional recommendation, expert opinion due to low quality of evidence"
+  },
+  {
+   "text": "Pregnant patients requiring emergent surgical treatment of IBD, given the high maternal and fetal complication rates, should undergo an open surgical approach",
+   "grade": "conditional recommendation, expert opinion due to low quality of evidence"
+  },
+  {
+   "text": "Pregnant patients with active IBD flares should be managed in a multidisciplinary fashion at centers with IBD expertise",
+   "grade": "conditional recommendation, expert opinion due to low quality of evidence"
+  }
+ ]
+}

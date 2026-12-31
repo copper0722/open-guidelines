@@ -1,0 +1,18 @@
+{
+ "pmid": "42189193",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13522060/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Based on the currently available data and given that including full ON-MRI in the core imaging protocol would increase in acquisition time significantly, we recommend to use ON-MRI exclusively in patients with either inconclusive imaging findings that do not as such already fulfill McDonald diagnostic criteria, based on their brain and spinal cord MRI, and in whom VEP and OCT are unavailable, inconclusive or negative, and in patients with clinical presentations atypical for ON (Fig. 1b)."
+  },
+  {
+   "text": "We recommend that centers incorporating ON-MRI into routine protocols use coronal fat-saturated T2w imaging as the main screening sequence for optic nerve lesions."
+  },
+  {
+   "text": "In addition, a sagittal Gd-enhanced T1w (turbo/fast) SE sequence should be performed (see Fig. 1c)."
+  }
+ ]
+}

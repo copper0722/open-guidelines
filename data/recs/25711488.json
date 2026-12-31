@@ -1,0 +1,53 @@
+{
+ "pmid": "25711488",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5008168/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Patients can be considered to be (i) in the early stages of the disease if they have experienced persistent, recurrent symptoms for <6 months and are antibiotic‐naïve, or (ii) in the later stages of the disease if they have experienced persistent, recurrent symptoms for >6 months and are refractory to initial lines of pharmacotherapy",
+   "grade": "Level 5"
+  },
+  {
+   "text": "Reliable instruments, such as the NIH‐CPSI, IPSS and UPOINT scales, should be considered to assess initial symptom severity, evaluate phenotypic differences and monitor patients' response to therapeutic intervention",
+   "grade": "Level 3"
+  },
+  {
+   "text": "Patients should be screened for psychosocial symptoms (e.g. anxiety or stress) using either the psychosocial yellow flag system and/or Patient Health Questionnaire‐9 (PHQ‐9) and/or Generalised Anxiety Disorder‐7 (GAD‐7) scales (Box 3). If a clinically relevant level of psychosocial symptoms is observed, referral to a psychosocial specialist (e.g. psychiatrist, specialist psychologist or cognitive behavioural therapist) should be considered",
+   "grade": "Level 5"
+  },
+  {
+   "text": "α‐adrenergic antagonists may have a modest treatment effect regarding total, urinary symptom, pain and QoL scores in CBP and CP/CPPS, and should be considered as an initial treatment option",
+   "grade": "Level 1"
+  },
+  {
+   "text": "Due to the adverse side‐effect profiles of this class of drugs, consider offering uroselective α‐adrenergic antagonists (e.g. tamsulosin, alfuzosin and silodosin) as first‐line treatment in patients with CBP and CP/CPPS who present with voiding LUTS",
+   "grade": "Level 5"
+  },
+  {
+   "text": "Antimicrobial therapy may have a moderate effect on total, urinary, pain and QoL scores in CBP and CP/CPPS and should be considered as an initial treatment option",
+   "grade": "Level 1"
+  },
+  {
+   "text": "Antimicrobial therapy should be guided by bacterial cultures and sensitivities, taking into consideration any drug interactions and/or contraindications",
+   "grade": "Level 2"
+  },
+  {
+   "text": "There is insufficient evidence to warrant recommending 5α‐reductase inhibitors as monotherapy in CP/CPPS, unless co‐existing BPE is present",
+   "grade": "Level 2"
+  },
+  {
+   "text": "When pain is severe and refractory to the treatments outlined in Table 7, or is significantly impairing the patient's lifestyle and ability to participate in daily activities, referral to a specialist pain service should be considered",
+   "grade": "Level 5"
+  },
+  {
+   "text": "Phytotherapy has a modest beneficial effect on symptom improvement in CBP and CP/CPPS and may be considered as a treatment option in treatment‐refractory patients",
+   "grade": "Level 2"
+  },
+  {
+   "text": "There is insufficient evidence to warrant recommending surgical techniques, including radical prostatectomy, TURP, HIFU or prostatic massage for the treatment of CBP or CP/CPPS, except in the context of a clinical trial setting",
+   "grade": "Level 3"
+  }
+ ]
+}

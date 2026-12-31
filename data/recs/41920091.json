@@ -1,0 +1,268 @@
+{
+ "pmid": "41920091",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13546908/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Clinicians should obtain detailed information of exposures, family history, medications, infections, and other potential acquired causes of AA for patients with persistent unexplained pancytopenia",
+   "grade": "ungraded good practice statement"
+  },
+  {
+   "text": "Clinicians should perform a bone marrow aspirate and biopsy for patients with unexplained pancytopenia",
+   "grade": "ungraded good practice statement"
+  },
+  {
+   "text": "Clinicians should perform germ line genetic testing for patients with clinical features suggestive of a germ line–inherited blood disorder",
+   "grade": "ungraded good practice statement"
+  },
+  {
+   "text": "Clinicians should perform HLA testing as soon as possible for patients with severe or very severe AA who are eligible for HCT",
+   "grade": "ungraded good practice statement"
+  },
+  {
+   "text": "For patients aged <20 years with severe or very severe AA, the American Society of Hematology (ASH) guideline panel suggests paroxysmal nocturnal hemoglobinuria (PNH) clone testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged 20 to 40 years with severe or very severe AA, the ASH guideline panel suggests PNH clone testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged >40 years with severe or very severe AA, the ASH guideline panel suggests PNH clone testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients who are refractory to IST with severe or very severe AA, the ASH guideline panel suggests PNH clone testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged <20 years with severe or very severe AA, the ASH guideline panel suggests somatic mutation testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged 20 to 40 years with severe or very severe AA, the ASH guideline panel suggests somatic mutation testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged >40 years with severe or very severe AA, the ASH guideline panel suggests somatic mutation testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients who are refractory to IST with severe or very severe AA, the ASH guideline panel suggests somatic mutation testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged <20 years with severe or very severe AA, the ASH guideline panel suggests conducting Telomere length (TL) testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged 20 to 40 years with severe or very severe AA, the ASH guideline panel suggests conducting TL testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged >40 years with severe or very severe AA, the ASH guideline panel suggests conducting TL testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients who are refractory to IST with severe or very severe AA, the ASH guideline panel suggests conducting TL testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged <20 years with severe or very severe AA who have a matched sibling donor available, the ASH guideline panel suggests a HCT over IST",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged 20 to 40 years with severe or very severe AA who have a matched sibling donor available, the ASH guideline panel suggests a HCT over IST",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged >40 years with severe or very severe AA who have a matched sibling donor available, the ASH guideline panel suggests IST over HCT",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged <20 years with severe or very severe AA, the ASH guideline panel suggests either matched unrelated HCT or IST",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged 20 to 40 years with severe or very severe AA, the ASH guideline panel suggests either matched unrelated HCT or IST",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged >40 years with severe or very severe AA, the ASH guideline panel suggests IST over matched unrelated HCT",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged <20 years with severe or very severe AA, the ASH guideline panel suggests IST over haploidentical HCT",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged 20 to 40 years with severe or very severe AA, the ASH guideline panel suggests IST over haploidentical HCT",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged >40 years with severe or very severe AA, the ASH guideline panel suggests IST over haploidentical HCT",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For adults with severe or very severe AA undergoing IST, the ASH guideline panel suggests the addition of eltrombopag",
+   "grade": "conditional recommendation, based on low certainty in the evidence of the effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For children with severe or very severe AA undergoing IST, the ASH guideline panel suggests the addition of eltrombopag",
+   "grade": "conditional recommendation, based on low certainty in the evidence of the effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For patients aged <40 years with severe or very severe AA with no response to an initial course of IST, the ASH guideline panel suggests HCT over second antithymocyteglobulin (ATG)-based therapy",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged 40 to 60 years with severe or very severe AA with no response to an initial course of IST, the ASH guideline panel suggests HCT over second ATG-based therapy",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged >60 years with severe or very severe AA and no response to an initial course of IST, the ASH guideline panel suggests either HCT or a second ATG-based therapy",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged <40 years with severe or very severe AA who respond to a first course of IST but subsequently experience disease relapse, the ASH guideline panel suggests either HCT or a second ATG-based therapy",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged 40 to 60 years with severe or very severe AA who respond to a first course of IST but subsequently experience disease relapse, the ASH guideline panel suggests either HCT or a second ATG-based therapy",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients aged >60 years with severe or very severe AA who responds to a first course of IST but subsequently experience disease relapse, the ASH guideline panel suggests a second ATG-based therapy over HCT",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients with severe AA who do not respond to IST, the ASH guideline panel suggests initiating a second-line treatment no later than 6 months after ATG administration",
+   "grade": "conditional recommendation based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients with very severe AA who do not respond to IST, the ASH guideline panel suggests initiating a second-line treatment no later than 6 months after ATG administration",
+   "grade": "conditional recommendation based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients with severe AA with a neutrophil count of <0.5 × 10⁹/L, the ASH guideline panel suggests mold-active antifungal prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients with severe AA with a neutrophil count of <0.5 × 10⁹/L, the ASH guideline panel suggests antibiotic prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients with severe or very severe AA, the ASH guideline panel suggests PNH clone testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "A positive PNH clone may be associated with a small decrease in mortality (risk difference: 59-101 fewer per 1000, depending on the population; low certainty), a small increase in complete response to IST (risk difference: 43-80 more per 1000, depending on the population; low certainty), and a moderate decrease in relapse (risk difference: 140 fewer per 1000; 95% CI, 207 fewer to 55 fewer; low certainty)."
+  },
+  {
+   "text": "For patients with severe or very severe AA, the ASH guideline panel suggests somatic mutation testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "The presence of somatic mutations may be associated with a small increase in mortality (risk difference: 36-55 more per 1000, depending on the population; very low certainty) and in the risk of clonal evolution (risk difference: 51-90 more per 1000, depending on the population; low certainty)."
+  },
+  {
+   "text": "For patients with severe or very severe AA, the ASH guideline panel suggests conducting TL testing over no testing",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "The presence of a short TL may be associated with a large increase in mortality (risk difference: 194-250 more per 1000, depending on the population; moderate certainty) and with a decrease in response to IST (risk difference: 155-213 fewer per 1000, depending on the population; low certainty)."
+  },
+  {
+   "text": "For patients aged <20 years and those aged 20 to 40 years, with severe or very severe AA who have a matched sibling donor available, the ASH guideline panel suggests a HCT over IST",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "HCT from a matched sibling donor in individuals aged <20 years may be associated with a small decrease in mortality (risk difference: 37 fewer per 1000; 95% CI, 58 fewer to 14 fewer; low certainty), a large decrease in treatment failure (risk difference: 299 fewer per 1000; 95% CI, 397 fewer to 108 fewer; very low certainty), and a large increase in complete response (risk difference: 335 more per 1000; 95% CI, 83 more to 731 more; very low certainty)."
+  },
+  {
+   "text": "In individuals aged 20 to 40 years, HCT may be associated with a small decrease in mortality (risk difference: 30 fewer per 1000; 95% CI, 78 fewer to 36 more; very low certainty), a large decrease in treatment failure (risk difference: 309 fewer per 1000; 95% CI, 377 fewer to 196 fewer; very low certainty), and a large increase in complete response (risk difference: 313 more per 1000; 95% CI, 44 more to 865 more; very low certainty)."
+  },
+  {
+   "text": "Across both age groups, adverse events were considered moderate (risk difference: 94 more per 1000; 95% CI, 58 fewer to 444 more; very low certainty)."
+  },
+  {
+   "text": "The use of HCT from a matched sibling donor in individuals aged >40 years may be associated with a very small decrease in mortality (risk difference: 8 fewer per 1000; 95% CI, 67 fewer to 55 more; very low certainty)."
+  },
+  {
+   "text": "The guideline panel considered that HCT with a matched sibling donor may result in a net harm in this population",
+   "grade": "very low certainty in the estimated effect"
+  },
+  {
+   "text": "For patients aged <20 years and those aged 20 to 40 years, with severe or very severe AA, the ASH guideline panel suggests either matched unrelated HCT or IST",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "HCT from a matched URD in individuals aged <20 years may be associated with a moderate decrease in mortality (risk difference: 66 fewer per 1000; 95% CI, 129 fewer to 85 more; very low certainty), a large decrease in treatment failure (risk difference: 417 fewer per 1000; 95% CI, 456 fewer to 333 fewer; very low certainty), and a large increase in complete response (risk difference: 364 more per 1000; 95% CI, 11 more to 1000 more; very low certainty)."
+  },
+  {
+   "text": "For patients with severe or very severe AA, the ASH guideline panel suggests IST over haploidentical HCT",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "HCT from a haploidentical donor in individuals aged <20 years may be associated with a small decrease in mortality (risk difference: 22 fewer per 1000; 95% CI, 83 fewer to 87 more; very low certainty), a large decrease in treatment failure (risk difference: 333 fewer per 1000; 95% CI, 397 fewer to 230 fewer; very low certainty), and a large increase in complete response (risk difference: 950 more per 1000; 95% CI, 227 more to 1000 more; very low certainty)."
+  },
+  {
+   "text": "In individuals aged 20 to 40 years, HCT may be associated with an increase in mortality (risk difference: 34 more per 1000; 95% CI, 128 fewer to 554 more; very low certainty)."
+  },
+  {
+   "text": "Across all age groups, adverse events were considered moderate (risk difference: 94 more per 1000; 95% CI, 58 fewer to 444 more; very low certainty)."
+  },
+  {
+   "text": "The guideline panel considered that HCT with a haploidentical donor may be associated with a net harm, primarily due to a higher risk of severe adverse events, including infections",
+   "grade": "very low certainty in the net effect"
+  },
+  {
+   "text": "For adults and children with severe or very severe AA undergoing IST, the ASH guideline panel suggests the addition of eltrombopag to ATG and cyclosporine",
+   "grade": "conditional recommendation, based on low certainty in the evidence of the effects ⨁⨁◯◯"
+  },
+  {
+   "text": "The use of eltrombopag in addition to IST may be associated with a small decrease in mortality (risk difference: 37 fewer per 1000; 95% CI, 97 fewer to 73 more; very low certainty) and a moderate increase in complete response to IST (risk difference: 177 more per 1000; 95% CI, 94 more to 283 more; low certainty)."
+  },
+  {
+   "text": "For patients aged <40 years and those aged 40 to 60 years, with severe or very severe AA with no response to an initial course of IST, the ASH guideline panel suggests HCT over second ATG-based therapy",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "In individuals aged <60 years with severe or very severe AA who did not respond to an initial course of IST, HCT may be associated with a moderate decrease in mortality (risk difference: 71 fewer per 1000; 95% CI, 221 fewer to 258 more; very low certainty), a large decrease in treatment failure (risk difference: 475 fewer per 1000; 95% CI, 664 fewer to 212 more; very low certainty), and a moderate increase in complete response (risk difference: 141 more per 1000; 95% CI, 117 fewer to 1000 more; very low certainty)."
+  },
+  {
+   "text": "The use of HCT in individuals aged >60 years with severe or very severe AA and no response to an initial course of IST may be associated with an increase in mortality (risk difference: 238 more per 1000; 95% CI, 230 fewer to 1000 more; very low certainty)."
+  },
+  {
+   "text": "For patients aged <40 years and those aged 40 to 60 years, with severe or very severe AA who respond to a first course of IST but subsequently experience disease relapse, the ASH guideline panel suggests either HCT or a second ATG-based therapy",
+   "grade": "conditional recommendation, based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "The use of HCT in individuals aged >60 years with a relapse may be associated with an increase in mortality (risk difference: 191 more per 1000; 95% CI, 186 fewer to 928 more; very low certainty)."
+  },
+  {
+   "text": "For patients with severe and very severe AA who do not respond to IST, the ASH guideline panel suggests initiating a second-line treatment no later than 6 months after ATG administration",
+   "grade": "conditional recommendation based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "The guideline panel considered that initiating a second line of treatment before 6 months after ATG administration compared with after 6 months, may offer a net benefit, because the response curve tends to plateau beyond that point",
+   "grade": "very low certainty in the net effect"
+  },
+  {
+   "text": "For patients with severe and very severe AA with a neutrophil count of <0.5 × 10⁹/L, the ASH guideline panel suggests mold-active antifungal prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "The use of mold-active antifungal prophylaxis in individuals with AA may result in a small reduction in mortality due to fungal infection (risk difference: 34 fewer per 1000; 95% CI, from 20 fewer to 50 fewer; very low certainty) and a small reduction of invasive fungal infections (risk difference: 68 fewer per 1000; 95% CI, from 44 fewer to 95 fewer; very low certainty)."
+  },
+  {
+   "text": "For patients with severe and very severe AA with a neutrophil count of <0.5 × 10⁹/L, the ASH guideline panel suggests antibiotic prophylaxis",
+   "grade": "conditional recommendation based on very low certainty in the evidence of the effects ⨁◯◯◯"
+  },
+  {
+   "text": "The use of antibiotic prophylaxis in individuals with AA may result in a small reduction in mortality due to bacterial infection (risk difference: 29 fewer per 1000; 95% CI, from 15 fewer to 46 fewer; very low certainty) and a moderate to large reduction of serious bacterial infections (risk difference: 125 fewer per 1000; 95% CI, from 101 fewer to 151 fewer; very low certainty)."
+  }
+ ]
+}

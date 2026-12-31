@@ -1,0 +1,42 @@
+{
+ "pmid": "34137936",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8426307/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend the use of technical imaging guidance and protocols (Online Supplementary Material 1)."
+  },
+  {
+   "text": "We also recommend the use of standardised templates for imaging reports (Online Supplementary Material 2)."
+  },
+  {
+   "text": "We recommend performing one-dimensional (1-D) measurements according to RECIST (response evaluation criteria in solid tumors)."
+  },
+  {
+   "text": "We strongly recommend performing a biopsy in the case of doubtful nodal involvement based on imaging characteristics (abnormal node morphology), short axis >10 mm or equivocal FDG uptake."
+  },
+  {
+   "text": "We recommend unifying early response assessment and assessing the initial response after 2–3 courses (reflecting 6–9 weeks) of chemotherapy, in line with current common practice."
+  },
+  {
+   "text": "We recommend MRI of the primary tumour for evaluating response to chemotherapy, FDG PET/CT or PET/MRI for evaluating nodal and metastatic disease, and chest CT for evaluating lung metastases."
+  },
+  {
+   "text": "We suggest a total of six assessments, every 4 months."
+  },
+  {
+   "text": "We strongly recommend implementing and adhering to the technical settings (orientation, slice thickness, voxel size, echo time, repetition time, b values) provided in Online Supplementary Material 1 and encourage the use of standardised reports (Online Supplementary Material 2)."
+  },
+  {
+   "text": "We recommend performing imaging on the best available local machine, wherein updates on hardware, software and available fitted coils are accounted for."
+  },
+  {
+   "text": "We strongly advise using a minimum of four b values (0, 100, 500 and 1,000 s/mm²) with at least three orthogonal directions, but preferably more than six."
+  },
+  {
+   "text": "We recommend performing FDG PET/CT in line with current EANM guidelines, or FDG PET/MRI, wherefore there are no guidelines, only recommendations."
+  }
+ ]
+}

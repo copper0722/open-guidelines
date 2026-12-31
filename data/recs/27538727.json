@@ -1,0 +1,436 @@
+{
+ "pmid": "27538727",
+ "licence": "CC BY-NC-SA 3.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5004485/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In immunosuppressed patients with undetectable anti-HCV antibodies and in cases of suspected acute hepatitis, HCV RNA test should be a part of initial evaluation",
+   "grade": "grade A1"
+  },
+  {
+   "text": "Determination of HCV genotype and subtype is recommended and should be used to determine the choice of therapy and duration of treatment",
+   "grade": "grade A1"
+  },
+  {
+   "text": "Transient elastography can be used to assess liver fibrosis in patients with chronic hepatitis C provided that consideration is given to factors that may adversely affect its performance, such as obesity, age, and biochemical necroinflammatory activity",
+   "grade": "grade A1"
+  },
+  {
+   "text": "The use of biochemical markers of liver fibrosis (Fibrotest) and necrosis (ActiTest) can be recommended as an alternative to transient elastography and liver biopsy for the assessment of liver injury in patients with chronic hepatitis C",
+   "grade": "grade A1"
+  },
+  {
+   "text": "Liver biopsy is valuable for assessing the status and level of liver inflammation, the potential progression of fibrosis, and the presence or absence of cirrhosis. It is not mandatory, however, and should be reserved for conditions where there is uncertainty or additional diseases need to be ruled out",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In noncirrhotic, treatment-naïve, and treatment-experienced patients with genotype 1a and 1b, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) therapy is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In compensated cirrhotic, treatment-naïve patients with genotype 1a and 1b, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) therapy is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In compensated cirrhotic, treatment-experienced patients with genotype 1a and 1b, 12 weeks of daily ledipasvir (90 mg) /sofosbuvir (400 mg) therapy with weight-based RBV or 24 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) therapy (in RBV ineligible patients) is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In noncirrhotic, treatment-naïve patients with HCV genotype 1 with baseline HCV RNA < 6 million IU/mL, 8 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In noncirrhotic, treatment-naïve, and treatment-experienced patients with genotype 1a infection, 12 weeks of daily co-formulated paritaprevir (150 mg) /ritonavir (100 mg)/ombitasvir (25 mg) plus twice-daily dosed dasabuvir (250 mg) with weight-based RBV is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In compensated cirrhotic, treatment-naïve and treatment-experienced patients with genotype 1a infection, 24 weeks of daily co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) plus twice-daily dosed dasabuvir (250 mg) with weight-based RBV is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In both noncirrhotic and compensated cirrhotic, treatment-naïve and treatment-experienced patients with genotype 1b infection, 12 weeks of daily co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) plus twice-daily dosed dasabuvir (250 mg) without RBV is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In both noncirrhotic and compensated cirrhotic, treatment-naïve and treatment-experienced patients with genotype 1a and 1b infection in whom no baseline high fold change NS5A RAVS for elbasvir are detected, 12 weeks of daily combination of elbasvir (50 mg)/grazoprevir (100 mg) is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In both noncirrhotic and compensated cirrhotic, treatment-naïve and treatment-experienced patients with genotype 1a infection and where baseline high fold change NS5A RAVS for elbasvir are detected, 16 weeks of combination of daily elbasvir (50 mg)/grazoprevir (100 mg) with weight based RBV is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In noncirrhotic treatment-naïve and treatment-experienced patients with genotype 1a or 1b, 12 weeks of daily Sofosbuvir (400 mg) and simeprevir (150 mg) without RBV is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In compensated cirrhotic, treatment-naïve, and treatment-experienced patients with genotype 1a or 1b (in whom no Q80K is detected in genotype 1 a), 24 weeks of daily sofosbuvir (400 mg) and simeprevir (150 mg) with or without RBV is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In noncirrhotic patient, treatment-naïve, and treatment-experienced patients with genotype 1a or 1b, 12 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg) is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "In compensated cirrhotic, treatment-naïve, and treatment-experienced patients with genotype 1a or 1b, 24 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg) with or without RBV is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In noncirrhotic, treatment-naïve, and treatment-experienced patients with gentotype 2, 12 weeks of daily sofosbuvir 400 mg and weight-based RBV is recommended.",
+   "grade": "grade A2"
+  },
+  {
+   "text": "In compensated cirrhotic, treatment-naïve, and treatment-experienced patients with genotype 2, 24 weeks of daily sofosbuvir 400 mg and weight-based RBV is recommended.",
+   "grade": "grade A2"
+  },
+  {
+   "text": "In noncirrhotic, treatment-naïve, and treatment-experienced patients with genotype 2, 12 weeks of daily sofosbuvir 400 mg and daclatasvir 60 mg is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "In compensated cirrhotic, treatment-naïve, and treatment experienced patients with genotype 2, 16-24 weeks of daily sofosbuvir 400 mg and daclatasvir 60 mg in RBV ineligible is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "In compensated cirrhotic, treatment-experienced patients with genotype 2, 12 weeks of daily sofosbuvir (400 mg) and weight-based RBV with weekly peginterferon is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In noncirrhotic and compensated cirrhotic, treatment-naïve, and treatment-experienced patients with genotype 3, 12 weeks of daily sofosbuvir 400 mg and weight based RBV and weekly peginterferon for 12 weeks is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In noncirrhotic, treatment-naïve, and treatment-experienced patients with genotype 3, 12 weeks of daily sofosbuvir 400 mg and daclatasvir 60 mg is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In cirrhotic, treatment-naïve, and treatment experienced-patients with genotype 3, 16–24 weeks of daily sofosbuvir 400 mg and daclatasvir 60 mg is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "In noncirrhotic and compensated cirrhotic, treatment-naïve, and treatment-experienced patients with genotype 4 infection, 12 weeks of daily co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) with weight-based RBV is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In noncirrhotic and compensated cirrhotic, treatment-naïve with genotype 4 infection, 12 weeks of daily combination of elbasvir (50 mg)/grazoprevir (100 mg) is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "uIn noncirrhotic and compensated cirrhotic, treatment-experienced patients with genotype 4 infection, 12 weeks of daily combination of elbasvir (50 mg)/grazoprevir (100 mg) in relapsers and for 16 weeks in null responders is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In noncirrhotic and compensated cirrhotic, treatment-naïve patients with genotype 4 infection, 12 weeks of daily combination of ledipasvir (90 mg)/sofosbuvir (400 mg) is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "In noncirrhotic, treatment-experienced patients with genotype 4 infection, 12 weeks of daily combination of ledipasvir (90 mg)/sofosbuvir (400 mg) is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In compensated cirrhotic, treatment-experienced patients with genotype 4 infection, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) with weight-based RBV or 24 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) without RBV is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "In noncirrhotic, treatment-naïve or treatment-experienced patients with genotype 4 infection, 12 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg) is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In compensated cirrhotic, treatment-naïve or treatment-experienced patients with genotype 4 infection, 24 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg) with weight-based RBV is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In noncirrhotic and compensated cirrhotic, treatment-naïve, and treatment-experienced patients with genotype 4 infection, 12 weeks of daily simeprevir (150 mg) and Sofosbuvir (400 mg) is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "In noncirrhotic and compensated cirrhotic, treatment-naïve, and treatment experienced patients with genotype 5 and genotype 6 infection, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) therapy is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In noncirrhotic and compensated cirrhotic, treatment-naïve, and treatment experienced patients with genotype 5 and genotype 6 infection, 12 weeks of daily sofosbuvir 400 mg and weight-based RBV, and weekly peginterferon is recommended",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In noncirrhotics, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) therapy is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In noncirrhotic, 12 weeks of daily sofosbuvir 400 mg and daclatasvir 60 mg is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In noncirrhotic and cirrhotics, 12 weeks of daily combination of elbasvir (50 mg)/grazoprevir (100 mg) with weight-based RBV is recommended. In patients with genotype 1a infection with baseline high fold change NS5A RAVS for elbasvir, 16 weeks of combination of daily elbasvir (50 mg)/grazoprevir (100 mg) with weight-based RBV is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In compensated cirrhotics, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) therapy with weight-based RBV or 24 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) therapy in RBV ineligible, is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "In compensated cirrhotic, 24 weeks of daily sofosbuvir 400 mg and daclatasvir 60 mg with or without weight-based RBV is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In noncirrhotic, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg), sofosbuvir 400 mg and daclatasvir 60 mg, sofosbuvir (400 mg), and simeprevir (150 mg) or co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) plus twice-daily dosed DSV (250 mg), all with weight-based RBV is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In compensated cirrhotic, 24 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg), sofosbuvir 400 mg and daclatasvir 60 mg, sofosbuvir (400 mg) and simeprevir (150 mg), or co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) plus twice-daily dosed dasabuvir (250 mg) all with weight-based RBV is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In noncirrhotic, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg), sofosbuvir 400 mg and daclatasvir 60 mg, sofosbuvir (400 mg) and simeprevir (150 mg), or co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) all with weight-based RBV is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "In compensated cirrhotic, 24 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg), sofosbuvir 400 mg and daclatasvir 60 mg, sofosbuvir (400 mg) and simeprevir (150 mg), or co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) all with weight-based RBV is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "In noncirrhotic and compensated cirrhotic, 24 weeks of daily sofosbuvir 400 mg and daclatasvir 60 mg with weight-based RBV is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "In noncirrhotic and compensated cirrhotic, 12 weeks of daily sofosbuvir (400 mg) and weight-based RBV with weekly peginterferon is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "Patients with genotype 1 or 4, who failed treatment with sofosbuvir and simeprevir, deferral of treatment is recommended for those who do not have cirrhosis or reason to start treatment urgently, pending availability of data.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "In noncirrhotic, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) or sofosbuvir 400 mg and daclatasvir 60 mg all with weight-based RBV is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In compensated cirrhotic, 24 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) or sofosbuvir 400 mg and daclatasvir 60 mg all with weight-based RBV is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Patients, who failed treatment of sofosbuvir and daclatasvir, deferral of treatment is recommended for those who do not have cirrhosis or reason to start treatment urgently, pending availability of data.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "Genotype 1: 24 weeks of daily sofosbuvir 400 mg and simeprevir 150 mg with weight-based RBV is recommended in absence of NS3 RAVs.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Genotype 4: 24 weeks of daily sofosbuvir 400 mg and simeprevir 150 mg with weight-based RBV is recommended in absence of NS3 RAVs.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "Genotype 2 or 3: In noncirrhotic and in compensated cirrhotic, 12 weeks of daily sofosbuvir (400 mg) and weight-based RBV with weekly peginterferon is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "Patients with HCV-induced decompensated cirrhosis (moderate or severe hepatic impairment; Child Pugh class B or C, up to 12 points) should be referred to a medical practitioner with expertise in that condition (ideally in a liver transplant center). (grade C1)"
+  },
+  {
+   "text": "Although the long-term benefit of antiviral therapy to reduce the risk of HCC in patients undergoing resection or ablation for HCV-associated HCC is unknown, these patients almost always have advanced fibrosis and should receive appropriate antiviral therapy for their liver disease",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In patients awaiting liver transplantation, antiviral therapy is indicated because it prevents graft infection",
+   "grade": "grade A1"
+  },
+  {
+   "text": "Treatment should be initiated as soon as possible in order to complete a full treatment course before transplantation and assess the effect of viral clearance on liver function because significant improvement in liver function may lead to delisting of selected cases",
+   "grade": "grade B1"
+  },
+  {
+   "text": "Patients with HCV genotype 1–6 and decompensated cirrhosis (Child Pugh B and C, up to 12 points), 12 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg) and low initial dose of RBV (600 mg, increased as tolerated) is recommended.",
+   "grade": "grade A2"
+  },
+  {
+   "text": "Patients with HCV genotype 1 or 4, 5, and 6 and decompensated cirrhosis, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) therapy and low initial dose of RBV (600 mg, increased as tolerated) is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Patients with HCV genotype 2 and decompensated cirrhosis, 24 weeks of daily sofosbuvir (400 mg) and low initial dose of RBV (600 mg, increased as tolerated) is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Patients with HCV genotype 1, 4, 5, or 6 and decompensated cirrhosis with contraindications to the use of or with poor tolerance to RBV 24 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) therapy is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "All HCV genotypes patients and decompensated cirrhosis with contraindications to the use of or with poor tolerance to RBV 24 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg) is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "Patients with conserved liver function (Child Pugh A) in whom the indication for transplantation is HCC can be treated with 12 weeks of daily sofosbuvir (400 mg) and weight-based RBV with weekly peginterferon in patients awaiting liver transplantation if interferon-free combinations are not available.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) therapy with weight-based RBV is recommended.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "12 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg) with low initial dose of RBV daily (600 mg, increased as tolerated) is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "24 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "24 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg) is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "In decompensated cirrhotic (Child Pugh class B or C), treatment-naïve and treatment-experienced with HCV genotype 1 or 4 infection post-transplant, 12 weeks of daily ledipasvir (90 mg)/sofosbuvir (400 mg) with low initial dose of RBV (600 mg, increased as tolerated) is recommended. (grade B1)"
+  },
+  {
+   "text": "In non-cirrhotic (Metavir F0-F2) with HCV genotype 1 infection post-transplant, alternative treatment can be used (with appropriate dose adjustment of CNIs), 24 weeks of daily co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) plus twice-daily dosed dasabuvir (250 mg) with weight-based RBV is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "12 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg), with a low initial dose of RBV (600 mg, increased as tolerated) is recommended.",
+   "grade": "grade A2"
+  },
+  {
+   "text": "24 weeks of daily sofosbuvir (400 mg) and weight-based RBV is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "In both noncirrhotic and compensated cirrhotic, treatment-naïve and treatment experienced patients with HCV genotype 2 infection post-transplant, who are RBV ineligible, 24 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg), is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "in decompensated cirrhotic (Child-Pugh class B or C), treatment-naïve and treatment experienced with HCV genotype 2, post-transplant, 24 weeks of daily sofosbuvir (400 mg) and RBV (initial dose 600 mg/day, increased monthly by 200 mg/day as tolerated to weight-based dose) is recommended. (grade C2)."
+  },
+  {
+   "text": "In both noncirrhotic and compensated cirrhotic, treatment-naïve and treatment experienced patients with HCV genotype 3 infection post-transplant, 12 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg), with low initial dose of RBV (600 mg, increased as tolerated) is recommended.",
+   "grade": "grade A2"
+  },
+  {
+   "text": "In both noncirrhotic and compensated cirrhotic, treatment-naïve and treatment experienced patients with HCV genotype 3 infection post-transplant, who are RBV ineligible, 24 weeks of daily sofosbuvir (400 mg) and daclatasvir (60 mg) is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "In both non-cirrhotic and compensated cirrhotic, treatment-naïve and treatment-experienced post-transplant patients with HCV genotype 3 infection, alternatively 24 weeks of daily sofosbuvir (400 mg) and weight-based RBV is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "HCV with and without HIV coinfection should be treated and retreated in the same manner, however, special attention should be paid to drug–drug interactions.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "No interruption to HIV treatment is recommended (grade A2), however, pretreatment assessment and consultation with an HIV specialist is highly recommended. (grade A1)"
+  },
+  {
+   "text": "Avoid using ledipasvir and tenofovir in patients with CrCl < 60 mL/min; the effect is potentiated when ritonavir is used concomitantly.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "Ledipasvir/sofosbuvir should not be used with cobicistat and elvitegravir (grade C2) or with tipranavir. (grade B2)"
+  },
+  {
+   "text": "Paritaprevir/ritonavir/ombitasvir and dasabuvir should not be used with efavirenz, rilpivirine, darunavir, or ritonavir-boosted lopinavir and in individuals who are not on antiretroviral therapy.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Paritaprevir/ritonavir/ombitasvir and dasabuvir can be used with raltegravir (and probably dolutegravir), enfuvirtide, tenofovir, emtricitabine, lamivudine, and atazanavir. The ritonavir dose may need to be adjusted (or held) and then restored when HCV treatment is completed. Both HIV and HCV Medications should be administered at the same time.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "Simeprevir should not be used with a protease inhibitor or efavirenz, etravirine, nevirapine, cobicistat, however, it can be used with raltegravir (and probably dolutegravir), rilpivirine, maraviroc, enfuvirtide, tenofovir, emtricitabine, lamivudine, and abacavir.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "RBV should not be used with didanosine, stavudine, or zidovudine.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Concurrent HBV nucleoside/nucleotide analogue therapy is indicated once HBV replication is detected",
+   "grade": "grade B1"
+  },
+  {
+   "text": "Renal transplant candidates should be a high priority for treatment.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "Elbasvir, grazoprevir, simeprevir, daclatasvir, and paritaprevir/ritonavir/ombitasvir and dasabuvir regimens can be used in patients with severe renal disease.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "Non-hepatic solid organ transplant patients should receive interferon-free regimen with special attention to drug–drug interactions.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Sofosbuvir, daclatasvir, ledipasvir/sofosbuvir, paritaprevir/ritonavir/ombitasvir with dasabuvir regimens (or without dasabuvir for HCV genotype 4 infection), simeprevir or elbasvir/grazoprevir can be used to treat or retreat HCV infection according to genotypes for patients with mild to moderate renal dysfunction with creatinine clearance more than 30 mL/min with no dose adjustment.",
+   "grade": "grade A1"
+  },
+  {
+   "text": "Patients with genotype 1a, or 1b, or 4 infection and CrCl below 30 mL/min for whom the urgency to treat is high and kidney transplant is not an immediate option, 12 weeks of daily elbasvir (50 mg)/grazoprevir (100 mg) is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Patients with genotype 1b, and CrCl below 30 mL/min for whom the urgency to treat is high and kidney transplant is not an immediate option, 12 weeks of daily co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) plus twice-daily dosed dasabuvir (250 mg) is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Patients with genotype 1a, and CrCl < 30 mL/min for whom the urgency to treat is high and kidney transplant is not an immediate option, 12 weeks of daily co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) and twice-daily dosed dasabuvir (250 mg) with RBV at reduced doses if hemoglobin > 10 g/dl (200 mg thrice weekly to daily) is recommended.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Patients with genotype 4, and CrCl < 30 mL/min for whom the urgency to treat is high and kidney transplant is not an immediate option, 12 weeks of daily co-formulated paritaprevir (150 mg)/ritonavir (100 mg)/ombitasvir (25 mg) with RBV at reduced doses if hemoglobin > 10 g/dl (200 mg thrice weekly to daily) is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "Patients with HCV genotype 2, 3, 5, or 6 and CrCl below 30 mL/min for whom the urgency to treat is high and kidney transplant is not an immediate option, peginterferon and dose-adjusted RBV at 200 mg daily is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "Moderate renal impairment (with CrCl 30–50 mL/min), initial RBV dosing should be 200 mg or 400 mg every other day.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "For patients with severe renal impairment (with CrCl < 30 mL/min), or who are on hemodialysis initial RBV dosing should be 200 mg daily.",
+   "grade": "grade B2"
+  },
+  {
+   "text": "Treatment of nonhepatic solid organ transplant recipients should be based on an interferon-free regimen and decided on a case-by-case basis with management of DDI with immunosuppressants.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "If using opioid substitution therapy, patients should receive an interferon-free regimen.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "Patients with HCV infection and concomitant mental and psychiatric disorders can be considered for treatment using the currently approved regimens.",
+   "grade": "grade C1"
+  },
+  {
+   "text": "Treatment of hepatitis C infection in patients with psychiatric disorders should be undertaken only with the support of a multi-disciplinary team that should include psychiatric counseling services prior to therapy.",
+   "grade": "grade C1"
+  },
+  {
+   "text": "Although treatment regimens are the same as for normal persons, interferon-free regimen without vRBV can be considered.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "Careful monitoring for hematologic side effects is recommended.",
+   "grade": "grade C1"
+  },
+  {
+   "text": "In acute HCV, observation of HCV RNA every 4–8 weeks for at least 12–16 weeks to detect spontaneous resolution before initiating treatment is recommended.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "When the decision is made to initiate treatment after 6 months, treatment as described for chronic hepatitis C is recommended.",
+   "grade": "grade C2"
+  },
+  {
+   "text": "New DAAs used for chronic HCV cases can be used in acute HCV because they are expected to achieve high SVR rates.",
+   "grade": "grade B1"
+  },
+  {
+   "text": "There is no treatment recommendation for post exposure prophylaxis.",
+   "grade": "grade B1"
+  }
+ ]
+}

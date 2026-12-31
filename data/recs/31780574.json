@@ -1,0 +1,380 @@
+{
+ "pmid": "31780574",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034349/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that the moderate risk category of family history of CRC (FHCC) is the minimum threshold for referral from primary care",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that individuals with a FHCC, which meets this referral criteria, be referred to a specialist familial CRC clinic in secondary or tertiary care",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that patients should be referred to a specialist service which includes access to constitutional genetic testing in the presence of either deficient mismatch repair (MMR) (with no evidence of MLH1 promoter methylation or BRAF V600E), or polyposis. (GRADE of evidence: low; Strength of recommendation: strong)"
+  },
+  {
+   "text": "There are insufficient clinical data to develop specific guidance for patients with very rare conditions such as polymerase proofreading associated polyposis (PPAP), or NTHL1-associated polyposis (NAP); therefore, we suggest patients with these syndromes should be referred to multidisciplinary expert centres for clinical management.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that hospitals which diagnose or manage patients at hereditary CRC risk should ensure clinical pathways to facilitate their care, and processes to monitor the quality of the service.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that individuals at increased familial CRC risk receive specialist knowledge and are aware of patient/support organisations and discussion with regard to lifestyle and participation in research projects.",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that for all patients referred from primary care for assessment for a FHCC, MMR status should be assessed in tumour tissue from a close affected family member.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that patients with a moderate familial CRC risk should have a one-off colonoscopy at age 55 years.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that subsequent colonoscopic surveillance should be performed as determined by post-polypectomy surveillance guidelines.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that in high-risk families (a cluster of 3× FDRs with CRC across >1 generation) a 5 yearly colonoscopy should be performed from age 40 years until age 75 years.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that individuals with LS should be advised that regular use of daily aspirin reduces CRC risk.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that people with LS should be offered research opportunities to take aspirin daily at different dosages. If they decline research participation they may be advised on their choices regarding dose of aspirin, risks and benefits of long-term aspirin use and ensure their medical practitioner is aware of their intake.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that individuals at increased familial risk of CRC should be strongly encouraged not to smoke, to maintain a normal body mass index (BMI), to moderate their consumption of red and processed meat, and to exercise regularly.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that colonoscopy is the gold standard diagnostic and preventative method of surveillance for people with hereditary risk of CRC.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that all surveillance colonoscopies are performed by endoscopists who consistently achieve BSG colonoscopy KPI (key performance indicators) minimum standards, specifically caecal intubation rate, adenoma/polyp detection rate and comfort score.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest high-quality, high-definition white light endoscopy as the preferred modality for colonoscopy surveillance. Chromoendoscopy (virtual or dye-based) does not offer a clear advantage over high definition white light examination for colonoscopic surveillance, apart from in the context of determining the multiple polyp phenotype.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest a repeat colonoscopy performed by an expert endoscopist is indicated in the event of a previously failed colonoscopy, with efforts made to both improve patient experience and to ensure procedure completion, given the advantages of colonoscopic surveillance. If colonoscopy is not possible then consider CT colonography.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that if the bowel preparation for colonoscopy is inadequate or if the examination is incomplete then a repeat colorectal surveillance procedure should be arranged within 3 months.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that for all people when first diagnosed with CRC, testing using immunohistochemistry (IHC) for MMR proteins or microsatellite instability is used to identify tumours with deficient DNA MMR, and to guide further sequential testing for LS.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that colonoscopic surveillance should be performed at a 2 yearly interval for all LS patients.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that age of onset of surveillance colonoscopy should be stratified according to the LS-associated gene. We recommend colonoscopy from age 25 years for MLH1 and MSH2 mutation carriers and 35 years for MSH6 and PMS2 mutation carriers. There are insufficient data to support stratifying age of onset of surveillance by gender.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that for LS patients with MLH1 or MSH2 mutations who develop colon cancer or colonic neoplasia not amenable to endoscopic control, the decision to perform segmental versus total/near total colectomy should balance the risks of metachronous cancer, the functional consequences of surgery, the patient’s age and patient’s wishes.",
+   "grade": "GRADE of evidence: Moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that for LS patients with MSH6 or PMS2 mutations there is insufficient evidence for oncological benefit of extended colectomy over segmental resection.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that when abdominal-perineal excision can be avoided, a standard low anterior resection is a reasonable option to treat rectal cancers in LS patients, even though the residual colon is at high-risk of metachronous neoplasia.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that gastric, small bowel, or pancreatic surveillance in LS patients is only performed in the context of a clinical trial.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend screening for H elicobacter pylori in patients with LS and subsequent eradication therapy if indicated.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that deficient MMR tumours without hypermethylation/BRAF mutation and without a germline pathogenic variant in MMR genes should undergo somatic tumour testing with a CRC gene panel.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that if double somatic MMR pathogenic variants are identified, manage proband and their FDRs based on the FHCC.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that if no or one somatic mutations are identified, the proband and their FDRs should be managed as per LS.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that in patients under 30 years of age with dMMR CRC, an LS constitutional panel test should be performed, followed by tumour testing for somatic testing if constitutional testing is negative.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that in patients under 30 years of age with pMMR CRC, a constitutional CRC multiple gene panel test should be performed.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that people diagnosed with CRC under age 50 years, where hereditary CRC syndromes have been excluded, undergo standard post-CRC surveillance for 3 years, then continue 5 yearly colonoscopic surveillance until the age they are eligible for national screening.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend a diagnosis of SPS should be made in accordance with the new WHO 2019 criteria for SPS. Since causative gene pathogenic variants for SPS have not been identified, a definitive diagnosis of SPS should be phenotype-driven.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "Other intestinal polyposis syndromes may present with serrated lesions. If (i) the patient is under 50 or (ii) there are multiple affected individuals within kindred or (iii) there is dysplasia within any of the polyps, then we suggest that other polyposis syndromes should be excluded by gene panel testing before making a definitive diagnosis of SPS.",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend the cumulative number of serrated polyps from all endoscopic examinations should be used when applying the WHO 2019 diagnostic criteria for SPS.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that patients with SPS should have colonoscopic surveillance yearly once the colon has been cleared of all lesions >5 mm in size. If no polyps ≥10 mm in size are identified at subsequent surveillance examinations the interval can be extended to 2 yearly.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend all FDRs of patients with SPS on the basis of the new WHO 2019 SPS criteria, one or two should be offered an index colonoscopic screening examination at age 40 years or 10 years before the diagnosis of the index case.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest all FDRs of SPS patients have a surveillance examination every 5 years unless polyp burden indicates an examination is required earlier according to post-polypectomy surveillance guidelines.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest an individualised approach to germline testing of patients with MCRA (defined as having 10 or more metachronous adenomas)."
+  },
+  {
+   "text": "We suggest that patients with a finding of 10 or more polyps (adenomas or serrated lesions) should, at their next colonoscopy, have a high-quality colonoscopic assessment with pancolonic dye spray in order to define accurately the multiple polyp phenotype.",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that the endoscopic management of patients with 10 or more metachronous adenomas, without MUTYH or APC gene mutations, should be individualised according to phenotype.",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest annual colonoscopic surveillance for patients with 10 or more metachronous adenomas after the colon has been cleared of all lesions >5 mm in size. If no polyps 10 mm or greater in size are identified at subsequent surveillance examinations the interval can be extended to 2 yearly.",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that colonic surveillance should normally commence age 12–14 years in those confirmed to have FAP on predictive genetic testing.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that for those with FAP, intervals between surveillance colonoscopy may be individualised depending on colonic phenotype every 1–3 years.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that colonoscopy screening is performed for individuals who have an FDR with a clinical diagnosis of FAP (ie, “at-risk”) and in whom an APC mutation has not been identified, starting at age 12–14 years, and should continue on 5 yearly surveillance until either a clinical diagnosis is made and they are then managed as FAP, or they reach the age at which they can enrol in national screening.",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend upper GI surveillance for FAP patients starting at age 25 years.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that for those considered at risk, where predictive genetic testing is not possible, screening with upper GI endoscopy is not routinely recommended but should be started if/when a clinical diagnosis of FAP is made based on colorectal phenotype.",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that patients with congenital hypertrophy retinal pigmentation epithelium (CHRPE) be referred for a specialist ophthalmic review. Patients with bilateral and multiple CHRPE lesions should be referred for screening for FAP and considered for genetic testing and colonoscopy.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that for patients with FAP who are undergoing colonoscopic surveillance, relative indications for surgery are: polyps >10 mm in diameter, high grade dysplasia within polyps and a significant increase in polyp burden between screening examinations.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that absolute indications for immediate colorectal surgery in FAP include: documented or suspected cancer or significant symptoms attributable to the polyposis.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that FAP patients should be counselled about the risk of postoperative desmoid disease formation.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "Consider, for FAP patients before colectomy, determining genotypes or family history of desmoid disease which may be predictive of desmoid formation.",
+   "grade": "GRADE of evidence: very low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that sulindac in combination with high-dose selective oestrogen receptor modulators may be effective in FAP patients with intra-abdominal desmoids and desmoids located at the abdominal wall.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend the role of elective surgery for intra-abdominal desmoids should be restricted to treating secondary effects of the desmoid disease, and this surgery should be performed in expert centres.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that colorectal surveillance is commenced in MAP commencing age 18–20 years. If surgery is not undertaken then annual surveillance is suggested.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We recommend that for monoallelic MUTYH pathogenic variant carriers, the risk of CRC is not sufficiently different to population risk to meet thresholds for screening and routine colonoscopy is not recommended.",
+   "grade": "GRADE of evidence: moderate; Strength of recommendation: strong"
+  },
+  {
+   "text": "We suggest that upper GI surveillance should be considered starting at the age of 35 years in MAP. We recommend that the surveillance interval is determined as outlined for FAP.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that in an asymptomatic patient with PJS, GI surveillance by upper GI endoscopy, colonoscopy and video capsule endoscopy commence at age 8 years. We recommend that small bowel surveillance should continue 3 yearly. If baseline colonoscopy and oesophago-gastro-duodenoscopy (OGD) are normal, then they can be safely deferred until age 18 years; however, if polyps are found at baseline examination, then they should be repeated 3 yearly. Earlier investigation of the GI tract should be performed in symptomatic patients.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest elective polypectomy to prevent polyp related complications. Small bowel polyps greater than 1.5–2 cm in size (or smaller if symptomatic) should be considered for elective resection to prevent intussusception.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest colonoscopic surveillance should commence from the age of 15 years or earlier if symptomatic. The surveillance interval should be 1–3 yearly, personalised according to colorectal phenotype.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that for those with a confirmed clinical or genetic diagnosis, upper GI endoscopic surveillance should start at the age of 18 years for SMAD4 mutation carriers and 25 years for BMPR1A mutation carriers and those without an identified constitutional. The surveillance interval should be 1–3 yearly, personalised according to upper GI tract phenotype.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that for those with an FDR with a clinical diagnosis of JPS and in whom a mutation has not been identified, screening of the upper GI tract is not required routinely but should be initiated if/when a clinical diagnosis is made on the basis of colonic phenotype. It may, however, be considered if there is a family history suggestive of hereditary haemorrhagic telangiectasia (HHT), even in the absence of colonic polyps.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We suggest that patients with SMAD4 pathogenic variant should be evaluated for HHT, and that those at risk of, or with a confirmed diagnosis of, HHT are best managed in conjunction with a specialist HHT centre.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "Patients with JPS and a microdeletion involving BMPR1A and PTEN are at risk of the clinical manifestations of both JPS and PTEN-hamartoma tumour syndrome (PHTS). We suggest that they should be referred to their local genetics centre for further advice and to coordinate their surveillance needs.",
+   "grade": "GRADE of evidence: low; Strength of recommendation: weak"
+  },
+  {
+   "text": "We recommend that moderate risk of FHCC is the minimum threshold for referral from primary care"
+  },
+  {
+   "text": "We recommend that patients should be referred to a specialist service which includes access to constitutional genetic testing in the presence of defective MMR (with no evidence of MLH1 promoter methylation or BRAF V600E), or polyposis."
+  },
+  {
+   "text": "We recommend that hospitals that diagnose or manage patients at hereditary CRC risk should ensure clinical pathways to facilitate their care, and processes to monitor the quality of the service."
+  },
+  {
+   "text": "We recommend the establishment of family cancer specialist services by CRC teams in secondary care to ensure local pathways for patients at hereditary risk of CRC, and which can arrange testing of relatives for MMR status."
+  },
+  {
+   "text": "We suggest a minimum standard of ≥90% compliance."
+  },
+  {
+   "text": "We recommend that for all patients referred from primary care for assessment for an FHCC, MMR status should be assessed in tumour tissue from a close affected family member."
+  },
+  {
+   "text": "We recommend that patients with a moderate familial CRC risk should have a one-off colonoscopy at the age of 55 years."
+  },
+  {
+   "text": "We suggest that in high-risk families (a cluster of 3× FDRs with CRC across > 1 generation) a 5 yearly colonoscopy should be performed from the age of 40 years until the age of 75."
+  },
+  {
+   "text": "We recommend that people with LS should be offered research opportunities to take aspirin daily at different dosages."
+  },
+  {
+   "text": "We recommend that individuals at increased familial risk of CRC should be strongly encouraged not to smoke, to maintain a normal BMI, to moderate their consumption of red and processed meat, and to exercise regularly."
+  },
+  {
+   "text": "We recommend that colonoscopy is the gold standard diagnostic and preventative method of surveillance for people with a hereditary risk of CRC."
+  },
+  {
+   "text": "We recommend that all surveillance colonoscopies are performed by endoscopists who consistently achieve BSG colonoscopy KPI minimum standards, specifically caecal intubation rate, adenoma/polyp detection rate and comfort score."
+  },
+  {
+   "text": "We suggest a repeat colonoscopy performed by an expert endoscopist is indicated in the event of a previously failed colonoscopy, with efforts made to both improve patient experience and to ensure procedure completion, given the advantages of colonoscopic surveillance."
+  },
+  {
+   "text": "We suggest high-quality, high-definition white light endoscopy as the preferred modality for colonoscopy surveillance."
+  },
+  {
+   "text": "We recommend the use of colonoscopic biopsies as the preferred source material for tumour MMR testing."
+  },
+  {
+   "text": "We recommend that age of onset of surveillance colonoscopy should be stratified according to the LS-associated gene."
+  },
+  {
+   "text": "We recommend colonoscopy from the age of 25 years for MLH1 and MSH2 mutation carriers and 35 years for MSH6 and PMS2 mutation carriers."
+  },
+  {
+   "text": "We recommend screening for H pylori in patients with LS and subsequent eradication therapy if indicated."
+  },
+  {
+   "text": "We recommend that deficient MMR tumours without hypermethylation/BRAF pathogenic variant and no pathogenic constitutional pathogenic variant in MMR genes should undergo somatic tumour testing with a CRC gene panel."
+  },
+  {
+   "text": "We suggest that if no or one somatic pathogenic variant is identified, the proband and their FDRs should be managed as per LS."
+  },
+  {
+   "text": "We suggest that people diagnosed with CRC under the age of 50 years, where hereditary CRC syndromes have been excluded, undergo standard post-CRC surveillance for 3 years, then continue 5 yearly colonoscopic surveillance until the age they are eligible for national screening."
+  },
+  {
+   "text": "We recommend a diagnosis of SPS should be made in accordance with the new WHO 2019 criteria for SPS."
+  },
+  {
+   "text": "We recommend that patients with SPS should have colonoscopic surveillance yearly once the colon has been cleared of ALL lesions > 5 mm in size."
+  },
+  {
+   "text": "We recommend all FDRs of patients with SPS on the basis of the new WHO 2019 SPS criteria 1 or 2 should be offered an index colonoscopic screening examination at the age of 40 years or 10 years before the diagnosis of the index case."
+  },
+  {
+   "text": "We suggest all FDRs of serrated polyposis patients have a surveillance examination every 5 years unless polyp burden indicates an examination is required earlier according to postpolypectomy surveillance guidelines."
+  },
+  {
+   "text": "We suggest that patients with a finding of 10 or more polyps (adenomas or serrated lesions) should, at their next colonoscopy, have a high-quality colonoscopic assessment with pancolonic dye spray in order to accurately define the multiple polyp phenotype."
+  },
+  {
+   "text": "We suggest annual colonoscopic surveillance for patients with 10 or more metachronous adenomas after the colon has been cleared of all lesions >5mm in size."
+  },
+  {
+   "text": "We recommend that colonic surveillance should normally commence at the age of 12–14 years in those confirmed to have FAP on predictive genetic testing."
+  },
+  {
+   "text": "We suggest that colonoscopy screening is performed for individuals who have an FDR with a clinical diagnosis of FAP (ie, “at-risk”) and in whom an APC mutation has not been identified, starting at the age of 12–14 years, and should continue on 5 yearly surveillance until either a clinical diagnosis is made and they are then managed as FAP, or they reach the age at which they can enrol in national screening."
+  },
+  {
+   "text": "We recommend upper GI surveillance for FAP patients starting at the age of 25 years."
+  },
+  {
+   "text": "We suggest that patients with congenital hypertrophy retinal pigmentation epithelium ( CHRPE) be referred for a specialist ophthalmic review."
+  },
+  {
+   "text": "We recommend that colorectal surveillance is commenced in MAP starting at the age of 18–20 years."
+  },
+  {
+   "text": "We suggest that upper GI surveillance should be considered in MAP, starting at the age of 35 years."
+  },
+  {
+   "text": "We recommend that the surveillance interval is determined as outlined for FAP."
+  },
+  {
+   "text": "We suggest that in an asymptomatic patient with PJS, GI surveillance by upper GI endoscopy, colonoscopy and VCE commence at the age of 8 years."
+  },
+  {
+   "text": "We recommend that small bowel surveillance should continue 3 year ly."
+  },
+  {
+   "text": "We suggest elective polypectomy to prevent polyp related complications."
+  },
+  {
+   "text": "We suggest colonoscopic surveillance should commence from the age of 15 years or earlier if symptomatic."
+  },
+  {
+   "text": "We suggest thatpatientswith a SMAD4 pathogenic variant should be evaluated for haemorrhagic telangiectasia (HHT), and that those at risk of, or with a confirmed diagnosis of HHT are best managed in conjunction with a specialist HHT centre."
+  }
+ ]
+}

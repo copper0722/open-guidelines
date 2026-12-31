@@ -1,0 +1,74 @@
+{
+ "pmid": "41670627",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13366240/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For adolescents and young adults (AYAs) with B-cell or T-cell acute lymphoblastic leukemia (B-ALL/T-ALL) or T-cell acute lymphoblastic lymphoma (T-LBL/LLy) receiving frontline therapy, the American Society of Hematology (ASH) guideline panel recommends pediatric-inspired (asparaginase-containing) regimens",
+   "grade": "strong recommendation based on moderate certainty in the evidence of effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For AYAs with ALL receiving frontline pediatric-inspired (asparaginase-containing) regimens, the ASH guideline panel recommends against the routine use of cryoprecipitate replacement (or fibrinogen concentrate) outside the context of active bleeding",
+   "grade": "strong recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with ALL receiving frontline pediatric-inspired (asparaginase-containing) regimens, the ASH guideline panel recommends against the routine use of unfractionated heparin (UFH) for VTE prophylaxis",
+   "grade": "strong recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with ALL receiving frontline pediatric-inspired (asparaginase-containing) regimens who develop an asparaginase-related allergic/hypersensitivity reaction with PEG-Asp, the ASH guideline panel recommends that patients switch to an Erwinia-based asparaginase formulation over discontinuation of asparaginase therapy",
+   "grade": "strong recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with ALL receiving frontline therapy and in CR1, the ASH guideline panel suggests against routinely proceeding with allogeneic hematopoietic stem cell transplantation (allo-HSCT) as consolidation",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with CD20⁺ B-ALL receiving frontline therapy, the ASH guideline panel suggests the addition of rituximab to standard chemotherapy",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with B-ALL receiving frontline therapy, the ASH guideline panel suggests the addition of blinatumomab for those who achieve morphologic remission, regardless of MRD status",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with T-LBL/LLy receiving frontline therapy, the ASH guideline panel suggests against the addition of nelarabine, due to insufficient evidence demonstrating efficacy for nelarabine in these patients",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with T-ALL receiving frontline therapy, the ASH guideline panel suggests against the addition of bortezomib into treatment regimens",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "Either of these approaches may be consolidated by allo-HSCT in CR1",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with ALL receiving frontline therapy, the ASH guideline panel suggests the use of either IT methotrexate or triple IT therapy (TIT) for CNS prophylaxis (conditional recommendation for either the intervention or comparison based on very low certainty in the evidence of effects ⨁◯◯◯)."
+  },
+  {
+   "text": "For AYAs with ALL receiving frontline therapy, the ASH guideline panel suggests against the routine use of cranial radiation for CNS prophylaxis for patients treated on a pediatric-inspired (asparaginase-containing) backbone",
+   "grade": "conditional recommendation against the intervention based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For patients with ALL with persistent MRD after ≥3 months of frontline therapy (induction plus a minimum of 1 block of postremission therapy), the ASH guideline panel recommends a change in approach to treatment (see Recommendation 9) (strong recommendation for the intervention based on very low certainty in the evidence of effects ⨁◯◯◯)."
+  },
+  {
+   "text": "For AYAs with B-ALL/T-ALL or T-LBL/LLy receiving frontline therapy, the ASH guideline panel recommends pediatric-inspired (asparaginase-containing) regimens",
+   "grade": "strong recommendation based on moderate certainty in the evidence of effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For AYAs with ALL receiving frontline pediatric-inspired (asparaginase-containing) regimens, the ASH guideline panel recommends against the routine use of UFH for VTE prophylaxis",
+   "grade": "strong recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with ALL receiving frontline therapy and in CR1, the ASH guideline panel suggests against routinely proceeding with allo-HSCT as consolidation",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with ALL receiving frontline therapy, the ASH guideline panel suggests the use of either IT methotrexate or TIT for CNS prophylaxis (conditional recommendation for either the intervention or comparison based on very low certainty in the evidence of effects ⨁◯◯◯)."
+  }
+ ]
+}

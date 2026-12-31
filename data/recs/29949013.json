@@ -1,0 +1,88 @@
+{
+ "pmid": "29949013",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6182355/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Foetal malformations do not increase in KT patients, if teratogen drugs are avoided",
+   "grade": "strong suggestion, large body of evidence from different sources"
+  },
+  {
+   "text": "There is no substantial difference in outcomes between patients treated with non-teratogen drugs; calcineurin inhibitors may be associated with risk of foetal growth restriction",
+   "grade": "strong suggestion; indirect evidence from different sources"
+  },
+  {
+   "text": "Follow-up should be intensified in KT patients as compared with normal pregnancies",
+   "grade": "strong recommendation, indirect evidence"
+  },
+  {
+   "text": "No validated formula for GFR calculation in KT pregnancy is available, hence GFR should be assessed by 24-h urine collection",
+   "grade": "strong recommendation, based on GFR in normal pregnancy and PE"
+  },
+  {
+   "text": "By analogy with follow-up in pre-RRT CKD stages, follow-up should be intensified in KT patients with reduced kidney function, hypertension and proteinuria",
+   "grade": "strong recommendation, indirect evidence"
+  },
+  {
+   "text": "Follow-up should include at least one nephrology consultation with blood and urinary tests every 2–4 weeks in non-proteinuric, non-hypertensive KT patients with “good” kidney function; the frequency of controls should be increased in the case of proteinuria, hypertension or reduced kidney function",
+   "grade": "strong recommendation, indirect evidence"
+  },
+  {
+   "text": "The Study Group suggests a minimum requirement of one nephrology control with blood and urinary tests every 2–4 weeks in patients with “good” kidney function (in the absence of clear definitions, we consider this group to be women with at least 60 ml/min of creatinine clearance measured on 24-h urine collection), and without proteinuria and hypertension, increasing to weekly controls in patients with any combination of the risk factors mentioned above."
+  },
+  {
+   "text": "Pre-existing hypertension should be managed like chronic hypertension in CKD women, with careful monitoring, avoiding overcorrection",
+   "grade": "strong recommendation, indirect evidence and scattered data"
+  },
+  {
+   "text": "Hypertension occurring in pregnancy, with or without proteinuria, should be differentiated from PE, on account of the different prognosis for the two conditions in pregnancy",
+   "grade": "moderate recommendation, indirect evidence and scattered data"
+  },
+  {
+   "text": "Low-dose acetylsalicylic acid can be employed in the prevention of PE, in patients without contraindications, as in other high-risk pregnancies",
+   "grade": "moderate recommendation, indirect evidence and scattered data"
+  },
+  {
+   "text": "Low-dose acetyl salicylate is indicated in proteinuric patients (as well as in patients with reduced kidney function or hypertension)",
+   "grade": "strong recommendation, different levels of evidence in various diseases"
+  },
+  {
+   "text": "Given the lack of data grading the effect of reduced kidney function in KT pregnancy, counselling and management should be based on the experience in CKD",
+   "grade": "strong recommendation, indirect evidence"
+  },
+  {
+   "text": "This knowledge gap should be considered in counselling",
+   "grade": "strong recommendation, indirect evidence"
+  },
+  {
+   "text": "The most important potentially teratogen agent employed after KT is mycophenolate mofetil (MMF), whose use is associated with severe malformations, mainly skeletal and ocular ones, and with mental retardation",
+   "grade": "strong recommendation, scattered data"
+  },
+  {
+   "text": "Physicians of women under MMF should be aware that they need to interrupt treatment at least 6 weeks before a patient becomes pregnant",
+   "grade": "strong recommendation, scattered data"
+  },
+  {
+   "text": "The issue of pregnancy occurring “too early” merges the frequent use of contraindicated drugs and higher immunological risks",
+   "grade": "strong recommendation, scattered data"
+  },
+  {
+   "text": "The caregiver multidisciplinary team should support the patient’s choice to continue or terminate pregnancy, offering careful counselling and making use of imaging to detect major foetal abnormalities",
+   "grade": "strong recommendation, indirect data"
+  },
+  {
+   "text": "There is no need to interrupt multiple-gestation pregnancy in KT; however, follow-up should be intensified and an expert on the clinical management of multiple gestations should be included in the team",
+   "grade": "strong recommendation, indirect data"
+  },
+  {
+   "text": "In the case of pregnancy after assisted fertilization techniques, follow-up should be intensified and experts should be included in the team",
+   "grade": "strong recommendation, indirect data"
+  },
+  {
+   "text": "Solid-organ-transplant recipients should be considered high-risk patients for pregnancy",
+   "grade": "strong recommendation, indirect data"
+  }
+ ]
+}

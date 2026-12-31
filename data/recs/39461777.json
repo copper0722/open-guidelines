@@ -1,0 +1,247 @@
+{
+ "pmid": "39461777",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549527/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Diagnostic and therapeutic recommendations for patients with UKP-, GUGy- or HN-NENs should be discussed in a NEN multidisciplinary tumour board (MTB)",
+   "grade": "V, A"
+  },
+  {
+   "text": "UKP-, GUGy- and HN-NENs should be classified and graded according to the common IARC–WHO 2018 consensus classification together with the organ-specific WHO classification",
+   "grade": "V, A"
+  },
+  {
+   "text": "For UKP-NETs, IHC should be carried out to exclude paragangliomas (cytokeratin) and to identify the primary [as a minimum: thyroid transcription factor-1 (TTF-1) and caudal-type homeobox 2 (CDX-2)]. Calcitonin, serotonin and other IHC markers may be used",
+   "grade": "IV, B"
+  },
+  {
+   "text": "In patients with UKP-, GUGy- or HN-NETs, secretory syndromes should be diagnosed based on hormone-related symptoms. As a minimum, metanephrines, 5-HIAA and calcitonin should be measured in those with UKP-NETs",
+   "grade": "V, A"
+  },
+  {
+   "text": "For UKP-NETs, cross-sectional imaging may identify metastatic patterns suggestive of a primary site (e.g. a mesenteric mass indicative of an ileal NET) [IV, A]. Endoscopy and endoscopic ultrasound (US) are recommended to identify pancreatic primaries [V, A]."
+  },
+  {
+   "text": "SRI–PET is recommended for G1-2 UKP-NETs to visualise the primary tumour [IV, A]. FDG–PET–CT may be helpful in NENs with a higher proliferation index (G3 NETs and NECs) [V, B]. [¹⁸F]F-DOPA–PET–CT may also detect an ileum primary, pheochromocytoma or paraganglioma in patients with UKP-NETs [V, B]."
+  },
+  {
+   "text": "In patients with UKP-NECs, searches for the primary should not delay treatment intervention, apart from cutaneous examination for Merkel-cell carcinoma and IHC for cytokeratin 20 and Merkel-cell polyomavirus, if available",
+   "grade": "V, A"
+  },
+  {
+   "text": "CT and/or MRI are recommended for staging. MRI should be mainly considered in young patients to reduce irradiation and—using late arterial phase imaging—improve detection of hepatic, pancreatic, brain and bone NETs",
+   "grade": "III, A"
+  },
+  {
+   "text": "SRI–PET is recommended for initial and preoperative staging, and when indicated for restaging",
+   "grade": "V, A"
+  },
+  {
+   "text": "FDG–PET–CT can be used for staging G2-3 NETs and NECs",
+   "grade": "IV, B"
+  },
+  {
+   "text": "For GUGy-NETs, surgery of the primary tumour and nodes with microscopic radical intent (according to site-specific ESMO CPGs) is the treatment of choice for local and locoregional disease, irrespective of grade [V, A]. A conservative surgical approach should be discussed whenever feasible, particularly in low-grade, early-stage NETs [V, B]."
+  },
+  {
+   "text": "For laryngeal and sinonasal NETs, surgery of the primary tumour with microscopic radical intent and homolateral therapeutic neck dissection is recommended whenever possible",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Adjuvant treatment cannot be recommended for UKP-NETs [V, D] but adjuvant RT may be discussed for GUGy-NETs in patients with microscopic (R1) or macroscopic (R2) tumour at the margin and/or G3 disease [V, C]."
+  },
+  {
+   "text": "For HN-NETs, adjuvant RT may be discussed after radical resection, particularly in case of locoregional spread, non-R0 resection and G2 disease; however, the benefit in terms of local control is unknown",
+   "grade": "V, C"
+  },
+  {
+   "text": "For locoregional sinonasal NECs, neoadjuvant ChT with platinum–etoposide may be considered before surgical resection",
+   "grade": "IV, C"
+  },
+  {
+   "text": "For NECs treated with radical surgery, adjuvant therapy with four cycles of platinum–etoposide may be considered",
+   "grade": "V, B"
+  },
+  {
+   "text": "Neoadjuvant ChT may be an option for UKP- and GUGy-NECs",
+   "grade": "V, C"
+  },
+  {
+   "text": "Combining RT with ChT is recommended for HN-NECs [IV, A] and could be discussed for UKP- and GUGy-NECs as definitive or (neo)adjuvant treatment [V, C]."
+  },
+  {
+   "text": "The ESMO Precision Medicine Working Group recommends determination of tumour mutational burden (TMB) in NENs, following results from the TMB-high cohort of the KEYNOTE-158 basket trial of pembrolizumab."
+  },
+  {
+   "text": "Comprehensive characterisation, including WHO grade, differentiation (well versus poor), SSTR status and the presence of a functional syndrome, is recommended before making treatment decisions",
+   "grade": "V, A"
+  },
+  {
+   "text": "For metastatic UKP-, GUGy- and HN-NETs, surgery is recommended if the disease is amenable to R0 resection and/or for debulking to control hormonal syndromes in functional NETs",
+   "grade": "V, A"
+  },
+  {
+   "text": "For patients with Cushing syndrome, metyrapone ± ketoconazole or osilodrostat are recommended [IV, A]. Bilateral adrenalectomy is recommended in refractory cases [V, A]."
+  },
+  {
+   "text": "Given the rarity of UKP-, GUGy- and HN-NETs, enrolment of patients in clinical trials is recommended whenever possible",
+   "grade": "V, A"
+  },
+  {
+   "text": "SSAs are recommended as first-line therapy for tumour growth control in advanced, SSTR-positive UKP-, GUGy- and HN-NETs with Ki-67 <10%",
+   "grade": "IV, B"
+  },
+  {
+   "text": "A watch-and-wait strategy may be followed in patients with low Ki-67, low tumour burden and stable disease",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Everolimus is recommended first line in SSTR-negative G1-2 NETs and second line (after SSA treatment) in patients with SSTR-positive progressive disease [IV, B; European Medicines Agency (EMA) and Food and Drug Administration (FDA) approval is for NETs of pancreatic, gastrointestinal or lung origin only]. Antiangiogenic MKIs may be an alternative in these settings",
+   "grade": "IV, B"
+  },
+  {
+   "text": "PRRT may be an option for patients with SSTR-positive (on all evaluable targets) G1-2 UKP-, GUGy- and HN-NETs progressing on SSAs",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Everolimus [IV, B] or antiangiogenic MKIs [IV, B] can be recommended for first-line treatment of G2 (Ki-67 >10%) and G3 UKP-, GUGy- and HN-NETs. Alkylating agent- or oxaliplatin-based ChT can also be recommended in this setting [IV, B]. PPRT may be recommended for patients with SSTR-positive progressive disease [IV, B]."
+  },
+  {
+   "text": "Platinum–etoposide is recommended as first-line treatment for UKP-, GUGy- and HN-NECs [IV, A]. For HN-NECs with isolated lymph node metastases and no other metastatic sites, RT may be discussed after ChT [IV, B]. The second-line ChT regimens leucovorin–5-FU–irinotecan (FOLFIRI) and leucovorin–5-FU–oxaliplatin (FOLFOX) can be used [V, B] and topotecan is also an option for HN-NECs [V, B]."
+  },
+  {
+   "text": "Molecular profiling with TMB determination should be offered when available to guide agnostic clinical trial inclusion [V, B] and/or compassionate programmed cell death protein 1 or programmed death-ligand 1 immunotherapy requests, particularly in high-grade NEC [II, B]."
+  },
+  {
+   "text": "For patients with completely resected G1 and low G2 (Ki-67 <10%) UKP-, GUGy- or HN-NETs, follow-up using low-dose CT or MRI is recommended every 6 months for 2 years, annually for years 3-5 and every second year thereafter",
+   "grade": "V, C"
+  },
+  {
+   "text": "For patients with completely resected G2 (Ki-67 ≥10%) and G3 UKP-, GUGy- or HN-NETs, follow-up using low-dose CT or MRI is recommended every 3 months for 2 years, every 6 months in year 3, annually for years 4-5 and every second year thereafter",
+   "grade": "V, C"
+  },
+  {
+   "text": "For patients with completely resected UKP-, GUGy- or HN-NECs, follow-up should be carried out every 2-3 months for 2 years, every 6 months in year 3 and then discussed on a case-by-case basis thereafter",
+   "grade": "V, C"
+  },
+  {
+   "text": "For patients with completely resected UKP-, GUGy- or HN-NENs, the best molecular imaging technique (according to SRI–PET and/or FDG–PET–CT positivity at initial staging) is recommended 6 months after resection and then in case of unclear or abnormal imaging results",
+   "grade": "V, C"
+  },
+  {
+   "text": "For patients with UKP-, GUGy- or HN-NENs and residual or metastatic disease, restaging is recommended every 4-6 months [G1 and low G2 (Ki-67 <10%) NETs] or every 3-4 months [G2 (Ki-67 ≥10%) and G3 NETs]; the interval can be increased in case of stable disease",
+   "grade": "V, C"
+  },
+  {
+   "text": "For patients with UKP-, GUGy- or HN-NENs and residual or metastatic disease, systematic follow-up using PET imaging is not recommended but may be considered in case of doubtful or abnormal imaging results, increasing biomarkers, clinical suspicion of new metastasis (particularly in the bone) and/or depending on the metastatic sites and their measurability using conventional imaging, especially when locoregional therapies are discussed",
+   "grade": "V, C"
+  },
+  {
+   "text": "Patients with disseminated disease may benefit from referral to specialised palliative care units for appropriate pain treatment, psychosocial support and rehabilitation",
+   "grade": "II, B"
+  },
+  {
+   "text": "Genetic testing for germline CDC73 mutation should be carried out to rule out HPT-JT in all patients with PC, including those without a family history",
+   "grade": "IV, A"
+  },
+  {
+   "text": "The combined presence of markedly elevated serum calcium [>12 mg/dl (>3 mmol/l)] and parathyroid lesions >3 cm should raise suspicion of PC",
+   "grade": "IV, B"
+  },
+  {
+   "text": "US of the neck should be carried out to assess lesions suspicious for PC",
+   "grade": "IV, A"
+  },
+  {
+   "text": "FNA cytology and washout PTH measurements can be used to differentiate PC from other neck or thyroid nodules but cannot differentiate it from adenoma",
+   "grade": "V, C"
+  },
+  {
+   "text": "[99mTc]Tc-sesta-MIBI–SPECT may be useful for the diagnosis of PC but cannot differentiate it from adenoma",
+   "grade": "IV, C"
+  },
+  {
+   "text": "PC pathology reporting should follow the 2022 WHO classification (fifth edition) and ICCR template",
+   "grade": "IV, A"
+  },
+  {
+   "text": "PC staging should follow the eighth edition of the AJCC TNM system",
+   "grade": "IV, A"
+  },
+  {
+   "text": "The bone antiresorptive drug zoledronic acid is recommended as first-line treatment and should be preferred over pamidronate for severe or symptomatic hypercalcaemia",
+   "grade": "II, A"
+  },
+  {
+   "text": "Denosumab is recommended in patients with resistant hypercalcaemia",
+   "grade": "III, A; FDA approved, not EMA approved"
+  },
+  {
+   "text": "When a preoperative diagnosis of PC is made, upfront surgery with en bloc removal of the parathyroid lesion (avoiding capsule rupture and local seeding), homolateral thyroid lobo-isthmectomy and central node dissection is recommended",
+   "grade": "IV, A"
+  },
+  {
+   "text": "In case of pathological diagnosis of PC after parathyroidectomy, reoperation with ipsilateral thyroid lobo-isthectomy and central node dissection should be discussed within 1 month of initial surgery",
+   "grade": "IV, A"
+  },
+  {
+   "text": "RT may be discussed in an MTB, particularly for patients with R1 or R2 resection and/or N+ and/or persistent hypercalcaemia",
+   "grade": "V, C"
+  },
+  {
+   "text": "The efficacy of systemic treatment in advanced and metastatic disease is limited; thus, whenever possible, debulking surgery and/or locoregional treatments should be discussed to control tumour burden and hormonal secretion",
+   "grade": "V, A"
+  },
+  {
+   "text": "Inclusion in clinical trials should be prioritised whenever possible",
+   "grade": "V, A"
+  },
+  {
+   "text": "Lifelong laboratory follow-up, including measurement of calcium and PTH, is recommended every 3-4 months during the first 2 years, every 6 months during the subsequent 3 years and annually thereafter",
+   "grade": "V, C"
+  },
+  {
+   "text": "In case of calcium and/or PTH elevation, neck US and CT scan of the neck, chest and abdomen together with a neck MRI are recommended [V, A]. FDG–PET can be proposed to complete work-up, especially in rapidly progressing cases [V, C]."
+  },
+  {
+   "text": "ITC should be suspected in the presence of a cold nodule in the lower lobes of the thyroid gland with a cytological diagnosis of poorly differentiated carcinoma",
+   "grade": "V, A"
+  },
+  {
+   "text": "CT of the chest and abdomen should be carried out to rule out the rare possibility of distant synchronous metastasis [V, A]. Complementary FDG–PET–CT may be useful in some cases [V, C]."
+  },
+  {
+   "text": "Surgery is the mainstay of therapy. The type of surgery (i.e. lobectomy or thyroidectomy) should be planned according to the available guidelines for thyroid cancers",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Due to the indolent course of the disease and its good prognosis, conservative surgical treatment is preferred whenever possible",
+   "grade": "V, B"
+  },
+  {
+   "text": "Neck dissection should be carried out according to guidelines for thyroid cancers",
+   "grade": "V, A"
+  },
+  {
+   "text": "If possible, adjuvant RT should be avoided due to the indolent disease course of ITC [IV, D]. It is an option in selected cases after careful multidisciplinary discussion [IV, B]."
+  },
+  {
+   "text": "In case of local recurrence, salvage surgery is recommended [IV, A] and adjuvant RT may be discussed by an MTB for patients who have not received prior RT [V, B]."
+  },
+  {
+   "text": "In case of metastatic disease, cisplatin-based combination ChT regimens with either doxorubicin and cyclophosphamide or etoposide are the recommended options",
+   "grade": "V, B"
+  },
+  {
+   "text": "In localised disease, neck US and CT scan of the neck and thorax are recommended 6-12 months after initial treatment and then annually up to 5 years",
+   "grade": "V, C"
+  },
+  {
+   "text": "In metastatic disease, follow-up by CT and/or MRI (in case of liver, bone or brain metastases) every 3-6 months is recommended, depending on the tumour growth rate",
+   "grade": "V, A"
+  }
+ ]
+}

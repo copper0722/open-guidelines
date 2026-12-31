@@ -1,0 +1,260 @@
+{
+ "pmid": "36696825",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10024150/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1a. Histological type, FIGO grade, myometrial invasion and LVSI (focal/substantial) should be described for all endometrial cancer pathology specimens",
+   "grade": "V, A"
+  },
+  {
+   "text": "1b. Molecular classification through well-established IHC staining for p53 and MMR proteins (MLH1, PMS2, MSH2, MSH6) in combination with targeted tumour sequencing (POLE hotspot analysis) should be carried out for all endometrial cancer pathology specimens regardless of histological type",
+   "grade": "IV, A"
+  },
+  {
+   "text": "2b. The preoperative work-up should include clinical and gynaecological examination, transvaginal ultrasound, pelvic MRI, a full blood count and liver and renal function profiles",
+   "grade": "IV, B"
+  },
+  {
+   "text": "2c. Additional imaging tests (e.g. abdominal CT and thoracic scan and/or FDG–PET–CT) may be considered in those patients at high risk of extra-pelvic disease",
+   "grade": "IV, C"
+  },
+  {
+   "text": "3b. Minimally invasive surgery is the recommended approach in stage I G1-G2 endometrial cancer",
+   "grade": "I, A"
+  },
+  {
+   "text": "3d. Ovarian preservation can be considered in premenopausal women with stage IA G1 endometrioid-type endometrial cancer",
+   "grade": "IV, A"
+  },
+  {
+   "text": "3e. Sentinel lymph node excision (SLNE) can be considered as a strategy for nodal assessment in cases of low-risk/intermediate-risk endometrial cancer (e.g. stage IA, G1-G3 and stage IB, G1-G2) in experienced centres [II, A]. It can be omitted in cases without myometrial invasion. When SLNE is not available, LNE can be carried out in patients with stage 1A G3 and stage 1B disease [II, B]."
+  },
+  {
+   "text": "3f. Surgical lymph node staging should be carried out in patients with high-intermediate-risk/high-risk disease. Sentinel lymph node biopsy is an acceptable alternative to systematic LNE for lymph node staging in high-intermediate/high-risk stage I-II endometrial cancer when available and in centres with experience",
+   "grade": "III, B"
+  },
+  {
+   "text": "3g. Full surgical staging including omentectomy, peritoneal biopsies and lymph node staging should be considered in serous endometrial cancers and carcinosarcomas",
+   "grade": "IV, B"
+  },
+  {
+   "text": "3h. When feasible, and with acceptable morbidity, cytoreductive surgery to the maximal surgical extent should be considered in patients with stage III and IV disease",
+   "grade": "IV, B"
+  },
+  {
+   "text": "3i. For patients with stage IA (G1 and G2) endometrioid (dMMR and NSMP) type endometrial cancer with no or focal LVSI, adjuvant treatment is not recommended",
+   "grade": "I, E"
+  },
+  {
+   "text": "3j. For patients with stage IA non-endometrioid type (and/or p53-abn), without myometrial invasion and no or focal LVSI, there are not enough data to make a definitive recommendation regarding adjuvant treatment. Adjuvant therapy (chemotherapy and/or brachytherapy) or no adjuvant treatment may be discussed on a case-by-case basis in a multidisciplinary team approach",
+   "grade": "IV, C"
+  },
+  {
+   "text": "3k. For patients with stage I-II POLEmut cancers, omission of adjuvant treatment should be considered",
+   "grade": "III, D"
+  },
+  {
+   "text": "3m. For patients with stage IA G3 endometrioid (dMMR or NSMP)-type endometrial cancer and no or focal LVSI, adjuvant VBT is recommended to decrease vaginal recurrence",
+   "grade": "I, A"
+  },
+  {
+   "text": "3n. For patients with stage IB G1-G2 endometrioid (dMMR or NSMP)-type endometrial cancer and no or focal LVSI, adjuvant VBT is recommended to decrease vaginal recurrence",
+   "grade": "I, A"
+  },
+  {
+   "text": "3o. For patients with stage II G1 endometrioid (dMMR or NSMP)-type endometrial cancer and no or focal LVSI adjuvant VBT is recommended to decrease vaginal recurrence",
+   "grade": "II, B"
+  },
+  {
+   "text": "3p. Omission of adjuvant VBT can be considered (especially for patients aged <60 years) for all above stages, after patient counselling and with appropriate follow-up",
+   "grade": "III, C"
+  },
+  {
+   "text": "3q2. Adding (concomitant and/or sequential) chemotherapy to EBRT could be considered, especially for G3 and/or substantial LVSI",
+   "grade": "II, C"
+  },
+  {
+   "text": "3q3. Adjuvant VBT (instead of EBRT) could be considered to decrease vaginal recurrence, especially for those without substantial LVSI",
+   "grade": "II, B"
+  },
+  {
+   "text": "3q4. Despite evidence of a benefit from adjuvant treatment, its omission is an option, when close follow-up can be ensured, following shared decision making with the patient",
+   "grade": "IV, C"
+  },
+  {
+   "text": "3r2. Adding (concomitant and/or sequential) chemotherapy to EBRT could be considered especially for patients with substantial LVSI and G3 disease",
+   "grade": "II, C"
+  },
+  {
+   "text": "3r3. Adjuvant VBT followed by chemotherapy could be considered for patients with stage IB G3 disease without substantial LVSI, if EBRT is not feasible",
+   "grade": "III, C"
+  },
+  {
+   "text": "3s. Adjuvant EBRT with concurrent and adjuvant chemotherapy is recommended",
+   "grade": "I, A"
+  },
+  {
+   "text": "3t. Sequential chemotherapy and RT can be used",
+   "grade": "I, B"
+  },
+  {
+   "text": "4a. For patients with locoregional recurrence following primary surgery alone, the preferred primary therapy should be EBRT with or without VBT, depending on the site of recurrence",
+   "grade": "IV, A"
+  },
+  {
+   "text": "4b. Adding systemic therapy to salvage RT could be considered",
+   "grade": "IV, C"
+  },
+  {
+   "text": "4c. For patients with recurrent disease following RT, surgery should be considered only if a complete debulking with acceptable morbidity is anticipated",
+   "grade": "IV, C"
+  },
+  {
+   "text": "4d. Complementary systemic therapy after surgery could be considered",
+   "grade": "IV, C"
+  },
+  {
+   "text": "4f. Hormone therapy could be considered as an option for front-line systemic therapy for patients with low-grade carcinomas endometrioid histology with low-volume disease",
+   "grade": "III, A"
+  },
+  {
+   "text": "4i. There is no standard of care for second-line chemotherapy. Doxorubicin and weekly paclitaxel are considered the most active therapies",
+   "grade": "IV, C"
+  },
+  {
+   "text": "4j. Immune checkpoint blockade monotherapy should be considered after platinum-based therapy failure in patients with MSI-H/dMMR endometrial cancer",
+   "grade": "III, A"
+  },
+  {
+   "text": "5b. In the low-risk group, remote follow-up can be integrated into hospital-based follow-up",
+   "grade": "II, B"
+  },
+  {
+   "text": "5c. For the high-risk groups, physical and gynaecological examinations are recommended every 3 months for the first 3 years, and then every 6 months until 5 years",
+   "grade": "V, C"
+  },
+  {
+   "text": "5d. A CT scan or PET–CT could be considered in the high-risk group, particularly if node extension was present",
+   "grade": "V, D"
+  },
+  {
+   "text": "5e. Regular exercise, healthy diet and weight management should be promoted with all endometrial cancer survivors",
+   "grade": "II, B"
+  },
+  {
+   "text": "The preoperative work-up should include clinical and gynaecological examination, transvaginal ultrasound, pelvic magnetic resonance imaging (MRI), a full blood count and liver and renal function profiles",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Additional imaging tests [e.g. abdominal and thoracic computed tomography (CT) scan and/or [¹⁸F]2-fluoro-2-deoxy-D-glucose–positron emission tomography (¹⁸FDG–PET)–CT may be considered in those patients at high risk of extra-pelvic disease",
+   "grade": "IV, C"
+  },
+  {
+   "text": "SLNE can be considered as a strategy for nodal assessment in cases of low-risk/intermediate-risk endometrial cancer (e.g. stage IA, G1-G3 and stage IB, G1-G2) in experienced centres",
+   "grade": "II, A"
+  },
+  {
+   "text": "When SLNE is not available, lymphadenectomy (LNE) can be carried out in patients with stage IA G3 and stage IB disease",
+   "grade": "II, B; consensus = 100%"
+  },
+  {
+   "text": "When feasible, and with acceptable morbidity, cytoreductive surgery to the maximal surgical extent should be considered in patients with stage III and IV disease",
+   "grade": "IV, B"
+  },
+  {
+   "text": "For patients with stage IA (G1 and G2) endometrioid (dMMR and NSMP) type endometrial cancer with no or focal LVSI, adjuvant treatment is not recommended",
+   "grade": "I, E"
+  },
+  {
+   "text": "Adjuvant therapy (chemotherapy and/or brachytherapy) or no adjuvant treatment may be discussed on a case-by-case basis in a multidisciplinary team environment",
+   "grade": "IV, C; consensus = 100%"
+  },
+  {
+   "text": "For patients with stage I-II POLEmut cancers, omission of adjuvant treatment should be considered",
+   "grade": "III, D; consensus = 100%"
+  },
+  {
+   "text": "For patients with stage IB G1-G2 endometrioid (dMMR or NSMP)-type endometrial cancer and no or focal LVSI, adjuvant VBT is recommended to decrease vaginal recurrence",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "For patients with stage II G1 endometrioid (dMMR or NSMP)-type endometrial cancer and no or focal LVSI adjuvant VBT is recommended to decrease vaginal recurrence",
+   "grade": "II, B; consensus = 100%"
+  },
+  {
+   "text": "Omission of adjuvant VBT can be considered (especially for patients aged <60 years) for all above stages, after patient counselling and with appropriate follow-up",
+   "grade": "III, C"
+  },
+  {
+   "text": "Adding (concomitant and/or sequential) chemotherapy to EBRT could be considered, especially for G3 and/or substantial LVSI",
+   "grade": "II, C; consensus = 100%"
+  },
+  {
+   "text": "Adjuvant VBT (instead of EBRT) could be considered to decrease vaginal recurrence, especially for those without substantial LVSI",
+   "grade": "II, B; consensus = 100%"
+  },
+  {
+   "text": "Despite evidence of a benefit from adjuvant treatment, its omission is an option, when close follow-up can be ensured, following shared decision making with the patient",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Adding (concomitant and/or sequential) chemotherapy to EBRT could be considered especially for patients with substantial LVSI and G3 disease",
+   "grade": "II, C; consensus = 100%"
+  },
+  {
+   "text": "Adjuvant VBT followed by chemotherapy could be considered for patients with IB G3 disease without substantial LVSI, if EBRT is not feasible",
+   "grade": "III, C; consensus = 100%"
+  },
+  {
+   "text": "Adjuvant EBRT with concurrent and adjuvant chemotherapy is recommended",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "For patients with locoregional recurrence following primary surgery alone, the preferred primary therapy should be EBRT with or without VBT, depending on the site of recurrence",
+   "grade": "IV, A; consensus = 100%"
+  },
+  {
+   "text": "Adding systemic therapy to salvage RT could be considered",
+   "grade": "IV, C; consensus = 100%"
+  },
+  {
+   "text": "For patients with recurrent disease following RT, surgery should be considered only if a complete debulking with acceptable morbidity is anticipated",
+   "grade": "IV, C; consensus = 100%"
+  },
+  {
+   "text": "Hormone therapy could be considered as an option for front-line systemic therapy in patients with low-grade carcinomas of endometrioid histology with low-volume disease",
+   "grade": "III, A; consensus = 100%"
+  },
+  {
+   "text": "Doxorubicin and weekly paclitaxel are considered the most active therapies,,",
+   "grade": "IV, C; consensus = 100%"
+  },
+  {
+   "text": "Immune checkpoint blockade monotherapy should be considered after platinum-based therapy failure in patients with MSI-H/dMMR,",
+   "grade": "III, A; consensus =100%"
+  },
+  {
+   "text": "A physical and gynaecological examination should be performed at each follow-up",
+   "grade": "V, C; consensus = 100%"
+  },
+  {
+   "text": "In the low-risk group, remote follow-up can be integrated into hospital-based follow-up",
+   "grade": "II, B; consensus = 100%"
+  },
+  {
+   "text": "For the high-risk groups, physical and gynaecological examinations are recommended every 3 months for the first 3 years, and then every 6 months until 5 years",
+   "grade": "V, C"
+  },
+  {
+   "text": "A CT scan or PET–CT could be considered in the high-risk group, particularly if node extension was present",
+   "grade": "V, D"
+  },
+  {
+   "text": "Regular exercise, healthy diet and weight management should be promoted with all endometrial cancer survivors",
+   "grade": "II, B"
+  }
+ ]
+}

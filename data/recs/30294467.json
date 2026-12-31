@@ -1,0 +1,27 @@
+{
+ "pmid": "30294467",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6169613/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Direct EC-IC bypass surgery is not recommended for patients with general ischaemic stroke or TIA with symptomatic intracranial atherosclerotic stenosis or occlusion (class III; level of evidence A). Further investigation is needed on the safety and efficacy of direct EC-IC bypass surgery in carefully selected patients with large artery atherosclerotic stroke with significantly compromised cerebral blood flow and/or cerebrovascular reactivity (class IIb; level of evidence C). The safety and efficacy of EDAS in patients with symptomatic intracranial atherosclerotic stenosis or occlusion warrant further verification (class IIb; level of evidence C)."
+  },
+  {
+   "text": "Although the NeuroFlo treatment shows additional benefit over medical treatment in certain subgroups of patients with stroke, it is not recommended in patients with general stroke based on current evidence",
+   "grade": "class III; level of evidence A"
+  },
+  {
+   "text": "RIPC is safe and feasible, and may benefit patients with stroke with symptomatic ICAS. Further investigation is under way",
+   "grade": "class IIb; level of evidence C"
+  },
+  {
+   "text": "Statin treatment may enhance collateral flow and have other protective effects in patients with non-cardioembolic or cardioembolic stroke. It is reasonable to use statins in patients with non-cardioembolic stroke (class IIa; level of evidence B), and possibly reasonable to use in patients with cardioembolic stroke as well (class IIb; level of evidence C)."
+  },
+  {
+   "text": "Hypervolaemic treatment is not recommended for patients with general acute ischaemic stroke based on current evidence",
+   "grade": "class III; level of evidence A"
+  }
+ ]
+}

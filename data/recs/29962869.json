@@ -1,0 +1,23 @@
+{
+ "pmid": "29962869",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6005947/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend neck US for the diagnosis of thyroid nodules detected by imaging other than US or in patients with suspected thyroid nodules."
+  },
+  {
+   "text": "Thyroid sonography with survey of cervical lymph nodes should be performed in all patients with known or suspected thyroid nodules",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "For thyroid nodules known or suspected on clinical or imaging findings, US recommended",
+   "grade": "category 2A"
+  },
+  {
+   "text": "We recommend performing FNA for nodule of any size that has suspicious malignant findings if FNA is feasible and nodule is larger than 5 mm in size. For nodule smaller than 5 mm, selective FNA can be done according to patient’s risk factors and experience of radiologists."
+  }
+ ]
+}

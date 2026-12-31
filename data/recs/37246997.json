@@ -1,0 +1,21 @@
+{
+ "pmid": "37246997",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10317889/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The benefit of ¹⁷⁷Lu-PSMA-RLT appears reasonable, and it may be more tolerable than docetaxel for patients with individual contra-indications against docetaxel",
+   "grade": "moderate strong recommendation for this subgroup of patients"
+  },
+  {
+   "text": "The pattern of tumor PSMA expression should be evaluated per molecular imaging (preferred: ⁶⁸ Ga/¹⁸F-PSMA PET; alternatively: 99mTc-PSMA SPECT/scintigraphy) together with a conventional comparator (e.g., CT, MRI, or bone scan) to rule out a relevant fraction of PSMA-negative lymph-node or visceral metastases or active/lytic bone lesions",
+   "grade": "strong recommendation"
+  },
+  {
+   "text": "A conversion from PSMA-positive to PSMA-negative phenotype has repeatedly been reported for liver metastases; hence, especially liver metastases may benefit from a complementary evaluation per [¹⁸F]FDG-PET",
+   "grade": "weak recommendation, based on case reports and expert opinion"
+  }
+ ]
+}

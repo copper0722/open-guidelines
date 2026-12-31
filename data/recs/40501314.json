@@ -1,0 +1,57 @@
+{
+ "pmid": "40501314",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310080/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Two studies, focusing on self‐reported patient outcomes suggest that both surgery and exercise therapy are viable treatment options for TRAUMATIC AND NON‐TRAUMATIC meniscus tears",
+   "grade": "Grade A"
+  },
+  {
+   "text": "Specific interventions implemented to resolve knee effusion, reduce pain, restore quadriceps strength, and regain joint‐specific motor control may be advantageous in treating TRAUMATIC meniscus tears (i.e., cryotherapy, open and closed‐kinetic‐chain exercise, transcutaneous electrical nerve stimulation, neuromuscular electrical stimulation, exercise with blood flow restriction)",
+   "grade": "GRADE D"
+  },
+  {
+   "text": "Supervised rehabilitation for ROM, effusion management, lower extremity and quadriceps strength and function, and neuromuscular control, in addition to a home exercise programme may be recommended",
+   "grade": "GRADE D"
+  },
+  {
+   "text": "In case of persistent symptoms despite non‐operative treatment, arthroscopic partial meniscectomy might be considered",
+   "grade": "GRADE A"
+  },
+  {
+   "text": "Homebased exercise programmes should be added to supervised physical therapy",
+   "grade": "GRADE B"
+  },
+  {
+   "text": "Knee bracing can be considered for symptom management and/or an improved perception of joint stability",
+   "grade": "Grade D"
+  },
+  {
+   "text": "Supervised rehabilitation for ROM, effusion management, muscle strength, knee function and neuromuscular control, in addition to a home exercise programme may be recommended",
+   "grade": "GRADE D"
+  },
+  {
+   "text": "Return to sport is recommended 4–12 weeks for partial meniscectomies, and 6–9 months for meniscal repair",
+   "grade": "GRADE C"
+  },
+  {
+   "text": "If knee function cannot be restored and clinical milestones cannot be met, return to sports is not recommended after a meniscus injury or surgery",
+   "grade": "GRADE D"
+  },
+  {
+   "text": "Rehabilitation after meniscal tear or lesion and/or meniscal surgery should be evaluated using patient‐reported outcomes that cover disease specific questionnaires (recommended: Western Ontario and McMaster Universities Arthritis Index [WOMAC]), knee‐related questionnaires (recommended: International Knee Documentation Committee [IKDC] or Knee Injury and Osteoarthritis Outcome Score [KOOS]), activity‐related questionnaires (recommended: Tegner or Marx activity scale), and pain scales (recommended: Visual Analog Scale [VAS])",
+   "grade": "GRADE B"
+  },
+  {
+   "text": "It could functionally be evaluated with strength tests (recommended: quadriceps/knee extension and hamstrings/knee flexion strength) and activity‐related testing (recommended: hop for distance) and interpreted with the limb symmetry index",
+   "grade": "GRADE D"
+  },
+  {
+   "text": "Patients should be referred to an orthopedic surgeon in cases of persistent pain, recurrence of stiffness and/or effusion, persistent functional instability, mechanical symptoms, or unexpected neurological symptoms",
+   "grade": "GRADE C"
+  }
+ ]
+}

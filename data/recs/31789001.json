@@ -1,0 +1,233 @@
+{
+ "pmid": "31789001",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6918887/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1. Abdominal total hysterectomy or extended hysterectomy (extrafascial technique) are recommended",
+   "grade": "Grade B"
+  },
+  {
+   "text": "2. Modified radical hysterectomy is also suggested",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Radical hysterectomy or modified radical hysterectomy is suggested",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. Suggested for intermediate-risk or high-risk patients",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "3. Omission of this procedure is suggested for some low-risk patients",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "3. Omission of this procedure is suggested for low-risk patients",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. Strongly recommended for cases with suspected omentum metastasis during surgery",
+   "grade": "Grade A"
+  },
+  {
+   "text": "3. Suggested if deeper myometrial invasion, cytology, Grade 3 endometrioid carcinoma or non-endometrioid carcinoma is expected, or positive intraoperative peritoneal cytology or macroscopic extrauterine disease is found during surgery, even if no gross omentum metastasis is detected",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. Ovarian preservation is considered after the risks are explained to young patients with G1 endometrioid carcinoma and superficial myometrial invasion",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Total hysterectomy with bilateral salpingo-oophorectomy is recommended",
+   "grade": "Grade B"
+  },
+  {
+   "text": "2. Pelvic and para-aortic lymphadenectomy (lymph node biopsy) and omentectomy are also recommended",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Evaluation of myometrial invasion and cervical invasion by preoperative MRI is strongly recommended",
+   "grade": "Grade A"
+  },
+  {
+   "text": "2. Evaluation of lymph node metastases or distant metastases by preoperative imaging such as computed tomography (CT), magnetic resonance imaging (MRI) or positron emission tomography (PET)/CT is strongly recommended",
+   "grade": "Grade A"
+  },
+  {
+   "text": "Omission of lymphadenectomy in patients with negative sentinel lymph node metastasis can be considered in the context of a clinical trial by a team proficient in the procedure and with strong assistance from a pathologist",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Laparoscopic surgery is recommended for cases with AEH or a low risk of recurrence in presumed stage I endometrial cancer",
+   "grade": "Grade B"
+  },
+  {
+   "text": "2. Laparoscopic surgery is considered for cases with an intermediate or high recurrence risk in presumed stage I or II endometrial cancer",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "3. Laparoscopic surgery is not recommended for advanced endometrial cancer",
+   "grade": "Grade C2"
+  },
+  {
+   "text": "1. Appropriate additional treatment including reoperation is recommended for cases thought to have an intermediate to high risk of recurrence",
+   "grade": "Grade B"
+  },
+  {
+   "text": "After diagnostic imaging, appropriated additional treatment is suggested based on the exact surgical staging following the reoperation",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Chemotherapy with adriamycin (doxorubicin hydrochloride) and cisplatin is recommended for high-risk patients",
+   "grade": "Grade B"
+  },
+  {
+   "text": "2. Taxane-based and platinum-based drug combination therapy are also suggested",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "3. Regimens for high-risk patients are also recommended for intermediate-risk patients",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Pelvic examination should be performed to detect intra-pelvic recurrence",
+   "grade": "Grade A"
+  },
+  {
+   "text": "2. Vaginal vault cytology can be used to detect vaginal stump recurrence",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Measurement of cancer antigen (CA) 125 or CA 19-9 as serum tumor markers should be considered in post-treatment follow-up",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Hormone replacement therapy after treatment can be considered after the benefits and risks are explained to the patient",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Surgery is recommended for cases considered to be stage III",
+   "grade": "Grade B"
+  },
+  {
+   "text": "2. Surgery is suggested whenever hysterectomy and cytoreduction are possible for cases considered to be stage IV",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. Surgical resection should also be considered",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Surgical resection is suggested for an isolated recurrent lesion that can be resected completely",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. Resection should also be considered for cases with a few small lung metastases",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Chemotherapy (doxorubicin/cisplatin) is recommended for advanced cancer",
+   "grade": "Grade B"
+  },
+  {
+   "text": "2. Paclitaxel/carboplatin or paclitaxel/doxorubicin/cisplatin therapy are also considered for advanced cancer because of their efficacy and safety",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "3. Doxorubicin/cisplatin therapy, paclitaxel/carboplatin therapy or monotherapy are considered for recurrent cancer based on the condition of the patient and previous treatment",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Radiation therapy is considered for advanced cancer that cannot be resected or after incomplete surgery for local control or as a palliative procedure",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. Radiation therapy is considered as a palliative option for recurrent cancer without a vaginal stump for local control",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Progesterone therapy is considered for endometrioid carcinoma (G1) or advanced/recurrent cancer that is positive for progesterone receptors",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. Progesterone therapy is also suggested for G1 endometrioid carcinoma that is thought to be localized in the endometrium",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Endometrial biopsy and transvaginal ultrasonography are suggested every 3 months",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. If a patient strongly desires preservation of fertility, retreatment with progesterone can be considered for a recurrent lesion, but only under strict control",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Induction of ovulation for pregnancy can be considered",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Based on endometrial cancer, total hysterectomy with bilateral salpingo-oophorectomy is recommended",
+   "grade": "Grade B"
+  },
+  {
+   "text": "2. Pelvic, para-aortic lymphadenectomy (biopsy) and omentectomy are also suggested",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. When adjuvant chemotherapy is selected, regimens including ifosfamide, platinum-based drugs, and paclitaxel are suggested",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. Radiation therapy (whole-pelvis external-beam irradiation) is also suggested",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Surgical resection is suggested for a completely resectable recurrent lesion",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "3. Hormonal therapy is suggested for patients with low-grade ESS",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "4. Radiation therapy should also be considered for the purpose of palliative care",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Monotherapy with methotrexate or actinomycin D is recommended",
+   "grade": "Grade B"
+  },
+  {
+   "text": "1. Surgical resection is suggested for a uterine lesion or metastatic lesion associated with chemoresistance",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. Surgical resection is also suggested for a uterine lesion in which hemorrhage is difficult to control or for brain metastasis with symptoms of intracranial hypertension",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "Radiotherapy is suggested for brain metastases, but the indication should be carefully considered",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Total hysterectomy is suggested for patients with a tumor limited to the uterus",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "2. Combination therapy with surgical treatment including total hysterectomy and chemotherapy are suggested for patients with a metastatic lesion",
+   "grade": "Grade C1"
+  },
+  {
+   "text": "1. Detection of the lesion and confirmation of real hCG are recommended",
+   "grade": "Grade B"
+  },
+  {
+   "text": "2. If there is no obvious lesion, but low unit real hCG persists for a long time, strict follow-up is suggested.",
+   "grade": "Grade C1"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "pmid": "31258917",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6561387/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendations are therefore categorised as strongly in favour, weakly in favour (or conditional), strongly against or weakly against",
+   "grade": "conditional"
+  },
+  {
+   "text": "We suggest the use of ECMO with lung-protective mechanical ventilation in selected patients with severe ARDS (GRADE Recommendation: weakly in favour)."
+  },
+  {
+   "text": "We suggest the use of a conservative fluid strategy in patients with ARDS (GRADE recommendation: weakly in favour)."
+  },
+  {
+   "text": "We therefore suggest that in adult patients with ARDS, clinicians consider the use of a conservative fluid strategy which uses fluid restriction, diuretics and possibly hyperoncotic albumin to avoid a positive fluid balance in preference to a liberal fluid strategy."
+  },
+  {
+   "text": "We recommend the routine use of lower tidal volumes for the management of patients with ARDS (GRADE Recommendation: strongly in favour)."
+  },
+  {
+   "text": "We suggest the use of cisatracurium besylate by continuous 48 hours infusion in patients suffering early moderate/severe ARDS (P/F<20 kPa: GRADE Recommendation: weakly in favour)."
+  },
+  {
+   "text": "We suggest the use of high PEEP strategies for patients with moderate or severe ARDS (P/F ratio <27 kPa: GRADE Recommendation: weakly in favour)."
+  },
+  {
+   "text": "We recommend the use of prone positioning for at least 12 hours per day in patients with moderate/severe ARDS (P/F ratio<20 kPa: GRADE recommendation: strongly in favour)."
+  }
+ ]
+}

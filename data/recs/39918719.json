@@ -1,0 +1,180 @@
+{
+ "pmid": "39918719",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12000159/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Overall, individuals carrying any of these genetic conditions must be referred to genetic counselling",
+   "grade": "III,A"
+  },
+  {
+   "text": "For abdominal or retroperitoneal lesions, and for staging purposes, a computed tomography (CT) scan is recommended",
+   "grade": "II,A"
+  },
+  {
+   "text": "Incisional and excisional biopsy may be considered only in selected cases (superficial lesions < 3 cm)",
+   "grade": "II,A"
+  },
+  {
+   "text": "Pathological diagnosis should be made according to the most recent WHO classification and histological grading using the FNCLCC system, when applicable",
+   "grade": "III,A"
+  },
+  {
+   "text": "For cases diagnosed outside of a reference center/network, validation by a pathology expert is strongly recommended",
+   "grade": "III,A"
+  },
+  {
+   "text": "As a general principle, both diagnosis and treatment decision should be performed in a coordinated and structured manner at sarcoma-expert centers (in Spain, Centros, Servicios y Unidades de Referencia – CSUR) and/or within reference networks with multidisciplinary expertise and high patient volumes",
+   "grade": "III,A"
+  },
+  {
+   "text": "Both diagnosis and treatment decisions of a clinical suspicion of sarcoma should be conducted in a sarcoma-expert center within a multidisciplinary committee",
+   "grade": "III,A"
+  },
+  {
+   "text": "The most common pattern of spread is hematogenous, with pulmonary metastases being the most frequent, and, therefore, a chest CT scan is recommended for staging in all cases",
+   "grade": "II,A"
+  },
+  {
+   "text": "Affected lymph nodes must be removed but staging lymphadenectomy is not recommended in the absence of radiological evidence",
+   "grade": "III,B"
+  },
+  {
+   "text": "However, options for limb-preserving surgery can be discussed with the patient and include preoperative chemotherapy and/or radiotherapy, isolated limb perfusion with tumor necrosis factor-alpha and melphalan (III,A), and perioperative regional hyperthermia combined with chemotherapy (see below) (I,B)."
+  },
+  {
+   "text": "Radiotherapy can be administered pre-operatively or post-operatively, each with its own advantages",
+   "grade": "II,B"
+  },
+  {
+   "text": "The incidence of wound complications may be lower with intensity-modulated radiotherapy (IMRT) compared to traditional external beam radiotherapy",
+   "grade": "III,B"
+  },
+  {
+   "text": "However, it may be considered for fit patients with chemo-sensitive, high-risk localized STS subtypes of the limbs and trunk wall, given the potential benefit of improving disease-specific OS",
+   "grade": "II,B"
+  },
+  {
+   "text": "Neoadjuvant histotype-tailored chemotherapy regimen over the standard chemotherapy regimen shows no benefit and it is not recommended",
+   "grade": "I,E"
+  },
+  {
+   "text": "The use of regional hyperthermia with systemic chemotherapy could be another option, as the results of a large, randomized phase III study (in patients with G2-3, deep, > 5 cm) had apparently better response rates and a longer disease-free and OS",
+   "grade": "I,B"
+  },
+  {
+   "text": "Patients with a 10-year predicted OS < 60% should be selected for chemotherapy",
+   "grade": "II,B"
+  },
+  {
+   "text": "Neo/adjuvant chemotherapy for at least three cycles of anthracycline and ifosfamide can be considered in high-risk STS-fit patients with chemosensitive subtypes and primary tumors from the extremities and trunk wall",
+   "grade": "II,B"
+  },
+  {
+   "text": "Therefore, the inclusion of these patients in clinical trials is highly encouraged in any line of treatment, although earlier lines should be prioritized",
+   "grade": "IV,A"
+  },
+  {
+   "text": "Therefore, it could be only considered in selected patients with sensitive histotypes, in whom tumor shrinkage could bring symptomatic relief or facilitate a potential surgery",
+   "grade": "I,B"
+  },
+  {
+   "text": "The combination of gemcitabine and docetaxel failed to show superiority to doxorubicin monotherapy in a randomized phase III study and should not be considered a standard first line unless anthracyclines are contraindicated",
+   "grade": "I,D"
+  },
+  {
+   "text": "Ifosfamide: standard dose of ifosfamide at 9 g/m2 can be a second-line option, preferably in patients with sensitive histotypes",
+   "grade": "II,B"
+  },
+  {
+   "text": "Patients progressing to standard doses of ifosfamide can benefit from high-dose regimens (14 g/m2 as continuous infusion 14 days), especially in patients with synovial sarcoma",
+   "grade": "III,B"
+  },
+  {
+   "text": "Trabectedin (1.5 mg/m2 in a 24-h infusion) has a particular PFS benefit in liposarcoma and leiomyosarcoma subpopulations after progression to doxorubicin and ifosfamide (I,A). Low-dose radiotherapy can be safely added to trabectedin in advanced STS if a rapid objective response is needed for a symptomatic or compromising lesion (III,A)."
+  },
+  {
+   "text": "Single-agent doxorubicin is the first-line treatment for advanced/metastatic disease (I,A). Anthracycline-ifosfamide (STS) can be considered only if significant tumor reduction is clinically needed (I,B). Anthracycline-trabectedin can be discussed as a first-line option in leiomyosarcoma (II,A), and pazopanib in elderly patients with STS (I,B)."
+  },
+  {
+   "text": "In these cases, the decision-making is complex because it depends on the location and extent of the disease, natural history of the histological subtype and patient fitness, and therefore we recommend having these cases evaluated by a multidisciplinary team in a sarcoma-expert institution",
+   "grade": "III,A"
+  },
+  {
+   "text": "Oligometastatic disease to the lung, carefully discarding extrapulmonary spread, can be managed with local treatments aiming to improve long-term survival",
+   "grade": "IV,B"
+  },
+  {
+   "text": "As recurrence after metastasectomy is frequent, repeated pulmonary metastasectomy may be offered to selected patients",
+   "grade": "IV,B"
+  },
+  {
+   "text": "Re-irradiation with SBRT can be an option to be discussed if the patient has already been treated with conventional radiotherapy or SBRT in the ipsilateral lung",
+   "grade": "IV,B"
+  },
+  {
+   "text": "Other local therapies can be considered in experienced centers to treat metastases low-volume metastases, such as radiofrequency, microwave ablation, and cryoablation",
+   "grade": "IV,B"
+  },
+  {
+   "text": "Chemotherapy may be given preferably before local treatment to achieve disease control, although there is a lack of evidence that this sequence improves outcomes",
+   "grade": "IV,B"
+  },
+  {
+   "text": "There is no evidence supporting the use of neoadjuvant or adjuvant treatment for R0 metastatic disease",
+   "grade": "IV,D"
+  },
+  {
+   "text": "Local treatment in advanced STS should be evaluated in sarcoma-expert institutions",
+   "grade": "III,A"
+  },
+  {
+   "text": "Surgery and SBRT or the combination of both are the most common approaches (IV,B). Palliative chemotherapy can be used before to control the disease (IV,B). However, it should never be used with neo/adjuvant intention (IV,D)."
+  },
+  {
+   "text": "Adjuvant RT can be discussed in a multidisciplinary board in selected high-risk cases",
+   "grade": "IV,C"
+  },
+  {
+   "text": "The value of adjuvant CT is unproven and generally not recommended",
+   "grade": "IV,C"
+  },
+  {
+   "text": "Adjuvant hormonal therapy in low-grade ESS is not standard, as it has only been evaluated in retrospective studies that suggest decreased relapse",
+   "grade": "IV,C"
+  },
+  {
+   "text": "As special considerations, anti-hormonal therapies constitute a first-line option in low-grade ESS (IV,B) and in hormone receptor-positive uLMS, particularly in indolent tumors with low tumor burden (III,C)."
+  },
+  {
+   "text": "Positive microscopic margins can be accepted when function or cosmesis is an issue",
+   "grade": "IV,B"
+  },
+  {
+   "text": "Data for radiotherapy after surgery are limited, but it should be considered when surgery is not an option and medical treatments fail",
+   "grade": "IV,B"
+  },
+  {
+   "text": "There is randomized data for sorafenib and pazopanib supporting their use as systemic upfront treatment",
+   "grade": "II,B"
+  },
+  {
+   "text": "Chemotherapy, especially doxorubicin or liposomal doxorubicin, is indicated in rapidly growing and/or symptomatic disease",
+   "grade": "III,A"
+  },
+  {
+   "text": "Imatinib is active in DFSP and can be used preoperatively when surgical resection implies excessive functional impairment",
+   "grade": "III,B"
+  },
+  {
+   "text": "Other TKIs with PDGFRA-inhibitory activity can be used after imatinib failure",
+   "grade": "III,B"
+  },
+  {
+   "text": "Other chemotherapeutic regimens (anthracyclines or DTIC-gemcitabine) can be used as the frontline in dedifferentiated SFT or after TKI failure, albeit the efficacy is unproven",
+   "grade": "IV,C"
+  }
+ ]
+}

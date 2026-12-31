@@ -1,0 +1,614 @@
+{
+ "pmid": "32561535",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7337371/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "It is recommended that patients suspected of having an ischaemic stroke should complete brain imaging within 30 min of arrival at the emergency department",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Emergency assessment of blood glucose, renal function, electrolytes, complete blood count (including platelet count), blood coagulation (including international normalised ratio (INR)), cardiac injury markers and a bedside 12-lead ECG is recommended, but should not delay the initiation of intravenous recombinant tissue plasminogen activator (IV rt-PA). For most patients, only the assessment of blood glucose must precede the initiation of IV rt-PA",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "If feasible, patients with AIS within 6–24 hours of last known normal who have large vessel occlusion (LVO) in the anterior circulation, obtaining CT perfusion (CTP) or diffusion‐weighted imaging (DWI) with MRI perfusion is recommended to aid in patient selection for endovascular therapy. Patient selected for endovascular therapy should follow the same eligibility criteria of the two major RCTs (DWI or CTP Assessment With Clinical Mismatch in the Triage of Wake-Up and Late Presenting Strokes Undergoing Neurointervention With Trevo (DAWN) and Endovascular Therapy Following Imaging Evaluation for Ischemic Stroke 3 (DEFUSE 3))",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "It is unclear whether using multimodal imaging criteria to select patients with ischaemic stroke who have unclear time of symptom onset for treatment with IV rt-PA is beneficial or not, therefore is not recommended outside a clinical trial",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "If needed, multimodal imaging should be obtained as quickly as possible, to not delay administration of IV rt-PA",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "It is recommended for patients with AIS meeting the eligibility criteria of the two major RCTs (DAWN and DEFUSE 3) within 6–24 hours of last known normal who have LVO in the anterior circulation to obtain CTP or DWI with MRI perfusion for subsequent endovascular therapy",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "It is recommended that the Alberta Stroke Program Early CT Score (ASPECTS) based on head CT be considered when evaluating for endovascular treatment. However, the decision-making doctor must have received the training in the assessment of National Institutes of Health Stroke Scale (NIHSS) and ASPECTS scores and been verified for consistency",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with acute presentation of neurological dysfunction, medical history record and physical examination must be performed rapidly. Medical history includes onset characteristics, predisposing factors, last known normal time, past medical history and current medication list. Physical examination includes vital signs and general physical examination. The use of NIHSS as a stroke severity rating scale is recommended",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "Patients with elevated blood pressure and other aspects suitable for IV rt-PA therapy should be cautious in lowering blood pressure before thrombolysis. The recommended goal systolic blood pressure is <180 mm Hg and diastolic blood pressure is <105 mm Hg",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Within 24 hours after IV rt-PA therapy, blood pressure should be <180/105 mm Hg",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Within 3 hours of onset, rt-PA IV thrombolytic therapy is recommended for patients aged over 18 years and who meet other criteria",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "For patients who are suitable for IV thrombolysis within 3 hours of onset, IV rt-PA thrombolysis is recommended (drug dose 0.9 mg/kg, maximum dose 90 mg, continuous infusion within 60 min, of which 10% of the first dose is IV infusion within 1 min)",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "For patients with AIS with severe symptoms within 3 hours of onset, IV rt-PA thrombolysis is recommended. Although the risk of bleeding events increases, it still benefits",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "For patients with mild symptoms but with disabling stroke symptoms within 3 hours of onset, IV rt-PA thrombolytic therapy is recommended. Current studies have shown that IV rt-PA thrombolytic therapy is beneficial for these patients",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "IV rt-PA thrombolysis is still recommended for patients suitable for IV thrombolysis within 3–4.5 hours of onset",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Within 4.5 hours of AIS onset, low-dose IV rt-PA can be given to patients with potential high risk of haemorrhagic events. Usage: rt-PA 0.6 mg/kg (maximum dose is 60 mg), of which 15% of the total amount was intravenously injected within the first 1 min, and the remaining 85% was intravenously infused with infusion pump for 1 hour",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Considering the low incidence of platelet abnormalities and coagulation dysfunction in the general population, IV thrombolysis should not be delayed while waiting for the results of platelet counts when there is no reason to suspect that the results of the tests are abnormal",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Prethrombolytic MRI examination showed that IV thrombolysis was associated with an increased risk of symptomatic intracerebral haemorrhage in patients with a number of (>10) cerebral microbleeds, and the clinical benefit is not clear. If there may be significant potential benefits, IV thrombolysis may be reasonable",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "During IV thrombolysis, physicians should be fully prepared to respond to emergency adverse reactions, including haemorrhagic complications and vasogenic oedema that may cause airway obstruction",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "It has not been confirmed that IV injection of tenecteplase (single dose of 0.4 mg/kg) is superior or inferior to rt-PA. However, for patients with mild neurological dysfunction without occlusion of the intracranial artery, tenecteplase can be considered instead of rt-PA",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "In addition to clinical trials, ultrasound thrombolysis is not recommended as an adjunct therapy to IV thrombolysis. Desmoplatinolytic thrombolysis is not recommended under imaging guidance",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "For patients with mild non-disabling AIS, IV rt-PA therapy may be suitable within 3 hours of onset",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "IV rt-PA may be beneficial for patients with AIS who had a history of digestive tract or urinary bleeding",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "AIS IV thrombolysis may be considered within 14 days after surgery, but should weigh the benefit of thrombolysis and the risk of haemorrhage of the surgical site",
+   "grade": "class IIb, level of evidence C"
+  },
+  {
+   "text": "In patients with AIS with recent major trauma history (within 14 days, without affecting the head), physician should carefully consider IV rt-PA treatment and should weigh the risk of the wound haemorrhage and the severity of stroke and subsequent disability",
+   "grade": "class IIb, level of evidence C"
+  },
+  {
+   "text": "In patients with AIS with convulsions may benefit from IV rt-PA therapy if there is evidence that limb dysfunction is due to stroke rather than paralysis after seizures",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "In patients with AIS who have a known or suspected extracranial carotid artery dissection with an onset time <4.5 hours, IV rt-PA therapy should be chosen carefully",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "In patients with AIS with a small or moderate (<10 mm) unruptured intracranial aneurysm, IV rt-PA therapy may be considered",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "Patients with AIS with neuroectodermal tumours may benefit from IV rt-PA thrombolysis",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "Patients with AIS with acute myocardial infarction may be considered for IV thrombolysis with the appropriate rt-PA dose of AIS, followed by percutaneous coronary intervention or stent for acute coronary syndrome",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "In patients with AIS with recent myocardial infarction (>3 months), rt-PA thrombolysis may be beneficial if there is also a non-ST elevation myocardial infarction, or ST elevation myocardial infarction involving the right ventricle/inferior wall",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "In AIS with cardiovascular or cerebrovascular digital subtraction angiography, IV rt-PA thrombolysis may be benefit. Patients should be carefully assessed for indications, contraindications and relative contraindications",
+   "grade": "class IIa, level of evidence A"
+  },
+  {
+   "text": "The efficacy and safety of IV rt-PA thrombolysis in patients with AIS with malignancy is unknown. If the expected survival period is >6 months, no other contraindications, no coagulation abnormalities or bleeding, careful consideration of IV rt-PA thrombolysis is suitable",
+   "grade": "class IIb, level of evidence C"
+  },
+  {
+   "text": "Pregnant women with moderate or severe stroke may benefit from IV rt-PA thrombolysis if the benefits of IV thrombolysis outweigh the risk of uterine bleeding",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "It is reasonable to initial treatment with intra-arterial thrombolysis within 6 hours after AIS caused by occlusions of the MCA for carefully selected patients who have contraindications or no clinical response to the use of IV rt-PA and could not perform mechanical thrombectomy",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Endovascular treatment should be performed as soon as possible after its indication. Patients eligible for IV rt-PA should receive IV rt-PA and direct perform bridging treatment for mechanical thrombectomy",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "Mechanical thrombectomy should performed as the first-line treatment for patients who have contraindications to the use of IV rt-PA",
+   "grade": "class IIa, level of evidence A"
+  },
+  {
+   "text": "Stent retrievers is indicated for mechanical thrombectomy as first choice (class I, level of evidence A). Other thrombectomy or aspiration devices approved by local health authorities may be used at the operators’ discretion (class IIa, level of evidence B)."
+  },
+  {
+   "text": "Mechanical thrombectomy with stent retrievers may be reasonable for carefully selected patients with AIS in whom treatment can be initiated (groin puncture) within 6 hours of symptom onset and who have causative occlusion of the MCA segment 2 (M2) or MCA segment 3 (M3) portion of the MCAs",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Mechanical thrombectomy with stent retrievers may be reasonable for carefully selected patients with AIS in whom treatment can be initiated (groin puncture) within 6 hours of symptom onset and who have causative occlusion of the anterior cerebral arteries, vertebral arteries, basilar artery or posterior cerebral arteries",
+   "grade": "class IIb, level of evidence C"
+  },
+  {
+   "text": "Mechanical thrombectomy with stent retrievers may be reasonable for patients with AIS in whom treatment can be initiated (groin puncture) within 6 hours of symptom onset and who have prestroke mRS score >1, ASPECTS <6 or NIHSS score <6, and causative occlusion of the ICA or proximal MCA (M1). Additional RCT data are needed",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "In selected patients with AIS within 6–16 hours of last known normal who have LVO in the anterior circulation and meet other DAWN or DEFUSE 3 eligibility criteria, mechanical thrombectomy is recommended",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "Patients with acute basilar artery occlusion within 6–24 hours should be evaluated in centres with multimodal imaging and treated with mechanical thrombectomy or they may be treated within an RCT for thrombectomy approved by the local ethical committee",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Aspirin is recommended for patients with AIS within 24–48 hours after onset. For patients treated with IV rt-PA, aspirin is usually delayed until 24 hours later",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "Aspirin (50–325 mg/day) or clopidogrel (75 mg/day) alone can be used as primary antiplatelet drug therapy",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "Aspirin therapy is not recommended as an alternative therapy for patients with AIS who are suitable for IV rt-PA thrombolysis or mechanical thrombectomy",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "Ticagrelor (instead of aspirin) is not recommended for acute mild stroke",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "Cilostazol can be used in patients with AIS as an alternative to aspirin if aspirin or clopidogrel is not available",
+   "grade": "class IIa, level of evidence A"
+  },
+  {
+   "text": "Tirofiban is safe in the perioperative period for bridging therapy or endovascular therapy. The recommended dose is 0.1–0.2 μg/(kg·min) and continuous infusion should be limited in 24 hours",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Triple antiplatelet aggregation therapy (aspirin, clopidogrel and dipyridamole) are not recommended for the treatment of acute non-cardiogenic stroke and TIA",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "Evidence in basic and preclinical studies suggests that neurovascular protection therapy may be beneficial, but has not been proved in clinical studies to improve prognosis of patients with AIS and reduce recurrence. More clinical research is still needed, some related researches are also in progress currently",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Hyperbaric oxygen therapy is not recommended for patients with AIS unless it is caused by air embolism. Hyperbaric oxygen therapy is related to claustrophobia, middle ear barotrauma and the increased risk of seizures",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "Mechanical augmentation of blood flow to treat patients with AIS has not been perfected, curative effect is not sure and only can be used in clinical trials",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "It is not recommended for routine use of blood volume expansion or haemodilution therapy in patients with AIS",
+   "grade": "class III, level of evidence A"
+  },
+  {
+   "text": "At present, there is no evidence that transcranial near-infrared laser therapy for ischaemic stroke is beneficial, therefore using transcranial near-infrared laser treatment in ischaemic stroke is not recommended",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "The routine use of high-dose albumin therapy in patients with AIS is not recommended",
+   "grade": "class III, level of evidence A"
+  },
+  {
+   "text": "Airway support and ventilator assistance are recommended for the treatment of patients with acute stroke who have decreased consciousness or who have bulbar dysfunction that causes compromise of the airway",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "Supplemental oxygen should be provided to maintain oxygen saturation >94%",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "Supplemental oxygen is not recommended in non-hypoxic patients with AIS",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "Sources of hyperthermia (temperature >38°C) should be identified and treated, and antipyretic medications should be administered to lower temperature in hyperthermic patients with stroke",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "The benefit of induced hypothermia for treating patients with ischaemic stroke is not well established. Hypothermia should be offered only in the ongoing clinical trials",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Enteral diet should be started within 7 days of admission after an AIS",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "For patients with dysphagia, it is reasonable to initially use nasogastric tube for feeding in the early phase of stroke (starting within the first 7 days) and to place percutaneous gastrostomy tubes in patients with longer anticipated persistent inability to swallow safely (>2–3 weeks)",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "Nutritional supplements are reasonable to consider for patients who are malnourished or at risk of malnourishment",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Implementing oral hygiene protocols to reduce the risk of pneumonia after stroke may be reasonable",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Routine use of prophylactic antibiotics has not been shown to be beneficial",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "Routine placement of indwelling bladder catheters should not be performed because of the associated risk of catheter-associated urinary tract infections",
+   "grade": "class III, level of evidence C"
+  },
+  {
+   "text": "In immobile patients with stroke without contraindications, intermittent pneumatic compression in addition to routine care (aspirin and hydration) is recommended over routine care to reduce the risk of deep vein thrombosis",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "In ischaemic stroke, elastic compression stockings should not be used",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "It is recommended that early rehabilitation for hospitalised patients with stroke be provided in environments with organised, multidisciplinary stroke care",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "It is recommended that stroke survivors receive rehabilitation at an intensity commensurate with anticipated benefit and tolerance",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "High-dose, very early mobilisation within 24 hours of stroke onset should not be performed because it can reduce the odds of a favourable outcome at 3 months",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "It is recommended that all individuals with stroke be provided a formal assessment of their activities of daily living and instrumental activities of daily living, communication abilities and functional mobility before discharge from acute care hospitalisation and the findings be incorporated into the care transition and the discharge planning process",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "A functional assessment by a clinician with expertise in rehabilitation is recommended for patients with an acute stroke with residual functional deficits",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "Patients with major infarctions are at high risk of developing brain oedema and intracranial hypertension. Transfer of patients to intensive care unit should be considered. Measures to lessen the risk of oedema and close monitoring of patients for signs of neurological worsening during the first days after stroke are recommended",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "In patients >60 years of age with unilateral MCA infarctions who deteriorate neurologically within 48 hours despite medical therapy, decompressive craniectomy with dural expansion may be considered",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Although the optimal trigger for decompressive craniectomy is unknown, it is reasonable to use a decrease in level of consciousness attributed to brain swelling as selection criteria",
+   "grade": "class IIa, level of evidence A"
+  },
+  {
+   "text": "Ventriculostomy is recommended in the treatment of obstructive hydrocephalus after a cerebellar infarct. Concomitant or subsequent decompressive craniectomy may or may not be necessary on the basis of factors such as infarct size, neurological condition, degree of brainstem compression and effectiveness of medical management",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "Decompressive suboccipital craniectomy with dural expansion should be performed in patients with cerebellar infarction causing neurological deterioration from brainstem compression despite maximal medical therapy. When deemed safe and indicated, obstructive hydrocephalus should be treated concurrently with ventriculostomy",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Use of salvage osmotic therapy for patients with clinical deterioration from occupying signs associated with major supratentorial infarction or cerebellar infarction is reasonable",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "Use of brief moderate hyperventilation (PCO2 target 30–34 mm Hg) is a reasonable treatment for patients with acute severe neurological decline from brain swelling",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "Hypothermia or barbiturates in the setting of ischaemic cerebral or cerebellar swelling is not recommended",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "Because of a lack of evidence of efficacy and the potential to increase the risk of infectious complications, corticosteroids (in conventional or large doses) should not be administered for the treatment of cerebral oedema and increased intracranial pressure",
+   "grade": "class III, level of evidence A"
+  },
+  {
+   "text": "For patients with AIS with haemorrhagic transformation, starting or continuing antiplatelet or anticoagulant therapy should only be decided according to the specific clinical conditions and potential indications",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Recurrent seizures after stroke should be treated in a manner similar to when they occur with other acute neurological conditions, and antiseizure drugs should be selected based on specific patient characteristics",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "Prophylactic use of antiseizure drugs is not recommended",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "All patients admitted to acute care hospital for ischaemic stroke should be evaluated by cranial imaging. For the majority of patients, the head CT scan is the first selection",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Routine use of MRI to identify intracranial microhaemorrhage, which can affect decisions to IV thrombolysis, is not recommended",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "Patients with suspicious endovascular treatment should complete the non-invasive vascular evaluation as soon as possible, but should pay attention to avoid delaying thrombolysis",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Patients with suspected arterial occlusion and without previous renal impairment can conduct the head and neck CT angiography inspection directly, in order to avoid delay in treatment time in order to wait for creatinine to be resulted",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "All patients with stroke should complete routine chest X-ray and transthoracic echocardiography in order to detect possible cardiac structural diseases",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "Cardiac MRI is effective in identifying the aetiology of cryptogenic stroke. It can be carried out in hospitals which can do cardiac MRI",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Specific heart lesions found during cardiac screening in patients with stroke should be actively guided in specialised individual treatment",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Asymptomatic atrial fibrillation and arrhythmia are very common, screening for atrial fibrillation should be routinely performed in the clinic, the routine checking of pulse should be performed on a patient >65 years of age and a 12-lead ECG should be conducted on patients with abnormalities of pulses",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "The Congestive heart failure, Hypertension, Age >75, Diabetesmellitus, and prior Stroke or transient ischemic attack (CHADS2) or Congestive Heart Failure, Hypertension, Age ≥75 [Doubled], Diabetes Mellitus, Prior Stroke or Transient Ischemic Attack [Doubled], Vascular Disease, Age 65-74, Female (CHA2DS2-VASc) score is recommended for patients with persistent atrial fibrillation when assessing for the risk of stroke, and used to guide intervention",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "For patients with non-persistent atrial fibrillation or paroxysmal atrial fibrillation/atrial tachycardia (>5.5 hours) within 30 days or paroxysmal atrial fibrillation for >30 s, stroke prevention treatment in patient with persistent atrial fibrillation may be reasonable",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Whether arrhythmias other than atrial fibrillation or paroxysmal supraventricular tachycardia are associated with embolic events is unclear, and any intervention of those arrhythmias to reduce the incidence of embolism is still inadequate, symptomatic treatment can be taken into consideration",
+   "grade": "class III, level of evidence C"
+  },
+  {
+   "text": "It is recommended to include cardiac function in the cardiac assessment of patients with stroke, especially the left atrium, left auricle and left ventricle function. Specific projects include volume index, emptying index and blood flow velocity",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Hypertension after AIS should be moderated strictly and lowered moderately, controlling the blood pressure in 140~160/80~99 mm Hg within 24~48 hours is reasonable",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "Blood pressure variation and pulse pressure should be monitored closely after AIS. Blood pressure correlates the prognosis",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Dyslipidaemia (too high or too low) is closely related to poor prognosis. Serum lipid level should be actively assessed after AIS, in order to guide lipid-lowering treatment and secondary prevention",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Relatively low blood lipids may indicate that the condition of cerebral infarction is more serious, and attention should be paid to the changes of patients’ condition",
+   "grade": "class IIb, level of evidence C"
+  },
+  {
+   "text": "At present, the rate of reaching the standard of blood lipid control after AIS in China is still low, blood lipid control should be strengthened, at the same time pay attention to regular monitoring to avoid bleeding transformation",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "High blood sugar level and blood sugar fluctuation after AIS is closely related to the prognosis. Clinical monitoring and strict glycaemic control are recommended",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "Blood glucose should be strictly monitored after AIS and insulin should be recommended for stable hyperglycaemic control, it is reasonable to control the blood glucose concentration to 5~8 mmol/L",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with symptomatic intracranial artery stenosis, antiplatelet therapy should be started as soon as possible and used for long term. The alternative antiplatelet drugs are aspirin, clopidogrel and cilostazol",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "For minor patients with stroke with high-risk intracranial artery stenosis (70%–99%), it is recommended to take single antiplatelet therapy after 90 days of dual antiplatelet therapy (aspirin and clopidogrel). And dual antiplatelet therapy combined with stent therapy in 90 days is not recommended",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "For patients with stroke with intracranial arterial stenosis, aspirin plus clopidogrel is recommended to reduce the risk of early stroke recurrence caused by thromboembolism. One week later, the risk is reassessed for the purpose of determining whether to continue the combined treatment. The duration of dual antiplatelet therapy can last for 3 months after the onset of the disease. Routine anticoagulant therapy is not recommended for secondary prevention",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "For patients with non-massive cerebral infarction and not from cardiogenic embolism and without other bleeding risks, anticoagulant therapy is recommended and to be initiated within 2 weeks",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients at high risk of bleeding, or large infarction area or poor blood pressure control, the timing of initiation of anticoagulation therapy should be extended beyond 2 weeks",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "The size and severity of stroke should be taken into account when consider anticoagulation. It is suggested that anticoagulation can be initiated 1 day after TIA, 3 days after non-disabling small infarction and 6 days after moderate size infarction. Patients with large area infarction should wait at least 2–3 weeks",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with ischemic stroke or TIA with atrial fibrillation (including paroxysmal), appropriate doses of warfarin are recommended to prevent the recurrence of thromboembolism. The target dose of warfarin is to maintain INR at 2.0–3.0",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "Emergency anticoagulant therapy for patients with AIS is not recommended for the prevention of early recurrence of stroke, stop the deterioration of neurological function and improve the outcome of AIS",
+   "grade": "class III, level of evidence A"
+  },
+  {
+   "text": "For patients with ischaemic stroke or TIA with atrial fibrillation, the time of anticoagulation should be chosen according to the severity of ischaemia and the risk of bleeding transformation. It is suggested that anticoagulation therapy should be given within 14 days after the onset of neurological symptoms to prevent stroke recurrence. For patients with high risk of bleeding, the timing of starting anticoagulation should be appropriately prolonged",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "If patients with ischaemic stroke or TIA with atrial fibrillation are unable to receive oral anticoagulant therapy, aspirin alone may be considered for treatment (class IIa, level of evidence B). Aspirin combined with clopidogrel should be carefully selected as the choice of antiplatelet therapy (class IIb, level of evidence B)."
+  },
+  {
+   "text": "In patients with no left ventricular mural thrombus, but with akinesis or dyskinesis of the anterior wall, oral anticoagulation therapy of warfarin for 3 months should be considered (target INR value=2.5, range 2.0–3.0)",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "If there is no left ventricular mural thrombus, but no movement or abnormal movement of the anterior wall is found, oral anticoagulation therapy of warfarin for 3 months should also be considered (target INR value=2.5, range 2.0–3.0)",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with ischaemic stroke or TIA with rheumatic mitral valve disease but without atrial fibrillation and other risk factors, such as carotid stenosis, oral anticoagulation therapy with warfarin is recommended (target INR=2.5, range 2.0–3.0)",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Patients with rheumatic mitral valve disease who have been treated with warfarin, routinely combining with antiplatelet therapy after ischaemic stroke or TIA is not recommended (class III, level of evidence C). However, aspirin antiplatelet therapy can be added when ischaemic stroke or TIA still occurs during the treatment of sufficient amount of warfarin (class IIa, level of evidence B)."
+  },
+  {
+   "text": "Patients with ischaemic stroke or TIA with non-rheumatic mitral valve disease or other valve diseases (local aortic arch, mitral annulus calcification, mitral valve prolapse, etc) without atrial fibrillation may consider antiplatelet therapy",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with ischaemic stroke or TIA and mechanical artificial heart valve, long-term warfarin oral anticoagulation therapy is recommended (INR 2/5–3.5)",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with previous history of ischaemic stroke or TIA and mechanical artificial heart valves, if the risk of bleeding is low, aspirin can be used in addition to warfarin anticoagulation",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "It is suggested that any decision on PFO closure should be made jointly by neurologists and cardiologists",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "Before PFO closure, other known causes of ischaemic stroke (including monitoring arrhythmias) should be carefully excluded. The possibility of PFO correlation with the stroke, risk factors and lifestyle changes should be assessed. And communication between patients and multidisciplinary clinical teams should be involved in making the decision. For ischaemic stroke caused by PFO, PFO closure can be performed to reduce the risk of stroke recurrence",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "The mechanism of ischaemic stroke caused by small vascular disease is complex. At present, it is recommended to manage blood pressure, and use of aspirin, clopidogrel or cilostazol",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Cerebral small vessel disease leads to a significant decrease in the adaptability of brain tissue to the changes of excessive hypertension and hypotension. The blood pressure of patients should be closely monitored",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with AIS with extracranial carotid or vertebral artery dissection, antiplatelet or anticoagulant therapy for 3–6 months may be reasonable",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with moyamoya disease, it is suggested that active drug treatment should be taken for underlying diseases or complications, and the risk factors of stroke should be effectively controlled and managed. It is necessary to choose the appropriate time and mode of operation according to the evaluation of patients",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "The diagnosis of vascular inflammatory diseases in the central nervous system is difficult, and the aetiological treatment should be carried out on the basis of definite diagnosis",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with suspected venous cerebral infarction, intracranial venous system angiography is recommended. Then, according to the clinical presentation and imaging results, these patients will receive the appropriate treatment",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with blood pressure ≥220/120 mm Hg, who do not receive IV rt-PA or endovascular treatment and do not have complications requiring emergency antihypertensive treatment, the effect of starting or restarting antihypertensive therapy within the first 48–72 hours after AIS is uncertain. It may be reasonable to reduce blood pressure by 15% within the first 24 hours after a stroke attack",
+   "grade": "class IIb, level of evidence C"
+  },
+  {
+   "text": "For patients with AIS with other complications (such as simultaneous acute coronary events, acute heart failure, aortic dissection, bleeding transformation after thrombolysis or pre-eclampsia/eclampsia), early antihypertensive therapy is indicated. At the initial stage, a 15% reduction in blood pressure may be safe",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "Hypotension and hypovolaemia must be corrected after stroke to ensure systemic perfusion to support organ function",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "Routine measurement of blood cholesterol levels is not recommended for all patients with atherosclerotic ischaemic stroke who are not on high-intensity statins",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "It is suggested that LDL-C <1.8 mmol/L (70 mg/dL) should be used as a reference target for cholesterol-lowering therapy",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "High-intensity statins should be started or continued as a first-line treatment in females and ≤75 years of age males with ASCVD, unless there are contraindications",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "In patients with atherosclerotic ischaemic stroke who have already optimised statins, measuring blood cholesterol levels may help identify those who can benefit from proprotein convertase subtilisin/kexin type 9 (PCSK9) treatment",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "For patients with poor lipid-lowering effect or intolerable of statins, lipid-lowering treatment can be combined with ezetimibe but regular monitoring of transaminase and physical examination should be done",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Patients with ASCVD with ischaemic stroke and other complications should be managed through lifestyle improvements, dietary advice and drug treatment",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "For patients with ASCVD, it was originally intended to be treated with high-intensity statins. But when patients have contraindications or possible adverse reactions to statins, moderate-intensity statins should be used as a second option",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "For patients over 75 years of age with clinical ASCVD, the benefits of reducing ASCVD risk, adverse drug reactions, drug-drug interactions and patient’s wishes should be evaluated when initiating moderate-intensity or high-intensity statins. It is reasonable to continue statins in patients who can tolerate",
+   "grade": "class IIb, level of evidence C"
+  },
+  {
+   "text": "The prognosis of persistent hyperglycaemia in patients with AIS within 24 hours after onset is worse than that of normal blood glucose. So, it is reasonable to control blood glucose to the range between 140~180 mg/dL. At the same time, blood sugar should be closely monitored to prevent hypoglycaemia",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "Treatment should be given to patients with AIS with hypoglycaemia (blood glucose <60 mg/dL)",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "It is recommended that patients with ischaemic stroke or TIA with diabetes should be evaluated and given the best management guideline",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "For all inpatients/outpatients with ischaemic stroke or TIA, rapid blood glucose, 2 hours postprandial blood glucose, glycosylated haemoglobin or 75 g oral glucose tolerance test are recommended for screening of diabetes mellitus",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "Lifestyle and/or drug intervention in patients with diabetes or prediabetes can reduce ischaemic stroke or TIA events. The recommended treatment target for glycosylated haemoglobin is ≤7%",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "The hypoglycaemic regimen should consider the clinical characteristics of patients and the safety of drugs. To set up individual blood glucose control targets, one should be on guard against the harm caused by hypoglycemia",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Healthcare staff should strongly recommend that all patients with AIS who have smoked in the past year quit smoking",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "Patients with AIS who smoke should consider starting intervention measures combined with drug therapy and behavioural support during hospitalisation",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Routine screening for obstructive sleep apnoea in patients with recent ischaemic stroke is not recommended",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "For alcohol drinkers, it may be reasonable for men to drink ≤2 units and non-pregnant women to drink ≤1 unit per day",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "The relationship between oral contraceptives and stroke needs to be further confirmed in prospective studies. Oral contraceptives may be associated with haemorrhagic stroke, which is more pronounced in patients with hypertension. So oral contraceptive is not recommended for patients with hypertension",
+   "grade": "class III, level of evidence C"
+  }
+ ]
+}

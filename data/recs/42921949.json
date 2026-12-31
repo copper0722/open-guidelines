@@ -1,0 +1,33 @@
+{
+ "pmid": "42921949",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13745889/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Abdominal CT may be used as the first-line modality because of its short acquisition time, high spatial resolution for surgical planning, and its ability to evaluate pulmonary metastases concurrently; liver MRI—preferably with a hepatobiliary-specific contrast agent and diffusion-weighted imaging—should be considered when more precise delineation of tumor extent or detection of satellite lesions is required.",
+   "grade": "weak recommendation, very low level of evidence"
+  },
+  {
+   "text": "In patients with HB, assessment of PRETEXT group based on pretreatment imaging findings is beneficial for prognostication; therefore, it is recommended that PRETEXT staging be performed at the time of diagnosis.",
+   "grade": "weak recommendation, very low level of evidence"
+  },
+  {
+   "text": "For patients with standard-risk HB, cisplatin-based chemotherapy without doxorubicin is recommended over combination therapy with cisplatin and doxorubicin, as it provides equivalent survival outcomes with less treatment-related toxicity.",
+   "grade": "weak recommendation, moderate level of evidence"
+  },
+  {
+   "text": "In pediatric patients with HB who are eligible for complete resection at diagnosis, upfront surgical resection without preoperative chemotherapy should be considered.",
+   "grade": "weak recommendation, very low level of evidence"
+  },
+  {
+   "text": "In pediatric patients with HB who have residual pulmonary metastases after chemotherapy, surgical metastasectomy should be considered.",
+   "grade": "weak recommendation, very low level of evidence"
+  },
+  {
+   "text": "In pediatric patients with standard-risk HB receiving cisplatin-based chemotherapy, the use of STS should be considered to reduce the risk of ototoxicity.",
+   "grade": "weak recommendation, very low level of evidence"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "pmid": "34452722",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8447221/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1. The panel recommends autologous HCT as consolidation therapy in eligible, newly diagnosed MCL patients (without TP53 mutation or biallelic deletion) in complete remission or partial remission after first-line therapies."
+  },
+  {
+   "text": "2. The panel recommends both CAR T cell therapy or allogeneic transplant consolidation as acceptable options, in relapsed MCL patients with TP53 mutation (or biallelic deletion) in a complete or partial remission after second or subsequent lines of therapy."
+  },
+  {
+   "text": "7 The panel recommends allogeneic transplantation for eligible relapsed MCL patients who have achieved only a partial remission with a BTK inhibitor in second or subsequent treatment line, particularly in regions without access to CAR T cell therapy or in subjects where such therapy is not feasible."
+  },
+  {
+   "text": "8. The panel recommends allogeneic transplantation in eligible MCL patients relapsing/progressing after CAR T cell therapy, if they achieve a complete or partial remission or if they have stable disease with subsequent antilymphoma therapies."
+  },
+  {
+   "text": "10. The panel recommends considering allogeneic transplant consolidation in eligible MCL patients who still have detectable disease at 3 or more months following CAR T cell therapy."
+  }
+ ]
+}

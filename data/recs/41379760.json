@@ -1,0 +1,72 @@
+{
+ "pmid": "41379760",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12885501/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Therefore, referring on updated evidence assessment, we recommend against early NMB in patients with moderate-to-severe ARDS",
+   "grade": "strong recommendation against, CoE +++"
+  },
+  {
+   "text": "Hence, we suggest the application of a ventilation mode enabling spontaneous breathing in all patients with acute respiratory failure",
+   "grade": "weak recommendation, CoE +"
+  },
+  {
+   "text": "Accordingly, the recommendation is intentionally cautious and calls for context- and patient-specific application: we suggest considering pressure-controlled ventilation that permits spontaneous breathing during both inspiration and expiration in patients with acute hypoxemic respiratory failure, provided no contraindications are present",
+   "grade": "weak recommendation, CoE +"
+  },
+  {
+   "text": "First, we suggest considering the use of partially or fully automated ventilation (e.g., ASV or INTELLiVENT-ASV), the certainty of evidence is very low",
+   "grade": "weak recommendation, CoE +"
+  },
+  {
+   "text": "Third, the guideline issues a weak recommendation against the use of flow- and volume-proportional assist modes (e.g., PAV/PAV+) with low certainty of evidence",
+   "grade": "weak recommendation against, CoE ++"
+  },
+  {
+   "text": "We suggest considering an initial PEEP setting using the FiO2/Low-PEEP table from the ARDS Network in patients with mild ARDS (weak recommendation, CoE ++) and we recommend the use of higher PEEP in patients with moderate or severe ARDS (strong recommendation, CoE ++++)."
+  },
+  {
+   "text": "Based on the current evidence we suggest individualized PEEP titration using bedside methods in patients with moderate or severe ARDS (see Table 2)",
+   "grade": "weak recommendation, CoE +"
+  },
+  {
+   "text": "We suggest targeting an arterial oxygen saturation (SaO2/SpO2) of 92–96% or a partial pressure of arterial oxygen (PaO2) between 70 and 90 mm Hg (9.3–12 kPa) in invasively ventilated patients",
+   "grade": "weak recommendation, CoE +"
+  },
+  {
+   "text": "In patients without ARDS, we recommend invasive ventilation with 6–8 mL/kg IBW",
+   "grade": "strong recommendation, CoE +++"
+  },
+  {
+   "text": "We suggest maintaining an inspiratory Pplat of ≤30 cm H2O during invasive ventilation in patients with ARDS",
+   "grade": "strong recommendation, CoE +++"
+  },
+  {
+   "text": "In patients with ARI without ARDS, we suggest maintaining an inspiratory Pplat of ≤30 cm H2O during invasive ventilation",
+   "grade": "weak recommendation, CoE +"
+  },
+  {
+   "text": "We suggest targeting an inspiratory driving pressure (ΔP) of ≤14 cm H2O in invasively ventilated patients with ARDS",
+   "grade": "weak recommendation, CoE +"
+  },
+  {
+   "text": "The settings should be adapted to patient mechanics and ventilator waveforms to balance gas exchange and lung protection",
+   "grade": "weak recommendation, expert consensus"
+  },
+  {
+   "text": "We recommend that patients with acute respiratory failure receive monitoring that includes at least continuous pulse oximetry, ECG, and blood pressure measurement",
+   "grade": "strong recommendation, expert consensus"
+  },
+  {
+   "text": "We recommend using capnometry or capnography during intubation to confirm correct endotracheal tube placement",
+   "grade": "strong recommendation, CoE ++"
+  },
+  {
+   "text": "Further, we suggest using capnometry or capnography to guide ventilator settings and monitor the adequacy of mechanical ventilation",
+   "grade": "weak recommendation, CoE ++"
+  }
+ ]
+}

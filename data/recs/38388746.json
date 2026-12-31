@@ -1,0 +1,453 @@
+{
+ "pmid": "38388746",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10940419/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Transfusion volumes of 15 ml/kg are generally recommended for non-bleeding neonates.",
+   "grade": "2C"
+  },
+  {
+   "text": "For preterm neonates with very severe thrombocytopenia (Platelet count below 25 × 10.⁹/l) platelets should be administered in addition to treating the underlying cause of the thrombocytopenia.",
+   "grade": "2C"
+  },
+  {
+   "text": "For non-bleeding neonates, platelet transfusions should not be routinely administered if platelet count is ≥ 25 × 10.⁹/l.",
+   "grade": "1B"
+  },
+  {
+   "text": "In fetal-neonatal alloimmune thrombocytopenia (FNAIT), maintaining platelet count > 30 × 10.⁹/l is strongly recommended.",
+   "grade": "1D"
+  },
+  {
+   "text": "The routine use of platelet transfusion for PDA closure in thrombocytopenic preterm neonates with PDA is not recommended.",
+   "grade": "2C"
+  },
+  {
+   "text": "ABO, Rh-matched platelets should be used when available to maximize increments.",
+   "grade": "2C"
+  },
+  {
+   "text": "It is acceptable to use ABO incompatible platelets to reduce wastage. Platelets tested and negative for high titre hemagglutinins and non-group O platelets are associated with a lower risk of hemolysis.",
+   "grade": "1B"
+  },
+  {
+   "text": "FFP may be of benefit in neonates with clinically significant bleeding (including massive blood loss) or prior to invasive procedures with a risk of significant bleeding, and who have an abnormal coagulation profile, defined as a PT or aPTT significantly above normal gestational and postnatal age-related reference range. (Considering local reference ranges where available).",
+   "grade": "2C"
+  },
+  {
+   "text": "FFP is appropriate for the early management of severe hereditary protein C deficiency but should not be used in preference to protein C concentrate if this is available.",
+   "grade": "2B"
+  },
+  {
+   "text": "FFP should be used for the management of severe hereditary protein S deficiency.",
+   "grade": "2B"
+  },
+  {
+   "text": "If virally inactivated specific clotting factors are not available, pathogen-reduced plasma may be used for factor replacement in congenital coagulation factor deficiency.",
+   "grade": "1C"
+  },
+  {
+   "text": "FFP transfusion is preferred over cryoprecipitate in the management of disseminated intravascular coagulation.",
+   "grade": "2C"
+  },
+  {
+   "text": "Where indicated, cryoprecipitate may be used if there is persistent hypofibrinogenemia (< 1.0 g/L) despite FFP transfusion, or in conjunction with FFP for very low or rapidly falling fibrinogen.",
+   "grade": "2C"
+  },
+  {
+   "text": "The routine use of prophylactic FFP in preterm neonates is not recommended.",
+   "grade": "1C"
+  },
+  {
+   "text": "Prophylactic FFP is not recommended in non-bleeding neonates receiving therapeutic hypothermia and having deranged coagulation parameters.",
+   "grade": "1B"
+  },
+  {
+   "text": "Neonates with deranged coagulation parameters and planned for surgical or invasive procedures should receive FFP.",
+   "grade": "1D"
+  },
+  {
+   "text": "There is no evidence to support the routine use of FFP to try to correct abnormalities of the coagulation screen alone in non-bleeding neonates.",
+   "grade": "2C"
+  },
+  {
+   "text": "FFP should not be used in the management of inherited factor deficiencies other than in a few exceptional circumstances where specific factor concentrates are not available.",
+   "grade": "1B"
+  },
+  {
+   "text": "FFP should not be used for simple volume replacement or routinely for prevention of intraventricular hemorrhage.",
+   "grade": "2C"
+  },
+  {
+   "text": "For patients who have abnormal clotting tests and other factors (i.e., personal/family bleeding history, drug history, bleeding risk associated with planned procedure or thrombocytopenia) that indicate a significant bleeding risk during a procedure, then a starting dose of 15 ml/ kg of FFP can be considered.",
+   "grade": "1B"
+  },
+  {
+   "text": "There is insufficient evidence to make recommendations for pre-transfusion Hb thresholds in pediatric hematology/ oncology patients and those undergoing stem cell transplantation.",
+   "grade": "2C"
+  },
+  {
+   "text": "In children with oncologic diagnoses who are critically ill or at risk for critical illness, and hemodynamically stable, a Hb concentration of 7–8 g/dl is suggested as a threshold for RBC transfusion.",
+   "grade": "2C"
+  },
+  {
+   "text": "Transfusion is recommended and may be lifesaving in acute sickle complications such as splenic sequestration, hepatic sequestration, aplastic crisis and severe acute chest syndrome.",
+   "grade": "1B"
+  },
+  {
+   "text": "Simple transfusion to steady state hemoglobin concentration is indicated for patients with acute exacerbation of anemia as a result of aplastic crisis or sequestration crisis.",
+   "grade": "1B"
+  },
+  {
+   "text": "Over-transfusion (to Hb > 8 g/dl) should be avoided in sequestration crises because of the risk of hyperviscosity due to the re-entry of sequestered red cells into the circulation.",
+   "grade": "1C"
+  },
+  {
+   "text": "There is no evidence that transfusion shortens the duration of a painful crisis. Transfusion is not recommended in uncomplicated painful crises but should be considered if there is a substantial drop in Hb from baseline (e.g., > 2 g/dl or to Hb < 5 g/dl), hemodynamic compromise, or concern about impending critical organ complications.",
+   "grade": "1C"
+  },
+  {
+   "text": "Transfusion should be considered in the unwell patient with acute multi-organ failure, mesenteric syndrome (1C), and patients with severe sepsis (2C)."
+  },
+  {
+   "text": "Transfusion is recommended in cases of acute chest syndrome with hypoxia. Transfusion may be given by simple or exchange transfusion depending on clinical severity under the guidance of the specialist hemoglobinopathy team.",
+   "grade": "1B"
+  },
+  {
+   "text": "Adults or children with signs or symptoms suggestive of acute ischemic stroke should be transfused to sickle hemoglobin (HbS) < 30% pending further investigation. Those with confirmed stroke due to sickle cell disease should continue regular transfusions indefinitely.",
+   "grade": "1B"
+  },
+  {
+   "text": "Transfusion is not recommended to treat steady state anemia provided that Hb has not fallen over a period of time to symptomatic levels (e.g., with developing chronic kidney disease).",
+   "grade": "1C"
+  },
+  {
+   "text": "In critically ill children or those at risk for critical illness, who are hemodynamically stable and who have an Hb concentration ≥ 7 g/dl, we recommend not administering a RBC transfusion.",
+   "grade": "1B"
+  },
+  {
+   "text": "A perioperative Hb transfusion threshold of 7 g/dl should be used in stable patients without major co-morbidity or bleeding.",
+   "grade": "1C"
+  },
+  {
+   "text": "Prescription of blood components for pediatric transfusion should be in milliliters unless there are local risk-assessed protocols for prescribing in units for older children, and the maximum volume should not be greater than prescribed for adults.",
+   "grade": "1C"
+  },
+  {
+   "text": "In severe bleeding, maintain the platelet count above 50 × 10.⁹ /l. Consider empirical use for the initial management of major hemorrhage.",
+   "grade": "1C"
+  },
+  {
+   "text": "In patients with bleeding that is not considered severe or life-threatening, consider platelet transfusion if the platelet count is below 30 × 10.⁹ /l.",
+   "grade": "2C"
+  },
+  {
+   "text": "In ITP, consider co-administration of intravenous immunoglobulin in addition to the platelet transfusion.",
+   "grade": "2C"
+  },
+  {
+   "text": "Do not use platelet transfusion pre-procedure when antiplatelet agents have not been discontinued.",
+   "grade": "2C"
+  },
+  {
+   "text": "Use general hemostatic measures to treat bleeding in patients during treatment with aspirin, P2Y12 antagonists, or glycoprotein IIa/IIIb inhibitors. If necessary, consider drug cessation and reversal of the effect of co-prescribed anticoagulants.",
+   "grade": "2C"
+  },
+  {
+   "text": "Use TXA to counteract the effect of anti-platelet agents when a risk/benefit assessment would support this.",
+   "grade": "1B"
+  },
+  {
+   "text": "Consider the use of platelet transfusion as an additional measure to those suggested above for critical bleeding.",
+   "grade": "2C"
+  },
+  {
+   "text": "Use the platelet count thresholds for reversible bone marrow failure as a general guide for prophylactic platelet transfusion in patients with critical illness in the absence of bleeding or planned procedures.",
+   "grade": "2C"
+  },
+  {
+   "text": "Do not use prophylactic platelet transfusions in patients with autoimmune thrombocytopenia.",
+   "grade": "1C"
+  },
+  {
+   "text": "Use only one adult dose (one unit) routinely for prophylactic platelet transfusions.",
+   "grade": "1A"
+  },
+  {
+   "text": "Use a ‘no prophylactic platelet transfusion’ strategy for asymptomatic patients with chronic bone marrow failure.",
+   "grade": "2B"
+  },
+  {
+   "text": "Manage patients with chronic bleeding of WHO grade 2 or above individually (see implementation tools), according to the severity of their symptoms and signs. Consider a strategy of prophylaxis (e.g., twice a week).",
+   "grade": "2C"
+  },
+  {
+   "text": "Whenever possible use a procedure/equipment associated with the lowest bleeding risk. Apply local measures, such as compression, to reduce the risk of bleeding post-procedure.",
+   "grade": "1C"
+  },
+  {
+   "text": "percutaneous liver biopsy when the platelet count is > 50 × 10.⁹/l. Consider trans-jugular biopsy if the platelet count is below this level.",
+   "grade": "2B"
+  },
+  {
+   "text": "In patients with thrombotic microangiopathies only use platelet transfusions to treat life-threatening bleeding.",
+   "grade": "1C"
+  },
+  {
+   "text": "Hospitals should establish a strategy to maximize the transfusion of ABO compatible platelets, especially to patients who require regular platelet support.",
+   "grade": "2B"
+  },
+  {
+   "text": "It is acceptable to use ABO incompatible platelets to reduce wastage. Platelets tested and negative for high titre hemagglutinins and non-group O platelets are associated with a lower risk of hemolysis. Pooled platelets suspended in Platelet Additive Solution (PAS) would also be expected to reduce this risk.",
+   "grade": "1B"
+  },
+  {
+   "text": "RhD negative girls or women of childbearing potential should receive RhD negative platelets. If unavailable, RhD positive platelets can be given with anti-D prophylaxis.",
+   "grade": "1B"
+  },
+  {
+   "text": "For RhD negative boys under 18 years of age, those who already have anti-D antibodies, and transfusion-dependent adults, the platelets of choice are RhD negative. RhD positive platelets should be given if RhD negative platelets are unavailable or to prevent wastage of RhD positive components. Anti-D prophylaxis is not required.",
+   "grade": "1B"
+  },
+  {
+   "text": "In patients with a history of allergic transfusion reactions, apart from mild, use platelets suspended in PAS. If reactions continue or are severe, washed platelets (resuspended in 100% PAS) may be required.",
+   "grade": "1B"
+  },
+  {
+   "text": "Patients with hypoproliferative thrombocytopenia who are refractory to platelet transfusions and have class I HLA antibodies should receive class I HLA-selected platelet transfusion.",
+   "grade": "2C"
+  },
+  {
+   "text": "Patients with hypoproliferative thrombocytopenia who continue to be refractory to HLA-selected platelet transfusions and have human platelet antigen (HPA) antibodies should receive HPA-selected platelet transfusion.",
+   "grade": "2C"
+  },
+  {
+   "text": "Patients with hypoproliferative thrombocytopenia who are not refractory to platelet transfusion should not receive HLA-selected or HPA-selected platelets.",
+   "grade": "2C"
+  },
+  {
+   "text": "Pathogen-reduced plasma may be used for factor replacement in congenital coagulation factor deficiency if virally inactivated specific clotting factors are not available.",
+   "grade": "1C"
+  },
+  {
+   "text": "FFP may be beneficial in children with DIC who have a significant coagulopathy (PT/APTT > 1.5 times midpoint of normal range or fibrinogen < 1.0 g/l) associated with clinically significant bleeding or prior to invasive procedures.",
+   "grade": "2C"
+  },
+  {
+   "text": "In DIC, cryoprecipitate may be given if the fibrinogen is < 1.0 g/l despite FFP, or in conjunction with FFP for very low or rapidly falling fibrinogen.",
+   "grade": "2C"
+  },
+  {
+   "text": "Prophylactic FFP should not be administered to non-bleeding children with minor prolongation of the prothrombin time (2B)/ activated partial thromboplastin time including prior to surgery, although it may be considered for surgery to critical sites (2C)"
+  },
+  {
+   "text": "Prophylactic cryoprecipitate should not be routinely administered to non-bleeding children with decreased fibrinogen including prior to surgery. It may be considered for fibrinogen < 1 g/l for surgery at risk of significant bleeding or to critical sites.",
+   "grade": "1C"
+  },
+  {
+   "text": "Urgent plasma exchange with solvent detergent fresh frozen plasma (SD FFP) is indicated for thrombotic thrombocytopenic purpura (TTP) (1B) and some forms of atypical hemolytic uremic syndrome (HUS) (2C)"
+  },
+  {
+   "text": "The recommended therapeutic dose of FFP is 10–15 ml/kg of body weight given 8–12 hourly depending on the clinical situation and laboratory parameters.",
+   "grade": "1C"
+  },
+  {
+   "text": "Plasma of donors with identical ABO blood group to the recipient should be used as the first choice. If this is not possible, ABO non-identical but compatible plasma is acceptable if it has ‘low-titre’ anti-A or anti-B activity.",
+   "grade": "1B"
+  },
+  {
+   "text": "Group O plasma should only be given to group O patients.",
+   "grade": "1B"
+  },
+  {
+   "text": "Fresh frozen plasma and cryoprecipitate of any RhD group may be transfused. If RhD positive plasma is given to an RhD negative individual, no anti-D prophylaxis is required.",
+   "grade": "1B"
+  },
+  {
+   "text": "Gamma- or X-irradiation of blood components, by validated systems, is the recommended procedure to prevent TA-GvHD.",
+   "grade": "1B"
+  },
+  {
+   "text": "The minimum dose achieved in the irradiation volume should be 25 Gy, with no part receiving > 50 Gy.",
+   "grade": "1B"
+  },
+  {
+   "text": "Red cells for neonatal exchange blood transfusion (EBT) should be irradiated.",
+   "grade": "1C"
+  },
+  {
+   "text": "Routine irradiation of red cells for transfusion to preterm or term infants (other than for EBT) is not required unless there has been a previous intrauterine transfusion (IUT), in which case irradiated components should be administered until 6 months after the expected delivery date (40 weeks gestation).",
+   "grade": "2C"
+  },
+  {
+   "text": "Routine irradiation of platelet transfusions for preterm or term infants is not required unless there has been a previous IUT, in which case irradiated components should be administered until 6 months after the expected delivery date (40 weeks gestation).",
+   "grade": "2C"
+  },
+  {
+   "text": "All transfusions of cellular components and fresh plasma from first or second-degree relatives should be irradiated, even if the patient is immunocompetent. All HLA-selected components should be irradiated even if the patient is immunocompetent.",
+   "grade": "1B"
+  },
+  {
+   "text": "All severe congenital T-lymphocyte immunodeficiency syndromes with significant qualitative or quantitative T-lymphocyte deficiency should be considered indications for irradiation of cellular blood components.",
+   "grade": "1B"
+  },
+  {
+   "text": "All recipients of allogeneic HSCT should receive irradiated blood components from the time of initiation of conditioning chemo/ radiotherapy. The recommendation applies for all conditions where HSCT is indicated regardless of the underlying diagnosis.",
+   "grade": "1B"
+  },
+  {
+   "text": "If chronic GvHD is present or continued immunosuppressive treatment is required, irradiated blood components should be given indefinitely.",
+   "grade": "2C"
+  },
+  {
+   "text": "Allogeneic cellular blood components transfused to bone marrow and peripheral blood stem cell donors of all ages within 7 days prior to or during the harvest should also be irradiated.",
+   "grade": "2C"
+  },
+  {
+   "text": "Patients undergoing bone marrow or peripheral blood stem cell collections for future autologous re-infusion should receive irradiated cellular blood components for 7 days prior to and during the bone marrow/stem cell harvest to prevent the collection of viable allogeneic T lymphocytes, which can potentially withstand cryopreservation.",
+   "grade": "1C"
+  },
+  {
+   "text": "All patients undergoing autologous stem cell transplant (ASCT) irrespective of underlying diagnosis or indication for this treatment should receive irradiated cellular blood components from initiation of conditioning chemo/radiotherapy until 3 months post-transplant (6 months if total body irradiation was used in conditioning) unless conditioning, disease, or previous treatment determines indefinite duration, for example previous diagnosis of Hodgkin lymphoma (HL) or previous purine analogue treatment.",
+   "grade": "1C"
+  },
+  {
+   "text": "For patients with aplastic anemia, transfusion of irradiated cellular components is not routinely recommended, except for HLA-selected platelets, transfusion of granulocytes, donations from first- or second- degree relatives, or planned relevant treatment (e.g., ATG, alemtuzumab, HSCT).",
+   "grade": "1B"
+  },
+  {
+   "text": "All adults and children with HL at any stage of the disease should have irradiated red cells and platelets indefinitely.",
+   "grade": "2C"
+  },
+  {
+   "text": "All patients treated with purine analogue drugs (fludarabine, cladribine, bendamustine, and pentostatin) should receive irradiated blood components indefinitely.",
+   "grade": "2C"
+  },
+  {
+   "text": "Patients with hematological diagnosis treated with alemtuzumab should receive irradiated components.",
+   "grade": "2C"
+  },
+  {
+   "text": "Patients with aplastic anemia undergoing treatment with ATG or alemtuzumab should receive irradiated blood components.",
+   "grade": "2C"
+  },
+  {
+   "text": "Patients receiving ATG or other T-lymphocyte-depleting serotherapy for rare types of immune dysfunction conditions should receive irradiated blood components.",
+   "grade": "2C"
+  },
+  {
+   "text": "Treatment of patients with rituximab is not an indication for use of irradiated cellular blood components unless this is indicated for a different reason (underlying diagnosis, type of component, or previous treatment).",
+   "grade": "1B"
+  },
+  {
+   "text": "Use of irradiated cellular blood components is not indicated for patients undergoing solid organ transplantation (SOT) who have received alemtuzumab or ATG as induction therapy or for treatment of graft rejection.",
+   "grade": "1B"
+  },
+  {
+   "text": "For patients with recurrent febrile reactions, it is recommended to use a trial of premedication with oral paracetamol given 1 h before the reaction is anticipated (or non-steroidal anti-inflammatory drugs in patients with predominant chills or rigors—but an assessment of the risks of medication against the severity of reaction should be made in each case). Patients who continue to react should have a trial of washed blood components.",
+   "grade": "2C"
+  },
+  {
+   "text": "Provision of CMV safe blood for transfusion in preterm neonates by using CMV seronegative donors or leukoreduction or a combination of both is strongly recommended.",
+   "grade": "1C"
+  },
+  {
+   "text": "For intrauterine transfusions use of CMV negative and leuco-depleted packed red blood cell is strongly recommended.",
+   "grade": "1C"
+  },
+  {
+   "text": "FFP and cryoprecipitate of any RhD group may be transfused. If RhD positive plasma is given to an RhD negative individual, no anti-D prophylaxis is required.",
+   "grade": "1B"
+  },
+  {
+   "text": "Once thawed, standard FFP or methylene blue treated FFP (MBFFP) may be stored at 2–4 °C in an approved temperature-controlled blood storage refrigerator before administration to the patient, as long as the infusion is completed within 24 h of thawing.",
+   "grade": "2A"
+  },
+  {
+   "text": "Transfusion of FFP should be completed within 4 h of issue out of a controlled temperature environment.",
+   "grade": "2A"
+  },
+  {
+   "text": "Pre-thawed FFP that is out of a controlled temperature environment 2–4 °C) can be accepted back into temperature- controlled storage if this occurs on one occasion only of less than 30 min).",
+   "grade": "2A"
+  },
+  {
+   "text": "All patients should be transfused in clinical areas where they can be directly observed, and where staff are trained in the administration of blood components and the management of transfused patients, including the emergency treatment of anaphylaxis.",
+   "grade": "1C"
+  },
+  {
+   "text": "The recognition and immediate management of ATR should be incorporated into local transfusion policies and there should be mandatory transfusion training requirements for all clinical and laboratory staff involved in the transfusion process.",
+   "grade": "2C"
+  },
+  {
+   "text": "If a patient develops new symptoms or signs during a transfusion, this should be stopped temporarily, but venous access maintained. Identification details should be checked between the patient, their identity band, and the compatibility label of the blood component. Perform visual inspection of the component and assess the patient with standard observations.",
+   "grade": "1C"
+  },
+  {
+   "text": "If a patient develops sustained febrile symptoms or signs of moderate severity (temperature ≥ 39 °C OR a rise of ≥ 2 °C from baseline AND/OR systemic symptoms, such as chills, rigors, myalgia, nausea, or vomiting), bacterial contamination, or a hemolytic reaction should be considered.",
+   "grade": "1C"
+  },
+  {
+   "text": "Patients should be asked to report symptoms that develop within 24 h of completion of the transfusion.",
+   "grade": "2C"
+  },
+  {
+   "text": "If a patient being transfused for hemorrhage develops hypotension, careful clinical risk assessment is required. If the hypotension is caused by hemorrhage, continuation of the transfusion may be lifesaving. In contrast, if the blood component is considered the most likely cause of hypotension, the transfusion must be stopped or switched to an alternative component and appropriate management and investigation commenced.",
+   "grade": "1C"
+  },
+  {
+   "text": "Initial treatment of ATR is not dependent on classification but should be directed by symptoms and signs. Treatment of severe reactions should not be delayed until the results of investigations are available.",
+   "grade": "1C"
+  },
+  {
+   "text": "For patients with mild reactions, such as pyrexia (temperature of ≥ 38 °C AND rise of 1–2 °C from baseline), and/or pruritus or rash but WITHOUT other features, the transfusion may be continued with appropriate treatment and direct observation.",
+   "grade": "2B"
+  },
+  {
+   "text": "Patients with mild isolated febrile reactions may be treated with oral paracetamol (500–1000 mg in adults). Patients with mild allergic reactions may be managed by slowing the transfusion and treatment with an antihistamine.",
+   "grade": "2C"
+  },
+  {
+   "text": "Anaphylaxis should be treated with intramuscular adrenaline (epinephrine). Patients who are thrombocytopenic or who have deranged coagulation should also receive IM adrenaline if they have an anaphylactic reaction.",
+   "grade": "1A"
+  },
+  {
+   "text": "In all moderate and severe transfusion reactions, standard investigations, including full blood count, renal and liver function tests, and assessment of the urine for hemoglobin should be performed.",
+   "grade": "2C"
+  },
+  {
+   "text": "If febrile symptoms of moderate severity are sustained, implicated units should be returned to the laboratory for further investigation, the blood service contacted immediately so that associated components from the implicated donation can be withdrawn and the patient sampled for repeat compatibility and culture.",
+   "grade": "1C"
+  },
+  {
+   "text": "Patients who have experienced moderate or severe allergic reactions should have IgA levels measured. Patients with IgA deficiency diagnosed after an ATR should be discussed with an allergist or immunologist regarding future management.",
+   "grade": "2C"
+  },
+  {
+   "text": "For patients with recurrent febrile reactions, it is recommended to give a trial of premedication with oral paracetamol 1 h before the reaction is anticipated (or non-steroidal anti-inflammatory drugs in patients with predominant chills or rigors—but an assessment of the risks of medication against the severity of reaction should be made in each case). Patients who continue to react should have a trial of washed blood components.",
+   "grade": "2C"
+  },
+  {
+   "text": "For recurrent mild allergic reactions, there is no evidence to support routine prophylaxis with antihistamines or steroids. Alternative causes, such as allergy to drugs or latex gloves, should be excluded.",
+   "grade": "2C"
+  },
+  {
+   "text": "Use of directly monitored transfusion of standard components in a clinical area with resuscitation facilities. Consider antihistamine prophylaxis (although the evidence for efficacy is low, the risks are also low). This may be the only option when further transfusion is urgent and withholding blood is a greater risk. (2C)"
+  },
+  {
+   "text": "The use of pooled solvent detergent treated FFP when there are recurrent allergic reactions to FFP in patients undergoing plasma exchange.",
+   "grade": "2B"
+  },
+  {
+   "text": "Patients with confirmed IgA deficiency and a history of reaction to blood should be transfused with components from IgA-deficient donors (first choice) or washed red cells (second choice) if time allows.",
+   "grade": "1C"
+  },
+  {
+   "text": "Life-saving transfusion should not be denied or delayed if these are not immediately available but the facilities and skills to manage severe allergic reactions must be present.",
+   "grade": "1C"
+  }
+ ]
+}

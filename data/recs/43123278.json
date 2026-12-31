@@ -1,0 +1,105 @@
+{
+ "pmid": "43123278",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13893823/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "LAGH is indicated for confirmed PGHD in children and adolescents and may be considered for other pediatric growth disorders [e.g., idiopathic short stature (ISS), small for gestational age (SGA), Noonan syndrome (NS), and Turner syndrome (TS)], where supported by product-specific evidence and local regulatory approval; this list may evolve as new indications receive approval",
+   "grade": "strong recommendation, level 2 evidence"
+  },
+  {
+   "text": "LAGH should not be used in patients with active malignancy, closed epiphyses (except in the case where there is an adult indication), or known hypersensitivity to formulation components",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "LAGH should be started as early as reasonably possible once an approved indication is confirmed, residual growth potential is present, and metabolic/endocrine status is sufficiently stable for treatment",
+   "grade": "strong recommendation, level 2–3 evidence"
+  },
+  {
+   "text": "For treatment-naïve patients in whom GH therapy is indicated, LAGH may be initiated as first-line therapy without the need for sequential transition from a short-acting formulation, subject to the availability of product-specific evidence and local regulatory approval",
+   "grade": "strong recommendation, level 2–3 evidence"
+  },
+  {
+   "text": "For PGHD, LAGH should be prescribed according to the approved starting dose of the selected product",
+   "grade": "strong recommendation, level 2–3 evidence"
+  },
+  {
+   "text": "For non-GHD pediatric indications, starting dose selection should follow the approved dose of the relevant indication while also considering disease-specific growth responsiveness, product-specific evidence, and local regulatory status",
+   "grade": "strong recommendation, level 2–3 evidence"
+  },
+  {
+   "text": "For AGHD, adult dosing should remain formulation-specific and should follow the approved adult labeling of the selected product where such an indication exists",
+   "grade": "strong recommendation, level 2–3 evidence"
+  },
+  {
+   "text": "All patients with childhood-onset GHD who have attained final height require reassessment of endogenous GH secretory status to determine the need for transition-phase GH therapy, except those with a clearly established permanent cause, in whom transition therapy may be initiated directly",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "If persistent GHD is confirmed, LAGH replacement may be resumed or continued using the approved adult regimen of the selected formulation when such an indication exists",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "LAGH dose adjustment should be individualized and should be based on both biochemical indicators, particularly the serial appropriately timed standard deviation score (SDS), and auxological response, including growth velocity, height SDS trajectory, bone-age progression, pubertal status, and overall treatment tolerance",
+   "grade": "strong recommendation, level 2–3 evidence"
+  },
+  {
+   "text": "Dose escalation may be considered when the growth response is suboptimal and when the IGF-1 concentration remains low or inappropriately non-elevated for the clinical context after adherence, injection technique, and timing of assessment have been reviewed",
+   "grade": "strong recommendation, level 2–3 evidence"
+  },
+  {
+   "text": "Dose reduction may be considered when repeated appropriately timed IGF-1 measurements remain above the acceptable range for the relevant disease context, particularly when elevation persists without stabilization or is accompanied by clinical or safety concerns",
+   "grade": "strong recommendation, level 2–3 evidence"
+  },
+  {
+   "text": "The timing and frequency of IGF-1 monitoring should be determined by the PK/PD profile of the specific product being used and its approved prescribing information rather than following a fixed, uniform clinical visit schedule",
+   "grade": "strong recommendation, level 3 evidence"
+  },
+  {
+   "text": "In addition to IGF-1, biochemical, auxological, and safety indicators should be monitored using the same core clinical framework applied in daily rhGH therapy",
+   "grade": "strong recommendation, level 5 evidence"
+  },
+  {
+   "text": "Patients with GHD who have achieved a stable response on daily rhGH may be transitioned directly to once-weekly LAGH without overlap or washout",
+   "grade": "strong recommendation, level 2 evidence"
+  },
+  {
+   "text": "The selected weekly starting dose should account for prior daily treatment intensity and follow product-specific labeling. Direct milligram-to-milligram conversion should not be used unless it is explicitly supported by the target product's prescribing information or a validated product-specific model",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "The decision to transition from LAGH to daily rhGH should be individualized, taking into account patient/physician preference and the specific clinical context",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Exposure overlap should be avoided. In general, daily rhGH should be started when the next weekly LAGH dose would have been due",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "When switching between weekly LAGH formulations is clinically needed, the starting dose of the new formulation should follow the approved label or clinically recommended starting regimen of the target product rather than being derived arithmetically from the prior weekly dose",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Exposure overlap should be avoided when one weekly formulation is switched to another",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "In clinical practice, safety assessments should focus on three domains: 1) the incidence and pattern of drug-related adverse events; 2) whether any new clinically relevant safety signals have emerged beyond those already recognized with daily rhGH therapy; and 3) whether specific long-acting platforms are associated with particular safety considerations related to their formulation technology",
+   "grade": "strong recommendation, level 2–3 evidence"
+  },
+  {
+   "text": "Core safety monitoring should pay particular attention to potentially excessive IGF-1 exposure, hypothyroidism, dysglycemia, scoliosis progression, intracranial hypertension, injection-site reactions, hypersensitivity, lipoatrophy, cardiovascular events, tumor recurrence, and death",
+   "grade": "strong recommendation, level 2–3 evidence"
+  },
+  {
+   "text": "Potential endocrine and metabolic interactions should be considered whenever LAGH is initiated, adjusted, or combined with other hormone- or glucose-lowering therapies",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "In these settings, treatment decisions should remain product-specific and indication-specific and should be supported by closer biochemical and clinical monitoring",
+   "grade": "good practice statement"
+  }
+ ]
+}

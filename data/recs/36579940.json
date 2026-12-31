@@ -1,0 +1,60 @@
+{
+ "pmid": "36579940",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10106216/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The GDG recommends bismuth quadruple therapy for initial and second line eradication treatment in people with H. pylori infection",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Besides proton pump inhibitors (PPI), the antibiotics shown in Table 3 are recommended combinations",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Both bismuth quadruple therapy and high-dose dual therapy are suggested for initial and second eradication treatment",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "The GDG suggests against routine use of double dose PPI in bismuth quadruple therapy for people with H. pylori infection",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "The GDG suggests that both standard dose PPI bismuth quadruple therapy and P-CAB bismuth quadruple therapy are available treatment options for initial and second line eradication",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "The GDG recommends an antibiotic history guided treatment plan in initial and second line eradication",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "It shows that relative to empirical treatment, people who received treatment guided by history of antibiotic use may achieve an increase in eradication rate (RCT = 1, N = 800, RR = 1.10, 95% CI 1.04–1.17, low certainty of evidence)."
+  },
+  {
+   "text": "The GDG suggests augmenting Chinese herbal medicine to bismuth quadruple therapy for people with H. pylori infection under the following conditions",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "The GDG suggests augmenting probiotics to bismuth quadruple therapy in initial and second line treatments for people with H. pylori infection, under the following conditions",
+   "grade": "conditional recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "There is a lack of evidence to either support or refute the use of triple therapy combined with probiotics for people with H. pylori infection in initial and second line treatments",
+   "grade": "no recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "The GDG suggests against the use of triple therapy combined with gastric mucosal protective agents for initial and second line eradication treatments",
+   "grade": "weak recommendation, expert consensus"
+  },
+  {
+   "text": "The GDG suggests the following treatment for people with refractory H. pylori infection: (1) empirical bismuth quadruple therapy with combination of antibiotics listed in Table 4, in addition to PPI or bismuth; and (2) where possible, application of bacterial culture and AST to guide treatment plan",
+   "grade": "weak recommendation, expert consensus"
+  },
+  {
+   "text": "The GDG suggests against bismuth quadruple therapy with any combinations of clarithromycin, levofloxacin, or metronidazole, with the exception of when metronidazole is used in full dosage (1.5–1.6 g/day)",
+   "grade": "weak recommendation, expert consensus"
+  }
+ ]
+}

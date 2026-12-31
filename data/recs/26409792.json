@@ -1,0 +1,37 @@
+{
+ "pmid": "26409792",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074460/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The panel recommends offering colorectal cancer screening to asymptomatic, average-risk persons rather than no screening",
+   "grade": "strong recommendation; low quality evidence"
+  },
+  {
+   "text": "The panel suggests not offering CRC screening for asymptomatic persons at average risk aged 70 years or older",
+   "grade": "conditional recommendation; low quality evidence"
+  },
+  {
+   "text": "The panel recommends screening colonoscopy rather than no screening for asymptomatic, average-risk persons",
+   "grade": "strong recommendation; low quality evidence"
+  },
+  {
+   "text": "The panel recommends offering FS for CRC screening rather than no screening for asymptomatic persons at average risk",
+   "grade": "strong recommendation; moderate quality evidence"
+  },
+  {
+   "text": "The panel suggests using colonoscopy rather than CT colonography for the diagnosis of asymptomatic, average-risk persons",
+   "grade": "conditional recommendation; low quality evidence"
+  },
+  {
+   "text": "The panel suggests offering FS rather than gFOBT for CRC screening among asymptomatic, average-risk persons",
+   "grade": "conditional recommendation; very low quality evidence"
+  },
+  {
+   "text": "The panel suggests offering colonoscopy rather than FS for CRC screening among asymptomatic, average-risk persons",
+   "grade": "conditional recommendation; low quality evidence"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "pmid": "42914498",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13728282/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Conisation should be the preferred diagnostic method when a free margin can be achieved or when the disease is not completely visible (endocervical tumours)",
+   "grade": "III, A"
+  },
+  {
+   "text": "The intraoperative assessment of SLNs by frozen section may miss micrometastases and isolated tumour cells and is, therefore, only recommended for grossly suspicious SLNs",
+   "grade": "III, A"
+  },
+  {
+   "text": "Total submission of the LN in 2 mm sections into paraffin blocks is recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "The use of one-step nucleic acid amplification for intraoperative evaluation is not recommended due to the interference with benign epithelial inclusions in pelvic LNs",
+   "grade": "III, E"
+  },
+  {
+   "text": "The use of a standardised structured pathology report is strongly recommended",
+   "grade": "IV, A"
+  },
+  {
+   "text": "The minimal requirements for the pathology report should include tumour size, histopathological type, depth of cervical stromal invasion, minimum thickness of uninvolved cervical stroma, presence or absence of LVSI, LN metastases and parametrial and vaginal involvement",
+   "grade": "III, A"
+  },
+  {
+   "text": "Assessing programmed death-ligand 1 (PD-L1) expression by combined positive score (CPS) is recommended when it has therapeutic implications",
+   "grade": "I, A"
+  },
+  {
+   "text": "Pelvic examination and imaging tests should be used to stage patients with cervical cancer",
+   "grade": "III, A"
+  },
+  {
+   "text": "Pelvic MRI for locoregional staging and PET–CT for determining distant and LN involvement are both recommended as the preferred imaging techniques",
+   "grade": "III, A"
+  },
+  {
+   "text": "Endovaginal and/or transrectal US carried out by an expert operator can be recommended as an alternative for the assessment of local staging",
+   "grade": "III, B"
+  },
+  {
+   "text": "Thoracic–abdominal–pelvic CT scan can be considered an alternative method for the evaluation of nodal and distant disease when PET–CT is not available",
+   "grade": "III, B"
+  },
+  {
+   "text": "The UICC TNM classification and the FIGO 2018 system should both be used to determine the stage",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Surgical staging of cervical cancer is not recommended",
+   "grade": "I, E"
+  },
+  {
+   "text": "SLNB should be carried out in patients with LVSI-positive tumours [I, A]. If SLN is not detected on either pelvic side, systematic PLND should be carried out [I, A]."
+  },
+  {
+   "text": "Brachytherapy can be considered in patients not suitable for surgery",
+   "grade": "III, B"
+  },
+  {
+   "text": "Hypofractionated EBRT can be considered in patients not suitable for surgery with LVSI-positive tumours, taking into consideration patient clinical condition and performance status",
+   "grade": "IV, C"
+  },
+  {
+   "text": "For patients with FIGO 2018 stage IA2-IB1 cervical cancer, who meet the criteria for conservative surgery (SCC, adenocarcinoma or adenosquamous carcinoma; depth of invasion <10 mm on cone/LEEP or MRI with <50% cervical stromal invasion; negative imaging for metastatic disease), simple hysterectomy (type A) by laparotomy in combination with bilateral SLNB should be carried out",
+   "grade": "I, A"
+  },
+  {
+   "text": "For patients with FIGO 2018 stage IA2-IB1 cervical cancer who do not meet any of the above criteria for conservative surgery or are stage IB2-IIA1, radical hysterectomy (type C) by laparotomy in combination with bilateral SLNB should be carried out",
+   "grade": "I, A"
+  },
+  {
+   "text": "If SLN is not detected on either pelvic side, systematic PLND should be completed in patients with FIGO 2018 stage IA2, IB1, IB2 or IIA1 disease",
+   "grade": "I, A"
+  },
+  {
+   "text": "Radical EBRT and brachytherapy, with or without ChT, can be considered in patients with FIGO 2018 stage IA2, IB1, IB2 or IIA1 disease not suitable for surgery",
+   "grade": "III, B"
+  },
+  {
+   "text": "Adjuvant RT should be considered in the presence of a combination of intermediate-risk factors (tumour size, depth of invasion and LVSI) [I, B]. The addition of ChT to RT does not improve prognosis and cannot be recommended [I, D]."
+  },
+  {
+   "text": "Adjuvant CCRT is recommended in the presence of any high-risk factor: tumour-positive LNs, positive margins or microscopic parametrial involvement",
+   "grade": "I, A"
+  },
+  {
+   "text": "Fertility-sparing surgery could be considered in reproductive-age patients, with tumours ≤2 cm (SCC, HPV-associated adenocarcinomas or adenosquamous carcinomas) and negative LNs",
+   "grade": "III, B"
+  },
+  {
+   "text": "Consultation with reproductive endocrinology and fertility specialists, as well as discussion in a multidisciplinary tumour board, is recommended before making decisions about fertility-preserving procedures",
+   "grade": "IV, A"
+  },
+  {
+   "text": "In patients with FIGO 2018 stage IA1 disease without LVSI, conisation with negative margins is recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "LEEP can be considered if adequate margins are achieved, the specimen is properly oriented and no electrosurgical artefacts or fragmentation occur",
+   "grade": "III, B"
+  },
+  {
+   "text": "If the initial conisation results in positive margins, a simple trachelectomy or a second conisation can be considered",
+   "grade": "III, B"
+  },
+  {
+   "text": "In patients with FIGO 2018 stage IA2 or IB1 disease who do not meet any of the above-reported criteria, simple trachelectomy is recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "If SLN is not detected on either pelvic side, systematic PLND should be completed in those populations",
+   "grade": "III, A"
+  },
+  {
+   "text": "If there is a response, simple or radical trachelectomy may be considered",
+   "grade": "III, C"
+  },
+  {
+   "text": "IMRT or VMAT is the recommended EBRT technique",
+   "grade": "I, A"
+  },
+  {
+   "text": "MRI-based IGABT is recommended as the standard approach for brachytherapy and combined IC/IS brachytherapy is recommended for patients with asymmetric or large residual disease",
+   "grade": "I, A"
+  },
+  {
+   "text": "The minimal recommended total EQD2 D90 to the HR-CTV should be >85 Gy and the overall treatment should be delivered within 50 days, with a maximum acceptable extension to 56 days",
+   "grade": "III, A"
+  },
+  {
+   "text": "In FIGO 2018 stage IB3-IIB LACC, induction ChT with weekly carboplatin–paclitaxel for six cycles, followed by CCRT plus brachytherapy within 7 days after conclusion of ChT, may be considered when IMRT/VMAT and/or IGABT are not available",
+   "grade": "II, B"
+  },
+  {
+   "text": "In FIGO 2018 stage IB3-IIA2 LACC, radical hysterectomy (type C) by laparotomy with systematic PLND may be an alternative option in specialised sites for carefully selected patients who will likely not need post-operative RT",
+   "grade": "IV, C"
+  },
+  {
+   "text": "In patients with locoregional recurrence who have not received prior RT, pelvic CCRT is recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "Preoperative evaluation should include PET–CT scan to exclude metastatic disease, including positive LNs and assessment of clinical and psychological conditions",
+   "grade": "IV, A"
+  },
+  {
+   "text": "When salvage surgery is not feasible or indicated, re-RT may be considered, taking into account the previous dose, treatment fields and anatomical location, and potential side-effects",
+   "grade": "III, C"
+  },
+  {
+   "text": "In patients with oligoprogression, local treatment (i.e. SBRT, surgery or thermoablation) with continuation of systemic therapy can be considered as an alternative to switch treatment",
+   "grade": "IV, B"
+  },
+  {
+   "text": "In patients with persistent, recurrent, metastatic cervical cancer and PD-L1 CPS ≥1, pembrolizumab–platinum–paclitaxel ChT with or without bevacizumab is the recommended first-line treatment",
+   "grade": "I, A; ESMO-MCBS v2.0 score: 4"
+  },
+  {
+   "text": "In patients with persistent, recurrent, metastatic cervical cancer and PD-L1 CPS <1, bevacizumab–platinum–paclitaxel ChT (if not contraindicated) is the recommended first-line treatment",
+   "grade": "I, A; ESMO-MCBS v2.0 score: 3"
+  },
+  {
+   "text": "In patients with persistent, recurrent, metastatic cervical cancer and PD-L1 CPS <1 with contraindication to bevacizumab, platinum–paclitaxel ChT is the recommended first-line treatment",
+   "grade": "I, A"
+  },
+  {
+   "text": "Early integration of palliative care is recommended in patients with persistent, recurrent, metastatic cervical cancer",
+   "grade": "IV, A"
+  },
+  {
+   "text": "In patients with FIGO 2018 stage IVB disease, who have achieved systemic control of disease with systemic treatment, pelvic RT can be considered to increase local control and ameliorate patient QoL",
+   "grade": "III, B"
+  },
+  {
+   "text": "For patients with recurrent and metastatic disease, enrolment in a clinical trial is strongly recommended",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Treatment impact on health-related QoL must be considered in treatment decision making and discussed with the patient",
+   "grade": "V, A"
+  },
+  {
+   "text": "The use of cervical cancer-specific tools [the European Organisation for Research and Treatment of Cancer Quality of Life Questionnaire (QLQ)-CX24], in addition to general questionnaires (QLQ-C30), should be considered to capture relevant data",
+   "grade": "III, A"
+  },
+  {
+   "text": "A comprehensive rehabilitation considering optimisation of renal dysfunctions, nutritional aspects and pain control is recommended before, during and after treatment",
+   "grade": "IV, A"
+  },
+  {
+   "text": "A survivorship care plan considering early and long-term side-effects, such as menopause symptoms control, sexual rehabilitation measures, smoking cessation and psychosocial interventions, should be optimised and implemented",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Implementation of pelvic floor exercises after surgery can be considered to reduce lower urinary tract symptoms",
+   "grade": "III, B"
+  },
+  {
+   "text": "Oestrogen-only hormone replacement therapy (HRT) should be offered after hysterectomy and bilateral salpingo-oophorectomy for cervical cancer in premenopausal women",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Continuous combined oestrogen–progestogen HRT or tibolone is recommended after CRT for premenopausal women",
+   "grade": "IV, A"
+  },
+  {
+   "text": "The visits with a complete physical examination, including a pelvic exam and patient history, should be conducted every 3-4 months in the first 2 years, every 6-12 months in years 3-5 and then annually",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Imaging and laboratory tests should be carried out based on risk of recurrence, symptoms or findings suggestive of recurrence and/or persistence of disease",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Pelvic MRI and PET–CT should be carried out at 3 months after completion of CCRT and repeated at 6 months if persistence of disease has previously been reported",
+   "grade": "III, A"
+  },
+  {
+   "text": "In case of suspected tumour persistence, recurrence or second primary cancer, histological verification is strongly recommended",
+   "grade": "IV, A"
+  }
+ ]
+}

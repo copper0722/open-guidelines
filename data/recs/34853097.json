@@ -1,0 +1,30 @@
+{
+ "pmid": "34853097",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9489103/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In adult obese patients with OSA, we suggest bariatric surgery evaluation versus weight-reducing diet when weight has not improved despite participating in a comprehensive weight reduction programme and if there are no contraindications",
+   "grade": "conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "In adult patients with OSA, we suggest that CPAP should be used as compared to MAD",
+   "grade": "conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "We suggest that HNS should not be used as first-line treatment for OSA patients in general",
+   "grade": "conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "We suggest using CPAP instead of myofunctional therapy for adult patients (conditional recommendation against the intervention, low quality of evidence) (supplementary table e15)."
+  },
+  {
+   "text": "We suggest use of carbonic anhydrase inhibitors only in the context of an RCT, as there is no drug in this category with an approved label for OSA (conditional recommendation, low quality of evidence) (supplementary table e17)."
+  },
+  {
+   "text": "We suggest either positional therapy using vibratory devices or CPAP among adult patients with mild or moderate position-dependent OSA as defined by a supine AHI at least twice as high as the nonsupine AHI and no relevant nonsupine AHI (<15 events·h⁻¹) (conditional recommendation for either the intervention or CPAP, very low certainty of evidence) (supplementary table e18)."
+  }
+ ]
+}

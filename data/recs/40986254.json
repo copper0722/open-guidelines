@@ -1,0 +1,77 @@
+{
+ "pmid": "40986254",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630260/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In asymptomatic women with incidental findings, a higher threshold of up to 8 mm may be acceptable, and invasive testing may be withheld in cases of ET between 3 and 8 mm",
+   "grade": "II, B"
+  },
+  {
+   "text": "However, in the case of focal lesions such as polyps, these techniques may be considered complementary",
+   "grade": "II, B"
+  },
+  {
+   "text": "Lynch syndrome screening is currently recommended for all cases of EC regardless of age or histological type",
+   "grade": "II, A"
+  },
+  {
+   "text": "The evaluation of estrogen receptor (ER) status by IHC is also recommended at diagnosis, due to its prognostic value in NSMP and its predictive value for treatment response in advanced disease",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Fertility-sparing treatment should be considered for reproductive-age women with stage IA FIGO 2023 EEC, without risk factors for recurrence, and who desire future childbearing",
+   "grade": "IV, A"
+  },
+  {
+   "text": "A combined approach, consisting of hysteroscopic tumor resection followed by oral progestins and/or a levonorgestrel intrauterine device, is the most effective fertility-sparing option, offering the highest rates of complete response and live births compared to other treatments",
+   "grade": "II, B"
+  },
+  {
+   "text": "For patients with stages III and IV EC, cytoreductive surgery to attempt complete resection should be considered after preoperative evaluation",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Adjuvant vaginal BT [I, A] No adjuvant therapy may be considered [III, C]"
+  },
+  {
+   "text": "BT can be considered for patients with pN0 lymph node staging",
+   "grade": "II, B"
+  },
+  {
+   "text": "High-Intermediate Risk: For patients with NSMP or dMMR tumors exhibiting cervical stroma invasion without extrauterine extension, or those with substantial LVSI or aggressive histological types, adjuvant radiotherapy is recommended, with EBRT considered standard treatment [II, A]. Brachytherapy could be considered in patients with pN0 staging [II, B]."
+  },
+  {
+   "text": "Additionally, sequential ChT and RT (four cycles of CP administered either before or after RT) could be considered, since a pooled analysis of the ManGO ILIADE-III and NSGO-EC-9501/EORTC-55991 trials demonstrated a benefit with this approach. However, in stage III-IVA EC adding EBRT to ChT with CP showed no improvement in relapse-free survival over CP alone in a phase III trial [I, B]. ChT alone can be also considered based on the GOG-258 trial, that compared ChT (CP) versus ChTRT (concurrent cisplatin with EBRT followed by 4 cycles of CP), in stage III and IV and SC or clear cell stage I-II EC, with no differences in disease free survival (DFS) and OS [I, B]."
+  },
+  {
+   "text": "For isolated pelvic recurrence or single metastatic sites, surgical resection, RT or ablative therapy can be considered [IV, A], followed by systemic therapy although its benefit is uncertain [IV, B]."
+  },
+  {
+   "text": "Nonetheless, for patients with pMMR relapsed disease after prior chemotherapy in the adjuvant/neoadjuvant setting, the combination of pembrolizumab and lenvatinib may be considered if further ChT is contraindicated",
+   "grade": "III, C"
+  },
+  {
+   "text": "Subgroup analysis suggests a benefit in the pMMR population with the addition of a PARPi to ChT + IT, and thus this approach could be another option for this group of patients",
+   "grade": "I, B"
+  },
+  {
+   "text": "Serum biomarkers are not recommended, and vaginal cytology is not routinely recommended, as most vaginal recurrences are detected with clinical examination alone",
+   "grade": "I, A"
+  },
+  {
+   "text": "According to the TOTEM trial, a minimalist strategy (clinical examination every 6/12 months for the low-risk group and clinical examination and CT scan every 6/12 months for the high-risk group) could be recommended for the follow-up of EC",
+   "grade": "I, B"
+  },
+  {
+   "text": "Despite these results, in high-risk non-endometrioid or FIGO III-IV tumors, imaging may be helpful, with chest/abdominal/pelvic CT recommended every 6 months during the first 3 years, and every 6 to 12 months for 2 additional years",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Following treatment, EC patients should be counselled on the importance of avoiding obesity and ensuring physical activity and healthy nutrition",
+   "grade": "IV, A"
+  }
+ ]
+}

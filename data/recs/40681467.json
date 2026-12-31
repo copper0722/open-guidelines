@@ -1,0 +1,36 @@
+{
+ "pmid": "40681467",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12591930/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In particular, an extended phenotyping should be performed with serological or molecular method (AB0, Rh, Kell, Duffy, MNSs, Kidd antigen systems), execution of an Indirect Coombs Test and, if positive, identification and titration of alloantibodies, and subsequent assignment of red blood cell units negative for the antigen towards which the antibody has developed",
+   "grade": "Grade of recommendation: 2A"
+  },
+  {
+   "text": "For this reason, it is recommended (Grade of recommendation: 1C) to select the units of erythrocyte concentrate to be transfused respecting the match for AB0, Rh, K antigen systems (level 2 match)."
+  },
+  {
+   "text": "In non-Caucasic sickle cell patients it is recommended to perform genotypic characterization, which is more specific regarding the identification of antigenic variations affecting the RHD gene and the expression of C and Duffy antigens",
+   "grade": "Grade of recommendation: 1B"
+  },
+  {
+   "text": "In alloimmunized sickle cell subjects, in whom transfusion is anyway considered essential, it is strongly advised to assign erythrocyte concentrates that respect the antigenic pattern of the recipient as much as possible, for the greatest number of antigenic systems",
+   "grade": "Grade of recommendation: 4"
+  },
+  {
+   "text": "In patients with a history of recurrent allergic transfusion reactions, pre-medication with oral antihistamines or, if insufficient, with systemic antihistamines, can be performed",
+   "grade": "Grade of recommendation: 3B"
+  },
+  {
+   "text": "In patients who do not respond to antihistamines, the administration of hydrocortisone one hour before the transfusion can be useful",
+   "grade": "Grade of recommendation: 3B"
+  },
+  {
+   "text": "In patients who present severe allergic reactions, despite adequate premedication with antihistamines and steroids, it is indicated to transfuse washed erythrocyte concentrates",
+   "grade": "Grade of recommendation: 3B"
+  }
+ ]
+}

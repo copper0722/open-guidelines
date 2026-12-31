@@ -1,0 +1,183 @@
+{
+ "pmid": "31118499",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136168/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that parents receive non-directional counselling about the potential benefits and uncertainties of current diagnostic screening tests."
+  },
+  {
+   "text": "All parents of at-risk minors should be counselled about inheritance of autosomal dominant polycystic kidney disease (ADPKD) and the potential benefits and harms of diagnostic screening",
+   "grade": "evidence level X; recommendation level strong"
+  },
+  {
+   "text": "Parents of at-risk minors should be offered access to diagnostic screening after counselling",
+   "grade": "evidence level X; recommendation level moderate"
+  },
+  {
+   "text": "If the decision is taken not to perform diagnostic screening in childhood, parents should be made aware of their responsibility to inform their children of disease risk when they reach legal age of majority",
+   "grade": "evidence level X, recommendation level moderate"
+  },
+  {
+   "text": "In a child under 15 years with a positive family history of ADPKD, sonographic detection of one or more kidney cysts is highly suggestive of ADPKD",
+   "grade": "evidence level B, recommendation level moderate"
+  },
+  {
+   "text": "In a fetus or neonate with a positive family history of ADPKD, hyperechogenic and/or enlarged kidneys (>2 s.d.) on ultrasonography are suggestive of ADPKD",
+   "grade": "evidence level C; recommendation level moderate"
+  },
+  {
+   "text": "We recommend offering genetic testing for cystic kidney disease genes to infants and children with very-early-onset (VEO) symptomatic disease independent of family history and to those with progressive disease (increasing cyst number or kidney volume) and a negative family history",
+   "grade": "evidence level B; recommendation level moderate"
+  },
+  {
+   "text": "In patients with a positive family history and unusually severe clinical course, genetic testing may be beneficial",
+   "grade": "evidence level D; recommendation level weak"
+  },
+  {
+   "text": "We do not recommend genetic testing in patients with a single cyst, no extrarenal findings and a negative family history of autosomal dominant polycystic kidney disease (ADPKD)",
+   "grade": "evidence level B–C; recommendation level moderate"
+  },
+  {
+   "text": "For genetic testing in children with VEO polycystic kidney disease or unusually progressive disease with a negative family history, we suggest using a multigene panel, including cystic kidney disease genes with a protocol adequately covering PKD1 rather than testing single ADPKD genes",
+   "grade": "evidence level C; recommendation level weak"
+  },
+  {
+   "text": "All children at risk of or diagnosed with autosomal dominant polycystic kidney disease (ADPKD) should have their blood pressure measured at least once a year (that is, at the same interval as healthy children)",
+   "grade": "evidence level C; recommendation level moderate"
+  },
+  {
+   "text": "In children with confirmed ADPKD, ABPM should be performed at least once from age 5 years",
+   "grade": "evidence level B; recommendation level moderate"
+  },
+  {
+   "text": "For children with ADPKD on antihypertensive medication, we suggest monitoring blood pressure control by regular home blood pressure measurements",
+   "grade": "evidence level C; recommendation level weak"
+  },
+  {
+   "text": "We suggest that children with ADPKD receive antihypertensive treatment if their blood pressure repeatedly exceeds the ninetieth percentile or is >130/85 mmHg if age >16 years",
+   "grade": "evidence level D; recommendation level moderate"
+  },
+  {
+   "text": "For treatment of hypertensive children with ADPKD, we suggest a target blood pressure below the seventy-fifth percentile or <125/72 mmHg if age >16 years",
+   "grade": "evidence level C; recommendation level moderate"
+  },
+  {
+   "text": "We recommend using angiotensin-converting enzyme (ACE) inhibitors or angiotensin receptor blockers as first-line antihypertensive treatment in children with ADPKD who have hypertension and albuminuria",
+   "grade": "evidence level B; recommendation level moderate"
+  },
+  {
+   "text": "We suggest using ACE inhibitors or angiotensin receptor blockers as first-line antihypertensive treatment in children with ADPKD who have hypertension without albuminuria",
+   "grade": "evidence level C; recommendation level moderate"
+  },
+  {
+   "text": "We therefore recommend measuring ACR in a laboratory rather than performing dipstick testing, which is a less sensitive and specific method."
+  },
+  {
+   "text": "Children with autosomal dominant polycystic kidney disease (ADPKD) and those at risk of ADPKD should be monitored for albuminuria",
+   "grade": "evidence level C; recommendation level weak"
+  },
+  {
+   "text": "If proteinuria is present, angiotensin-converting enzyme inhibitors or angiotensin receptor blockers should be used as primary treatment as in other chronic kidney diseases",
+   "grade": "evidence level C; recommendation level moderate"
+  },
+  {
+   "text": "Depending on the clinical course and the age of the patient, ultrasonography may provide insights into the dynamics of disease progression but, in routine clinical care of classical ADPKD, we suggest that monitoring intervals shorter than 3 years are unnecessary",
+   "grade": "evidence level X, recommendation level weak"
+  },
+  {
+   "text": "Clinical trials in children with autosomal dominant polycystic kidney disease (ADPKD) should monitor hypertension, proteinuria, kidney volume, cyst volume (or number) and (estimated) glomerular filtration rate",
+   "grade": "evidence level X; recommendation level moderate"
+  },
+  {
+   "text": "We therefore recommend that mTOR inhibitors should not be used in children and adolescents with classical ADPKD."
+  },
+  {
+   "text": "We therefore recommend that somatostatin analogues should not be used in children with ADPKD."
+  },
+  {
+   "text": "A healthy lifestyle including physical activity and maintenance of normal weight should be promoted in all patients with autosomal dominant polycystic kidney disease (ADPKD)",
+   "grade": "evidence level B–C; recommendation level moderate"
+  },
+  {
+   "text": "Children with ADPKD should be encouraged to achieve the recommended low dietary salt intake",
+   "grade": "evidence level B; recommendation level moderate"
+  },
+  {
+   "text": "High water intake and avoidance of excessive protein intake may be beneficial in slowing progression of renal failure in children with ADPKD",
+   "grade": "evidence level D; recommendation level weak"
+  },
+  {
+   "text": "Use vasopressin analogues (for example, desmopressin) with caution in children and young people with ADPKD and enuresis due to potential negative effects on cyst growth",
+   "grade": "evidence level X, recommendation level moderate"
+  },
+  {
+   "text": "Off-label use of vasopressin antagonists can be considered at clinician discretion in children at high risk of early progression based on large total kidney volume, rapid kidney growth, family history, etc.",
+   "grade": "evidence level D, recommendation level weak"
+  },
+  {
+   "text": "mTOR inhibitors should not be used in children and adolescents with classical ADPKD",
+   "grade": "evidence level B, recommendation level moderate"
+  },
+  {
+   "text": "They should not be used in children with ADPKD",
+   "grade": "evidence level C, recommendation level moderate"
+  },
+  {
+   "text": "Children with autosomal dominant polycystic kidney disease (ADPKD) presenting with abdominal pain should receive normal work-up also considering other causes of pain",
+   "grade": "evidence level D, recommendation level weak"
+  },
+  {
+   "text": "Diagnosis and treatment of lower urinary tract infection in children with ADPKD should be the same as in otherwise healthy children",
+   "grade": "evidence level D, recommendation level weak"
+  },
+  {
+   "text": "All young women with ADPKD considering contraceptive therapy should receive counselling on potential aggravation of polycystic liver disease with exogenous oestrogen exposure",
+   "grade": "evidence level D, recommendation level weak"
+  },
+  {
+   "text": "In children with autosomal dominant polycystic kidney disease (ADPKD) without a heart murmur, screening for mitral valve prolapse is not recommended",
+   "grade": "evidence level D, recommendation level weak"
+  },
+  {
+   "text": "Screening for intracranial aneurysms is not recommended for children with ADPKD",
+   "grade": "evidence level D, recommendation level weak"
+  },
+  {
+   "text": "Regular screening for liver cysts is not recommended in children with confirmed ADPKD",
+   "grade": "evidence level D, recommendation level weak"
+  },
+  {
+   "text": "Early referral to a specialized centre is recommended for the management of children with very-early-onset ADPKD or autosomal recessive polycystic kidney disease-like presentations",
+   "grade": "evidence level D, recommendation level moderate"
+  },
+  {
+   "text": "Referral to a specialized centre and multidisciplinary care is recommended for patients with TSC2/PKD1 contiguous gene syndrome",
+   "grade": "evidence level D, recommendation level weak"
+  },
+  {
+   "text": "We recommend that families of children with ADPKD should be encouraged to discuss the risk of disease transmission with their children (Box 11)."
+  },
+  {
+   "text": "Families should be encouraged to openly discuss their disease and future genetic risks with their children, for example, by provision of age-appropriate information and by providing support for family members in managing their own and their children’s emotions",
+   "grade": "evidence level B, recommendation level moderate"
+  },
+  {
+   "text": "Care of teenagers with autosomal dominant polycystic kidney disease (ADPKD) should address lifestyle measures, as well as relevant medical issues of prevention",
+   "grade": "evidence level X, recommendation level moderate"
+  },
+  {
+   "text": "Care of teenagers with ADPKD should address psychological issues and convey positive messages",
+   "grade": "evidence level X, recommendation level moderate"
+  },
+  {
+   "text": "Transition to adult nephrology care should follow best-practice guidelines",
+   "grade": "evidence level X, recommendation level moderate"
+  },
+  {
+   "text": "We recommend the provision of balanced counselling for families with respect to diagnostic screening, regular monitoring of blood pressure and proteinuria and the avoidance of frequent imaging to monitor cyst growth."
+  }
+ ]
+}

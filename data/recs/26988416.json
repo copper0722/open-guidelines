@@ -1,0 +1,68 @@
+{
+ "pmid": "26988416",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6680148/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest use of a restrictive fluid therapy in adults with ARDS"
+  },
+  {
+   "text": "We recommend not using corticosteroids in routine therapy of adults with ARDS"
+  },
+  {
+   "text": "We recommend not using beta2 agonists as routine therapy of adults with ARDS"
+  },
+  {
+   "text": "We suggest that NMBAs may be used in adults during the early stages of severe ARDS,"
+  },
+  {
+   "text": "a) We recommend not using iNO as routine therapy in adults with ARDS"
+  },
+  {
+   "text": "b) We suggest that iNO may be attempted in adults with ARDS and immediately life‐threatening hypoxemia unresponsive to conventional therapy"
+  },
+  {
+   "text": "We recommend not using prostanoids as routine therapy of adults with ARDS"
+  },
+  {
+   "text": "We recommend not using statins as routine therapy of adults with ARDS"
+  },
+  {
+   "text": "We recommend not using any other drug as routine therapy of adults with ARDS"
+  },
+  {
+   "text": "We suggest fluid restriction over a liberal fluid strategy in adults with ARDS",
+   "grade": "weak recommendation, moderate quality evidence"
+  },
+  {
+   "text": "We recommend against the routine use of corticosteroids in any dose or duration in adults with ARDS",
+   "grade": "strong recommendation, low‐quality of evidence"
+  },
+  {
+   "text": "We recommend against the routine use of beta2 agonists in adults with ARDS",
+   "grade": "strong recommendation, low‐quality of evidence"
+  },
+  {
+   "text": "We suggest that neuromuscular blocking agents (NMBAs) may be used in the early stages of severe ARDS",
+   "grade": "weak recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "We recommend against the routine use of iNO in adults with ARDS",
+   "grade": "strong recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "The above results notwithstanding, we suggest that iNO may be used as a rescue measure to temporarily increase oxygenation in patients with catastrophic hypoxemia and imminent risk of death",
+   "grade": "weak recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "We recommend against routine use of Epoprostenol inhalation in adults with ARDS",
+   "grade": "strong recommendation, very low quality of evidence"
+  },
+  {
+   "text": "We recommend against the routine use of statins in adults with ARDS",
+   "grade": "strong recommendation, low quality of evidence"
+  }
+ ]
+}

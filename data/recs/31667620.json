@@ -1,0 +1,53 @@
+{
+ "pmid": "31667620",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6969014/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "An estimate of the total Ca and P intake should consider contributions from diet, nutritional supplements, dialysate, and medications, including P binders",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest that the diet of children with CKD2-5D should be regularly assessed for total Ca and P content. The contribution of P additives to total P intake cannot be quantified, but dietary sources of P additives should be identified where possible. Frequency of assessment is based on the child’s age, CKD stage, and trends in serum Ca, P, and PTH",
+   "grade": "ungraded"
+  },
+  {
+   "text": "We suggest that the total Ca intake from diet and medications, including P binders, should be within the SDI, and be no more than twice the SDI, unless in exceptional circumstances",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "In special circumstances, such as for infants with CKD or those with mineral depleted bone, a higher Ca intake may be considered with careful monitoring",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest that the dietary P intake of children with CKD should be within the SDI for age, without compromising adequate nutrition",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest that intake of Ca and P is adjusted to maintain serum Ca and P levels within the age-appropriate normal range, without compromising nutrition. Changes in management should be based on trends of serial results rather than a single result, with integration of serum Ca, P, PTH, alkaline phosphatase, and 25-vitamin D levels",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest that children with CKD who have hyperphosphatemia or hyperparathyroidism will require further dietary restriction of P, potentially to the lower limit of the SDI, without compromising adequate nutrition. Advice to limit the P contribution from phosphate additives should be given. Use of P binders for further control of serum P and PTH levels is often required, in addition to dietary restriction",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest that children with persistent hypocalcaemia or a high PTH may require a Ca intake above 200% of the SDI for calcium for short periods and under close medical supervision. Calcium can be provided through Ca supplementation, together with vitamin D (usually both native and active forms), as well as other sources of Ca such as a high Ca dialysate",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "We suggest that children with persistent hypophosphatemia should have their dietary P intake increased. P supplements may be necessary in some patients, particularly those on intensified dialysis or with renal wasting of P",
+   "grade": "grade C, weak recommendation"
+  },
+  {
+   "text": "Acute, severe hypercalcemia can be life-threatening and requires rapid medical intervention",
+   "grade": "grade X, strong"
+  },
+  {
+   "text": "In a child with persistent mild to moderate hypercalcemia, we suggest a stepwise approach with reducing or stopping Ca supplements, Ca-based P-binders, and native and active vitamin D and using lower calcium dialysate. Transient reduction of dietary Ca, without compromising adequate nutrition, may be necessary. Regular reassessment is required, especially when Ca intake is reduced below the SDI",
+   "grade": "grade C, weak recommendation"
+  }
+ ]
+}

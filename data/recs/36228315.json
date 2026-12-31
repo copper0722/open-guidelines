@@ -1,0 +1,186 @@
+{
+ "pmid": "36228315",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9716393/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We strongly recommend that patients are discussed within the setting of a multidisciplinary expert team in order to benefit from combined expertise and to optimize outcomes while minimizing treatment-related morbidity."
+  },
+  {
+   "text": "We recommend that a child with suspicion of thyroid cancer, proven DTC or medullary thyroid carcinoma (MTC), should be referred to an experienced multidisciplinary thyroid team, specifically with experience in pediatric thyroid cancer (4S)."
+  },
+  {
+   "text": "We recommend to undergo thyroid US to assess the risk of cancer in a thyroid nodule, based on multiple US characteristics."
+  },
+  {
+   "text": "The expert panel recommends, in children with thyroid nodule(s), a complete neck US to evaluate all cervical levels for the presence of lymph node enlargement (4S)."
+  },
+  {
+   "text": "We recommend that patients with a high risk of developing DTC (history of radiation exposure to the thyroid or a thyroid cancer predisposition syndromes) should be counseled for surveillance (4S)."
+  },
+  {
+   "text": "We suggest that the initiation of surveillance and the decision regarding which surveillance modality (neck palpation and optionally neck US) to use should be the results of shared decision-making between the physician and the high-risk patient (4W)."
+  },
+  {
+   "text": "We suggest that, in selected cases (conditions that suggest MEN2, a positive family history of MEN2 or in case of bulky thyroid disease), the measurement of calcitonin may be of additional value for early diagnosis of MTC (4W)."
+  },
+  {
+   "text": "We suggest that molecular gene analysis for the presence of BRAF V600E mutation in an FNB specimen may be helpful for the diagnosis of PTC and therefore may be considered in the diagnostic work-up."
+  },
+  {
+   "text": "We recommend that benign nodules are followed by serial US and should undergo repeat FNB if suspicious features develop (4S)."
+  },
+  {
+   "text": "We suggest hemithyroidectomy or total thyroidectomy for benign nodules, performed by an experienced high-volume pediatric thyroid cancer surgeon, in patients with compressive symptoms, cosmetic concerns, or according to patient/parent preference after counseling of the possible benefits and risks of thyroid surgery (4W)."
+  },
+  {
+   "text": "We suggest hemithyroidectomy for autonomous nodules during childhood, which must always be performed by an experienced high-volume pediatric thyroid cancer surgeon (4W)."
+  },
+  {
+   "text": "We recommend discussion of the advantages and disadvantages of surgery vs radioiodine treatment using shared decision-making in each individual case (4S)."
+  },
+  {
+   "text": "We recommend neck palpation, comprehensive neck ultrasonography, and laboratory work-up as minimal pre-operative evaluation measures in the pediatric population."
+  },
+  {
+   "text": "The expert panel suggests further genetic or imaging diagnostics in case of suspicion of familial or extensive disease (4S)."
+  },
+  {
+   "text": "We suggest additional pre-operative investigations using MRI of the neck and/or low-dose non-contrast CT of the thorax in case of bulky disease or suspicion of lung metastases (4W)."
+  },
+  {
+   "text": "We recommend confirmation of suspicious lateral lymph nodes (size, aspect, or US characteristics) with FNB (4S)."
+  },
+  {
+   "text": "We suggest the assessment of vocal cord function in children with bulky disease pre-operatively (4W)."
+  },
+  {
+   "text": "We suggest total thyroidectomy as treatment for children with DTC (3W)."
+  },
+  {
+   "text": "We suggest that, in pediatric patients with incidentally found, very small thyroid carcinoma and non-aggressive histological features, hemithyroidectomy may be considered as therapeutic option (4W)."
+  },
+  {
+   "text": "We suggest that prophylactic central lymph node dissection should only be performed in advanced thyroid cancer (extracapsular extension, vascular invasion, and distant metastases)."
+  },
+  {
+   "text": "We suggest that therapeutic central lymph node dissection should always be recommended in pediatric DTC in case of suspicious central lymph nodes based on neck US or intraoperative assessment, or perioperative visible extracapsular tumor growth (4W)."
+  },
+  {
+   "text": "We recommend that therapeutic lateral lymph node dissection is performed in all children with pre-operatively proven lymph node metastases or in case of evident (pathological) lateral lymph node(s)."
+  },
+  {
+   "text": "We recommend that all children with DTC should be operated on by high-volume surgeons with experience in pediatric thyroid cancer and who are embedded in a center with expertise in the management of DTC (4S)."
+  },
+  {
+   "text": "We recommend that post-operative staging is done using the surgical report, histological report, measurement of Tg, and I-131 post-therapy scintigraphy (4S)."
+  },
+  {
+   "text": "We suggest that the AJCC TNM classification system should be used to describe the extent of disease in pediatric DTC (4W)."
+  },
+  {
+   "text": "We suggest that the minimal interval between I-131 treatments for DTC in childhood should be recommended to be around 1 year (4W)."
+  },
+  {
+   "text": "We suggest that an individual patient-based approach should be used to calculate the optimal activity of I-131 taking into account the potential side effects of I-131 with increasing activity."
+  },
+  {
+   "text": "We recommend that TSH stimulation (>30 mI/L) is induced before I-131 therapy in order to facilitate I-131 uptake (4S)."
+  },
+  {
+   "text": "We suggest that stimulated TSH can be achieved either using thyroid hormone withdrawal or rhTSH."
+  },
+  {
+   "text": "We suggest that a low iodine diet for at least 4 days before I-131 therapy may be favorable for iodine uptake (4W)."
+  },
+  {
+   "text": "We suggest that, in specific cases, treatment with targeted therapy may be considered, but this should preferably only be given in the setting of clinical trials (4W)."
+  },
+  {
+   "text": "We suggest that molecular testing in pediatric thyroid carcinoma tissue should be recommended in research setting but the result has currently no consequences for pediatric DTC management (4W)."
+  },
+  {
+   "text": "We suggest that for cases with I-131 refractory DTC, molecular testing in pediatric thyroid carcinoma tissue should be recommended as the result may have consequences for pediatric DTC management (4W)."
+  },
+  {
+   "text": "We suggest that children with radiation-induced DTC should undergo total thyroidectomy because of the increased risk for bilateral disease (3W)."
+  },
+  {
+   "text": "We suggest that for CCS with DTC, specific medical and psychosocial considerations should be taken into account, requiring an individual treatment and follow-up plan (4W)."
+  },
+  {
+   "text": "We suggest that TSH levels should be kept suppressed with concomitant high-normal values of FT4 until full clinical remission, while a low-normal value of TSH (between 0.3 and 1.0 mU/L)) should be advised thereafter (4W)."
+  },
+  {
+   "text": "We suggest the measurement of TSH and FT4 to monitor the level of suppression or substitution of the LT4 therapy every 3–6 months during growth and puberty and thereafter once a year (4W)."
+  },
+  {
+   "text": "We recommend that serum Tg is a reliable marker in the follow-up after treatment for DTC in childhood."
+  },
+  {
+   "text": "The expert panel suggests that serum Tg should be assessed every 6 months during the first 3 years, and annually thereafter (4S)."
+  },
+  {
+   "text": "We suggest that a highly sensitive Tg assay should preferably be used in the follow-up of pediatric DTC patients (4W)."
+  },
+  {
+   "text": "We recommend follow-up with neck US in combination with serum Tg measurement for the detection of recurrent DTC (2S)."
+  },
+  {
+   "text": "We recommend that neck US is performed by a professional with experience in neck US in childhood (4S)."
+  },
+  {
+   "text": "We suggest that annual neck US be performed in the first 5 years of follow-up."
+  },
+  {
+   "text": "We suggest that children with undetectable Tg on LT4 during follow-up after treatment for DTC should not undergo other imaging modalities (I-131, I-124, I-123, or FDG PET/CT scans) (4W)."
+  },
+  {
+   "text": "We suggest that, in children with detectable (but not rising) Tg on LT4 and no focus on neck US, in individual cases, I-123 scanning may be considered."
+  },
+  {
+   "text": "The expert panel suggests that prospective studies are needed to evaluate the outcome of a wait-and-see approach of children with measurable but not rising Tg during follow-up."
+  },
+  {
+   "text": "We suggest to perform neck US in children with consistently rising Tg on LT4 or TgAbs."
+  },
+  {
+   "text": "We suggest that empiric I-131 iodine treatment be only recommended if the abovementioned diagnostic modalities have failed to identify a source of rising Tg on LT4 or rising TgAbs (4W)."
+  },
+  {
+   "text": "We recommend that I-131 is the first-line therapy for patients with pulmonary metastases (4S)."
+  },
+  {
+   "text": "We suggest that a pulmonary function test should be performed, before repeated I-131 treatment of patients with diffuse lung metastases (4W)."
+  },
+  {
+   "text": "We recommend that in children with a previous history of drugs causing pulmonary toxicity such as bleomycin, I-131 treatment must be given with extra caution given the risk for pulmonary fibrosis (4S)."
+  },
+  {
+   "text": "We suggest that, when radioiodine refractory disease is suspected, its presence should be thoroughly investigated and confirmed before considering systemic targeted therapy."
+  },
+  {
+   "text": "We suggest that targeted therapy should be reserved only for patients with large-volume disease which is significantly progressing on TSH-suppressive therapy and not amenable to surgical approach and should preferably be given in a research setting (4W)."
+  },
+  {
+   "text": "We suggest counseling pediatric DTC patients about the risk of developing recurrent laryngeal nerve injury or hypoparathyroidism after thyroid surgery and salivary gland dysfunction after exposure to I-131."
+  },
+  {
+   "text": "We recommend that the recurrent laryngeal nerve and parathyroid gland function is monitored post-operatively (3S)."
+  },
+  {
+   "text": "We suggest that all post-pubertal males who receive I-131 may be counseled on the possibility of (transient) decreased fertility and semen preservation could be offered (3W)."
+  },
+  {
+   "text": "We suggest that all pediatric DTC patients receive additional calcium and vitamin D supplementation therapy for optimal bone mineralization during follow-up (4W)."
+  },
+  {
+   "text": "We suggest that all patients with pediatric DTC are offered psychosocial support (4W)."
+  },
+  {
+   "text": "We suggest to continue follow-up of children with DTC for at least 10 years; thereafter, the follow-up strategy should be the result of shared decision-making between the physician and the patient (4W)."
+  }
+ ]
+}

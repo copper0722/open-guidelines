@@ -1,0 +1,18 @@
+{
+ "pmid": "42928004",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13714433/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "It is recommended that the pathological evaluation of biopsy specimens be performed based on the specific clinical question presented by the clinician on the pathology request form. The request form should specify the purpose of the evaluation―such as the presence of inflammatory bowel disease, assessment of inflammatory activity, and the presence of dysplasia―and the pathology report should describe the corresponding findings and their interpretation."
+  },
+  {
+   "text": "It is recommended that the presence or absence of dysplasia be specified, including cases that are indefinite for dysplasia."
+  },
+  {
+   "text": "It is recommended that newly diagnosed patients with Crohn’s disease undergo small bowel evaluation using cross-sectional imaging (CTE, MRE, or IUS when available) to assess disease extent, severity, and disease-related complications."
+  }
+ ]
+}

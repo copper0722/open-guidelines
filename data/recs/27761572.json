@@ -1,0 +1,69 @@
+{
+ "pmid": "27761572",
+ "licence": "CC BY-NC-SA 3.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5303811/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1a) In acutely ill hospitalized medical patients at high risk of VTE the panel recommends heparin unfractionated heparin (UFH)/low molecular weight heparin over no heparin for VTE prophylaxis",
+   "grade": "strong recommendation, moderate quality evidence"
+  },
+  {
+   "text": "1b) In acutely ill hospitalized medical patients at low risk of VTE, the panel suggests against heparin for VTE prophylaxis",
+   "grade": "conditional recommendation, low quality evidence"
+  },
+  {
+   "text": "In acutely ill hospitalized medical patients the panel suggests using low molecular weight heparin over UFH for VTE prophylaxis",
+   "grade": "conditional recommendation, low quality evidence"
+  },
+  {
+   "text": "In acutely ill hospitalized medical patients the panel recommends a regular duration (that is, up to 10 days) over an extended duration (that is, up to 30 or 40 days) for the thromboprophylaxis.",
+   "grade": "strong recommendation, moderate quality evidence"
+  },
+  {
+   "text": "4a) In acutely ill hospitalized medical patients at low risk of VTE the panel recommends against using GCS for VTE prophylaxis",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "4b) In acutely ill hospitalized medical patients at high risk of VTE and bleeding (who cannot receive pharmacological prophylaxis), the panel suggests using GCS for VTE prophylaxis",
+   "grade": "conditional recommendation, low quality evidence"
+  },
+  {
+   "text": "5a) In acutely ill hospitalized medical patients at low risk of VTE, the panel recommends against using intermittent IPC for VTE prophylaxis",
+   "grade": "conditional recommendation, low quality evidence"
+  },
+  {
+   "text": "5b) In acutely ill hospitalized medical patients at high risk of VTE and bleeding (who should not receive pharmacological prophylaxis), the panel suggests using intermittent IPC for VTE prophylaxis",
+   "grade": "conditional recommendation, low quality evidence"
+  },
+  {
+   "text": "In critically ill medical patients the panel recommends heparin over no heparin for VTE prophylaxis",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "In critically ill medical patients, the panel suggests low molecular weight heparin over UFH for the VTE prophylaxis",
+   "grade": "conditional recommendation, low quality evidence"
+  },
+  {
+   "text": "8a) In critically ill medical patients, the panel suggests against GCS for VTE prophylaxis",
+   "grade": "conditional recommendation, very low quality evidence"
+  },
+  {
+   "text": "8b) In critically ill medical patients at high risk of bleeding and in whom pharmacological prophylaxis is not feasible and in settings where intermittent, IPC is not available the panel suggests using GCS for VTE prophylaxis",
+   "grade": "conditional recommendation, very low quality evidence"
+  },
+  {
+   "text": "9a) In critically ill medical patients who are bleeding, or at high risk of bleeding, the panel suggests using intermittent IPC for VTE prophylaxis",
+   "grade": "conditional recommendation, very low quality evidence"
+  },
+  {
+   "text": "9b) In critically ill medical patients at high risk of VTE receiving pharmacological prophylaxis, the panel suggests adding intermittent IPC for VTE prophylaxis",
+   "grade": "conditional recommendation, very low quality evidence"
+  },
+  {
+   "text": "In chronically ill medical patients the panel suggests not using over using prophylaxis for VTE",
+   "grade": "conditional recommendation, very low quality evidence"
+  }
+ ]
+}

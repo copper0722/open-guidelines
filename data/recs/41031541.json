@@ -1,0 +1,72 @@
+{
+ "pmid": "41031541",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12640178/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "All pregnant women should be screened for anemia with a full blood count (FBC) at booking and again at 28 weeks (strong, low). In resource‐limited settings, a hemoglobin concentration or hematocrit test can be used for screening",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "A hemoglobin concentration cutoff of less than 11 g/dL should be universally adopted in all settings and populations for the diagnosis of anemia in pregnancy",
+   "grade": "strong, low"
+  },
+  {
+   "text": "Oral iron is recommended as the first‐line treatment for iron deficiency anemia at a dose of 60–120 mg of elemental iron daily (strong, low). This should be continued until hemoglobin concentration normalizes at 11.0 g/dL or above, after which the dose should be reduced to the prophylactic dose of 30–60 mg of elemental iron daily and continued for 3 months or 6 weeks postpartum, whichever is longer, to replenish iron stores",
+   "grade": "strong, low"
+  },
+  {
+   "text": "Parenteral iron is indicated for the treatment of iron deficiency anemia in women who do not respond, are non‐compliant, or are intolerant to oral iron, moderate to severe iron deficiency anemia, iron deficiency anemia occurring within 4–6 weeks of anticipated childbirth, and women with a history of gastric surgery or conditions such as inflammatory bowel disease, which impair absorption of oral iron (strong, high). Parenteral iron is not recommended in the first trimester owing to paucity of safety data",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Blood transfusion is indicated in women with severe anemia, especially when it is close to the due date of childbirth, acute severe bleeding or where there is a risk of further bleeding, and for significant symptomatic anemia with features of hemodynamic or cardiac compromise",
+   "grade": "strong, low"
+  },
+  {
+   "text": "Intermittent preventive treatment with sulfadoxine‐pyrimethamine (IPTP‐SP) is recommended for all pregnant women in malaria‐endemic areas. IPT should be started as early as possible in the second trimester, with subsequent doses given at least 4 weeks apart until birth, ensuring at least three doses before birth",
+   "grade": "strong, high"
+  },
+  {
+   "text": "IPTP‐SP should be administered as directly observed therapy (DOT) in the antenatal clinic with three tablets of SP containing 1500 mg of sulfadoxine/75 mg of pyrimethamine",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "High‐dose folic acid (≥5 mg) should not be co‐administered with SP, as it counteracts the efficacy of SP",
+   "grade": "strong, high"
+  },
+  {
+   "text": "In women on high‐dose folic acid, switching to low‐dose (400 μg–1.5 mg) folic acid for 14 days after administration of SP for IPT should be considered",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Preventive chemotherapy with a single‐dose of 400 mg albendazole or 500 mg mebendazole administered after the first trimester is recommended for all pregnant women residing in areas where both the prevalence of helminthiasis is 20% or greater and anemia is a severe public health issue affecting at least 40% of pregnant women",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "All pregnant women should be screened with a FBC and hemoglobin electrophoresis at booking to detect hemoglobinopathies in pregnancy",
+   "grade": "strong, low"
+  },
+  {
+   "text": "Blood transfusion is indicated to treat acute anemia in pregnant women with sickle cell disease if the hemoglobin concentration is less than 5–7 g/dL, or greater than 2 g/dL below the steady state hemoglobin concentration, or a reduction of more than 20% from the steady state hemoglobin concentration",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Routine prophylactic blood transfusion in pregnant women with sickle cell disease is not recommended",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Hemoglobin concentration in pregnant women with thalassemia syndromes should be maintained at a target of 10 g/dL with transfusions to avoid maternal and fetal morbidity",
+   "grade": "conditional, low"
+  },
+  {
+   "text": "Malaria chemoprophylaxis with daily proguanil is recommend for all pregnant women with sickle cell disease who reside in malaria‐endemic areas",
+   "grade": "strong, high"
+  },
+  {
+   "text": "We recommend the adoption of a universal hemoglobin concentration cutoff of less than 11 g/dL for diagnosing anemia in all trimesters of pregnancy, rather than the cutoff of 10 g/dL currently in use in some African settings,, This is even more so as women in these settings are more prone to anemia due to prevalent nutritional deficiencies."
+  }
+ ]
+}

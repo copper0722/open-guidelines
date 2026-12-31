@@ -1,0 +1,177 @@
+{
+ "pmid": "29429045",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5847182/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The use of oral contraceptives is associated with the development of UC; the use of nonsteroidal anti-inflammatory drugs (NSAIDs) is associated with the development and worsening of IBD",
+   "grade": "Evidence level: C"
+  },
+  {
+   "text": "The cause of CD has yet to be identified, but certain kinds of food composition are considered to be associated with the cause of CD",
+   "grade": "Evidence level: C"
+  },
+  {
+   "text": "The use of oral contraceptives is associated with the development of CD; the use of NSAIDs is associated with the worsening and development of IBD",
+   "grade": "Evidence level: C"
+  },
+  {
+   "text": "It is recommended that colonoscopy should be conducted to establish a definite diagnosis of UC when it is suspected based on clinical findings (Recommendation grade: 1 (9), Evidence level: D)."
+  },
+  {
+   "text": "It is recommended that non-smoking policy is promoted in patients with CD (Recommendation grade: 1 (9), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended to appropriately advise patients with IBD to refrain from excessive alcohol consumption taking into consideration their medical condition such as disease activity and complications, even though there is no evidence to encourage abstinence from drink (Recommendation grade: 1 (8), Evidence level: D)."
+  },
+  {
+   "text": "Corticosteroids have no efficacy for maintenance of remission and their long-term use can lead to adverse events; therefore, they should not be used for maintenance of remission",
+   "grade": "Evidence level: C"
+  },
+  {
+   "text": "AZA/6-MP are effective for maintenance of remission in CD. Administration of AZA/6-MP are effective to avoid surgery, and they are also effective to prevent from postoperative clinical and endoscopic relapse. Their combined use with IFX increases the efficacy for inducing remission compared to IFX alone",
+   "grade": "Evidence level: A"
+  },
+  {
+   "text": "Use of AZA/6-MP increases the risk of developing lymphoma. In addition, other side effects include gastrointestinal symptoms such as nausea, myelosuppression, alopecia, and pancreatitis",
+   "grade": "Evidence level: A"
+  },
+  {
+   "text": "Antibiotics may be effective for induction of remission in CD",
+   "grade": "Evidence level: C"
+  },
+  {
+   "text": "Antibiotics may be effective for induction of remission in UC, but the type and duration of antibiotics to use are not established",
+   "grade": "Evidence level: C"
+  },
+  {
+   "text": "Efficacy of nutrition therapy alone including enteral nutrition and total parenteral nutrition for inducing remission in UC has not been confirmed; therefore UC patients should not easily be forced to restrict diet and treatment should focus on drug therapy and/or cytapheresis (CAP)",
+   "grade": "Evidence level: C"
+  },
+  {
+   "text": "In CD patients with active colonic disease, if pharmacotherapy or nutrition therapy is ineffective or unable to adapt, the combination with granulocyte monocyte apheresis (GMA) can be considered",
+   "grade": "Evidence level: D"
+  },
+  {
+   "text": "It is suggested to use 5-ASA enema as first-line therapy for induction of remission (Recommendation grade: 2 (7), Evidence level: B)."
+  },
+  {
+   "text": "It is recommended that neither oral or topical steroids should be selected as first-line therapy even though these drugs are effective for induction of remission (Recommendation grade: 1 (9), Evidence level: A)."
+  },
+  {
+   "text": "It is recommended not to use steroid enema as first-line therapy because it is comparable or inferior to 5-ASA enema in terms of efficacy (Recommendation grade: 1 (8), Evidence level: A)."
+  },
+  {
+   "text": "It is recommended that use of CAP or IFX/ADA should be considered for UC patients who do not respond to 5-ASA preparations or steroids (Recommendation grade: 1 (9), Evidence level: C)."
+  },
+  {
+   "text": "Antibiotics may be effective for induction of remission but appropriate types of antibiotics, their combinations, and treatment duration have not been determined",
+   "grade": "Evidence level: C"
+  },
+  {
+   "text": "It is recommended to use oral 5-ASA as first-line therapy (Recommendation grade: 1 (9), Evidence level: A)."
+  },
+  {
+   "text": "It is recommended to use 5-ASA enema for left-sided colitis (Recommendation grade: 1 (8), Evidence level: A)."
+  },
+  {
+   "text": "It is recommended to use 30–40 mg/day of PSL when the patient does not respond to the sufficient dose of 5-ASA (Recommendation grade: 1 (9), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended to consider withdrawal of the steroid when a clinical response is observed and avoid its long-term use (Recommendation grade: 1 (9), Evidence level: D)."
+  },
+  {
+   "text": "It is recommended to use CAP for patients who are steroid-refractory, -dependent, or intolerant to steroids (Recommendation grade: 2 (7), Evidence level: B)."
+  },
+  {
+   "text": "It is recommended to consider TAC or anti-TNF agents for patients who are steroid-refractory or -dependent with moderate-to-severe activity (Recommendation grade: 1 (8), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended to use steroids as first-line therapy (Recommendation grade: 1 (9), Evidence level: B)."
+  },
+  {
+   "text": "It is recommended to use PSL at a daily dose of 1–1.5 mg/kg (or equivalent) intravenously for severe UC (Recommendation grade: 1 (8), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended to consider intravenous CyA for steroid-refractory severe UC (Recommendation grade: 2 (7), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended to consider TAC for steroid-refractory severe UC (Recommendation grade: 1 (8), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended that CAP should be considered as one of the treatments of choice to improve the remission rate because its steroid-sparing effect has been demonstrated in severely active UC patients (Recommendation grade: 1 (8), Evidence level: C)."
+  },
+  {
+   "text": "Maintenance of remission with anti-TNF agents provides higher likelihood of avoiding colectomy",
+   "grade": "Evidence level: B"
+  },
+  {
+   "text": "It is recommended to perform total proctocolectomy with ileal pouch–anal anastomosis or ileal pouch–anal canal anastomosis as the standard surgical technique of elective surgery (Recommendation grade: 1 (9), Evidence level: D)."
+  },
+  {
+   "text": "It is recommended to use antibiotics for pouchitis (Recommendation grade: 1 (9), Evidence level: B)."
+  },
+  {
+   "text": "It is recommended to choose enteral nutrition or systemic steroids for the treatment of small intestinal lesions (Recommendation grade: 1 (8), Evidence level: B)."
+  },
+  {
+   "text": "It is suggested to consider enteral nutritional therapy, although its efficacy in induction of remission is comparable or slightly inferior to steroids (Recommendation grade: 2 (7), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended to consider administrating anti-TNF agents to steroid-refractory patients (Recommendation grade: 1 (9), Evidence level: A)."
+  },
+  {
+   "text": "It is recommended that patients should be usually hospitalized, be considered fasting, infusion, and blood transfusion, if necessary, and be administered antibiotics if they have symptoms suggestive of infection (Recommendation grade: 1 (9), Evidence level: D)."
+  },
+  {
+   "text": "It is recommended to administer steroids (PSL 40–60 mg/day) intravenously after excluding infections (Recommendation grade: 1 (8), Evidence level: A)."
+  },
+  {
+   "text": "It is recommended to consider administering anti-TNF agents to steroids-refractory patients (Recommendation grade: 1 (9), Evidence level: A)."
+  },
+  {
+   "text": "It is recommended to consult surgeons early when patients are in poor general condition and do not respond to anti-TNF agents (Recommendation grade: 1 (9), Evidence level: D)."
+  },
+  {
+   "text": "It is recommended to determine a surgical indication for perianal lesions properly based on an examination by experienced surgeons or proctologists and imaging investigations (Recommendation grade: 1 (9), Evidence level: D)."
+  },
+  {
+   "text": "It is suggested to use immunomodulators as a medical treatment for anal fistula (Recommendation grade: 2 (7), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended to consider anti-TNF agents as a medical treatment for anal fistula if abscess is under control (Recommendation grade: 1 (8), Evidence level: A)."
+  },
+  {
+   "text": "It is recommended that antibiotics, immunomodulators, and anti-TNF agents should be considered as drug therapies for perianal fistulas (Recommendation grade: 1 (9), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended to consider anti-TNF agents for the treatment of enterocutaneous fistula without intestinal stenosis or complex fistula (Recommendation grade: 1 (8), Evidence level: D)."
+  },
+  {
+   "text": "It is recommended to administer steroids and/or thiopurine for edematous stenosis, and consider endoscopic balloon dilation or surgery (gastrojejunostomy, or strictureplasty) for fibrous strictures (Recommendation grade: 1 (8), Evidence level: D)."
+  },
+  {
+   "text": "It is recommended to instruct smokers to quit smoking (Recommendation grade: 1 (9), Evidence level: B)."
+  },
+  {
+   "text": "It is recommended to avoid prolonged use of NSAIDs (Recommendation grade: 1 (8), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended to administer thiopurine (AZA/6-MP) to maintain remission (Recommendation grade: 1 (9), Evidence level: B)."
+  },
+  {
+   "text": "It is recommended that enteral nutrition therapy and 5-ASA should be considered as therapeutic options for maintenance of remission (Recommendation grade: 1 (8), Evidence level: C)."
+  },
+  {
+   "text": "It is recommended to treat intestinal inflammation first when intestinal lesions are active (Recommendation grade: 1 (8), Evidence level: D)."
+  },
+  {
+   "text": "It is suggested to consider the administration of anti-TNF agents for extraintestinal complications (Recommendation grade: 2 (7), Evidence level: B)."
+  },
+  {
+   "text": "It is recommended to choose treatment during pregnancy or lactation in IBD patients through sufficient discussion between physicians and patients in consideration of risks and benefits of each individual patient (Recommendation grade: 1 (9), Evidence level: C)."
+  }
+ ]
+}

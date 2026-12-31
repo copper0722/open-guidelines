@@ -1,0 +1,21 @@
+{
+ "pmid": "42386984",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13661720/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "MR defecography should be used for comprehensive assessment of pelvic floor dysfunction, particularly in complex multicompartment disease or after prior surgery, provided high-quality images are obtained with adequate patient cooperation",
+   "grade": "level of evidence: high"
+  },
+  {
+   "text": "Conventional fluoroscopic defecography is a valuable tool in evaluating defecatory dysfunction despite the widespread use of MR defecography. It can be used to provide crucial information when an MRI is inconclusive and may yield more representative functional information",
+   "grade": "level of evidence: high"
+  },
+  {
+   "text": "Endoanal ultrasound is the preferred modality for assessing anal sphincter integrity, offering superior sensitivity in detecting internal anal sphincter tears and comparable sensitivity to MRI in external anal sphincter tears",
+   "grade": "level of evidence: high"
+  }
+ ]
+}

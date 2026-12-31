@@ -1,0 +1,80 @@
+{
+ "pmid": "40926299",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12624199/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The current standard diagnosis of BOS relies on the recommendations of the 2014 National Institutes of Health Chronic GVHD Consensus Guidelines",
+   "grade": "Level of evidence: 1"
+  },
+  {
+   "text": "Specific patient populations (either too young or too old) could use FEV1/VC < the lower limit of normal values for the diagnosis of airflow obstruction",
+   "grade": "Level of evidence: 2B"
+  },
+  {
+   "text": "Lung biopsy should not be routinely performed for the diagnosis of BO",
+   "grade": "Level of evidence: 2B"
+  },
+  {
+   "text": "A complete set of PFTs should be performed before allogeneic haematopoietic stem cell transplantation",
+   "grade": "Level of evidence: 2A"
+  },
+  {
+   "text": "Regular PFT monitoring for asymptomatic allo‐HSCT patients, including spirometry, lung volumes and DLCO, should be performed every 3 months for the first year and every 6 months for the second year, followed by yearly monitoring until 5 years, as clinically indicated",
+   "grade": "Level of evidence: 2A"
+  },
+  {
+   "text": "At the time of diagnosis of extra‐pulmonary cGVHD, a complete set of PFTs should be performed",
+   "grade": "Level of evidence: 2A"
+  },
+  {
+   "text": "For patients newly diagnosed with extra‐pulmonary cGVHD, PFTs should be performed every 3 months for the first year and then every 6 months for 1 year, followed by at least yearly as clinically indicated",
+   "grade": "Level of evidence: 2A"
+  },
+  {
+   "text": "Serial PFT or spirometry at short intervals is suggested for patients with respiratory viral infection and concomitant FEV1 decline or asymptomatic decline in FEV1",
+   "grade": "Level of evidence: 2A"
+  },
+  {
+   "text": "The committee recommends PFT or spirometry at short intervals for patients with respiratory viral infection, especially those exhibiting a concomitant decline in FEV1 or experiencing asymptomatic decreases in FEV1."
+  },
+  {
+   "text": "Pulmonary infection should be evaluated when treating patients with BOS",
+   "grade": "Level of evidence: 2A"
+  },
+  {
+   "text": "Gastro‐oesophageal reflux disease (GERD) should be evaluated in patients with BOS",
+   "grade": "Level of evidence: 2B"
+  },
+  {
+   "text": "Special consideration (particularly minimized PEEP) for ventilator support is suggested for patients with respiratory failure",
+   "grade": "Level of evidence: 2B"
+  },
+  {
+   "text": "The fluticasone/azithromycin/montelukast (FAM) regimen should be started at the time of BOS diagnosis",
+   "grade": "Level of evidence: 2A"
+  },
+  {
+   "text": "Other systemic immunosuppressive agents that are used before BOS is diagnosed should be continued",
+   "grade": "Level of evidence: 2A"
+  },
+  {
+   "text": "PFTs should be performed 4 weeks after treatment is initiated to guide further treatment decisions",
+   "grade": "Level of evidence: 2A"
+  },
+  {
+   "text": "If PFT further declined after treatment with FAM and systemic corticosteroids, ruxolitinib can be added",
+   "grade": "Level of evidence: 1"
+  },
+  {
+   "text": "Prolonged use of azithromycin is not suggested if BOS has resolved, due to an increased risk of underlying disease relapse",
+   "grade": "Level of evidence: 2A"
+  },
+  {
+   "text": "Lung transplantation should be considered for patients with progressive lung function decline despite pharmacological management or in cases of progression to respiratory failure",
+   "grade": "Level of evidence: 2B"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "pmid": "41744876",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12939464/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For patients with HR+/HER2− EBC where chemotherapy is clearly indicated and surgical information will not alter that decision, NAC with shared decision-making should be considered",
+   "grade": "Moderate recommendation"
+  },
+  {
+   "text": "For patients with HR+/HER2− EBC in whom the benefit of chemotherapy is uncertain, and where NAC is being considered through shared decision-making, genomic recurrence risk testing on core biopsy should be considered to help guide treatment decisions",
+   "grade": "Moderate recommendation"
+  },
+  {
+   "text": "For premenopausal patients with T1–2, biopsy-proven N+, HR+/HER2− EBC, NAC could be considered, especially in patients with high-risk features",
+   "grade": "Weak recommendation"
+  },
+  {
+   "text": "For postmenopausal patients with T1–2, biopsy-proven N1, HR+/HER2− EBC, upfront surgery is the standard of care [Strong recommendation]. If neoadjuvant therapy is being considered, genomic recurrence risk testing should be used to aid decision-making [Moderate recommendation]."
+  },
+  {
+   "text": "For patients with cN+, HR+/HER2− EBC, where chemotherapy is indicated, an anthracycline–taxane-based regimen is recommended in the neoadjuvant setting OR a taxane-based regimen +/− anthracycline is recommended in the adjuvant setting based on clinical risk, comorbidities, and shared decision-making",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "For patients with cN+, HR+/HER2− EBC with cardiac or other contraindications to anthracyclines, concerns about long-term toxicity, and/or who decline anthracycline use after shared decision-making, a non-anthracycline-based regimen (e.g., docetaxel + cyclophosphamide) is the standard of care",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Routine use of neoadjuvant CDK4/6i + ET with curative intent is not recommended",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "For patients with HR+/HER2− EBC and 1–2 positive sentinel nodes, performing further node dissection (e.g., ALND) to determine adjuvant systemic therapy is not recommended",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "For patients with HR+/HER2− EBC and ≥3 positive sentinel nodes, MDT discussion (where available) regarding locoregional management is recommended",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "For patients with ≥T1b, N0, HR+/HER2− EBC who are eligible for chemotherapy, and who have other intermediate- or high-risk features, genomic recurrence risk testing should be considered alongside shared decision-making, to determine the benefit of adjuvant chemotherapy",
+   "grade": "Moderate recommendation"
+  },
+  {
+   "text": "For patients with cN+, HR+/HER2− EBC where chemotherapy is indicated and is being prescribed in the adjuvant setting, a taxane-based regimen +/− anthracycline is recommended based on clinical risk, comorbidities, and shared decision-making",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "For patients with HR+/HER2− EBC who have been on ET + CDK4/6i for at least 6 months and are stable, clinical and laboratory monitoring can be done less frequently than monthly",
+   "grade": "Moderate recommendation"
+  },
+  {
+   "text": "For patients with HR+/HER2− EBC and a germline BRCA1/2 pathogenic variant at high risk of recurrence *, the standard of care is olaparib for 1 year [Strong recommendation], followed by consideration for a CDK4/6i [Expert opinion]."
+  }
+ ]
+}

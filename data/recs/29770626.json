@@ -1,0 +1,107 @@
+{
+ "pmid": "29770626",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5981107/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Risk of ovarian malignancy algorithm (ROMA), the combination of human epididymis protein 4 (HE4) and CA125 values, was reported to be more sensitive and specific than CA125 alone for diagnosis of ovarian cancer, for which the level of evidence, however, is low and can be used under the clinician's discretion (strength of recommendation and level of evidence 2D, evidence Table 5 in Supplementary)."
+  },
+  {
+   "text": "However, minimally invasive surgery (MIS) such as laparoscopic operation can be selectively considered for newly diagnosed cases confined to ovary and pelvic cavity only when experienced gynecologic oncologists are available",
+   "grade": "strength of recommendation and level of evidence 2D"
+  },
+  {
+   "text": "For selected patients desiring to maintain fertility, unilateral salpingo-oophorectomy preserving the uterus and contralateral ovary may be considered for unilateral stage I tumors (stage IA and IC, but not stage IB) (strength of recommendation and level of evidence 2D, evidence Table 7 in Supplementary)."
+  },
+  {
+   "text": "PLND and/or PALND may be selectively performed for those patients with EOC apparently confined to an ovary under the physician's discretion despite the lack of evidence for survival improvement (strength of recommendation and level of evidence 2B, evidence Table 1 in Supplementary)."
+  },
+  {
+   "text": "However, NAC followed by interval debulking surgery may be considered for patients with extensive stage IIIC to IV disease who are not likely for optimal cytoreduction by upfront primary surgery (strength of recommendation and level of evidence 2A, evidence Table 2 in Supplementary)."
+  },
+  {
+   "text": "IP chemotherapy regimen is recommended for patients with stage III–IV cancer with optimally debulked (<1 cm residual) disease",
+   "grade": "strength of recommendation and level of evidence 2A"
+  },
+  {
+   "text": "However, weekly regimen can be considered depending on clinical judgment of gynecologic oncologist because this regimen might improve survival (strength of recommendation and level of evidence 2B, evidence Table 3 in Supplementary)."
+  },
+  {
+   "text": "The results of this trial suggested that patients receiving 12 months of therapy sustained a PFS advantage (28 vs. 21 months)",
+   "grade": "strength of recommendation and level of evidence 2C"
+  },
+  {
+   "text": "In addition, use of 12–22 cycles of maintenance bevacizumab has been shown to modestly increase PFS when administered following initial chemotherapy with paclitaxel/carboplatin/bevacizumab (strength of recommendation and level of evidence 2A, evidence Table 4 in Supplementary)."
+  },
+  {
+   "text": "Second-look operation can be selectively considered for the patients who were thought to achieve maximal debulking to resection of all visible disease, because there is no evidence that second-look operation lead to survival advantage",
+   "grade": "strength of recommendation and level of evidence E"
+  },
+  {
+   "text": "After biochemical relapse, recommended options include enrollment in a clinical trial, delaying treatment (i.e., observation) until clinical symptoms arise (strength of recommendation and level of evidence 2D), or immediate treatment (strength of recommendation and level of evidence 2D)."
+  },
+  {
+   "text": "Based on a recent phase 3 randomized trial (SOLO2/ENGOT-Ov21), ovarian cancer sub-committee members of the Guidelines Revision Committee of KSGO decided to level up the recommendation for KQ8 from 1D to 2A: single-agent olaparib tablets for maintenance therapy can be considered if platinum-sensitive disease with partial or complete response following 2 or more lines of platinum-based therapy (strength of recommendation and level of evidence 2A, evidence Table 8 in Supplementary)."
+  },
+  {
+   "text": "For another 2018 update on olaparib, ovarian cancer sub-committee members added a footnote that olaparib single therapy can be considered for patients with deleterious germline BRCA-mutated advanced ovarian cancer (platinum-sensitive or resistant) who have been treated with ≥3 lines of chemotherapy",
+   "grade": "strength of recommendation and level of evidence 2D"
+  },
+  {
+   "text": "4) Secondary cytoreductive surgery can be considered for patients who recur after a long disease-free interval ≥6 months and lesions are localized and small",
+   "grade": "strength of recommendation and level of evidence 2D, version 2.0"
+  },
+  {
+   "text": "5) Patients who cannot tolerate or fail to chemotherapy can be considered for tamoxifen and other hormonally active agents, including letrozole, anastrozole, leuprolide acetate, or megestrol acetate (level of evidence D), localized radiation therapy (RT) can also provide effective palliation (evidence level E)."
+  },
+  {
+   "text": "For patients with invasive implants after surgery, observation or adjuvant chemotherapy with the same regimens used for EOC can be considered",
+   "grade": "strength of recommendation and level of evidence 2C"
+  },
+  {
+   "text": "Workup for diagnosis of malignant germ cell tumor basic test, CA125, inhibin, β-hCG, α-FP, LDH, ultrasound, CT, MRI, and/or PET, and, if necessary, pulmonary function test can be performed",
+   "grade": "strength of recommendation and level of evidence 1C"
+  },
+  {
+   "text": "If patients have had incomplete surgical staging, observation with monitoring or complete surgical staging operation can be considered depending on the type of tumor, the results of imaging and tumor marker testing, the age of the patient, and whether the patient desires fertility preservation",
+   "grade": "strength of recommendation and level of evidence 2C"
+  },
+  {
+   "text": "For patients with high-risk stage I tumors (tumor rupture, stage IC, poorly differentiated tumor, and tumor size >10–15 cm), postoperative recommendations include observation or consideration of platinum-based chemotherapy",
+   "grade": "strength of recommendation and level of evidence 2C"
+  },
+  {
+   "text": "For patients with stage II–IV tumors, recommended options include RT for limited disease or platinum-based chemotherapy (BEP or paclitaxel/carboplatin regimens are preferred)",
+   "grade": "strength of recommendation and level of evidence 2C"
+  },
+  {
+   "text": "D, very low) and 2 strengths of recommendation",
+   "grade": "1, strong; 2, weak"
+  },
+  {
+   "text": "Systemic PLND and/or PALND may be selectively performed for those patients with EOC apparently confined to an ovary under the physician's discretion despite the lack of evidence for survival improvement compared with selective or omitting PLND and/or PALND",
+   "grade": "2B"
+  },
+  {
+   "text": "NAC followed by interval debulking surgery may be considered for patients with extensive stage IIIC–IV EOC who are not likely for optimal cytoreduction by upfront primary surgery based on that overall survival was comparable between these patients",
+   "grade": "2A"
+  },
+  {
+   "text": "Bevacizumab maintenance following initial chemotherapy with paclitaxel/carboplatin/bevacizumab in patients with EOC can be recommended based on this regimen has been shown to modestly increase PFS",
+   "grade": "2A"
+  },
+  {
+   "text": "ROMA can be used for differential diagnosis of adnexal tumors under the clinician's discretion based on the results that ROMA might be more sensitive and specific than CA125 alone",
+   "grade": "2D"
+  },
+  {
+   "text": "For young patients who desire to maintain their fertility, a unilateral salpingo-oophorectomy preserving the uterus and contralateral ovary and comprehensive surgical staging may be considered for select unilateral stage I tumors because fertility-sparing surgery does not seem to damage survival outcomes",
+   "grade": "2D"
+  },
+  {
+   "text": "Poly(ADP-ribose) polymerase (PARP) inhibitor (olaparib tablets) for maintenance therapy can be considered for patients with BRCA-associated EOC, particularly for platinum-sensitive recurrent EOC patients with germline BRCA mutation, because PARP inhibitor maintenance therapy can prolong PFS (1D) (for 2018 update, 2A)."
+  }
+ ]
+}

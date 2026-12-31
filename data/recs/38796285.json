@@ -1,0 +1,100 @@
+{
+ "pmid": "38796285",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11145756/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The clinical examination must include a physical examination with the assessment of locoregional LNs, comorbid conditions and patient life expectancy",
+   "grade": "III, A"
+  },
+  {
+   "text": "Histopathological MCC confirmation should include H&E with the dedicated immunopanel",
+   "grade": "III, A"
+  },
+  {
+   "text": "The histology report after excisional biopsy should include tumour size; the involvement of other structures such as fascia, muscle, cartilage or bones; surgical margins; tumour depth; lymphovascular invasion; intratumoural lymphocyte infiltration; immunohistochemical profile; MCPyV status and mitotic rate",
+   "grade": "III, A"
+  },
+  {
+   "text": "SLNB is indicated to improve prognostic staging, e.g. to rule out occult nodal disease, but the precision of SLNB is less reliable in immunocompromised patients and in patients whose tumours are located in the head, neck or midline trunk region and with aberrant LN drainage",
+   "grade": "III, A"
+  },
+  {
+   "text": "Mandatory imaging studies comprise CT scans of the chest, abdomen, pelvis and head/neck (for head/neck primaries). If available, whole-body FDG–PET/CT is preferable over contrast-enhanced CT scan; MRI imaging of specific organs should be carried out if clinically indicated",
+   "grade": "III, A"
+  },
+  {
+   "text": "An MDT meeting comprising experts with significant MCC experience should be convened to diagnose and make decisions about therapy; the preferred option is participation in clinical trials",
+   "grade": "III, A"
+  },
+  {
+   "text": "After excisional biopsy, WLE with a margin of 1-2 cm is considered adequate; if a resection margin of 1-2 cm is not technically achievable, a narrower margin (0.5-1.0 cm) with adjuvant RT may also be acceptable",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Adjuvant RT with 50-60 Gy to the tumour bed is recommended for tumours of ≥1 cm in diameter and/or with negative prognostic features (stage ≥IB)",
+   "grade": "IV, A"
+  },
+  {
+   "text": "In patients at very low risk of locoregional recurrence (stage IA), clinical observation may be an alternative but such a decision should only be made at referral centres",
+   "grade": "V, A"
+  },
+  {
+   "text": "SLNB should be carried out during local surgical therapy of the primary tumour with special attention to drainage patterns",
+   "grade": "III, A"
+  },
+  {
+   "text": "In patients with a negative SLNB, observation is an option, but in case of a risk of false negativity of SLNB or when SLNB is not carried out, adjuvant RT to the primary site and nodal basin may be considered. This decision must only be made at referral centres",
+   "grade": "IV, B"
+  },
+  {
+   "text": "After a positive SLNB, adjuvant RT alone or in combination with CLND is recommended after an MDT discussion",
+   "grade": "IV, B"
+  },
+  {
+   "text": "In clinically positive LNs, multiple nodal involvements or extra-nodal extension of the SLN, regional LN dissection with post-operative RT is recommended (or definitive RT in inoperable patients)",
+   "grade": "III, B"
+  },
+  {
+   "text": "Adjuvant ChT is not recommended [IV, D]; patients should be considered for clinical trials with (neo)adjuvant systemic therapy of modern immunotherapies [III, A]."
+  },
+  {
+   "text": "Patients should receive individualised multimodality treatment in referral centres for rare skin cancers with access to clinical trials",
+   "grade": "III, B"
+  },
+  {
+   "text": "In oligometastatic disease progression, surgical removal or stereotactic irradiation of operable locoregional recurrence or a single distant metastasis should be considered in fit patients, although systemic immunotherapy should be considered as the first step",
+   "grade": "V, B"
+  },
+  {
+   "text": "In cases of inoperable/disseminated disease, first-line treatment with an anti-PD-(L)1 antibody is suggested as it is more effective and safer than ChT",
+   "grade": "II, B"
+  },
+  {
+   "text": "In patients with contraindications or after failure of immunotherapy, palliative RT and/or ChT may be options, but their impact on OS is uncertain",
+   "grade": "III, B"
+  },
+  {
+   "text": "Use of geriatric scales and concomitant comorbidity assessments are important for decision making",
+   "grade": "V, A"
+  },
+  {
+   "text": "RT alone may be considered in patients not suitable for surgery",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Follow-up examinations are recommended in radically treated patients every 3-6 months for the first 3 years, and then every 6 months up to year 5. After 5 years of observation, a general physical examination is recommended every 12 months lifelong, including a complete skin check-up",
+   "grade": "IV, A"
+  },
+  {
+   "text": "The role of MCPyV oncoprotein antibody testing is uncertain, but it may be utilised in patients who are seropositive at baseline",
+   "grade": "V, A"
+  },
+  {
+   "text": "Routine cross-sectional imaging may be proposed in higher-risk patients",
+   "grade": "IV, A"
+  }
+ ]
+}

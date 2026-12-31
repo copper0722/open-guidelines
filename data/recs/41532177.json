@@ -1,0 +1,33 @@
+{
+ "pmid": "41532177",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12893837/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Patients referred for elective surgery should have a blood pressure measurement taken in a clinical setting in primary or secondary care in the past 12 months < 160/100 mmHg, or an ambulatory or home blood pressure measurement < 155/95 mmHg. Secondary care peri‐operative teams should accept these blood pressure measurements",
+   "grade": "weak recommendation based on low‐quality evidence"
+  },
+  {
+   "text": "Patients should normally take their antihypertensive therapy, including angiotensin‐converting enzyme inhibitors and angiotensin receptor blockers, on the day of surgery",
+   "grade": "moderate recommendation based on moderate‐quality evidence"
+  },
+  {
+   "text": "Excess and prolonged intra‐operative hypotension should be avoided. Intra‐operative blood pressure management should be targeted to the individual patient and surgical procedure. Intra‐operative targets that are used commonly in higher risk patients are mean arterial pressure > 70 mmHg and/or systolic blood pressure > 100 mmHg",
+   "grade": "moderate recommendation based on moderate‐quality evidence"
+  },
+  {
+   "text": "In patients at greater risk of complications of peri‐operative hypotension or hypertension, anaesthetists should, at a minimum, reduce the interval of non‐invasive blood pressure measurements and have a low threshold for continuous invasive blood pressure monitoring",
+   "grade": "weak recommendation based on moderate‐quality evidence"
+  },
+  {
+   "text": "Postoperative hypotension should be managed using standard treatments in a timely manner, targeting the patient's pre‐operative blood pressure, surgical procedure and their postoperative physiology",
+   "grade": "weak recommendation based on moderate‐quality evidence"
+  },
+  {
+   "text": "In the postoperative period, antihypertensive therapy should be reintroduced according to patients' blood pressure",
+   "grade": "weak recommendation based on moderate‐quality evidence"
+  }
+ ]
+}

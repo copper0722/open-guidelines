@@ -1,0 +1,72 @@
+{
+ "pmid": "41861044",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13278716/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend performing a chest CT scan to confirm the diagnosis of bronchiectasis if the condition is clinically suspected, along with additional differential diagnostic evaluations (consensus)"
+  },
+  {
+   "text": "We recommend diagnosing bronchiectasis based on CT imaging if at least one of the following criteria is met",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We recommend that radiological findings include information on the type of bronchiectasis (cylindrical, varicose, and/or cystic), its distribution and extent, as well as any associated changes. Standardized nomenclature is recommended, in accordance with the guidelines issued by the Fleischner Society",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We recommend using the term clinically significant bronchiectasis to clearly distinguish the condition from bronchiectasis as a purely radiological finding without associated symptoms",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We recommend that the diagnosis of clinically significant bronchiectasis be based on both clinical and radiological criteria",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We recommend diagnosing a bronchiectasis exacerbation based on clinical criteria, following appropriate differential diagnosis to rule out other conditions (Box 4) (majority agreement)"
+  },
+  {
+   "text": "We recommend that unremarkable biomarkers and/or laboratory and imaging findings in patients who meet the clinical criteria should not rule out an exacerbation or invalidate the diagnosis of an exacerbation",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We recommend replacing the term chronic colonization with chronic infection",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We recommend that an understanding of the pathophysiology of bronchiectasis be used to initiate targeted therapies as early as possible",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We recommend clarifying the etiology of bronchiectasis through a step-by-step diagnostic process, guided by the clinically suspected cause, the likelihood of specific etiologies, and the potential implications for treatment, given its prognostic and therapeutic significance",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We recommend that the terms idiopathic or post-infective bronchiectasis not be used until other potential causes or underlying diseases have been thoroughly investigated and reasonably excluded",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We therefore recommend using the term clinically significant bronchiectasis to clearly distinguish the symptomatic disease from incidental radiological findings alone."
+  },
+  {
+   "text": "The aforementioned international expert panel also recommends avoiding the use of the term eradication in the future."
+  },
+  {
+   "text": "We recommend that all patients with bronchiectasis be evaluated by a respiratory physician at the time of initial diagnosis. As part of this evaluation, the following basic diagnostic workup should be considered",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We recommend that patients with suspected CF, PCD, PID based on basic diagnostic findings be referred to a center specializing in the management of the underlying condition for further diagnostic evaluation. If no specific etiology is identified after basic diagnostics, or if severe, objectively verifiable clinical impairment, rapid disease progression, and/or significantly reduced quality of life is present despite advanced diagnostics and optimized baseline therapy, younger patients should be referred to a specialized bronchiectasis center",
+   "grade": "strong consensus"
+  },
+  {
+   "text": "We recommend that all patients with newly diagnosed bronchiectasis undergo systematic (annual) risk assessment to evaluate the likelihood of future exacerbations, hospitalization for severe exacerbations, and mortality (majority agreement)"
+  },
+  {
+   "text": "Specialized bronchiectasis centers are equipped to diagnose complex genetic etiologies or collaborate with partner institutions offering advanced diagnostic procedures – such as sweat chloride testing, nasal nitric oxide (NO) measurement, immunophenotyping, and molecular genetic analysis. These centers may also provide access to disease-specific clinical trials",
+   "grade": "strong consensus"
+  }
+ ]
+}

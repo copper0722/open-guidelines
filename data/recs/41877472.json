@@ -1,0 +1,69 @@
+{
+ "pmid": "41877472",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256267/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In patients with AR, we suggest that the choice of specific OAH over others should be based on patients' preferences on efficacy and safety and on availability and affordability.",
+   "grade": "Conditional recommendation|Very Low CoE"
+  },
+  {
+   "text": "In patients with AR, we suggest using OAH over OAH + LTRA.",
+   "grade": "Conditional recommendation|Moderate CoE"
+  },
+  {
+   "text": "In patients with AR, we suggest against using OcAH over OAH, except for very fast relief of ocular symptoms",
+   "grade": "Conditional recommendation|Very Low CoE"
+  },
+  {
+   "text": "In patients with AR, we suggest using OcAH over mast cell stabilisers",
+   "grade": "Conditional recommendation|Very Low CoE"
+  },
+  {
+   "text": "In patients with AR, we recommend using OAH over LTRA.",
+   "grade": "Strong recommendation|Moderate CoE"
+  },
+  {
+   "text": "In patients with AR, we recommend using INCS over OAH.",
+   "grade": "Strong recommendation|Moderate CoE"
+  },
+  {
+   "text": "In patients with AR under no treatment, we suggest against using LTRA.",
+   "grade": "Conditional recommendation|Moderate CoE"
+  },
+  {
+   "text": "In patients with seasonal AR, we suggest against using OcAH over no treatment, except for few days (7 or less) or as‐needed for very fast symptom relief",
+   "grade": "Conditional recommendation|Low CoE"
+  },
+  {
+   "text": "In patients with perennial AR, we suggest using OcAH over no treatment",
+   "grade": "Conditional recommendation|Very Low CoE"
+  },
+  {
+   "text": "In patients with AR, we recommend using OAH over no treatment.",
+   "grade": "Strong recommendation|Moderate CoE"
+  },
+  {
+   "text": "In patients with AR, we recommend using second‐generation OAH over first‐generation OAH.",
+   "grade": "Strong recommendation|Very low CoE"
+  },
+  {
+   "text": "In patients with AR, we suggest either using INAH or OAH",
+   "grade": "Conditional recommendation|Moderate CoE"
+  },
+  {
+   "text": "In patients with AR and moderate to severe nasal and/or ocular symptoms that are not controlled with other treatments, we suggest a short course of oral corticosteroids",
+   "grade": "conditional recommendation|very low‐quality evidence"
+  },
+  {
+   "text": "In patients with AR, we suggest that clinicians do not administer and patients do not use oral decongestants regularly",
+   "grade": "conditional recommendation|low‐quality evidence"
+  },
+  {
+   "text": "In patients with AR, we suggest clinicians do not administer and patients do not use regularly a combination of oral H1‐antihistamine and an oral decongestant compared with oral H1‐antihistamine alone",
+   "grade": "conditional recommendation|moderate‐quality evidence"
+  }
+ ]
+}

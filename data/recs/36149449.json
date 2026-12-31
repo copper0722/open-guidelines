@@ -1,0 +1,111 @@
+{
+ "pmid": "36149449",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9641795/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "R 1.1 - We recommend that a controlled endocrinopathy is not a contraindication for initiation and/or continuation of ICI therapy (++00)."
+  },
+  {
+   "text": "R.1.2 - We suggest a discussion between oncology and endocrinology with regard to the possible interruption of ICI in the case of severe thyroid eye disease or hypophysitis with compression of the optic chiasm or the optic nerve; for other endocrine abnormalities, there is no need to interrupt or stop ICI treatment (++00)."
+  },
+  {
+   "text": "R.1.4 - We recommend that patients with ICI-induced endocrine dysfunctions are provided with adequate education and training on effectively managing their conditions including provision of appropriate verbal and written instruction on how to adjust their medications during periods of illness."
+  },
+  {
+   "text": "R 2.1 - We recommend the use of high-dose glucocorticoids in case of an acutely unwell patient ICI-treated with suspected adrenal crisis, more specifically 100 mg hydrocortisone intravenously or intramuscularly followed by 50 mg every 6 h and fluid resuscitation (good clinical practice)."
+  },
+  {
+   "text": "R 2.2 - We recommend against the use of high-dose glucocorticoids for treatment of hypophysitis, with exception of optic chiasm compression or other severe compressive symptoms. (++00)"
+  },
+  {
+   "text": "We recommend to reserve high-dose glucocorticoids for the rare cases with compromised vision (large volume hypophysitis) and severe untreatable headache (case reports, also from non-ICI-treated patients)."
+  },
+  {
+   "text": "R 2.3 - We recommend standard glucocorticoid replacement therapy for patients with hypophysitis and confirmed ACTH deficiency."
+  },
+  {
+   "text": "R 2.4 - We recommend against stopping high-dose glucocorticoid replacement abruptly without formal assessment of pituitary–adrenal function, even if ICI treatment was stopped (good clinical practice)."
+  },
+  {
+   "text": "R 2.5 - We recommend thyroid hormone replacement therapy in patients with hypophysitis who have decreased or low-normal fT4 (good clinical practice)."
+  },
+  {
+   "text": "R 2.6 - We suggest considering tapering and stopping levothyroxine periodically in patients with low-dose replacement to assess whether thyroid function has recovered (+000)."
+  },
+  {
+   "text": "R 2.7 - We suggest not to directly correct gonadal dysfunction in the setting of a poor oncologic prognosis (good clinical practice)."
+  },
+  {
+   "text": "R 2.8 - We suggest replacing gonadal hormones, with testosterone in men and estrogen and progestagen in women of reproductive age, in the setting of hypophysitis with persistent and confirmed hypogonadotropic hypogonadism (good clinical practice)."
+  },
+  {
+   "text": "R 2.9 - We recommend against treating GH deficiency in patients with hypophysitis in the presence of an active malignancy."
+  },
+  {
+   "text": "R 2.10 - We recommend that desmopressin is given to patients with hypophysitis and confirmed DI (good clinical practice)."
+  },
+  {
+   "text": "R 2.11 - We recommend that patients with pituitary hormone deficiencies, more particularly ACTH and vasopressin deficiencies, are provided with appropriate and regular training on managing their glucocorticoid and/or desmopressin treatment during period of illness (‘Sick Day Rules’) (good clinical practice)."
+  },
+  {
+   "text": "R 3.1 - We recommend against the use of high-dose glucocorticoids for the treatment of thyroiditis; except in severe thyrotoxicosis and severe thyroid eye disease (+000)."
+  },
+  {
+   "text": "R 3.2 - We suggest that cases of clinically and biochemically mild thyrotoxicosis or hypothyroidism can be monitored without treatment (good clinical practice)."
+  },
+  {
+   "text": "R 3.3 - We recommend using beta-blockers in symptomatic thyrotoxicosis (good clinical practice)."
+  },
+  {
+   "text": "R 3.4 - We suggest replacement with levothyroxine in primary hypothyroidism in cases with fT4 below the lower reference limit and TSH > 10 mIU/L. (++00)"
+  },
+  {
+   "text": "R 3.5 - We recommend against routine replacement with levothyroxine of ICI-treated patients with a TSH between 4–10 mIU/L and a normal fT4 (+000)."
+  },
+  {
+   "text": "R 4.1 - We recommend that patients presenting with DKA should be managed with i.v. insulin and fluid resuscitation according to current guidelines (good clinical practice)."
+  },
+  {
+   "text": "R 4.2 - We recommend against the use of high-dose glucocorticoids for treatment of ICI-induced DM (+000)."
+  },
+  {
+   "text": "R 4.3 - We recommend treating ICI-induced persistent DM due to islet destruction with s.c. insulin (++00)."
+  },
+  {
+   "text": "R 4.5 - We recommend that patients with DM are provided with appropriate and regular training on managing their condition and treatment, including diet and physical activity (Good clinical practice)."
+  },
+  {
+   "text": "R 5.1 - We recommend against the use of high-dose glucocorticoids for treatment of primary adrenal insufficiency (+000)."
+  },
+  {
+   "text": "R 5.2 - We recommend standard glucocorticoid replacement therapy for patients with proven primary adrenal insufficiency (good clinical practice)."
+  },
+  {
+   "text": "We recommend hydrocortisone at a dose of 15–25 mg or cortisone acetate 20–30 mg divided into two or three daily doses."
+  },
+  {
+   "text": "R 5.3 - We recommend standard mineralocorticoid replacement for patients with proven primary adrenal insufficiency (good clinical practice)."
+  },
+  {
+   "text": "R 5.4 - We recommend against stopping glucocorticoid and/or mineralocorticoid replacement abruptly without formally checking adrenal function, even if the ICI was stopped (good clinical practice)."
+  },
+  {
+   "text": "We recommend the standard 250 µg synacthen test and test of aldosterone and renin levels."
+  },
+  {
+   "text": "R 5.5 - We recommend that patients with primary adrenal insufficiency are provided with appropriate and regular training on managing their glucocorticoid treatment during period of illness (‘Sick Day Rules’) (good clinical practice)."
+  },
+  {
+   "text": "R 6.1 - We recommend against the use of high-dose glucocorticoids for treatment of hypoparathyroidism in patients under ICI treatment; we recommend to give the same treatment as used in hypoparathyroidism due to other causes (++00)."
+  },
+  {
+   "text": "R 6.2 - We recommend against the use of recombinant PTH for hypoparathyroidism."
+  },
+  {
+   "text": "R 7.1 - We recommend that physicians and patients are made aware of the fact that endocrinopathies cluster and screening for other endocrinopathies should be performed with low threshold, even in cases of mild clinical suspicion (good clinical practice)."
+  }
+ ]
+}

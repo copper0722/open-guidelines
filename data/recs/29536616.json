@@ -1,0 +1,53 @@
+{
+ "pmid": "29536616",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In MDD, CBT, interpersonal psychotherapy (IPT) and behavioural activation have been explored in multiple RCTs and in general display similar efficacies.92 Based on this and the findings of the study by Miklowitz and colleagues in acute bipolar depression,84 CBT is still recommended as an adjunctive second‐line treatment for acute bipolar depression",
+   "grade": "level 2"
+  },
+  {
+   "text": "Overall, FFT is recommended as adjunctive second‐line treatment for acute depression (level 2) and for maintenance (level 2)."
+  },
+  {
+   "text": "We suggest that the treating clinician make a decision as to whether to treat a given patient with monotherapy or combination therapy."
+  },
+  {
+   "text": "We also suggest that clinicians evaluate the efficacy and tolerability at the end of weeks 1 and 2 and modify treatment options accordingly."
+  },
+  {
+   "text": "We recommend that the agents listed first in the hierarchy be tried first, in the order listed, unless there are patient‐specific reasons for choosing an agent lower down in the order, such as previous history of response/ non‐response or clinical features (see Clinical features which help direct treatment choices)."
+  },
+  {
+   "text": "Aripiprazole monotherapy failed to separate from placebo in two bipolar depression trials.292 Although the pooled analysis reported separation,293 the mean difference in Montgomery–Åsberg Depression Rating Scale (MADRS) change score was only 1.12 points, which is not clinically meaningful and it is thus not recommended",
+   "grade": "level 1 negative"
+  },
+  {
+   "text": "We do not provide specific recommendations for the use of cariprazine, as there is currently only evidence for efficacy in acute manic and depressive episodes262, 392 and not yet for maintenance treatment",
+   "grade": "level 4"
+  },
+  {
+   "text": "Quetiapine is the only recommended first‐line treatment for BDII depression",
+   "grade": "level 1"
+  },
+  {
+   "text": "Positive trials of N‐acetylcysteine for cannabis use disorders among adolescents,618 smoking,619 and bipolar depression among adults 281 suggest that N‐acetylcysteine may benefit adolescents with comorbid bipolar and SUDs; however, studies examining this hypothesis have not yet been completed",
+   "grade": "level 4"
+  },
+  {
+   "text": "Lithium and/or divalproex have level 3 evidence.617, 682, 685, 686, 687 Quetiapine failed to provide any benefit in terms of mood and anxiety symptoms in a small subsample of highly comorbid patients with BD. generalized anxiety disorder (GAD) and cannabis use disorder701",
+   "grade": "level 3 negative"
+  },
+  {
+   "text": "Lithium or divalproex, either alone or in combination, were proven useful in small studies addressing cocaine use disorder682, 685, 686, 687, 707, 708",
+   "grade": "level 4"
+  },
+  {
+   "text": "Quetiapine in monotherapy or in combination with the ongoing treatment shows evidence of efficacy for cocaine, amphetamine and methamphetamine use disorder709, 710, 711",
+   "grade": "level 3"
+  }
+ ]
+}

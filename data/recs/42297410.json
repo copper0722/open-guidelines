@@ -1,0 +1,29 @@
+{
+ "pmid": "42297410",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277414/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "(1) It is suggested to implement pediatric early warning systems (PEWS) to facilitate early recognition of clinical deterioration in hospitalized children",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "(2) For all rescuers (lay and healthcare providers), the two-thumb encircling hands technique is recommended for chest compressions in infants regardless of the number of rescuers",
+   "grade": "strong recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "(3) For nontraumatic out-of-hospital cardiac arrest (OHCA) in children aged 1 year or more, the use of automated external defibrillators (AEDs) by lay rescuers is suggested",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "AED use by lay rescuers is suggested for nontraumatic OHCA in children aged ≥1 year",
+   "grade": "weak recommendation, very low certainty"
+  },
+  {
+   "text": "Given these benefits, implementation of PEWS is suggested to detect clinical deterioration early in hospitalized children",
+   "grade": "weak recommendation, low certainty"
+  }
+ ]
+}

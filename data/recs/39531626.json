@@ -1,0 +1,29 @@
+{
+ "pmid": "39531626",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11812548/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest ASD intervention (creation and/or enlargement) for children with progressive PH and RV failure despite optimal therapy",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We suggest the creation of a pulmonary-to-systemic shunt in children with progressive PH and suprasystemic RV pressure despite optimal therapy",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We suggest lung transplantation in children with progressive PH and RV failure despite optimal therapy",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We suggest lung transplantation in children with progressive PH and RV failure despite optimal therapy who are on ECMO support without reversible cause",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We suggest against pulmonary-to-systemic shunt creation for children with progressive PH and suprasystemic RV pressure despite optimal therapy who are on ECMO support without reversible cause",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  }
+ ]
+}

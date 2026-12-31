@@ -1,0 +1,113 @@
+{
+ "pmid": "41083371",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "I-1-5 Due to the high frequency of hereditary diseases, it is necessary to treat the patient and blood relatives with caution, considering potential diseases",
+   "grade": "2C"
+  },
+  {
+   "text": "All these tests can be done in an outpatient setting",
+   "grade": "1B"
+  },
+  {
+   "text": "MRI is preferred over CT for frequent exams or in children to avoid radiation exposure",
+   "grade": "1B"
+  },
+  {
+   "text": "A thyroid block is recommended to reduce radiation exposure to the thyroid and avoid affecting diagnostic accuracy for medullary thyroid cancer and nearby neck lesions",
+   "grade": "2C"
+  },
+  {
+   "text": "I-4-4 A normal salt diet or saline infusion is recommended before surgery to prevent orthostatic hypotension and avoid hemodynamic changes during surgery and excessive postoperative hypotension",
+   "grade": "2C"
+  },
+  {
+   "text": "I-5-3 Open surgery is recommended for large tumors or suspected invasion into surrounding organs",
+   "grade": "2C"
+  },
+  {
+   "text": "I-5-4 Consider surgical removal of the primary tumor, even in metastatic pheochromocytoma and paraganglioma (PPGL), to extend survival",
+   "grade": "2C"
+  },
+  {
+   "text": "I-5-5 Consider partial adrenalectomy in familial PCC cases with a high risk of bilateral adrenal lesions or post-contralateral adrenalectomy",
+   "grade": "2C"
+  },
+  {
+   "text": "Measuring the dopamine metabolite 3-methoxytyramine (3-MT) is recommended but is not covered by health insurance in Japan",
+   "grade": "1B"
+  },
+  {
+   "text": "Genetic testing is recommended for all cases of HNPGLs due to the tendency for multiple lesions",
+   "grade": "1C"
+  },
+  {
+   "text": "Whole-body contrast MRI, skull base contrast CT, and nuclear imaging techniques such as ¹⁸F-FDG PET/CT and ¹²³I-MIBG scintigraphy are recommended",
+   "grade": "1C"
+  },
+  {
+   "text": "I-8-5 Fine needle cytology is not recommended for pathological diagnosis due to its low accuracy",
+   "grade": "2D"
+  },
+  {
+   "text": "For multiple lesions or distant metastases, multidisciplinary approaches, including radionuclide therapy and chemotherapy, are recommended",
+   "grade": "1C"
+  },
+  {
+   "text": "CT and ¹²³I-MIBG scintigraphy should only be performed if the diagnostic benefits outweigh the disadvantages from the perspective of radiation exposure",
+   "grade": "1B"
+  },
+  {
+   "text": "I-9-3 Selective α-blockers are the first choice for systemic management and blood pressure control before delivery, but calcium antagonists (nifedipine, amlodipine) should also be combined if necessary",
+   "grade": "2C"
+  },
+  {
+   "text": "I-9-4 If tumor removal is to be performed before delivery, it is recommended to do so in the second trimester up to 24 weeks of pregnancy",
+   "grade": "2C"
+  },
+  {
+   "text": "I-10-1 Blood pressure should be measured in children with headaches, excessive sweating, palpitations, etc., and pheochromocytoma and paraganglioma (PPGL) should be investigated if hypertension is observed",
+   "grade": "1B"
+  },
+  {
+   "text": "I-12-3 All PPGL patients should be informed about the high frequency of hereditary PPGL and the significance of, as well as considerations for, genetic testing",
+   "grade": "1B"
+  },
+  {
+   "text": "I-12-4 Genetic testing is performed at the patient’s discretion after genetic counseling, and analyses should be performed at a quality-guaranteed facility",
+   "grade": "1B"
+  },
+  {
+   "text": "I-13-2 For PPGL with RET, VHL, or NF1 pathogenic variants, lesions should be searched for per each syndrome’s guidelines",
+   "grade": "1C"
+  },
+  {
+   "text": "II-2-4 In patients with positive nuclear imaging (¹²³I-MIBG scintigraphy, somatostatin receptor scintigraphy), CVD chemotherapy and radionuclide therapy should be selected based on the rate of disease progression and feasibility",
+   "grade": "2C"
+  },
+  {
+   "text": "II-3-2 ¹³¹I-MIBG therapy is indicated for PPGLs with positive ¹²³I-MIBG scintigraphy and effectively decreases excess catecholamines",
+   "grade": "1B"
+  },
+  {
+   "text": "II-3-3 ¹⁷⁷Lu-DOTATATE internal radiation therapy is indicated for PPGLs with positive somatostatin receptor scintigraphy",
+   "grade": "1B"
+  },
+  {
+   "text": "II-4-3 External beam radiation therapy may be effective for local control of pheochromocytoma (PCC) and PGL outside the head and neck",
+   "grade": "2C"
+  },
+  {
+   "text": "II-6-2 Multidisciplinary treatment should be coordinated with related medical sections such as the palliative care unit",
+   "grade": "2C"
+  },
+  {
+   "text": "II-6-3 Medications with a risk of inducing hypertensive crisis should be avoided",
+   "grade": "2C"
+  }
+ ]
+}

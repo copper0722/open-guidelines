@@ -1,0 +1,89 @@
+{
+ "pmid": "31498871",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6821450/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Total testosterone can be measured with high accuracy and reproducibility using liquid/gas chromatography and tandem mass spectrometry assays",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Reference laboratories should be “harmonized” with biological standards in coordination with the US Centers for Disease Control and Prevention",
+   "grade": "Expert Opinion"
+  },
+  {
+   "text": "Current research into testosterone physiology and clinical effects should mainly focus on measuring total testosterone as the main biomarker rather than “free” testosterone because evidence that “free” testosterone is the biologically active testosterone fraction is lacking",
+   "grade": "Expert Opinion"
+  },
+  {
+   "text": "Hypoactive sexual desire disorder/dysfunction (HSDD) and female sexual arousal disorder (FSAD) are distinct conditions that should be categorized separately when considering the impact of androgens on their clinical presentation and response to treatment",
+   "grade": "Grade B"
+  },
+  {
+   "text": "The diagnosis of HSDD in clinical practice should be based on thorough clinical assessment guided by available diagnostic criteria such as the International Society for the Study of Women’s Sexual Health or the International Classification of Diseases, 11th edition",
+   "grade": "Expert Opinion"
+  },
+  {
+   "text": "No cutoff blood level can be used for any measured circulating androgen to differentiate women with and without sexual dysfunction",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Because the majority of studies reporting on sexual function recruited women assessed as having HSDD or generalized FSD, these recommendations cannot be generalized to other subtypes of FSD or women without sexual dysfunction",
+   "grade": "Expert Opinion"
+  },
+  {
+   "text": "The recommendations of 4(a) do not apply to injectables, pellets, or formulations that result in supraphysiological blood concentrations of testosterone, or compounded preparations",
+   "grade": "Expert Opinion"
+  },
+  {
+   "text": "Oral testosterone therapy is associated with adverse lipid profiles with negative effects on high-density lipoprotein-cholesterol and low-density lipoprotein-cholesterol levels, and is not recommended",
+   "grade": "Level I, Grade A"
+  },
+  {
+   "text": "Available data suggest that short-term transdermal testosterone therapy does not impact breast cancer risk",
+   "grade": "Level I, Grade A"
+  },
+  {
+   "text": "Women with a prior diagnosis of breast cancer were excluded from the randomized trials for HSDD. Caution is recommended for testosterone use in women with hormone-sensitive breast cancer",
+   "grade": "Expert Opinion"
+  },
+  {
+   "text": "Because RCTs of testosterone therapy have excluded women at high cardiometabolic disease risk, and most have included women taking concurrent estrogen therapy, recommendation 10(a) is not generalizable to a more “at-risk” population",
+   "grade": "Expert Opinion"
+  },
+  {
+   "text": "Treatments should follow this biopsychosocial model and include pharmacologic options (hormone therapies and other pharmacologic agents), psychotherapy, or multimodal treatments that combine both",
+   "grade": "Grade B"
+  },
+  {
+   "text": "The only evidence-based indication for the use of testosterone in women is for the treatment of postmenopausal women who have been diagnosed as having HSDD after formal biopsychosocial assessment",
+   "grade": "Level I, Grade A"
+  },
+  {
+   "text": "Use of any testosterone preparation that results in supraphysiologic concentrations of testosterone, including pellets and injections, is not recommended",
+   "grade": "Expert Opinion"
+  },
+  {
+   "text": "Should a trial of testosterone therapy be given for HSDD, a baseline total testosterone concentration should be measured before commencement, with a repeat level 3–6 weeks after treatment initiation",
+   "grade": "Level IIA, Grade C"
+  },
+  {
+   "text": "Patients should be monitored for their clinical response to treatment and assessed for signs of androgen excess with a serum total testosterone level every 6 months, to screen for overuse",
+   "grade": "Expert Opinion"
+  },
+  {
+   "text": "If no benefit is experienced by 6 months, treatment should be ceased",
+   "grade": "Level IB, Grade C"
+  },
+  {
+   "text": "Systemic dehydroepiandrosterone is not associated with significant improvement in libido or sexual function in postmenopausal women with normal adrenal function and cannot be recommended for women with HSDD",
+   "grade": "Level IA, Grade A"
+  },
+  {
+   "text": "In the absence of vulvovaginal atrophy, vaginal dehydroepiandrosterone has not been tested and thus cannot be recommended for treatment of HSDD",
+   "grade": "Expert Opinion"
+  }
+ ]
+}

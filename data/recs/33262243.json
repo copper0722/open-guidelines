@@ -1,0 +1,192 @@
+{
+ "pmid": "33262243",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7804051/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Once diagnosed with ICH, patients should be admitted to a stroke unit or neurointensive care unit based on clinical criteria as appropriate immediately",
+   "grade": "Class I, Level of evidence A"
+  },
+  {
+   "text": "Baseline risk score should be part of the initial evaluation of patients with ICH, but should not be used as the exclusive judgement of prognosis",
+   "grade": "Class I, Level of evidence B"
+  },
+  {
+   "text": "Immediate brain imaging (CT or MRI) is recommended to distinguish ischaemic stroke from ICH",
+   "grade": "Class I, Level of Evidence A"
+  },
+  {
+   "text": "CTA (CT angiography) and contrast-enhanced CT may be considered to help identify patients at risk of hematoma expansion",
+   "grade": "Class IIb, Level of Evidence B"
+  },
+  {
+   "text": "Contrast-enhanced CT, CTA, CTV (CT venography), MRI, MRA (MR angiography), MRV (MR venography) can help confirm the diagnosis of suspected cerebrovascular abnormalities or brain tumours. If CT and MRI results are negative, DSA (digital subtraction angiography) may be performed",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "The causes of ICH should be identified and treated as soon as possible while dealing with the patients’ symptoms",
+   "grade": "Class I, Level of Evidence B"
+  },
+  {
+   "text": "The vital signs of patients in the stroke unit should be continuously monitored",
+   "grade": "Class I, Level of Evidence A"
+  },
+  {
+   "text": "BP should be observed closely during BP lowering therapy to avoid excessive BP variability",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "Blood glucose levels should be measured and closely monitored to avoid hyperglycaemic and hypoglycaemic",
+   "grade": "Class I, Level of Evidence B"
+  },
+  {
+   "text": "In patients with CT spot sign, rFVIIa (recombinant activated factor VIIa) treatment is not recommended",
+   "grade": "Class III, Level of Evidence A"
+  },
+  {
+   "text": "When ICH occurs after antithrombotic therapy, the drug should be discontinued immediately",
+   "grade": "Class I, Level of Evidence B"
+  },
+  {
+   "text": "Infusion of platelets is not recommended for patients with ICH who previously used antiplatelet therapy",
+   "grade": "Class III, Level of Evidence B"
+  },
+  {
+   "text": "3.2 Four-factor prothrombin complex concentrate (4-factor PCC) can be given priorly because PCC has fewer complications than FFP (fresh frozen plasma) and can correct INR (international normalized ratio) faster",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "3.3 RFVIIa is not recommended for haemostatic therapy for ICH with normal coagulation function",
+   "grade": "Class III, Level of Evidence B"
+  },
+  {
+   "text": "4.1 Activated charcoal might be considered if bleeding occurs within 2 hours of taking new oral anticoagulant drugs",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "4.2 Haemodialysis treatment might be considered by patients taking dabigatran (Class IIb, Level of Evidence C), but not by patients taking rivaroxaban and apixaban (Class III, Level of Evidence C)."
+  },
+  {
+   "text": "4.3 FEIBA (factor eight inhibitor bypassing activity), PCCs or rFVIIa might be considered for treatment according to individual conditions. FEIBA or rFVIIa for direct thrombin inhibitor (dabigatran), and PCC for factor Xa inhibitors (rivaroxaban and apixaban)",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "4.4 Idarucizumab is recommended for dabigatran reversal",
+   "grade": "Class I, Level of Evidence A"
+  },
+  {
+   "text": "For heparin-related ICH, protamine sulfate is recommended",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "For thrombolysis related ICH, treatment with cryoprecipitate of factor VII and tranexamic acid might be considered",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "CTA should be considered to evaluate the risk of hematoma expansion if possible",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "While surgically removing the hematoma, the treatment strategy may be weighed against the relative benefits and risks of saving the patient’s life and eliminating the primary cause",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "Image-guided hematoma suction with recombinant tissue plasminogen activator (rt-PA) may be effective and safe",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "Image-guided endoscopic removal of hematoma can be effective and safe",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "In units without image-guided hematoma removal technology, it is reasonable for physicians who have received professional training to consider standard minimally invasive puncture hematoma evacuation for appropriate patients with ICH",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "For simple basal ganglia haemorrhage (hematoma volume 25–40 mL), microinvasive drainage can be effective",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "For subtentorial (cerebellum or brainstem) ICH, haematoma removal should be performed as soon as possible in patients with progressive deterioration of neurological function or compression of brainstem and/or hydrocephalus (Class I, Level of Evidence B). External ventricular drainage alone as the initial treatment is not recommended for these patients (Class III, Level of Evidence C)."
+  },
+  {
+   "text": "4.1.1.1 Patients with Glasgow Coma Scale ≤8 points can be considered for intracranial pressure monitoring",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "4.1.1.2 Osmotic drugs and hyperventilation may be considered in patients with intracranial hypertension",
+   "grade": "Class IIa, Level of Evidence C"
+  },
+  {
+   "text": "4.1.2 The position of the head should be appropriately elevated (head of bed elevation to at least 30°)",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "Cardiac and renal function and electrolyte levels should be closely monitored",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "4.1.4 Usage of furosemide, glycerol fructose and/or albumin may be combined when necessary",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "4.3.1 Patients with seizures should be given antiepileptic drugs (AED)",
+   "grade": "Class I, Level of Evidence A"
+  },
+  {
+   "text": "4.3.2 The use of AED for seizure prevention is not recommended",
+   "grade": "Class III, Level of Evidence B"
+  },
+  {
+   "text": "Swallowing test is recommended before oral feeding to decrease the risk of pneumonia",
+   "grade": "Class I, Level of Evidence B"
+  },
+  {
+   "text": "Measures should be taken for patients in bed to prevent DVT",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "For patients suspected of DVT, D-dimer and Doppler ultrasonography should be performed",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "Patients should be mobilised as early as possible. Legs should be raised and intravenous infusion of the lower extremities should be avoided as much as possible, especially the limbs with disability",
+   "grade": "Class I, Level of Evidence C"
+  },
+  {
+   "text": "Patients who were diagnosed with ICH can be given intermittent pneumatic compression therapy to prevent DVT from the beginning of hospitalisation",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "For patients with symptomatic DVT or PE (pulmonary embolism), systemic anticoagulation or placement of IVC (inferior vena cave)filters can be considered (Class IIa, Level of Evidence C). When deciding which treatment to choose, the time from the first bleeding, whether the hematoma is stable, the cause of bleeding, and the patient’s general condition can be considered (Class IIa, Level of Evidence C)."
+  },
+  {
+   "text": "If necessary, anticoagulant therapy may be considered in patients with non-lobar ICH (Class IIa, Level of Evidence B). After warfarin-related spontaneous cerebral haemorrhage, resuming warfarin for long-term anticoagulant for non-valvular atrial fibrillation related ICH is not recommended (Class III, Level of Evidence B)."
+  },
+  {
+   "text": "If necessary, patients with ICH may consider antiplatelet monotherapy",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "The monotherapy of aspirin can be restored within a few days from the onset of ICH, but the best timing is not clear",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "Whether the use of statins should be restricted in patients with ICH is uncertain",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "All patients with ICH should control blood pressure",
+   "grade": "Class I, Level of Evidence A"
+  },
+  {
+   "text": "Blood pressure control measures should be started immediately after ICH onset (Class I recommendation, Level of Evidence A). It is reasonable to target BP <130/80 mm Hg for long-term blood pressure control (Class IIa, Level of Evidence B)."
+  },
+  {
+   "text": "Smoking cessation, avoiding excessive drinking and treatment of obstructive sleep apnoea might be reasonable to reduce the risk of ICH",
+   "grade": "Class IIb, Level of Evidence B"
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "pmid": "35797737",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434138/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Systematic population-based PSA screening of men for prostate cancer reduces prostate cancer mortality at the expense of overdiagnosis and overtreatment and is not recommended",
+   "grade": "I, C"
+  },
+  {
+   "text": "Early PSA testing (baseline PSA followed by risk adapted follow-up) can be offered to well-informed men >50 years of age, in men >45 years of age and a family history of prostate cancer, and black-skinned men of African origin >45 years of age, with a life expectancy >10 years",
+   "grade": "III, B"
+  },
+  {
+   "text": "Testing for prostate cancer in asymptomatic men should not be done in men with a life expectancy of <10 years",
+   "grade": "I, E"
+  },
+  {
+   "text": "mpMRI should be performed before prostate biopsy",
+   "grade": "I, B"
+  },
+  {
+   "text": "mpMRI should be used to confirm the indication for a biopsy in men with elevated PSA, where available",
+   "grade": "I, A"
+  },
+  {
+   "text": "Transperineal ultrasound-guided biopsies are recommended, over transrectal biopsies due to lower infection rates.",
+   "grade": "III, B"
+  },
+  {
+   "text": "Each biopsy should be reported individually and evaluated using the ISUP consensus recommendations",
+   "grade": "II, B"
+  },
+  {
+   "text": "Localised disease should be classified as low-, intermediate- or high-risk as a guide to prognosis and therapy",
+   "grade": "III, A"
+  },
+  {
+   "text": "Patients with intermediate-risk disease should be staged for metastases using MRI or CT of the abdomen and pelvis and bone scans",
+   "grade": "III, B"
+  },
+  {
+   "text": "Patients with high-risk disease should be staged for metastases using CT (of the chest, abdomen and pelvis) and bone scans",
+   "grade": "III, B"
+  },
+  {
+   "text": "Active surveillance is recommended for patients with low-risk disease",
+   "grade": "II, A"
+  },
+  {
+   "text": "RP or RT (external beam or brachytherapy) is recommended for patients with intermediate-risk disease",
+   "grade": "I, B"
+  },
+  {
+   "text": "Primary ADT alone is not recommended as standard initial treatment for non-metastatic disease",
+   "grade": "I, D"
+  },
+  {
+   "text": "External beam RT plus ADT is recommended for patients with high-risk or locally advanced prostate cancer",
+   "grade": "I, B"
+  },
+  {
+   "text": "External beam RT plus ADT plus AAP (24 months) is recommended for patients with high-risk or locally advanced prostate cancer, as defined by the STAMPEDE trial criteria",
+   "grade": "I, B"
+  },
+  {
+   "text": "Patients receiving radical RT for intermediate-risk disease should be offered a short course of ADT for 4-6 months",
+   "grade": "I, A"
+  },
+  {
+   "text": "Patients receiving radical RT for high-risk disease should have a long course of ADT (18-36 months)",
+   "grade": "I, A"
+  },
+  {
+   "text": "Patients receiving radical RT for high-risk disease who fit the STAMPEDE trial criteria should have a long course of ADT (18-36 months) plus AAP (24 months)",
+   "grade": "I, A"
+  },
+  {
+   "text": "Neoadjuvant docetaxel chemotherapy only impacts relapse-free survival and should be limited as a potential option for fit patients with high-risk disease, based on shared decision making",
+   "grade": "I, C"
+  },
+  {
+   "text": "Following RP, patients should have their serum PSA level monitored, with salvage RT recommended in the event of PSA failure",
+   "grade": "III, B"
+  },
+  {
+   "text": "Salvage RT should start early (e.g. PSA <0.5 ng/ml)",
+   "grade": "III, B"
+  },
+  {
+   "text": "Adjuvant post-operative RT after RP is not routinely recommended. Selected patients with positive surgical margins or extracapsular extension after RP may be offered adjuvant RT",
+   "grade": "I, B"
+  },
+  {
+   "text": "Concomitant ADT for 6 months or bicalutamide 150 mg daily for 2 years should be offered to men having salvage RT",
+   "grade": "I, B"
+  },
+  {
+   "text": "Patients having salvage RT to the prostate bed may be offered pelvic nodal RT",
+   "grade": "I, C"
+  },
+  {
+   "text": "For patients with a local recurrence following RP and no distant metastases, the pros and cons of local salvage therapy should be discussed, taking into account life expectancy and the long natural history of isolated local recurrences",
+   "grade": "III, C"
+  },
+  {
+   "text": "Patients with biochemical relapse after radical RT who may be candidates for local salvage or metastasis-directed treatment should undergo imaging with next generation imaging tools such as ⁶⁸Ga-PSMA-PET–CT or whole-body MRI",
+   "grade": "III, B"
+  },
+  {
+   "text": "Early ADT is not routinely recommended for men with biochemical relapse unless they have a rapid PSA doubling time, symptomatic local disease or proven metastases",
+   "grade": "II, D"
+  },
+  {
+   "text": "Patients starting ADT for biochemical relapse, in the absence of metastatic disease, should be offered intermittent rather than continuous treatment",
+   "grade": "I, B"
+  },
+  {
+   "text": "ADT plus docetaxel and AAP is recommended as first-line treatment for fit patients with mHNPC, especially in those with de novo multiple bone metastases (>3) or visceral metastases [I, B]. In other patients with mHNPC, ADT plus AAP [ESMO-MCBS v1.1 score 4] or apalutamide [ESMO-MCBS v1.1 score 4 or 3] or docetaxel [ESMO-MCBS v1.1 score 4] or enzalutamide [ESMO-MCBS v1.1 score 4] is recommended as first-line treatment for mHNPC [I, A]."
+  },
+  {
+   "text": "In patients with mHNPC, ADT alone should be used only in vulnerable patients who cannot tolerate treatment intensification",
+   "grade": "III, C"
+  },
+  {
+   "text": "ADT plus radiation to the primary is recommended for patients with low volume mHNPC",
+   "grade": "I, A"
+  },
+  {
+   "text": "ADT alone is recommended as first-line systemic treatment for mHNPC in patients who are unfit for abiraterone, apalutamide, enzalutamide and docetaxel",
+   "grade": "III, A"
+  },
+  {
+   "text": "Apalutamide [ESMO-MCBS v1.1 score 3], darolutamide [ESMO-MCBS v1.1 score 3] or enzalutamide [ESMO-MCBS v1.1 score 3] should be considered as options for patients with M0 CRPC and a high risk of disease progression",
+   "grade": "I, B"
+  },
+  {
+   "text": "Abiraterone (AAP) or enzalutamide [ESMO-MCBS v1.1 score 4] are recommended for asymptomatic/mildly symptomatic patients with chemotherapy-naïve mCRPC",
+   "grade": "I, A"
+  },
+  {
+   "text": "Docetaxel [ESMO-MCBS v1.1 score 4] is recommended for patients with mCRPC",
+   "grade": "I, A"
+  },
+  {
+   "text": "In patients with mCRPC in the post-docetaxel setting, abiraterone (AAP) [ESMO-MCBS v1.1 score 4], enzalutamide [ESMO-MCBS v1.1 score 4] and cabazitaxel [ESMO-MCBS v1.1 score 2] are recommended options",
+   "grade": "I, A"
+  },
+  {
+   "text": "In patients with bone metastases from CRPC at risk for clinically significant SREs, a bisphosphonate or denosumab are recommended (see section on palliative care)",
+   "grade": "I, B"
+  },
+  {
+   "text": "Radium-223 [ESMO-MCBS v1.1 score 4] is recommended for patients with bone-predominant, symptomatic mCRPC without visceral metastases, if available",
+   "grade": "I, B"
+  },
+  {
+   "text": "Radium-223 is not recommended in combination with AAP",
+   "grade": "I, E"
+  },
+  {
+   "text": "In patients with mCRPC who have received a novel androgen receptor pathway inhibitor (abiraterone, apalutamide, darolutamide or enzalutamide) and docetaxel, treatment with cabazitaxel or Lu-PSMA [ESMO-MCBS v1.1 score 4, approved by FDA on 22 March 2022] should be used if available and if the patient is fit to receive these treatments",
+   "grade": "I, A"
+  },
+  {
+   "text": "Tissue-based molecular assays may be used in conjunction with all clinico-pathological factors for treatment decision making in localised prostate cancer",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Germline testing for BRCA2 and other DDR genes associated with cancer predisposition syndromes is recommended in patients with a family history of cancer and should be considered in all patients with metastatic prostate cancer",
+   "grade": "III, B"
+  },
+  {
+   "text": "Consider tumour testing for homologous recombination genes and mismatch repair defects (or microsatellite instability) in patients with mCRPC",
+   "grade": "II, B"
+  },
+  {
+   "text": "Patients with pathogenic mutations in cancer-risk genes identified through tumour testing should be referred for germline testing and genetic counselling",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Olaparib [ESMO-MCBS v1.1 score 3] can be considered after novel hormonal agents for patients with mCRPC with alterations in BRCA1 or BRCA2",
+   "grade": "I, B"
+  },
+  {
+   "text": "A single fraction of external beam RT is recommended for palliation of painful, uncomplicated bone metastasis",
+   "grade": "I, A"
+  },
+  {
+   "text": "In patients with bone metastases from CRPC at risk for clinically significant SREs, a bisphosphonate or denosumab are recommended",
+   "grade": "I, B"
+  },
+  {
+   "text": "MRI of the spine to detect subclinical/asymptomatic cord compression may be considered in patients with CRPC with vertebral metastases",
+   "grade": "III, C"
+  },
+  {
+   "text": "Urgent MRI of the spine to detect cord compression is very strongly recommended in patients with CRPC with vertebral metastases and neurological symptoms",
+   "grade": "III, A"
+  },
+  {
+   "text": "Lifestyle measures to maintain bone health are recommended for patients on ADT: weight bearing exercise, stopping smoking, ≤2 units alcohol daily, adequate calcium intake and vitamin D status (reach and maintain reference vitamin D levels)",
+   "grade": "IV, B"
+  },
+  {
+   "text": "EITHER be offered a bone health agent (oral bisphosphonate, or zoledronic acid every 12 months or denosumab every 6 months)",
+   "grade": "I, B"
+  },
+  {
+   "text": "Transperineal ultrasound (US)-guided biopsies are recommended, over transrectal biopsies due to lower infection rates",
+   "grade": "III, B; consensus = 100%"
+  },
+  {
+   "text": "Each biopsy should be reported individually and evaluated using the International Society of Urological Pathology (ISUP) consensus recommendations",
+   "grade": "II, B"
+  },
+  {
+   "text": "Patients with intermediate-risk disease should be staged for metastases using MRI or CT (computed tomography) of the abdomen and pelvis and bone scans",
+   "grade": "III, B"
+  },
+  {
+   "text": "Neoadjuvant docetaxel chemotherapy only impacts RFS and should be limited as a potential option for fit patients with high-risk disease, based on shared decision making",
+   "grade": "I, C; consensus = 100%"
+  },
+  {
+   "text": "Following RP, patients should have their serum PSA level monitored, with SRT recommended in the event of PSA failure",
+   "grade": "III, B"
+  },
+  {
+   "text": "Patients having SRT to the prostate bed may be offered pelvic nodal RT",
+   "grade": "I, C"
+  },
+  {
+   "text": "ADT plus docetaxel and AAP is recommended as first-line treatment for fit patients with mHNPC, especially in those with de novo multiple bone metastases (>3) or visceral metastases[I, B; consensus = 100%]. In other patients with mHNPC, ADT plus AAP [ESMO-MCBS v1.1 score: 4] or apalutamide [ESMO-MCBS v1.1 score: 4] or docetaxel [ESMO-MCBS v1.1 score: 4] or enzalutamide [ESMO-MCBS v1.1 score: 4 or 3] is recommended as first-line treatment for mHNPC [I, A; consensus = 100%]."
+  },
+  {
+   "text": "In patients with mCRPC who have received a novel androgen receptor pathway inhibitor (abiraterone, apalutamide, darolutamide or enzalutamide) and docetaxel, treatment with cabazitaxelor Lu-PSMA[ESMO-MCBS v1.1 score 4, approved by the Food and Drug Administration on 22 March 2022] should be used if available and if the patient is fit to receive these treatments",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "Consider tumour testing for homologous recombination genes and mismatch repair defects (or microsatellite instability [MSI]) in patients with mCRPC",
+   "grade": "II, B"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "pmid": "34677620",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8532090/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest use of high-ratio transfusion strategies (at least one unit plasma per two units of packed red blood cells) vs. low-ratio transfusion strategies in critically ill patients with massive bleeding due to trauma",
+   "grade": "Conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "We make no recommendation regarding the use of fixed high-ratio transfusion strategies in critically ill patients with non-traumatic massive bleeding",
+   "grade": "No recommendation, very low certainty evidence"
+  },
+  {
+   "text": "We make no recommendation regarding the use of cryopreserved or cold-stored platelets in bleeding patients with massive or non-massive hemorrhage",
+   "grade": "No recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We make no recommendation for the use of PCC versus plasma alone in massively bleeding patients due to very low certainty of evidence from observational studies only",
+   "grade": "No recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We make no recommendation regarding the use of early empiric fibrinogen replacement in critically ill patients with massive hemorrhage due to trauma",
+   "grade": "No recommendation, low certainty evidence"
+  },
+  {
+   "text": "We suggest for either for viscoelastic or conventional coagulation assays to guide transfusions in massively bleeding trauma critically ill patients",
+   "grade": "Conditional recommendation, low quality of evidence"
+  },
+  {
+   "text": "In patients with non-massive bleeding after vascular surgery, we suggest restrictive (7.5–8 g/ d/L) red blood cell transfusion threshold",
+   "grade": "Conditional recommendation, low certainty"
+  },
+  {
+   "text": "We make no recommendation for the use of a restrictive vs a liberal platelet transfusion threshold in non-massively bleeding patients with thrombocytopenia",
+   "grade": "No recommendation, very low certainty evidence"
+  },
+  {
+   "text": "We suggest the empiric use of fibrinogen concentrate in critically ill patients with non-massive bleeding after cardiac surgery, using either fixed dose (2–4 g) or titrated to FIBTEM clot firmness, to maintain a fibrinogen level over 1.5 g/dL necessary for clot formation and platelet aggregation, after giving the empiric fibrinogen dose if available",
+   "grade": "Conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "We make no recommendation regarding the empiric use of fibrinogen concentrate in other critically ill patients with non-massive bleeding",
+   "grade": "No recommendation, low certainty of evidence"
+  },
+  {
+   "text": "We make no recommendation for a restrictive plasma versus a liberal plasma transfusion strategy for non-massively bleeding patients with or without coagulopathy",
+   "grade": "No recommendation, low certainty evidence"
+  },
+  {
+   "text": "We suggest either viscoelastic testing or conventional coagulation testing to guide transfusions in massive and non-massively bleeding cirrhotic patients, liver transplant patients or critically ill trauma patients",
+   "grade": "Conditional recommendation, low certainty evidence"
+  },
+  {
+   "text": "In these trials, there was evidence that the use of viscoelastic testing may reduce transfusion associated lung injury (RR 0.25, 95% CI 0.11–0.56, low certainty), acute respiratory distress syndrome (RR 0.11, 95% CI 0.01–0.81, low certainty), platelet transfusion (RR 0.14, 95% CI 0.05–0.43, low certainty) and fresh frozen plasma transfusion (RR 0.29, 95% CI 0.11–0.77, low certainty)."
+  },
+  {
+   "text": "In massively bleeding critically ill trauma patients, in a randomised trial, the use of viscoelastic testing did not result in a significant mortality reduction (RR 0.54, 95% CI 0.29–1.02, very low certainty)."
+  },
+  {
+   "text": "We suggest either viscoelastic testing or conventional coagulation testing to guide transfusions in bleeding cardiac surgery patients",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We suggest using either viscoelastic testing or conventional coagulation testing to guide transfusion in extra corporeal membrane oxygenation (ECMO) patients with non-massive bleeding",
+   "grade": "Conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "We recommend the use of early (< 3 h from trauma) TXA in critically ill patients with bleeding or suspected bleeding due to trauma",
+   "grade": "Strong recommendation, high certainty"
+  },
+  {
+   "text": "We make no recommendation regarding the use of TXA in critically ill patients non-traumatic intracranial hemorrhage",
+   "grade": "No recommendation, moderate certainty"
+  }
+ ]
+}

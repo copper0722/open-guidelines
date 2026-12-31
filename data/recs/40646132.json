@@ -1,0 +1,18 @@
+{
+ "pmid": "40646132",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310532/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend cDNA-based NGS testing for BCR::ABL1 mutation screening, provided that a reliable and validated assay has been established (although commercial myeloid gene panels frequently include ABL1, their use is not recommended)."
+  },
+  {
+   "text": "We recommend consideration of transplant in CP1, which initially involves identification of a suitable donor, most usually through the local transplant center, at the time of resistance to the first 2GTKI, whether this be given first- or second-line."
+  },
+  {
+   "text": "We recommend that men taking TKI should continue treatment when attempting conception."
+  }
+ ]
+}

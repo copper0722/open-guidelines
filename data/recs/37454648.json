@@ -1,0 +1,21 @@
+{
+ "pmid": "37454648",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11124746/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1.2 We Recommend Genetic Testing for all Children except for Those Likely to Have an Acquired Form of Hyperinsulinism",
+   "grade": "GRADE 1⊕⊕⊕○"
+  },
+  {
+   "text": "1.3 We Recommend Evaluation of Infants with Hyperinsulinism for Multi-System Syndromes Associated with Hyperinsulinism",
+   "grade": "GRADE 1⊕⊕○○"
+  },
+  {
+   "text": "3.1 We Recommend that Surgery Be Considered for Children Suspected to Have a Resectable Focal Lesion",
+   "grade": "GRADE 1⊕⊕⊕○"
+  }
+ ]
+}

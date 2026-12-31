@@ -1,0 +1,33 @@
+{
+ "pmid": "37430174",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10520188/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend closed chest cardiac compression for patients with cardiac arrest."
+  },
+  {
+   "text": "We recommend closed chest cardiac compression for patients with a gas embolism who develop a cardiac arrest."
+  },
+  {
+   "text": "We suggest simultaneous haemorrhage control, massive transfusion, and closed chest compressions."
+  },
+  {
+   "text": "We suggest simultaneous volume replacement and closed chest compression."
+  },
+  {
+   "text": "We recommend immediate decompression of suspected tension pneumothorax."
+  },
+  {
+   "text": "We recommend needle decompression immediately if tension pneumothorax is the proven or suspected cause of the cardiac arrest."
+  },
+  {
+   "text": "We recommend finger thoracotomy or a chest tube insertion after any needle decompression attempt."
+  },
+  {
+   "text": "We suggest simulation training since experience and training of healthcare providers increases the likelihood of the return of spontaneous circulation."
+  }
+ ]
+}

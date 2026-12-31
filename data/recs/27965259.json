@@ -1,0 +1,24 @@
+{
+ "pmid": "27965259",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530351/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Glandular area can be measured with a calibrated eyepiece grid, but measurement-validated microscope-associated software may also be employed",
+   "grade": "figure 2B"
+  },
+  {
+   "text": "There was agreement that FS calculation should include the whole of the glandular surface area in the denominator, including abnormal areas, to avoid introduction of bias",
+   "grade": "point 7; figure 2B"
+  },
+  {
+   "text": "This includes areas of fibrosis, which cannot reliably be removed from the glandular surface area denominator, although their inclusion may have the potential to reduce the FS, meaning that some patients with a FS ≥1 may become <1 at a late stage of disease",
+   "grade": "figure 2C"
+  },
+  {
+   "text": "We recommend that clinical trials using the FS have two observers who report their interobserver variability (point 12) and who score samples blind to subject and chronological order (point 13)."
+  }
+ ]
+}

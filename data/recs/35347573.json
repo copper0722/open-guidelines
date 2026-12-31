@@ -1,0 +1,77 @@
+{
+ "pmid": "35347573",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8986732/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In locally advanced tumors (T3/4) in the distal esophagus or esophago-gastric junction (EGJ) with adenocarcinoma histology, an exploratory laparoscopy and peritoneal cytology must be performed, given that 15% of patients present hidden peritoneal metastases",
+   "grade": "IV,B"
+  },
+  {
+   "text": "Endoscopic resection (ER) may be performed in early-stage cancers, provided it is indicated: high-grade intraepithelial neoplasia or mucosal carcinoma (adenocarcinoma: m1–m3, squamous cell carcinoma: m1–m2), no lymph or vascular invasion (L0/V0 status), no ulcerations and well or moderately differentiated (G1/G2)",
+   "grade": "III, A"
+  },
+  {
+   "text": "After curative ER, the surrounding Barret´s mucosa should be ablated to prevent metachronous lesions",
+   "grade": "III, A"
+  },
+  {
+   "text": "These results suggest that surgery should be recommended as the primary treatment",
+   "grade": "I,A"
+  },
+  {
+   "text": "Persistent or locally recurrent cancer can be treated with salvage surgery, which has a higher risk of morbidity but is the only option for relatively long-term survival",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Earlier studies give it priority over adjuvant therapy in squamous cell carcinoma (I A), and it could be recommended before surgery",
+   "grade": "I,B"
+  },
+  {
+   "text": "Preoperative CRT (41.4–50.5 Gy in fractions of 1.8–2.0 Gy/day combined with cisplatin/5-F, or carboplatin/paclitaxel) should be considered standard treatment in locally advanced adenocarcinoma of the esophagus",
+   "grade": "I,A"
+  },
+  {
+   "text": "Based on the results of several randomized Phase III trials and metanalysis, preoperative CT could be considered an alternative to standard CRT in locally advanced adenocarcinoma of the esophagus",
+   "grade": "I,A"
+  },
+  {
+   "text": "Adjuvant nivolumab, if available, should be recommended as standard treatment in patients with residual disease in the esophagectomy specimen after neoadjuvant CRT",
+   "grade": "I,A"
+  },
+  {
+   "text": "Evidence from uncontrolled trials and retrospective series suggests a potential benefit for adjuvant CRT, but there are no randomized trials proving benefit compared with surgery alone",
+   "grade": "V,B"
+  },
+  {
+   "text": "In this situation, the administration of chemotherapy alone is the best option, and surgery can be evaluated when response is positive enough to reconsider resection.",
+   "grade": "V, B"
+  },
+  {
+   "text": "In adenocarcinomas of the esophagus, however, if the tumor is resectable and the patient is operable, surgery should always be considered as part of the therapeutic plan.",
+   "grade": "IV, B"
+  },
+  {
+   "text": "If definitive chemo-radiotherapy is attempted, surgical rescue should be evaluated in the case of only local persistence or recurrence",
+   "grade": "III,B"
+  },
+  {
+   "text": "In patients with programmed death ligand-1 (PD-L1) combined positive score (CPS) ≥ 10, the addition of pembrolizumab to a cisplatin and fluoropyrimidine regimen should be recommended",
+   "grade": "I,A"
+  },
+  {
+   "text": "In patients with programmed death ligand-1 (PD-L1) combined positive score (CPS) ≥ 5, the addition of nivolumab to an oxaliplatin and fluoropyrimidine regimen should be recommended",
+   "grade": "I,A"
+  },
+  {
+   "text": "Single or combination CT not used in first line should be considered as part of second line therapy",
+   "grade": "II,B"
+  },
+  {
+   "text": "For most HER2-negative patients, the RAINBOW study recommended the combination of paclitaxel and ramucirumab",
+   "grade": "II, A"
+  }
+ ]
+}

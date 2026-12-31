@@ -1,0 +1,73 @@
+{
+ "pmid": "27894165",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5165063/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "D, very low) and two strengths of recommendation",
+   "grade": "1, strong; 2, weak"
+  },
+  {
+   "text": "However, pelvic lymphadenectomy may be omitted in patients who are predicted to have a very low risk of lymph node metastasis and, in some cases, show low-grade tumor with endometrioid histologic type confined to the endometrium or invaded to the superficial myometrium",
+   "grade": "2A"
+  },
+  {
+   "text": "Para-aortic lymphadenectomy is recommended if deep myometrial invasion is considered or high-grade lesions including serous or clear cell carcinoma are identified",
+   "grade": "2A"
+  },
+  {
+   "text": "Laparoscopic staging surgery is recommended for the surgical staging of early-stage endometrial cancer",
+   "grade": "1A"
+  },
+  {
+   "text": "Ovarian preservation is recommended at the time of hysterectomy for young women with early-stage endometrial cancer that is confined to the uterus without evidence of extrauterine spread",
+   "grade": "2C"
+  },
+  {
+   "text": "Fertility-sparing treatment through progestin-based therapy is recommended in early-stage endometrial cancer if the tumor is grade 1 endometrioid adenocarcinoma and limited to the endometrium if the patient strongly desires pregnancy",
+   "grade": "1D"
+  },
+  {
+   "text": "Preoperative RT followed by hysterectomy, BSO, and pelvic and para-aortic LND can be considered",
+   "grade": "1D"
+  },
+  {
+   "text": "Pelvic RT and/or vaginal brachytherapy with (or without) chemotherapy is recommended as the adjuvant treatment in patients with stage IB, grade 3 endometrial cancers with risk factors after surgery",
+   "grade": "2D"
+  },
+  {
+   "text": "Combined chemotherapy and radiotherapy in a concurrent or sequential approach is recommended for patients with advanced-stage endometrial cancers after surgery",
+   "grade": "2C"
+  },
+  {
+   "text": "In patients with myometrial invasion or a more advanced-stage carcinoma, adjuvant chemotherapy and/or pelvic RT is recommended",
+   "grade": "1C"
+  },
+  {
+   "text": "In patients with carcinosarcoma, the combination of ifosfamide and cisplatin has been the first choice of regimen, but the combination of paclitaxel and ifosfamide is recommended to improve OS",
+   "grade": "2B"
+  },
+  {
+   "text": "In patients suspected to have uterine sarcoma, power morcellation should be avoided through laparoscopic surgery because power morcellation has been found to decrease the survival of patients with uterine sarcoma",
+   "grade": "1D"
+  },
+  {
+   "text": "In patients with stage I LMS and UUS, chemotherapy with (or without) RT is recommended, and no adjuvant treatment can be considered",
+   "grade": "1C"
+  },
+  {
+   "text": "In patients with stage II–IVA, hormonal therapy with (or without) pelvic RT is recommended for ESS, and chemotherapy and/or pelvic RT can be considered for LMS and UUS",
+   "grade": "1C"
+  },
+  {
+   "text": "In recent years, gemcitabine/docetaxel combination therapy is recommended in uterine LMS because of the high response rate",
+   "grade": "1C"
+  },
+  {
+   "text": "In patients with metastatic and recurrent LMS that previously failed to respond to standard chemotherapy, pazopanib is recommended as monotherapy",
+   "grade": "1D"
+  }
+ ]
+}

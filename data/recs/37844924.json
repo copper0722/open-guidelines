@@ -1,0 +1,51 @@
+{
+ "pmid": "37844924",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10581718/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 2: All adult and youth patients should be screened routinely for alcohol use above low risk",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "Recommendation 3: All adult and youth patients who screen positive for high-risk alcohol use should undergo a diagnostic interview for AUD using the Diagnostic and Statistical Manual of Mental Disorders, 5th Edition, Text Revision (DSM-5-TR) criteria and further assessment to inform a treatment plan, if indicated",
+   "grade": "strong recommendation, low-certainty evidence"
+  },
+  {
+   "text": "Recommendation 4: All patients who screen positive for high-risk alcohol use should be offered brief intervention",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "Recommendation 5: Clinicians should use clinical parameters, such as past seizures or past delirium tremens, and the Prediction of Alcohol Withdrawal Severity Scale (PAWSS) to assess the risk of severe alcohol withdrawal complications and determine an appropriate withdrawal management pathway",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "We recommend the PAWSS score be used to triage patients to inpatient versus outpatient withdrawal management."
+  },
+  {
+   "text": "Recommendation 9: Adult and youth patients with mild to severe AUD should be offered information about and referrals to specialist-led psychosocial treatment interventions in the community",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "Recommendation 10: Adult patients with moderate to severe AUD should be offered naltrexone or acamprosate as a first-line pharmacotherapy to support achievement of patient-identified treatment goals",
+   "grade": "strong recommendation, high-certainty of evidence"
+  },
+  {
+   "text": "The guideline committee suggests a minimum duration of 6 months, at which point the utility of continuing treatment can be reassessed."
+  },
+  {
+   "text": "Recommendation 12: Adult and youth patients should not be prescribed antipsychotics or selective serotonin reuptake inhibitor (SSRI) antidepressants for the treatment of AUD",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "Recommendation 13: Prescribing SSRI antidepressants is not recommended for adult and youth patients with AUD and a concurrent anxiety or depressive disorder",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "Recommendation 14: Benzodiazepines should not be prescribed as ongoing treatment for AUD",
+   "grade": "strong recommendation, high-certainty evidence"
+  }
+ ]
+}

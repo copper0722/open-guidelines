@@ -1,0 +1,56 @@
+{
+ "pmid": "42297406",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277413/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The ILCOR recommends that 119 dispatchers instruct laypersons to procure and use an AED",
+   "grade": "low certainty"
+  },
+  {
+   "text": "The 2025 guidelines state that the use of backboards in existing in-hospital CPR procedures can be maintained; however, the introduction of new backboard applications is not recommended",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "The guidelines state that rescuers should place their dominant hand against the sternum when performing chest compressions (weak recommendation, very low certainty of evidence), and recommended that the chest compression fraction be maintained as high as possible (at least 60%; strong recommendation, low certainty of evidence)."
+  },
+  {
+   "text": "Moreover, some research has indicated that the use of these devices could lead to adverse effects or complications",
+   "grade": "weak recommendations, very low certainty of evidence"
+  },
+  {
+   "text": "For consistency and simplicity of the guidelines, lay rescuers are recommended to begin CPR with chest compressions, whereas trained first responders and emergency medical personnel should begin CPR with rescue breathing",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Healthcare workers are recommended to perform standard CPR with a compression to ventilation ratio of 30:2 for patients suspected of having a high-risk pathogen infection and to wear personal protective equipment, including a mask or respirator such as an N95 respirator, disposable gloves, a disposable waterproof long-sleeved gown, and eye protection such as goggles or a face shield",
+   "grade": "strong recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Once the AED arrives at the scene, it must be quickly and systematically applied to patients in cardiac arrest",
+   "grade": "strong recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Rescuers should position their dominant hand directly on the sternum",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "The CCF should be 60% or higher, and current recommendations suggest that it should be kept as high as possible",
+   "grade": "strong recommendation, low certainty of evidence"
+  },
+  {
+   "text": "If possible, chest compressions should be performed on a firm surface",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "In particular, trained first responders and healthcare providers are recommended to start with artificial ventilation rather than chest compressions in drowning patients with confirmed asphyxial cardiac arrest due to hypoxia",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "For consistency and simplicity in the guidelines, the lay rescuer is recommended to begin CPR with chest compressions, whereas trained first responders and healthcare providers are recommended to begin with rescue breaths",
+   "grade": "good practice statement"
+  }
+ ]
+}

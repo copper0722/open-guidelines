@@ -1,0 +1,155 @@
+{
+ "pmid": "39986703",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11889493/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Patients with sinonasal symptoms lasting ≥3 weeks should promptly undergo a complete ear, nose and throat examination, including nasal endoscopy",
+   "grade": "V, A"
+  },
+  {
+   "text": "Diagnosis should be confirmed by radiological imaging and histopathology with the addition of immunohistochemistry and molecular studies",
+   "grade": "V, A"
+  },
+  {
+   "text": "Pathological diagnosis should be carried out by a trained pathologist at a high-volume institution, especially for poorly differentiated and high-grade tumours",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Molecular genetic analyses should be carried out to define a histological subtype",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Locoregional extension should be evaluated with MRI [IV, A] or CT [IV, B]."
+  },
+  {
+   "text": "In the imaging report, a differentiation should be made between inflammatory changes and the tumour",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Distant spread should be evaluated, particularly with an FDG–PET examination in high-grade tumours",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Patients should be managed by MDTs in high-volume centres",
+   "grade": "IV, A"
+  },
+  {
+   "text": "NACT may be considered in potentially chemosensitive (high-grade and poorly differentiated), locally advanced tumours, in which surgery or RT has a very high morbidity (significant orbital invasion, proximity to the chiasma) [III, C]."
+  },
+  {
+   "text": "In high-grade and poorly differentiated tumours, the locoregional treatment can be adapted to tumour response (definitive CRT in patients with partial or complete response and surgery or CRT, if surgery is not possible, in patients with stable or progressive disease)",
+   "grade": "III, B"
+  },
+  {
+   "text": "Surgery is recommended only when complete resection appears feasible, especially for early stage [III, A], but also for later-stage tumours [III, B]."
+  },
+  {
+   "text": "Sinonasal carcinoma should be considered unresectable when one of the following sites is involved: orbital apex, cavernous sinus or optical chiasm, encasement of the internal carotid artery, massive brain invasion with perilesional oedema or involvement of major vessels (i.e. anterior cerebral artery)",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Partial and subtotal resections should be avoided",
+   "grade": "IV, D"
+  },
+  {
+   "text": "Intraoperative assessment of the surgical margins of frozen tissue sample sections from the periphery of the resection is strongly recommended",
+   "grade": "IV, A"
+  },
+  {
+   "text": "In clinically node-negative patients, surgery cannot be widely recommended, especially when retropharyngeal occult metastasis may be expected such as in stage III-IV disease",
+   "grade": "IV, D"
+  },
+  {
+   "text": "Post-operative RT is recommended for resected locally advanced sinonasal tumours (pT3-T4), positive margins, perineural involvement, positive lymph nodes or high-grade and/or poorly differentiated tumours",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Post-operative RT is not recommended for low-grade pT1 tumours involving only the infrastructure and with negative margins and no other risk factors",
+   "grade": "IV, E"
+  },
+  {
+   "text": "Post-operative RT may be indicated in pT2 tumours [V, C]. Adjuvant RT avoidance in pT2 tumours may be discussed [V, C]."
+  },
+  {
+   "text": "Definitive RT with or without systemic therapy can be recommended for unresectable tumours",
+   "grade": "IV, B"
+  },
+  {
+   "text": "IMRT is highly recommended as the standard of care in both the definitive and post-operative settings",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Delineation (and dose constraints) of organs at risk (OARs) can be carried out based on recommendations in common head and neck sites and can also include neuro-ophthalmological OARs",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Intensity-modulated proton therapy (IMPT) can be proposed in the definitive or post-operative settings when dose distribution and toxicity probability are more advantageous compared with IMRT [II, B]. Carbon ions can be proposed for unresected radioresistant histologies [II, B]."
+  },
+  {
+   "text": "RT planning should consider changes in anatomy (adaptive RT) during treatment and specific dosimetric challenges in that anatomic area",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Due to the morbidity of RT in this anatomic area, efforts should be made to customise RT after TES with cautious multidisciplinary (RT, surgery, pathology) assessment of RT volumes and radiosensitive organs",
+   "grade": "IV, B"
+  },
+  {
+   "text": "When considered for SCC, SNUC, SNEC, SCNEC and Hyams grade III-IV ONB (i.e. rapidly evolving tumours), evaluation of NACT response and restaging through contrast-enhanced locoregional imaging (i.e. CT or MRI) should be carried out at the latest after two cycles",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Post-operative CRT with platinum-based agents may be considered in high-grade and/or poorly differentiated tumours",
+   "grade": "IV, C"
+  },
+  {
+   "text": "For local and/or regional recurrences, surgery should be considered, especially when post-operative reRT is feasible",
+   "grade": "IV, A"
+  },
+  {
+   "text": "ReRT could be considered for local or regional recurrences not amenable to surgery",
+   "grade": "IV, B"
+  },
+  {
+   "text": "The decision of whether a recurrence can be approached with curative intent would be best if made by experts in a multidisciplinary setting",
+   "grade": "V, C"
+  },
+  {
+   "text": "Palliative ChT options can often include cisplatin-based ChT, which could be combined with 5-FU, paclitaxel, docetaxel or cetuximab [IV, B]. In neuroendocrine carcinomas, etoposide can be added [IV, B]."
+  },
+  {
+   "text": "In cases of de novo diagnosis of metastatic disease, local RT on T, N or M lesions following response to first-line therapy could be considered to maximise locoregional control",
+   "grade": "V, C"
+  },
+  {
+   "text": "Molecular profile analysis may be carried out to provide access to a tumour-agnostic approach",
+   "grade": "V, C"
+  },
+  {
+   "text": "It is suggested to initiate follow-up planning within 3 months after the end of treatment",
+   "grade": "V, C"
+  },
+  {
+   "text": "It is advisable for the schedule of follow-up visits to be tumour-specific and correspond with the biological behaviour of the malignancy",
+   "grade": "V, C"
+  },
+  {
+   "text": "For more advanced T2-T4 tumours, MRI could be recommended at 6-month intervals during the first 3 years",
+   "grade": "V, B"
+  },
+  {
+   "text": "A comprehensive monitoring of treatment-induced side-effects is advisable",
+   "grade": "V, B"
+  },
+  {
+   "text": "Patient education on nasal hygiene procedures for preventing or removing nasal crusting is recommended together with periodic debridement of the endoscopic cavity under endoscopic guidance",
+   "grade": "V, A"
+  },
+  {
+   "text": "Pituitary function monitoring might be considered for relevant clinical disorders and after exposure to RT",
+   "grade": "V, B"
+  }
+ ]
+}

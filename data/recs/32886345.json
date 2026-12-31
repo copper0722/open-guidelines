@@ -1,0 +1,53 @@
+{
+ "pmid": "32886345",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7588559/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Large cystic lesions (≥ 1 cm) not visible on US image: MRI with MRCP or contrast-enhanced CT. In patients requiring close follow-up (3 months), contrast-enhanced CT should be performed in elderly patients only in the absence of renal insufficiency and/or in patients with absolute contraindications to MRI",
+   "grade": "LoE 5, GoR D"
+  },
+  {
+   "text": "In patients with resectable pancreatic masses and typical imaging features of pancreatic ductal adenocarcinoma, no preoperative sampling should be carried out and the patients should be referred directly to surgical evaluation",
+   "grade": "LoE 2b, GoR B"
+  },
+  {
+   "text": "Resectable pancreatic masses with atypical imaging features should be referred to EUS evaluation and EUS-guided sampling",
+   "grade": "LoE 3b, GoR B"
+  },
+  {
+   "text": "Borderline resectable pancreatic masses candidates for neoadjuvant therapy should be referred to EUS evaluation and EUS-guided sampling",
+   "grade": "LoE 2b, GoR C"
+  },
+  {
+   "text": "Locally advanced, unresectable solid pancreatic masses in patients who are candidates for cancer therapy should be referred to diagnostic biopsy",
+   "grade": "LoE 2b, GoR B"
+  },
+  {
+   "text": "Locally advanced, unresectable pancreatic masses should be evaluated for US-guided percutaneous biopsy. If percutaneous approach is not feasible, EUS approach should be considered",
+   "grade": "LoE 5, GoR D"
+  },
+  {
+   "text": "Percutaneous US-guidance should be preferred to CT guidance because of the lower complication rates",
+   "grade": "LoE 2b, GoR B"
+  },
+  {
+   "text": "Biopsy should be performed on suspected liver metastases, if any, to establish a diagnosis and staging of the disease",
+   "grade": "LoE 5, GoR D"
+  },
+  {
+   "text": "Tissue sampling of pancreatic cystic masses should be performed under EUS guidance",
+   "grade": "LoE 5, GoR D"
+  },
+  {
+   "text": "Pancreatic cystic masses with typical imaging features requiring surgical treatment should not be sampled before resection",
+   "grade": "LoE 5, GoR D"
+  },
+  {
+   "text": "US-guided percutaneous biopsy of a transplanted pancreas must be carried out in a transplant center",
+   "grade": "LoE 5, GoR D"
+  }
+ ]
+}

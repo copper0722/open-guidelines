@@ -1,0 +1,57 @@
+{
+ "pmid": "38914756",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11467113/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Surveillance should be offered to high-risk patients if liver function and comorbidities allow for active treatment",
+   "grade": "I, A"
+  },
+  {
+   "text": "In the absence of cirrhosis or at-risk chronic HBV infection, HCC diagnosis should be confirmed by biopsy",
+   "grade": "I, A"
+  },
+  {
+   "text": "Pathological diagnosis of HCC should be based on the International Consensus recommendations using the required histological and IHC analyses",
+   "grade": "V, A"
+  },
+  {
+   "text": "Staging systems play a crucial role in predicting the prognosis of HCC. The BCLC system is recommended for this purpose",
+   "grade": "I, A"
+  },
+  {
+   "text": "Molecular classifications can provide prognostic and therapeutic information, although they must be refined and validated",
+   "grade": "V, C"
+  },
+  {
+   "text": "Anatomical surgical resection (SR) is the gold standard for early-stage HCC (BCLC-0 and BCLC-A) (I, A). A liver remnant of at least 20% in non-cirrhotic patients and 30–40% in patients with cirrhosis is recommended (II, B)."
+  },
+  {
+   "text": "Ablative therapies (RFA or MWA) are reserved for subjects with small tumors (< 3 cm) and limited liver function (II, A). RFA has some limitations in certain cases. In these situations, PEI is recommended (I, A)."
+  },
+  {
+   "text": "Patients meeting Milan criteria (MC) could be considered for LT (II, A). Bridge or downstaging strategies might be considered if the waiting list for LT exceeds 6 months (II, B)."
+  },
+  {
+   "text": "TACE is recommended as a first-line treatment for individuals with ECOG 0, intermediate-stage HCC (BCLC-B), and normal hepatic function (II, A). Repeating TACE prolongs OS, but switching to other options in the absence of response after two sessions is recommended (II, B)."
+  },
+  {
+   "text": "Systemic treatment should be offered to patients with stage BCLC-C HCC and those initially BCLC-A or B after failure to locoregional therapies or contraindications for those treatments",
+   "grade": "I, A"
+  },
+  {
+   "text": "The use of a multikinase inhibitor (sorafenib or lenvatinib) can be justified after first-line immunotherapy combinations",
+   "grade": "V, C"
+  },
+  {
+   "text": "After curative treatment, dynamic CT or MRI may be recommended every 3–6 months for 2 years, then every 6 months.",
+   "grade": "Level of evidence III. Grade of recommendation A"
+  },
+  {
+   "text": "Advanced stage patients can be evaluated by dynamic CT or MRI every 2–3 months",
+   "grade": "Level of evidence III. Grade of recommendation A"
+  }
+ ]
+}

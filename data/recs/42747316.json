@@ -1,0 +1,42 @@
+{
+ "pmid": "42747316",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13743953/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For infants and children aged 9 months to 4 years, the American Society of Hematology (ASH) guideline panel suggests using a serum ferritin threshold of ≤20 ng/mL instead of a threshold of ≤12 ng/mL for the diagnosis of iron deficiency",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For the adult population (excluding menstruating or pregnant individuals), the ASH guideline panel suggests using a serum ferritin threshold of ≤30 ng/mL instead of ≤15 ng/mL for the diagnosis of iron deficiency",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For menstruating individuals, the ASH guideline panel suggests using a serum ferritin threshold of ≤30 ng/mL and suggests against using a serum ferritin threshold of ≤15 ng/mL for the diagnosis of iron deficiency",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For pregnant individuals, the ASH guideline panel suggests using a serum ferritin threshold of ≤30 ng/mL (conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯) and recommends against using a serum ferritin threshold of ≤15 ng/mL for the diagnosis of iron deficiency (strong recommendation based on low certainty in the evidence about effects ⨁⨁◯◯)."
+  },
+  {
+   "text": "For adults with anemia of inflammation, the ASH guideline panel suggests performing both serum ferritin and transferrin saturation (TSAT) rather than serum ferritin alone to evaluate for iron deficiency",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  },
+  {
+   "text": "For infants and children aged 9 months to 4 years, the ASH guideline panel suggests using a serum ferritin threshold of ≤20 ng/mL instead of a threshold of ≤12 ng/mL for the diagnosis of iron deficiency",
+   "grade": "conditional recommendation based on low certainty in the evidence about effects ⨁⨁◯◯"
+  },
+  {
+   "text": "The panel suggests the serum ferritin threshold of ≤20 ng/mL independent of concomitant signs or symptoms of iron deficiency."
+  },
+  {
+   "text": "The panel recommends early stakeholder engagement and targeted knowledge translation with implementation of new thresholds."
+  },
+  {
+   "text": "For adults with anemia of inflammation, the ASH guideline panel suggests performing both serum ferritin and TSAT rather than serum ferritin alone to evaluate for iron deficiency",
+   "grade": "conditional recommendation based on very low certainty in the evidence about effects ⨁◯◯◯"
+  }
+ ]
+}

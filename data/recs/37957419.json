@@ -1,0 +1,81 @@
+{
+ "pmid": "37957419",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10959804/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of adults with acute tSCI, we suggest that older age alone not be considered a reliable predictor of acute in-hospital mortality",
+   "grade": "weak recommendation; low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of adults with acute tSCI, we suggest that comorbidities alone not be considered a reliable predictor of acute in-hospital mortality",
+   "grade": "weak recommendation, low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of adults with acute tSCI, we suggest that concomitant injury alone not be considered a reliable predictor of acute in-hospital mortality",
+   "grade": "weak recommendation; low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that NLI alone not be considered a reliable predictor of acute in-hospital mortality.",
+   "grade": "weak recommendation; very low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that severity of injury (complete versus incomplete) alone not be considered a reliable predictor of acute in-hospital mortality",
+   "grade": "weak recommendation; low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest increased age at time of injury alone not be considered a reliable predictor of long-term mortality (cumulative mortality measured at any time point after hospital discharge).",
+   "grade": "weak recommendation; low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that comorbidities alone not be considered a reliable predictor of long-term mortality",
+   "grade": "cumulative mortality measured at any time point after hospital discharge; weak recommendation; low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that concomitant injury alone not be considered a reliable predictor of long-term mortality",
+   "grade": "cumulative mortality measured at any time point after hospital discharge; weak recommendation; moderate quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that NLI alone not be considered a reliable predictor of long-term mortality (cumulative mortality measured at any time point after hospital discharge).",
+   "grade": "weak recommendation; very low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that severity of injury alone (defined by complete versus incomplete injury or by ASIA motor score) not be considered a reliable predictor of long-term mortality",
+   "grade": "cumulative mortality measured at any time point after hospital discharge; weak recommendation; low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that age alone not be considered a reliable predictor of functional outcome at 1-year follow-up",
+   "grade": "weak recommendation; moderate quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that NLI alone not be considered a reliable predictor of poor functional outcome at 1-year follow-up. However, patients and surrogates should be counseled that a higher level of injury is associated with more functional deficits and greater dependence",
+   "grade": "weak recommendation; low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that initial severity of injury as measured by the ASIA impairment score alone not be considered a reliable predictor for future motor outcome at 1-year follow-up. However, patients and surrogates should be counseled that motor incomplete injury is associated with a higher probability of functional improvement",
+   "grade": "weak recommendation; moderate quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest age at the time of injury alone not be considered a reliable predictor of AIS conversion assessed at 12–24 months follow-up",
+   "grade": "weak recommendation; moderate quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that the absence of pathological findings on MRI be considered a moderately reliable predictor of AIS conversion at 6–12 months follow-up",
+   "grade": "weak recommendation; low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that NLI be considered a moderately reliable predictor of AIS conversion at 6–12 months follow-up. Patients and surrogates should be counseled that an improvement in AIS is more likely following lumbar and thoracolumbar injury than cervical or thoracic injury",
+   "grade": "weak recommendation; moderate quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest that severity of injury as assessed by the initial ASIA impairment score be considered a moderately reliable predictor of AIS conversion at 6–12 months follow-up. Patients and surrogates should be counseled that an improvement in AIS is more likely in the presence of incomplete injury",
+   "grade": "weak recommendation; low quality evidence"
+  },
+  {
+   "text": "Recommendation: When counseling patients, family members, and/or surrogates of patients with acute tSCI, we suggest the Dutch Clinical Prediction Rule for ambulation (DCPR), with neurological assessment performed within 15 days following injury, be considered a moderately reliable predictor of the ability to walk 1-year following injury",
+   "grade": "weak recommendation; moderate quality evidence"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "pmid": "35258806",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8986739/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend a baseline brain MRI for patients with oncogene-addicted NSCLC",
+   "grade": "IV, A"
+  },
+  {
+   "text": "In patients with asymptomatic and multiple BMs and NSCLC with driver alterations for whom TKIs with high efficacy and brain penetrance are available, we consider it reasonable to use these targeted therapies as a 1st-line treatment and to delay the use of whole brain radiation therapy",
+   "grade": "II, A"
+  },
+  {
+   "text": "Mildly symptomatic patients may still be considered for treatment with a TKI given the high icRR and the expected rapidity of response if close monitoring is ensured and endorsed by multidisciplinary discussion",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Patients with large volume, life-threatening, or highly symptomatic BM involvement should receive loco-regional treatments (either salvage stereotactic radiosurgery (SRS) or whole brain radiation therapy (WBRT)) based on the number and dimensions of the lesions, in addition to the appropriate systemic therapies",
+   "grade": "III, B"
+  },
+  {
+   "text": "At 1st-line setting, in EGFR TKI-naïve patients with asymptomatic or symptomatic multiple BMs, it is advisable to start treatment with osimertinib",
+   "grade": "III, A"
+  },
+  {
+   "text": "In EGFRT790M-positive patients progressing to 1st- or 2nd-generation EGFRi, the 3rd-generation TKI osimertinib is recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "In patients progressing to crizotinib in the CNS, a second-generation ALKi is recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "In patients who progress to a 2nd-generation ALKi (alectinib or ceritinib as the first ALKi; or after crizotinib and at least one other ALKi), lorlatinib is recommended",
+   "grade": "III, A"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "pmid": "39590115",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11593131/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For patients with HER2+ early breast cancer cT1a and b (i.e., ≤1 cm) without evidence of nodal disease (cN0), the standard of care is timely surgery followed by adjuvant treatment depending on the pathologic staging of disease (see Recommendations 3–5) (strong recommendation)."
+  },
+  {
+   "text": "However, due to current global practices, consideration can be given to neoadjuvant treatment followed by surgery and adjuvant treatment",
+   "grade": "strong consideration"
+  },
+  {
+   "text": "Although neoadjuvant treatment is preferred, for those patients who are treated with upfront surgery and are then found to have ≥pT2 pN0 disease, the standard of care is adjuvant chemotherapy + trastuzumab",
+   "grade": "strong recommendation"
+  },
+  {
+   "text": "Although neoadjuvant treatment is preferred, for those patients who are treated with upfront surgery and are then found to have nodal disease in the pathological specimen (pN+), the standard of care is adjuvant chemotherapy + trastuzumab with consideration given to the addition of pertuzumab",
+   "grade": "strong consideration"
+  },
+  {
+   "text": "Although there is not a survival benefit, for patients with HER2+ HR+ and N+ disease who have completed (neo)adjuvant chemotherapy + trastuzumab, extended adjuvant treatment with neratinib for 1 year after completion of trastuzumab-based adjuvant therapy can be considered to decrease recurrence",
+   "grade": "moderate recommendation"
+  },
+  {
+   "text": "When safe and feasible, repeat biopsy should be performed in all patients whose disease relapses on or after adjuvant treatment",
+   "grade": "strong recommendation"
+  },
+  {
+   "text": "For patients with HER2-positive (HR±) metastatic breast cancer whose disease relapses ≤6 months after completion of (neo)adjuvant chemotherapy + HER2-directed therapy, the recommended treatment is as per the second-line recommendation (see Recommendation 13) (strong recommendation)."
+  },
+  {
+   "text": "For patients with HER2+ metastatic breast cancer whose disease has progressed after at least 2 HER2-directed therapies the recommendation for treatment is tucatinib + capecitabine + trastuzumab (can be considered earlier if brain metastasis is present)",
+   "grade": "moderate recommendation"
+  },
+  {
+   "text": "For patients with HER2+ metastatic breast cancer who have symptoms suggestive of CNS metastases, appropriate diagnostic investigations for CNS metastases are essential",
+   "grade": "strong recommendation"
+  },
+  {
+   "text": "For patients with HER2+ metastatic breast cancer, screening for CNS metastases should be considered in asymptomatic patients at baseline in the metastatic setting and at disease progression",
+   "grade": "REAL Alliance Expert opinion"
+  },
+  {
+   "text": "For patients with a history of HER2+ metastatic breast cancer who are diagnosed with brain metastases, multidisciplinary care with representation from radiology, radiation oncology, neurosurgery, medical oncology, and supportive care is the standard of care, with the multidisciplinary team (MDT) providing recommendations on sequencing of local and systemic therapies",
+   "grade": "REAL Alliance Expert opinion"
+  },
+  {
+   "text": "For patients with a history of HER2+ metastatic disease who present with asymptomatic, low-volume, newly diagnosed brain metastases, treatment should be discussed by the MDT incorporating patient values with treatment options including initial HER2-directed systemic therapy versus upfront local therapy",
+   "grade": "REAL Alliance Expert Opinion"
+  },
+  {
+   "text": "In patients with HER2+ metastatic breast cancer, a drug holiday can be considered in cases where there is stable disease on imaging",
+   "grade": "REAL Alliance Expert opinion"
+  },
+  {
+   "text": "In patients with HER2+ de novo metastatic breast cancer who have a clinical complete response in the metastatic sites from chemotherapy + HER2-directed therapy and whose PET scan is negative, but who have breast-only residual disease, surgery can be considered at the site of the primary tumour to obtain no evidence of disease (NED)",
+   "grade": "REAL Alliance Expert opinion"
+  }
+ ]
+}

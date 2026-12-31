@@ -1,0 +1,141 @@
+{
+ "pmid": "39822170",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11739648/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Statement 1: Acquisition of MPR images in addition to axial images should be performed for gastric cancer staging using MDCT",
+   "grade": "evidence: low, recommendation: strong for"
+  },
+  {
+   "text": "Statement 2: FDG PET/CT can be considered an additional supplementary diagnostic tool during staging workup",
+   "grade": "evidence: low, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 3: FDG PET/CT can be considered for the differential diagnosis of suspected recurrence in patients with gastric cancer after curative surgery",
+   "grade": "evidence: low, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 4: Endoscopic resection is recommended for well or moderately differentiated tubular or papillary EGCs meeting the following endoscopic findings: endoscopically estimated tumor size ≤2 cm, endoscopically mucosal cancer, and no ulcer in the tumor",
+   "grade": "evidence: moderate, recommendation: strong for"
+  },
+  {
+   "text": "Statement 5: ESD as well as gastrectomy with LN dissection can be indicated for well or moderately differentiated tubular or papillary EGCs meeting the following endoscopic findings: endoscopically estimated tumor size >2 cm, endoscopically mucosal cancer, and no ulcer in the tumor, or endoscopically estimated tumor size ≤3 cm, endoscopically mucosal cancer, and ulcer in the tumor",
+   "grade": "evidence: moderate, recommendation: strong for"
+  },
+  {
+   "text": "Statement 6: Endoscopic resection could be cautiously considered for poorly differentiated tubular or poorly cohesive (including signet-ring cell) EGCs meeting the following endoscopic findings after sufficient discussion: endoscopically estimated tumor size ≤2 cm, endoscopically mucosal cancer, and no ulcer in the tumor",
+   "grade": "evidence: low, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 7: Additional surgery is recommended when the results of endoscopic resection for EGC do not meet the criteria for curative resection or when lymphovascular invasion or positive vertical margin is present",
+   "grade": "evidence: low, recommendation: strong for"
+  },
+  {
+   "text": "Statement 9: H. pylori eradication is recommended for the prevention of metachronous gastric cancer in patients successfully treated with endoscopic resection of EGC with H. pylori infection",
+   "grade": "evidence: moderate, recommendation: strong for"
+  },
+  {
+   "text": "Statement 11-1: Efforts to achieve negative margins are recommended to improve survival outcomes in EGC patients. Reresection or reoperation should be considered when the patient’s condition is favorable and the procedure is technically feasible",
+   "grade": "evidence: low, recommendation: strong for"
+  },
+  {
+   "text": "Statement 11-2: Efforts should be made to achieve negative margins in surgery for advanced or infiltrative gastric cancer. If the final postoperative pathologic margin shows involvement of the margin, reoperation to achieve R0 resection should be chosen cautiously, considering the possibility of limited survival benefits and the risk of postoperative complications in advanced-stage cancer",
+   "grade": "evidence: low, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 12: PG with DTR as well as TG can be considered for EGC in the upper third of the stomach in terms of less vitamin B12 deficiency and similar survival and reflux symptoms compared to TG",
+   "grade": "evidence: low, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 13: For EGC located at least 5 cm proximal to the pylorus, PPG as well as DG could be performed. PPG has the benefits of reduced gallstone formation and better protein preservation; however, delayed gastric emptying should be considered when making decisions",
+   "grade": "evidence: moderate, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 14: Prophylactic splenectomy for splenic hilar LN dissection is not recommended in curative resection for AGC in the proximal stomach without invasion of the greater curvature",
+   "grade": "evidence: high, recommendation: strong against"
+  },
+  {
+   "text": "Statement 15: PG may be performed in AGC with adenocarcinoma histology located in the GEJ (Siewert II/III) without serosal invasion, due to low rate of LN metastasis to the distal part of the stomach",
+   "grade": "evidence: low, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 16-2: The transhiatal (TH) approach rather than the transthoracic (TT) approach is recommended to achieve a negative resection margin and perform lower mediastinal LN dissection in resectable adenocarcinoma invading the GEJ",
+   "grade": "evidence: moderate, recommendation: strong for"
+  },
+  {
+   "text": "Statement 17: D1+ dissection can be performed during surgery for EGC (cT1N0) patients in terms of survival outcomes",
+   "grade": "evidence: low, recommendation: strong for"
+  },
+  {
+   "text": "Statement 18: SNNS implemented by well-designed protocols and follow-up plans could be considered as a treatment option for cT1N0 and ≤3 cm gastric cancers in terms of better nutritional outcomes and QOL. Treatment decisions should be made after sufficient discussion with the patient regarding the possibility of metachronous cancer and rescue surgery",
+   "grade": "evidence: moderate, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 19-1: LDG is recommended for cStage I gastric cancer in terms of better short-term surgical outcomes and comparable long-term survival compared to ODG",
+   "grade": "evidence: high, recommendation: strong for"
+  },
+  {
+   "text": "Statement 19-2: LDG as well as ODG can be recommended for locally AGCs for comparable survival outcomes",
+   "grade": "evidence: high, recommendation: strong for"
+  },
+  {
+   "text": "Statement 20: RG can be considered a treatment option for gastric cancer in terms of noninferior survival outcomes and fewer complications than LG. However, disadvantages including additional cost and longer operation times should be discussed with the patient to facilitate shared decision-making",
+   "grade": "evidence: moderate, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 21: PO could be considered for AGC patients",
+   "grade": "evidence: low, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 22: Administration of UDCA for one year can be recommended to reduce gallstone formation after gastrectomy",
+   "grade": "evidence: moderate, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 23: Adjuvant chemotherapy (S-1 or capecitabine and oxaliplatin [CAPOX]) is recommended in patients with pathological stage II or III gastric cancer",
+   "grade": "evidence: high, recommendation: strong for"
+  },
+  {
+   "text": "Statement 24: NCT as part of perioperative chemotherapy can be considered for patients with resectable locally AGC",
+   "grade": "evidence: high, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 25-1: Palliative first-line systemic therapy with anti-PD-1 antibody combined with fluoropyrimidine/platinum-based chemotherapy is recommended in patients with HER2-negative and PD-L1-positive locally advanced unresectable or metastatic gastric cancer. Nivolumab combined with chemotherapy is recommended for tumors with PD-L1 CPS ≥5, and pembrolizumab combined with chemotherapy is recommended for tumors with PD-L1 CPS ≥1",
+   "grade": "evidence: high, recommendation: strong for"
+  },
+  {
+   "text": "Statement 25-2: Palliative first-line systemic therapy with zolbetuximab combined with capecitabine or fluorouracil plus oxaliplatin (CAPOX or FOLFOX) is recommended in patients with HER2-negative and CLDN18.2-positive locally advanced unresectable or metastatic gastric cancer",
+   "grade": "evidence: high, recommendation: strong for"
+  },
+  {
+   "text": "Statement 26: Palliative first-line systemic therapy with trastuzumab combined with fluoropyrimidine/platinum-based chemotherapy is recommended in patients with HER2-positive locally advanced unresectable or metastatic gastric cancer. Pembrolizumab and trastuzumab combined with chemotherapy is recommended for patients with HER2-positive and PD-L1 CPS ≥1",
+   "grade": "evidence: high, recommendation: strong for"
+  },
+  {
+   "text": "Statement 27: Palliative second-line systemic therapy with ramucirumab combined with paclitaxel is recommended in patients with locally advanced unresectable or metastatic gastric cancer; however, other agents may also be considered",
+   "grade": "evidence: high, recommendation: strong for"
+  },
+  {
+   "text": "Statement 28: Palliative third-line systemic therapy is recommended in patients with locally advanced unresectable or metastatic gastric cancer. Trastuzumab-deruxtecan is preferentially recommended in patients with HER2-positive gastric cancer",
+   "grade": "evidence: high, recommendation: strong for"
+  },
+  {
+   "text": "Statement 29: Adjuvant chemoradiation is not recommended in patients with pathological stage II or III gastric cancer who have undergone curative gastrectomy",
+   "grade": "evidence: high, recommendation: conditional against"
+  },
+  {
+   "text": "Statement 31: In patients with GOO caused by unresectable gastric cancer, either ES or surgical GJ for palliative treatment can be performed. The decision should be based on a multidisciplinary assessment of the patients’ performance status, projected clinical course, and individual preferences",
+   "grade": "evidence: low, recommendation: conditional for"
+  },
+  {
+   "text": "Statement 32-1: Reduction gastrectomy (or upfront debulking gastrectomy without systemic LN dissection) should not be considered as an initial treatment option for stage IV gastric cancer patients who are susceptible to systemic therapy",
+   "grade": "evidence: high, recommendation: strong against"
+  },
+  {
+   "text": "Statement 33-2: Radical gastrectomy, oophorectomy, and systemic therapy could be considered for selected gastric cancer patients with oligometastases in the ovary",
+   "grade": "evidence: very low, recommendation: conditional for"
+  }
+ ]
+}

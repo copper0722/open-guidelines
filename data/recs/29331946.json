@@ -1,0 +1,132 @@
+{
+ "pmid": "29331946",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5868286/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend withholding aspirin before endoscopy in aspirin users presenting with serious or life-threatening GI bleeding in places where emergency endoscopy is not readily available. (A+ 58%, A 42%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We do not recommend platelet transfusion because it does not improve the clinical outcome of patients on antiplatelet agents. (A+ 60%, A 33%, D− 7%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend early resumption of aspirin, preferably within 3–5 days after endoscopic haemostasis. (A+ 80%, A 13%, D 7%; strong recommendation; moderate-quality evidence)"
+  },
+  {
+   "text": "For patients with coronary stents on DAPT, the Task Force does not recommend withholding both antiplatelet agents due to high risk of stent thrombosis. (A+ 67%, A 27%, A− 6%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "For patients on proton-pump inhibitor infusion and DAPT with aspirin and clopidogrel, the Task Force recommends continuing aspirin and withholding clopidogrel. (A+ 64%, A 27%, A− 9%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "In patients with drug-eluting coronary stents we recommend early resumption of P2Y12 receptor inhibitor, preferably within 5 days after endoscopic haemostasis. (A+ 67%, A 33%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend withholding warfarin to facilitate haemostasis. (A+ 71%, A 29%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend 4-factor prothrombin complex concentrate (PCC) plus low-dose vitamin K for life-threatening bleeding with an INR above 2.5. (A+ 50%, A 50%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We do not recommend delaying endoscopy for life-threatening bleeding until normalisation of INR. (A+ 64%, A 21%, A− 7%, D 7%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We do not recommend higher doses of vitamin K (>5 mg) in patients with high thromboembolic risk. (A+ 60%, A 40%; strong recommendation; moderate-quality evidence)"
+  },
+  {
+   "text": "We do not recommend bridging anticoagulation therapy in patients with low thromboembolic risk. (A+ 50%, A 50%; strong recommendation; moderate-quality evidence)"
+  },
+  {
+   "text": "We recommend bridging anticoagulation with unfractionated heparin in patients with high thromboembolic risk. (A+ 50%, A 50%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend withholding DOACs to facilitate haemostasis. (A+ 50%, A 43%, D 7%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend activated charcoal for life-threatening bleeding if the last dose of DOAC is taken within 3 hours. (A+ 25%, A 67%, D 8%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend idarucizumab for the treatment of life-threatening bleeding in patients on dabigatran. (A+ 50%, A 50%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We do not recommend vitamin K for treatment of bleeding associated with DOACs. (A+ 79%, A 14%, D 7%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend resuming DOACs after adequate haemostasis is achieved. (A+ 75%, A 25%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We do not recommend bridging therapy in patients on DOACs. (A+ 57%, A 36%, D 7%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "The Task Force recommends discussion with the cardiologist before discontinuation of antiplatelet therapy, particularly in patients with acute coronary syndrome within 6 months, because these patients have a higher risk of stent thrombosis than patients with stable coronary artery disease."
+  },
+  {
+   "text": "We therefore recommend discontinuing clopidogrel while continuing aspirin in Asian patients receiving DAPT for coronary stents complicated by acute non-variceal upper GI bleeding."
+  },
+  {
+   "text": "We recommend concomitant replacement with vitamin K, either orally or intravenously, to restore endogenous factor VII."
+  },
+  {
+   "text": "Our panel recommends a time window of 3 hours because most DOACs reach their peak plasma concentration within 3 hours of oral ingestion, although one healthy volunteer study suggested that activated charcoal can substantially reduce the terminal half-life of apixaban 6 hours post-dose."
+  },
+  {
+   "text": "We do not recommend withholding antiplatelet agents. (A+ 71%, A 21%, D 7%; strong recommendation; moderate-quality evidence)"
+  },
+  {
+   "text": "We do not recommend stopping both antiplatelet agents. (A+ 64%, A 29%, D 7%; weak recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We do not recommend discontinuation of aspirin except in ultra-high risk procedures. (A+ 60%, A 30%, A− 10%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend withholding P2Y12 receptor inhibitor 5 days before the procedure. (A+ 33%, A 67%; strong recommendation; moderate-quality evidence)"
+  },
+  {
+   "text": "We recommend resuming P2Y12 receptor inhibitor once adequate haemostasis has been achieved. (A+ 43%, A 43%, A− 14%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "Except for ultra-high risk procedures that may require stopping both antiplatelet agents, we recommend withholding P2Y12 receptor inhibitor for 5 days before the procedure while aspirin should be continued. (A+ 43%, A 50%, D 7%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend stopping warfarin 5 days before the procedure. (A+ 33%, A 67%; weak recommendation; low-quality evidence)"
+  },
+  {
+   "text": "In patients with low thromboembolic risk, we recommend endoscopic procedures to be undertaken if INR is below 2.0. (A+ 82%, A 9%, A− 9%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "In patients with high thromboembolic risk, we recommend bridging with heparin when INR is below 2.0 before endoscopic procedures. (A+ 55%, A 45%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend resuming warfarin once adequate haemostasis has been achieved. (A+ 55%, A 45%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "In patients with high thromboembolic risk, we recommend bridging with heparin after the procedure until INR reaches therapeutic range. (A+ 55%, A 27%, A− 18%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend withholding DOACs at least 48 hours before the procedure. (A+ 30%, A 70%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend resuming DOACs after adequate haemostasis has been achieved. (A+ 45%, A 55%; strong recommendation; low-quality evidence)"
+  },
+  {
+   "text": "We recommend interruption of all antithrombotic agents for ultra-high risk procedures provided that the perceived benefits of the procedure outweigh the patient’s thrombotic risk."
+  },
+  {
+   "text": "We recommend discontinuing a P2Y12 receptor inhibitor—with the exception of ticagrelor which has a shorter duration of action—5 days before high-risk procedures while continuing aspirin based on the following expert opinion: (1) the effect of non-aspirin antiplatelet drugs will last for up to 5 days (about 3 days for ticagrelor) after taking the last dose; and (2) P2Y12 receptor inhibitor is more potent than aspirin, thereby carrying a high bleeding risk."
+  },
+  {
+   "text": "Our Task Force recommends heparin bridging for patients with a metallic mitral valve alone or a metallic valve with atrial fibrillation (box 2)."
+  },
+  {
+   "text": "Our Task Force recommends heparin bridging in patients with VTE within 3 months (box 2)."
+  },
+  {
+   "text": "Our Task Force recommends stopping warfarin 5 days before endoscopy."
+  },
+  {
+   "text": "We recommend early resumption of DOACs after haemostasis has been achieved."
+  }
+ ]
+}

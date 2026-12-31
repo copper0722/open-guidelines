@@ -1,0 +1,128 @@
+{
+ "pmid": "36117295",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9825897/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Typical viral warts can be diagnosed by clinical visual examination. Pathological examination and HPV genotyping are recommended in cases of atypical lesions (suspected precancerous lesions or cancer) and in cases where the diagnosis is uncertain.",
+   "grade": "1C"
+  },
+  {
+   "text": "A 3−5% acetowhite test is suggested in the diagnosis of HPV infection in the genital mucosa.",
+   "grade": "2C"
+  },
+  {
+   "text": "Acetowhite test is recommended for the diagnosis of subclinical CA.",
+   "grade": "1C"
+  },
+  {
+   "text": "In cases where identification of HPV types is required, noninvasive sampling by skin swabbing is recommended for HPV testing, resection or clamping of the warty tissue may be necessary in the case.",
+   "grade": "1C"
+  },
+  {
+   "text": "For vulvar CA harboring high‐risk HPVs, cervical HPV test is suggested.",
+   "grade": "2B"
+  },
+  {
+   "text": "Superimposed infections and inflammation should be controlled before treating CA lesions.",
+   "grade": "1C"
+  },
+  {
+   "text": "Decision on the treatment of genital warts in pregnant women should be based on the size of warts and the impact on the fetus.",
+   "grade": "2D"
+  },
+  {
+   "text": "Precaution to avoid contact with flowing particles should be taken during the evaporating surgical treatment of warts.",
+   "grade": "2C"
+  },
+  {
+   "text": "Local injections with bleomycin, 5‐Fluorouracil (5‐FU), and cidofovir are suggested for refractory and recurrent common warts. Local adverse reactions of intralesional injection therapy include pain, burning, itching, erythema during the procedures, and postinflammatory pigmentation.",
+   "grade": "2B"
+  },
+  {
+   "text": "Cryotherapy is recommended for common warts. However, patients receiving cryotherapy need to tolerate treatment‐related pain and, may experience other side effects, such as posttreatment scarring and hyper/hypopigmentation.",
+   "grade": "1B"
+  },
+  {
+   "text": "Thermotherapy is suggested for patients with common warts, especially multiple warts, who cannot tolerate local injection and cryotherapy. The recommended treatment temperature is on average at 44°C over the lesion, and the treatment time lasts for 30 min. Repeated treatments are required. Common adverse reactions include burning sensation, occasional heat‐induced blisters, and postinflammatory pigmentation.",
+   "grade": "2C"
+  },
+  {
+   "text": "10% 5‐aminolevulinicacid photodynamic therapy (5‐ALA‐PDT) is recommended for the treatment of flat warts.",
+   "grade": "1B"
+  },
+  {
+   "text": "Injection of bleomycin or Candida albicans antigen is recommended to treat flat warts.",
+   "grade": "1B"
+  },
+  {
+   "text": "Local hyperthermia is suggested for patients with plantar warts.",
+   "grade": "2B"
+  },
+  {
+   "text": "Cryotherapy is suggested for patients with plantar warts.",
+   "grade": "2B"
+  },
+  {
+   "text": "Long‐pulsed 1064 nm Nd: YAG laser combined with topical moisturizing cream treatment or optimized CO2 laser treatment is recommended for plantar warts. Local injections of recombinant human IL‐2 in combination with CO2 laser are recommended for recalcitrant plantar warts.",
+   "grade": "1B"
+  },
+  {
+   "text": "Local injections of bleomycin are recommended for the treatment of plantar warts.",
+   "grade": "1B"
+  },
+  {
+   "text": "Combination of 5% imiquimod with traditional physical therapy (lasers, cryotherapy) is recommended to treat CA.",
+   "grade": "1A"
+  },
+  {
+   "text": "Topical treatment is recommended for genital warts with single lesion size less than 5 mm or confluent lesion size less than 10 mm, or a total number of warts less than 15.",
+   "grade": "1B"
+  },
+  {
+   "text": "ALA‐PDT alone is recommended to treat genital warts <5 mm in size.",
+   "grade": "1B"
+  },
+  {
+   "text": "ALA‐PDT combined with traditional physical therapy is recommended to reduce the rate of recurrence.",
+   "grade": "1B"
+  },
+  {
+   "text": "Surgery is recommended for CA with pedicle or large volumes or recalcitrant.",
+   "grade": "1A"
+  },
+  {
+   "text": "Destructive physical therapy followed by immunomodulators (imiquimod or recombinant human interferonα−2b) or photodynamic therapy is recommended. (1B)"
+  },
+  {
+   "text": "Topical 5% imiquimodor photodynamic therapy is considered for CA with underlining HIV infection.",
+   "grade": "2C"
+  },
+  {
+   "text": "Surgery removal is suggested for patients with severe keratinized lesions, precancerous lesions, and squamous cell carcinoma.",
+   "grade": "2D"
+  },
+  {
+   "text": "Intralesional Candida antigen immunotherapy is suggested for children with recalcitrant and multiple warts.",
+   "grade": "2C"
+  },
+  {
+   "text": "Children with common warts can be treated with 5% imiquimod cream.",
+   "grade": "1B"
+  },
+  {
+   "text": "Monochloroacetic acid (MCA) is recommended for children with plantar warts.",
+   "grade": "1B"
+  },
+  {
+   "text": "Podophyllotoxin and imiquimod are not recommended for CA during pregnancy, but trichloroacetic acid can be used.",
+   "grade": "1A"
+  },
+  {
+   "text": "Cesarean section is recommended when large warts may block the birth canal or cause massive bleeding.",
+   "grade": "1C"
+  }
+ ]
+}

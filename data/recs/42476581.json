@@ -1,0 +1,97 @@
+{
+ "pmid": "42476581",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13384732/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Adults, children and young people with IA should have their pain assessed at every appointment related to their IA, or when they feel that their pain has worsened, using a pain intensity Visual Analogue Scale (VAS), Numerical Rating Scale (NRS) or Verbal Rating Scale (VRS) and a question to identify poorly controlled pain",
+   "grade": "GRADE 1C; SoA 96.8%"
+  },
+  {
+   "text": "Adults, children and young people with IA who have poorly controlled pain should be assessed face-to-face for IA disease activity and other causes by a healthcare professional with relevant expertise",
+   "grade": "GRADE 1C; SoA 98.6%"
+  },
+  {
+   "text": "Remote pain assessments [e.g. using electronic patient-reported outcome measures (ePROMs)] in adults, children and young people with IA can be offered if they have access to, confidence in using and a preference for this, leading to face-to-face pain assessments if poorly controlled pain is present to establish its cause(s)",
+   "grade": "GRADE 1C; SoA 95.7%"
+  },
+  {
+   "text": "Adults, children and young people with IA who have persistently poorly controlled pain can be considered for an evaluation of their health beliefs using a validated questionnaire by a healthcare professional with relevant expertise",
+   "grade": "GRADE 1C; SoA 93.4%"
+  },
+  {
+   "text": "Healthcare professionals should incorporate interpersonal approaches, including validation, empathy and understanding patient-centred goals, during pain assessments in adults, children and young people with IA",
+   "grade": "GRADE 1C; SoA 97.3%"
+  },
+  {
+   "text": "Adults, children and young people with active IA should be offered DMARDs (unless contra-indicated) to reduce pain and disease activity",
+   "grade": "GRADE 1B; SoA 99.3%"
+  },
+  {
+   "text": "Consider offering adults, children and young people with active RA or active IA affecting multiple peripheral joints short-term glucocorticoids (unless contra-indicated) as bridging therapy to reduce pain until changes in/initiation of DMARDs become efficacious",
+   "grade": "GRADE 2C; SoA: 97.5%"
+  },
+  {
+   "text": "Oral NSAIDs can be considered to treat pain in adults, children and young people with IA, aiming for the lowest dose and shortest duration possible, evaluating efficacy following initiation, and considering people’s age, comorbidities and concurrent medications. Existing national recommendations on the choice of NSAID and gastro-protection co-prescribing should be followed",
+   "grade": "GRADE 2C; SoA 96.3%"
+  },
+  {
+   "text": "The short-term use (e.g. one to two weeks) of non-NSAID analgesics (including weak opioids) can be considered to manage pain in adults, children and young people with IA. People should be counselled about their potential harms, evidence of efficacy should be evaluated following initiation and long-term use should be avoided where possible",
+   "grade": "GRADE 2C; SoA 94.3%"
+  },
+  {
+   "text": "Adults, children and young people with IA who are receiving long-term analgesics should have their efficacy and side-effects evaluated, and people should be supported to taper them when they are inefficacious, causing unacceptable side-effects, or no longer required. Tapering decisions should follow shared decision-making principles",
+   "grade": "GRADE 2C; SoA 97.5%"
+  },
+  {
+   "text": "The routine use of neuromodulators (anti-depressants, gabapentinoids, topical capsaicin and cannabinoids) is not recommended to specifically treat pain in adults, children and young people with IA (although gabapentinoids can be considered within their licensed indications to manage neuropathic pain). For co-existing nociplastic pain (e.g. from fibromyalgia), relevant national guidelines for the management of chronic primary pain can be followed",
+   "grade": "GRADE 2C; SoA 97.5%"
+  },
+  {
+   "text": "Adults, children and young people with IA who are receiving long-term neuromodulators to specifically treat pain should have their efficacy for pain and side-effects evaluated and people should be supported to taper them when they are inefficacious, causing unacceptable side-effects or no longer required. Tapering decisions should follow shared decision-making principles",
+   "grade": "GRADE 2C; SoA 97.1%"
+  },
+  {
+   "text": "Adults, children and young people with IA should be encouraged to undertake physical activity and exercise to improve their pain. They should have access to a physiotherapist with rheumatology expertise who can offer appropriate support to help them stay physically active, which may include education about safe and beneficial exercises, individual or group-based activity programmes or other suitable approaches that promote movement and support pain management",
+   "grade": "GRADE 1C; SoA 97.7%"
+  },
+  {
+   "text": "Psychological interventions [e.g. mindfulness, cognitive behavioural therapy (CBT)] should be considered to treat pain in adults, children and young people with IA, and co-occurring depression and anxiety should be managed in line with relevant national guidelines when present",
+   "grade": "GRADE 2C; SoA 96.5%"
+  },
+  {
+   "text": "Adults, children and young people with IA who experience pain during daily activities, education or work should have access to an occupational therapist with rheumatology expertise for ergonomic support, self-management advice and orthotic assessment",
+   "grade": "GRADE 1C; SoA 97.8%"
+  },
+  {
+   "text": "Adults, children and young people with IA should receive education about pain in inflammatory arthritis (discussing its causes and management approaches, including self-management options)",
+   "grade": "GRADE 1B/C; SoA 98.5%"
+  },
+  {
+   "text": "Adults, children and young people with IA and pain who are overweight or living with obesity should be offered support to lose weight and be provided with access to appropriate weight management interventions",
+   "grade": "GRADE 1C; SoA 96.7%"
+  },
+  {
+   "text": "Adults, children and young people with IA, pain and disturbed sleep should receive support (using relevant local and national resources) to restore healthy sleep patterns to improve their pain",
+   "grade": "GRADE 2C; SoA 97.5%"
+  },
+  {
+   "text": "Fatigue management should be offered to treat fatigue in adults, children and young people with IA who have pain, but there is insufficient current evidence to know if it improves their pain",
+   "grade": "GRADE 2C; SoA 95.7%"
+  },
+  {
+   "text": "Specific digital technologies or medical devices are not currently recommended to manage pain in adults, children and young people with IA, due to insufficient evidence to determine their efficacy",
+   "grade": "GRADE 2C; SoA 96.9%"
+  },
+  {
+   "text": "Specific complementary therapies are not currently recommended to manage pain in adults, children and young people with IA, due to insufficient evidence to determine their efficacy",
+   "grade": "GRADE 2C; SoA 96.4%"
+  },
+  {
+   "text": "Adults, children and young people with IA should be signposted to support from others (such as peers, national patient organizations and charities) to help them self-manage symptoms related to their IA, including pain",
+   "grade": "GRADE 1C; SoA 98.3%"
+  }
+ ]
+}

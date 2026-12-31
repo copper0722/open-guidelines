@@ -1,0 +1,53 @@
+{
+ "pmid": "33496085",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7834898/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation: Considering the increased risk of fetal loss in invasive prenatal diagnostic testinging for fetal genetic disorders, it is not recommended for all pregnant women aged over 35 years",
+   "grade": "Level of evidence: 2++, recommendation grade: B"
+  },
+  {
+   "text": "Thus, CVS is recommended after 9 weeks of pregnancy",
+   "grade": "Level 1+, Grade A"
+  },
+  {
+   "text": "Recommendation: Amniocentesis is recommended to distinguish true fetal mosaicism from confined placental mosaicism",
+   "grade": "Level 2++, Grade C"
+  },
+  {
+   "text": "Recommendation: Anti-immunoglobulin should be administered within 72 hours after the invasive diagnostic testing",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "Recommendation: Since there is a high risk of vertical transmission, an invasive prenatal diagnostic testing is recommended according to the clinician's discretion with consideration of the condition of the pregnant woman",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "Recommendation: The use of antibiotics is not recommended before or after an invasive diagnostic testing",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "Recommendation: The chromosomal microarray (CMA) test as an alternative to the conventional cytogenetic test is not recommended for all pregnant women who will undergo an invasive diagnostic testing",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "Recommendation: Amniocentesis before 14 weeks of gestation is not recommended because it increases the risk of fetal loss and malformation",
+   "grade": "Level 1++, Grade A"
+  },
+  {
+   "text": "Recommendation: CVS before 9 weeks of gestation is not recommended because it increases the risk of fetal loss and malformation",
+   "grade": "Level 2++, Grade B"
+  },
+  {
+   "text": "Recommendation: Although the risk of fetal loss associated with invasive prenatal diagnostic testing (amniocentesis and CVS) may vary based on the proficiency of the operator, the risk of fetal loss due to invasive prenatal diagnostic testing is higher in twin pregnancies than in singleton pregnancies",
+   "grade": "Level 2++, Grade C"
+  },
+  {
+   "text": "However, an invasive prenatal diagnostic testing is recommended for each fetus in cases of pregnancy conceived via in vitro fertilization (IVF), or in cases in which the growth of both fetuses differs, or in those in which at least one fetus has a structural abnormality",
+   "grade": "Level 2++, Grade B"
+  }
+ ]
+}

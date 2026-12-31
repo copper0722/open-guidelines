@@ -14,7 +14,7 @@ SITE = "https://copper0722.github.io/open-guidelines/"
 PUBMED_KEYS = {"pmid", "title", "title_orig", "journal", "year", "added", "lang", "groups", "doi", "pmcid", "nbk", "book_title", "specialties",
                "erratum", "retracted_by", "retracted", "updated_by", "updates", "concern", "republished_in"}
 REC_KEYS = {"pmid", "licence", "licence_url", "source", "checked", "items"}
-CC = r"https://creativecommons\.org/(licenses/by(-nc)?(-nd|-sa)?/[34]\.0(/igo)?|publicdomain/zero/1\.0)/"
+CC = r"https://creativecommons\.org/(licenses/by(-nc)?(-nd|-sa)?/[234]\.\d(/igo)?|publicdomain/zero/1\.0)/"
 MANUAL_KEYS = {"id", "title", "title_en", "issuers", "year", "url", "specialties", "checked", "added"}
 FULL_TEXT = {"open", "translate", "verbatim", "marked", "link", "unknown"}
 

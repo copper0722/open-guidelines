@@ -1,0 +1,129 @@
+{
+ "pmid": "41473984",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12875713/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1.1: Allo-HSCT is recommended as the first-line treatment for newly diagnosed pediatric and adult patients under 50 years old with SAA or vSAA",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 1.2: For patients with poor prognostic factors, including those who are expected to respond poorly to IST treatment and those with vSAA, infection, hemorrhagic complications, or high-risk clonal evolution, allo-HSCT can still be considered as a first-line treatment option even if they are over 50 years old",
+   "grade": "Strong recommendation, strength of consensus 8.04"
+  },
+  {
+   "text": "Recommendation 1.3: Allo-HSCT is recommended as a second-line treatment for patients with relapsed/refractory SAA",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 1.4: Early transplant evaluation should be performed for patients who fail to achieve a response after at least 4 months of IST",
+   "grade": "Strong reommendation, strength of consensus 7.71"
+  },
+  {
+   "text": "If a comprehensive pretransplant evaluation confirms that a patient is physically fit for transplantation and may benefit from the procedure, allo-HSCT should be considered, regardless of age",
+   "grade": "Strong recommendation, strength of consensus 7.75"
+  },
+  {
+   "text": "Recommendation 1.6: Patients with non-SAA who later progress to SAA are considered for allo-HSCT as a first-line treatment option",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 1.7: The treatment principles for patients with HAAA align with those for patients with acquired SAA, and allo-HSCT should be considered accordingly",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 1.8: Patients with BMF/PNH may benefit from allo-HSCT",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "If an unmatched donor is under consideration, donor-specific anti-HLA antibody (DSA) testing is recommended",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 2.2: In patients who present with life-threatening complications, such as severe or high-risk infections, fatal bleeding, or other critical conditions requiring urgent transplantation, a related donor should be prioritized",
+   "grade": "Strong recommendation, strength of consensus 8.11"
+  },
+  {
+   "text": "Recommendation 2.3: MUDs or HIDs should be prioritized over UCB",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "MMUDs with a 9/10 HLA match should not be considered equivalent to MUD; however, MMUDs may be considered an alternative in cases where no fully matched donors are available",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 3.1: All patients considered for allo-HSCT should undergo a comprehensive risk–benefit assessment comparing allo-HSCT with IST ± thrombopoietin receptor agonist (TPO-RA) to guide first-line treatment decisions",
+   "grade": "Strong recommendation, strength of consensus 8.07"
+  },
+  {
+   "text": "Recommended investigations include BM biopsy, cytogenetics, fluorescence in situ hybridization (FISH) analysis, flow cytometry, next-generation sequencing, and chromosome breakage testing",
+   "grade": "Strong recommendation, strength of consensus 8.68"
+  },
+  {
+   "text": "Recommendation 3.3: Patients’ comorbidities and physical status must be assessed before allo-HSCT",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 3.4: Iron overload should be evaluated using serum ferritin (SF) levels, and where available, noninvasive imaging techniques such as MRI (T2* or R2*) should be used to assess cardiac and hepatic iron burden",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 3.5: IC therapy is recommended for patients with SF concentrations >1000 ng/mL; however, allo-HSCT should not be delayed solely for IC",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 3.6: Patients of reproductive age who wish to preserve fertility should consult an obstetrician-gynecologist before undergoing allo-HSCT, provided that their clinical condition allows",
+   "grade": "Strong recommendation, strength of consensus 8.43"
+  },
+  {
+   "text": "In high-risk patients, e.g., those with a long medical history, a history of significant hemorrhagic complications, or evidence of cardiotoxicity, Flu, rATG and Cy(FAC) ± Bu consisting of fludarabine (Flu, 120–200 mg/m²), a decreased dose of cyclophosphamide (Cy) (100–200 mg/kg), and rATG (10.0–12.5 mg/kg) is recommended",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 4.3: Currently, the optimal conditioning regimen for CBT needs further investigation",
+   "grade": "Strong recommendation, strength of consensus 8.03"
+  },
+  {
+   "text": "Recommendation 5.1: PBSCs with or without BM are recommended for MSD-HSCT",
+   "grade": "Strong recommendation, strength of consensus 7.43"
+  },
+  {
+   "text": "Recommendation 5.2: PBSCs are generally accepted in MUD-HSCT",
+   "grade": "Strong recommendation, strength of consensus 8.21"
+  },
+  {
+   "text": "Recommendation 5.3: Both PBSCs alone and PBSCs combined with BM are equally recommended for HID-HSCT",
+   "grade": "Strong recommendation, strength of consensus 7.11"
+  },
+  {
+   "text": "Recommendation 6.1: Cyclosporine (CsA) combined with short-term methotrexate (MTX) and mycophenolate mofetil (MMF) is recommended as the standard prophylaxis in allo-HSCT, bone marrow transplantation, and peripheral blood stem cell transplantation",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Recommendation 6.2: For CBT recipients, a combination of CsA and MMF is recommended, and the addition of low-dose rATG may further prevent GvHD",
+   "grade": "Strong recommendation, strength of consensus 7.45"
+  },
+  {
+   "text": "The frequency may be adjusted on the basis of blood counts and the degree of mixed chimerism",
+   "grade": "Strong recommendation, strength of consensus 8.24"
+  },
+  {
+   "text": "Recommendation 7.2: When mixed chimerism occurs, close monitoring is recommended to ensure appropriate immunosuppressant levels while tracking blood counts and donor cells proportions, interventions should also be taken when necessary",
+   "grade": "Strong recommendation, strength of consensus 8.03"
+  },
+  {
+   "text": "Recommendation 7.3: In cases of PGF, the administration of hematopoietic growth factors (such as G-CSF and thrombopoietin receptor agonist), the infusion of additional selected donor CD34⁺ stem cells or mesenchymal stem cells (MSCs), and secondary allo-HSCT may be considered",
+   "grade": "Strong recommendation, strength of consensus 8.12"
+  },
+  {
+   "text": "Recommendation 7.4: In cases of GF, therapeutic options include G-CSF administration, boosting with selected donor CD34⁺ stem cells, and secondary allo-HSCT with the same or a different donor",
+   "grade": "Strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "Posttransplant monitoring should involve multidisciplinary evaluations of cardiovascular, pulmonary, thyroid, and skeletal systems; fertility preservation assessments; surveillance for secondary malignancies; and assessments of QoL",
+   "grade": "Strong recommendation, strength of consensus 8.71"
+  }
+ ]
+}

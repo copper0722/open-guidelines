@@ -1,0 +1,45 @@
+{
+ "pmid": "33119139",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7820999/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For pregnant women with COVID‐19, mode of birth should remain as per usual care",
+   "grade": "conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "Breastfeeding is supported irrespective of the presence of COVID‐19. However, women with COVID‐19 who are breastfeeding should use infection prevention and control measures (mask and hand hygiene) while infectious",
+   "grade": "conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "For women with COVID‐19 who have given birth, support rooming‐in of mother and newborn in the birth suite and on the postnatal ward when both mother and baby are well. However, women with COVID‐19 should use infection prevention and control measures (mask and hand hygiene)",
+   "grade": "conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "Use dexamethasone 6 mg daily intravenously or orally for up to ten days in pregnant or breastfeeding women with COVID‐19 who are receiving oxygen (including mechanically ventilated patients)",
+   "grade": "strong recommendation, low certainty evidence"
+  },
+  {
+   "text": "Do not routinely use dexamethasone to treat COVID‐19 in pregnant or breastfeeding women who do not require oxygen",
+   "grade": "strong recommendation, low certainty evidence"
+  },
+  {
+   "text": "Use of remdesivir for pregnant or breastfeeding women with COVID‐19 outside of a trial setting should not be considered routinely",
+   "grade": "conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "Do not use hydroxychloroquine for the treatment of COVID‐19",
+   "grade": "strong recommendation, moderate certainty evidence"
+  },
+  {
+   "text": "For people exposed to individuals with severe acute respiratory syndrome coronavirus 2 (SARS‐CoV‐2) infection, do not use hydroxychloroquine for post‐exposure prophylaxis outside of randomised trials with appropriate ethical approval",
+   "grade": "strong recommendation, low certainty evidence"
+  },
+  {
+   "text": "For people with COVID‐19, do not use the other disease‐modifying treatments outside of randomised trials with appropriate ethical approval",
+   "grade": "strong recommendation, very low certainty evidence"
+  }
+ ]
+}

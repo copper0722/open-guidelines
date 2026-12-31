@@ -1,0 +1,79 @@
+{
+ "pmid": "38850341",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11162397/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend against the use of bath toys that have a reservoir (in which water can be retained) or bath toys that cannot be dried thoroughly",
+   "grade": "STRONG recommendation, VERY LOW quality of evidence"
+  },
+  {
+   "text": "We suggest not to use warm publically accessible bubble baths",
+   "grade": "WEAK recommendation, VERY LOW quality of evidence"
+  },
+  {
+   "text": "We believe the use of a bubble bath at home is allowed, as long as the bath can be cleaned thoroughly and water is refreshed completely after every bath",
+   "grade": "WEAK recommendation, EXPERT opinion"
+  },
+  {
+   "text": "We suggest not to use chlorhexidine bathing or other bath wipes as it does not seem to have an added value to basic hygiene measures",
+   "grade": "WEAK recommendation, VERY LOW quality of evidence"
+  },
+  {
+   "text": "We recommend that children with cancer and neutropenia should avoid prolonged contact with environments that have high concentrations of fungal spores (i.e., construction or demolition sites, exposure to soil through gardening or digging, household renovation)",
+   "grade": "STRONG recommendation, ASCO and IDSA guideline"
+  },
+  {
+   "text": "We believe that children with cancer can play in the sandbox as long as they consider their regular hand hygiene",
+   "grade": "WEAK recommendation, EXPERT opinion"
+  },
+  {
+   "text": "We strongly believe that indoor flowers or plants at home should be allowed",
+   "grade": "STRONG recommendation, EXPERT opinion"
+  },
+  {
+   "text": "Proper hand hygiene should be performed by patients, caregivers, and medical personnel",
+   "grade": "STRONG recommendation, GOOD PRACTICE STATEMENT"
+  },
+  {
+   "text": "We suggest allowing to keep domestic pets in the households of children with cancer",
+   "grade": "WEAK recommendation, VERY LOW quality of evidence"
+  },
+  {
+   "text": "We believe that children with cancer should not clean (or play with or near) the litterbox or cage of their domestic pets",
+   "grade": "WEAK recommendation, EXPERT opinion"
+  },
+  {
+   "text": "We believe that children with cancer are allowed to use public transport or visit crowded places (i.e., big events such as visiting a concert or theater)",
+   "grade": "WEAK recommendation, EXPERT opinion"
+  },
+  {
+   "text": "We believe that it is not advisable for children with cancer with neutropenia to use public transport or visit crowded places when there is a higher incidence of viral infections and thereby a higher chance of getting infected",
+   "grade": "WEAK recommendation, EXPERT opinion"
+  },
+  {
+   "text": "We recommend allowing children with cancer to attend school or kindergarten irrespective of neutropenia (unless someone in their class or group has a contagious disease with potential severe consequences, e.g., varicella zoster) (STRONG recommendation, VERY LOW quality evidence)."
+  },
+  {
+   "text": "We strongly suggest that children stay at home when someone in their class or group has a contagious disease with potential severe consequences, e.g., varicella zoster."
+  },
+  {
+   "text": "We strongly believe that children with cancer should be encouraged to exercise and perform sports",
+   "grade": "STRONG recommendation, EXPERT opinion"
+  },
+  {
+   "text": "We believe that children with cancer with thrombocytopenia (i.e., platelet count < 50 × 10⁹/L) should not perform events with increased risk of bleeding (contact sports, high-impact or high-velocity events, events with risk of falling)",
+   "grade": "WEAK recommendation, EXPERT opinion"
+  },
+  {
+   "text": "We suggest allowing children with cancer* to swim (irrespective of neutropenia)",
+   "grade": "WEAK recommendation, VERY LOW quality of evidence"
+  },
+  {
+   "text": "*We strongly believe children with cancer with a non-tunneled central venous catheter such as PICC line should not swim",
+   "grade": "STRONG recommendation, EXPERT opinion"
+  }
+ ]
+}

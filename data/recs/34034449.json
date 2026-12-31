@@ -1,0 +1,108 @@
+{
+ "pmid": "34034449",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171174/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend avoiding hypoxemia in adults who have a return of spontaneous circulation (ROSC) after a cardiac arrest",
+   "grade": "Class I, Level C-LD"
+  },
+  {
+   "text": "We suggest to apply 100% oxygen until oxygen saturation (SpO2) or partial pressure of oxygen in the arterial blood (PaO2) can be accurately measured (Class IIa, Level C-LD) in adults who have ROSC after a cardiac arrest."
+  },
+  {
+   "text": "In addition, we suggest avoiding hyperoxemia by titrating the fraction of inspired oxygen to target an oxygen saturation of 92% to 98% in patients who remain comatose after ROSC",
+   "grade": "Class IIb, Level B-R"
+  },
+  {
+   "text": "We suggest maintaining a partial pressure of carbon dioxide in the arterial blood (PaCO2) within a normal physiological range of 35 to 45 mmHg in adults who have ROSC after a cardiac arrest",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "We suggest performing coronary angiography after neurological recovery from hospitalization rather than early coronary angiography for adults without ST segment elevation on electrocardiography (ECG) after ROSC when no obvious non-cardiac cause is identified",
+   "grade": "Class IIb, Level B-NR"
+  },
+  {
+   "text": "We suggest performing early coronary angiography in the case of electrical instability with persistent ventricular tachycardia or ventricular fibrillation, or cardiogenic shock even if there is no ST segment elevation on the ECG after ROSC",
+   "grade": "Class IIa, Level B-NR"
+  },
+  {
+   "text": "We recommend performing targeted temperature management (TTM) to all adult cardiac arrest patients who do not respond to verbal commands after ROSC regardless of the initial ECG rhythm",
+   "grade": "Class I, Level B-R"
+  },
+  {
+   "text": "A target temperature of 32°C to 36°C is recommended for adult patients who do not follow commands after ROSC",
+   "grade": "Class I, Level BR"
+  },
+  {
+   "text": "We do not recommend the routine use of rapid infusion of cold fluids intravenously to induce hypothermia after ROSC in a prehospital setting",
+   "grade": "Class III, Level A"
+  },
+  {
+   "text": "We recommend treatment of clinically apparent seizures in comatose adults after ROSC",
+   "grade": "Class I, Level C-LD"
+  },
+  {
+   "text": "Anticonvulsants that are commonly used for the treatment of seizures caused by other etiologies may be considered for the patients with seizures after ROSC",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "We suggest that routine seizure prophylaxis is not used in comatose adults after ROSC",
+   "grade": "Class III, Level B-NR"
+  },
+  {
+   "text": "The benefit of the routine use of prophylactic antibiotics in patients with ROSC is uncertain",
+   "grade": "Class IIb, Level B-R"
+  },
+  {
+   "text": "It should use a multimodal approach using the results of various tests such as clinical examination, electrophysiology, biomarkers, and imaging",
+   "grade": "Class I, Level B-NR"
+  },
+  {
+   "text": "Even though the individual test is performed earlier, we suggest using the multimodal approach at a minimum of 72 hours after normothermia (5 days after ROSC)",
+   "grade": "Class IIa, Level B-NR"
+  },
+  {
+   "text": "We suggest electroencephalography (EEG) recording in case of status myoclonus to find related epileptic activity",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "We suggest that withdrawal of life-sustaining treatment based on predicted poor neurological outcome are postponed until at least 72 hours after ROSC in adult comatose patients treated with TTM",
+   "grade": "Class IIa, Level C-LD"
+  },
+  {
+   "text": "Organ donation should be considered in comatose patients who fulfill neurological criteria for brain death after ROSC or cardiac arrest patients who have not achieved ROSC from cardiac arrest",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "We recommend structured assessment for anxiety, depression, post-traumatic stress, and fatigue for cardiac arrest survivors",
+   "grade": "Class I, Level B-NR"
+  },
+  {
+   "text": "We recommend that cardiac arrest survivors have multimodal rehabilitation assessment and treatment for physical, neurological, cardiopulmonary, and cognitive impairments before hospital discharge and receive a comprehensive, multidisciplinary discharge plan including medical and rehabilitative treatment",
+   "grade": "Class I, Level C-LD"
+  },
+  {
+   "text": "Adult patients with non-traumatic out-of-hospital cardiac arrest (OHCA) should be considered for transport to a hospital that can provide 24-hour coronary angiography and TTM",
+   "grade": "Class IIb, Level B-NR"
+  },
+  {
+   "text": "In the 2020 guidelines, we recommend performing TTM to maintain a constant target temperature between 32°C and 36°C to all adult cardiac arrest patients who do not respond to verbal commands after ROSC regardless of the initial ECG rhythm",
+   "grade": "Class I, Level B-R"
+  },
+  {
+   "text": "We recommend treatment of clinically apparent seizures to prevent a secondary brain injury in comatose adults after ROSC."
+  },
+  {
+   "text": "We suggest that routine seizure prophylaxis should not be used in comatose adults after ROSC due to the lack of research to support their usage."
+  },
+  {
+   "text": "We recommend that medical staff who treat a patient who has suspected brain death should report the suspected brain death for organ donation."
+  },
+  {
+   "text": "We suggest that adult patients with non-traumatic OHCA should be considered for transport to a hospital that can provide 24-hour coronary angiography and TTM."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "pmid": "25398194",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4293469/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Sajid MS, Ladwa N, Kalra L, Hutson K, Sains P, Baig MK (2012) A meta-analysis examining the use of tacker fixation versus no-fixation of mesh in laparoscopic inguinal hernia repair. Int J Surg 10(5):224–231.",
+   "grade": "1A"
+  },
+  {
+   "text": "Sajid MS, Ladwa N, Kalra L, McFall M, Baig MK, Sains P (2013) A meta-analysis examining the use of tacker mesh fixation versus glue mesh fixation in laparoscopic inguinal hernia repair. Am J Surg 206(1):103–111.",
+   "grade": "1A"
+  },
+  {
+   "text": "Walsh CM, Ling SC, Wang CS, Carnahan H (2009) Concurrent versus terminal feedback: it may be better to wait. Acad Med 84:S54–57.",
+   "grade": "2B"
+  }
+ ]
+}

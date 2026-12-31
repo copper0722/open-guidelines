@@ -1,0 +1,132 @@
+{
+ "pmid": "39331079",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666671/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Kidney involvement should be assessed in all children with IgAV with clinical and laboratory findings including evaluation of peripheral edema, measurement of blood pressure and plasma albumin, calculation of eGFR, and urinalysis (hematuria and proteinuria quantification)",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We recommend performing a kidney biopsy in children with IgAV and nephrotic-range proteinuria (UPCR > 2 mg/mg or 200 mg/mmol)",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We recommend performing a kidney biopsy in children with IgAV and eGFR < 90 mL/min/1.73 m² irrespective of the level of proteinuria",
+   "grade": "grade X, moderate recommendation"
+  },
+  {
+   "text": "We suggest performing a kidney biopsy in children with IgAV and moderate proteinuria (UPCR 1–2 mg/mg or 100–200 mg/mmol) for 2–4 weeks",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We suggest performing a kidney biopsy in children with IgAV and mild proteinuria (UPCR 0.2–0.5 mg/mg or 20–50 mg/mmol) for more than 4 weeks",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We recommend, as per the SHARE guidelines, performing a kidney biopsy in children with IgAV and persistent proteinuria, nephrotic-range proteinuria, and/or reduced eGFR (Fig. 3)."
+  },
+  {
+   "text": "Follow-up assessments should be tailored to the detection of late kidney involvement, even if there was no kidney involvement at the first presentation, and should include all the assessments as per recommendation 1b. Follow-up should be at least monthly for the first 6 months even if urinalysis remains normal",
+   "grade": "grade X, moderate recommendation"
+  },
+  {
+   "text": "Patients who had clinical nephritis should be followed closely for at least 5 years and longer in patients with initially active disease. Follow-up may be conducted by primary care providers",
+   "grade": "grade X, strong recommendation"
+  },
+  {
+   "text": "We suggest a minimal frequency of monitoring for those with kidney involvement: monthly for 6 months, every 3 months for an additional 6 months, and thereafter every 6 months for a minimum of 5 years",
+   "grade": "grade X, weak recommendation"
+  },
+  {
+   "text": "We do NOT recommend using glucocorticoids to prevent IgAVN",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We do NOT recommend using heparin, dipyridamole, aspirin, or montelukast to prevent IgAVN",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest monitoring for the development of proteinuria in children with IgAVN for at least 12 months",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "The target of treatment is to reduce proteinuria to UPCR < 0.2 mg/mg (20 mg/mmol). The follow-up must be continued to detect relapses for at least 5 years",
+   "grade": "grade X, moderate recommendation"
+  },
+  {
+   "text": "We do NOT recommend the use of glucocorticoids for IgAVN in the following situations: isolated microscopic or macroscopic hematuria with no proteinuria (UPCR < 0.2 mg/mg or 20 mg/mmol)",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest treating children with nephrotic-range proteinuria (UPCR > 2 mg/mg or 200 mg/mmol) or RPGN and histological risk for progression (ISKDC ≥ II) with a 3–6-month course of glucocorticoid, either as i.v. pulses followed by tapering oral daily dose or as an oral course",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We suggest using other immunosuppressive agents in addition to glucocorticoids (e.g., CNIs, cyclophosphamide, mizoribine where available, or mycophenolate mofetil) in the following indications: to reduce the glucocorticoid dose and/or if PCR > 2 mg/mg (200 mg/mmol) and/or insufficient response to glucocorticoids",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We suggest considering the use of RASB (ACEi or ARB) in children with IgAVN and proteinuria (UPCR ≥ 0.2 mg/mg (20 mg/mmol))",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We suggest performing a repeat kidney biopsy for histological re-evaluation of the treatment if proteinuria persists for > 4 weeks",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We recommend maintaining BP within normal values (systolic BP < 90th percentile for age, sex, and height)",
+   "grade": "grade B, strong recommendation"
+  },
+  {
+   "text": "In children with CKD stage 2 or higher, we recommend targeting 24-h mean arterial BP ≤ 50th percentile or targeting ≤ 75th percentile for age, sex, and height by ambulatory 24-h BP monitoring in those presenting with UPCR > 0.5 mg/mg (50 mg/mmol) or no proteinuria, respectively",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We recommend adding antihypertensive medications of other classes (i.e., non-RASB) to maintain BP within normal levels when optimal BP control (BP < 90th percentile for age, sex, and height, and < 50th percentile for proteinuria > 0.5 mg/mg (50 mg/mmol)) is not obtained with maximum tolerated doses of RASB",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "We recommend yearly lifelong ongoing monitoring of blood pressure and urinalysis for patients with a history of pediatric IgAVN",
+   "grade": "grade X, moderate recommendation"
+  },
+  {
+   "text": "We suggest considering a repeat biopsy in case of a relapse in proteinuria ± an unexplained decline in eGFR or when proteinuria persists despite treatment",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "When treating relapses of IgAVN, we suggest evaluating urine sediment, PCR on the first-morning void, and eGFR",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "In children with relapses of IgAVN, we suggest treating relapses following the recommendations for treatment of the initial episode",
+   "grade": "grade X, moderate recommendation"
+  },
+  {
+   "text": "The decision should take into consideration the response to a specific drug during the initial episode and the toxicity associated with the treatment",
+   "grade": "grade X, moderate recommendation"
+  },
+  {
+   "text": "We suggest using immunosuppressive treatment in children with IgAVN for at least 8–12 weeks",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We suggest discontinuing immunosuppressive treatment in children with IgAVN after at least 4 weeks of remission of proteinuria (PCR < 0.2 mg/mg (20 mg/mmol)) and absence of gross hematuria with normal eGFR (> 90 mL/min/1.73 m²)",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We suggest monitoring children with IgAVN with evaluation of urinalysis, eGFR, and blood pressure for at least 5 years after the initial episode. This follow-up may be conducted by the primary care provider",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We suggest lifelong monitoring, individualized according to the severity and response to treatment, for children who received therapy",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "Access to a peer support network should be provided",
+   "grade": "grade X, moderate recommendation"
+  }
+ ]
+}

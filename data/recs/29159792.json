@@ -1,0 +1,37 @@
+{
+ "pmid": "29159792",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5785598/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Elective neck dissection offers improved overall and disease-free survival compared with therapeutic neck dissection",
+   "grade": "I, A"
+  },
+  {
+   "text": "Sentinel node lymph node biopsy may be indicated for small cancers to avoid morbidity",
+   "grade": "II, B"
+  },
+  {
+   "text": "Prophylactic RT should be given to the ipsilateral cervical lymph nodes for lateralized tumours and to both sides of the neck for non-lateralised tumours",
+   "grade": "II, B"
+  },
+  {
+   "text": "Dissection of the contralateral neck may also be considered in tumours arising at or very near the midline",
+   "grade": "II, B"
+  },
+  {
+   "text": "Elective treatment of the neck is not recommended because of the very low risk of occult nodal disease",
+   "grade": "III, C"
+  },
+  {
+   "text": "Occult nodal disease is present in 30–40% of patients, so any treatment plan should include elective treatment of the cervical nodes",
+   "grade": "II, B"
+  },
+  {
+   "text": "Recommended in lower volume locally advanced disease",
+   "grade": "T4a, T3, N1-2a"
+  }
+ ]
+}

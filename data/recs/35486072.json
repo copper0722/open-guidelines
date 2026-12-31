@@ -1,0 +1,24 @@
+{
+ "pmid": "35486072",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest that TBLC be regarded as an acceptable alternative to SLB for making a histopathological diagnosis in patients with ILD of undetermined type in medical centers with experience performing and interpreting TBLC",
+   "grade": "conditional recommendation, very low quality evidence"
+  },
+  {
+   "text": "We suggest not treating patients with IPF with antacid medication for the purpose of improving respiratory outcomes",
+   "grade": "conditional recommendation, very low quality evidence"
+  },
+  {
+   "text": "We suggest nintedanib for the treatment of PPF in patients who have failed standard management for fibrotic ILD, other than IPF",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "We recommend research into the efficacy, effectiveness, and safety of nintedanib in specific types of non-IPF ILD manifesting PPF."
+  }
+ ]
+}

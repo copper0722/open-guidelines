@@ -1,0 +1,58 @@
+{
+ "pmid": "33767027",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8129669/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Tissue confirmation is strongly recommended in patients with solid pancreatic tumors who will undergo anti-tumor therapy such as chemotherapy or radiotherapy at the unresectable tumors, including metastatic or locally advanced lesions (level of evidence: high, grade of recommendation: strong). Furthermore, tissue confirmation is also recommended at the resectable tumors to exclude benign disease before surgical resection and minimize unnecessary surgeries. In addition, tissue confirmation is preferred at the borderline resectable stage for the determination of appropriate neoadjuvant therapy. It may be mandatory in certain circumstances in which it is difficult to definitively diagnose between pancreatic ductal adenocarcinoma and unusual tumors (e.g., lymphoma, some pancreatic metastases, or autoimmune pancreatitis) (level of evidence: moderate, grade of recommendation: weak)."
+  },
+  {
+   "text": "For routine EUS-guided tissue acquisition of pancreatic solid tumors, FNA and FNB needles are equally recommended. When the primary aim of sampling is to obtain a histologic core tissue specimen (e.g., focal autoimmune pancreatitis or neuroendocrine tumors), KSGE recommends using FNB needles",
+   "grade": "level of evidence: moderate, grade of recommendation: strong"
+  },
+  {
+   "text": "Our group suggests that no specific type or diameter of the needle has higher diagnostic accuracy than others in EUS-guided tissue acquisition for solid pancreatic tumors. However, 22-gauge needles tend to have superior outcomes compared to 19-gauge or 25-gauge needles in terms of optimal histologic core procurement and sample adequacy",
+   "grade": "level of evidence: low, grade of recommendation: weak"
+  },
+  {
+   "text": "Because ROSE is not available in Korea, our group suggests that 4 needle passes using EUS-guided tissue acquisition may be adequate to achieve appropriate diagnosis in patients with pancreatic tumors. Pancreatic tumors less than 2 cm may require a higher number of needle passes. Furthermore, fewer needle passes might be required for the EUS-FNB procedure",
+   "grade": "level of evidence: low, grade of recommendation: weak"
+  },
+  {
+   "text": "Repeat EUS-guided acquisition provides a conclusive diagnosis in the majority of cases with indeterminate cytopathological diagnoses and, therefore, should be strongly recommended ahead of other modalities, such as biopsy under computed tomography-guidance or diagnostic surgical exploration (level of evidence: moderate, grade of recommendation: strong). Furthermore, the K-ras mutation can be an available option to increase the diagnostic accuracy for inconclusive samples (level of evidence: low, grade of recommendation: weak)."
+  },
+  {
+   "text": "Our group suggests that routine application of ROSE cannot guarantee an improvement in diagnostic accuracy and performance in terms of sensitivity and specificity. Nevertheless, application of ROSE is expected to achieve higher per-case accuracy than non-application",
+   "grade": "level of evidence: low, grade of recommendation: weak"
+  },
+  {
+   "text": "The use of a stylet during EUS-guided tissue acquisition does not appear to guarantee any advantages with regards to the adequacy of the specimen, diagnostic yield, nor regarding prevention of needle clogging by gut wall tissue",
+   "grade": "level of evidence: moderate, grade of recommendation: weak"
+  },
+  {
+   "text": "Our group suggests that the fanning technique for EUS-guided tissue acquisition offers technically acceptable feasibility and superior diagnostic outcomes, including fewer needle passes required to establish the definite diagnosis, than the standard technique (level of evidence: moderate, grade of recommendation: strong). Furthermore, the torque technique, similar to the fanning technique, also showed better outcomes regarding optimal histologic core procurement and diagnostic accuracy in comparison with the standard technique (level of evidence: low, grade of recommendation: weak)."
+  },
+  {
+   "text": "Statement 1: Tissue confirmation is strongly recommended in patients with solid pancreatic tumor who will undergo anti-tumor therapy such as chemotherapy or radiotherapy at the unresectable stage, including metastatic or locally advanced lesions (level of evidence: high, grade of recommendation: strong). Furthermore, tissue confirmation is also recommended at the resectable stage to exclude benign disease before surgical resection and minimize unnecessary surgeries. In addition, tissue confirmation is preferred at the borderline resectable stage for determination of appropriate neoadjuvant therapy. It may be mandatory in certain circumstances in which it is difficult to definitively diagnosis between malignancy and unusual tumors (e.g., lymphoma, some pancreatic metastases, or autoimmune pancreatitis) (level of evidence: moderate, grade of recommendation: weak)."
+  },
+  {
+   "text": "2-2. Our group suggests that no specific type or diameter of needle has a higher diagnostic accuracy than others in EUS-guided tissue acquisition for solid pancreatic tumors. However, 22-gauge needles tended to have superior outcomes compared to 19-gauge or 25-gauge needles in terms of optimal histologic core procurement and sample adequacy",
+   "grade": "level of evidence: low, grade of recommendation: weak"
+  },
+  {
+   "text": "Statement 4: Repeat EUS-guided acquisition provides a conclusive diagnosis in the majority of cases with indeterminate cytopathological diagnoses and, therefore, should be strongly recommended ahead of other modalities such as biopsy under CT-guidance or diagnostic surgical exploration (level of evidence: moderate, grade of recommendation: strong). Furthermore, K-ras mutation allows increasing diagnostic accuracy for inconclusive samples (level of evidence: low, grade of recommendation: weak)."
+  },
+  {
+   "text": "5-3. Our group suggests that routine application of suction is recommended in cases where cellularity is poor, such as fibrotic lesions in chronic pancreatitis, whereas it is discouraged in non-fibrotic lesions which may contain necrosis and blood to minimize contamination of the cellular sample (level of evidence: moderate, grade of recommendation: weak). Also, the slow-pull-back technique may be more effective in terms of adequate tissue acquisition and require fewer needle passes for solid pancreatic tumors (level of evidence: low, grade of recommendation: weak)."
+  },
+  {
+   "text": "5-4. Our group suggests that the fanning technique for EUS-guided tissue acquisition offers technically acceptable feasibility and superior diagnostic performance, including fewer needle passes required to establish the definite diagnosis, than the standard technique (level of evidence: moderate, grade of recommendation: strong). Furthermore, the torque technique, similar to the fanning technique, also showed better outcomes regarding optimal histologic core procurement and diagnostic accuracy in comparison with the standard technique (level of evidence: low, grade of recommendation: weak)."
+  },
+  {
+   "text": "Statement 6: Diagnostic performances are most affected by preparations processing (direct smear, liquid-based cytology, cell block, and histology) and by staining techniques (Papanicolaou methods, Diff-Quik, hematoxylin and eosin, and Giemsa). Furthermore, specialized immunohistochemistry staining aids in the diagnosis of epithelial components with cytologic atypia and in differentiating various tumor cell types. The use of immunohistochemistry staining and molecular/genetic assays can enhance the value of oncological predictions and lead to tailor-made treatments",
+   "grade": "level of evidence: low, grade of recommendation: weak"
+  }
+ ]
+}

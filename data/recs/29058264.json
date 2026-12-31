@@ -1,0 +1,33 @@
+{
+ "pmid": "29058264",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5785606/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Three factors must be included in the pathology report: glioma subtype, grade and molecular markers according to the recent 2016 WHO classification",
+   "grade": "Level I, Grade A"
+  },
+  {
+   "text": "Based on the results of these three trials and by the data we have so far, we recommend post-operative EBRT and TMZ treatment for 12 cycles",
+   "grade": "Level I, Grade B"
+  },
+  {
+   "text": "In the absence of data, international guides suggest to treat them with EBRT with concomitant and adjuvant TMZ or with RT and adjuvant TMZ",
+   "grade": "Level III Grade B"
+  },
+  {
+   "text": "The sequential combination of RT and TMZ can be a therapeutic option in this population",
+   "grade": "Level II, Grade B"
+  },
+  {
+   "text": "Surgery may be considered in tumors, located in non-eloquent areas and in young patients with good Karnofsky performance status",
+   "grade": "Level III, Grade B"
+  },
+  {
+   "text": "Bevacizumab is an off-label treatment that can be eventually used as a compassionate treatment offering a 6-month PFS between 20 and 60%",
+   "grade": "Level II, Grade B"
+  }
+ ]
+}

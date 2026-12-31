@@ -1,0 +1,53 @@
+{
+ "pmid": "41324154",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040648/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In patients with AR in whom monotherapy is unlikely to lead to significant improvement in symptoms, we recommend using INAH+INCS over no treatment",
+   "grade": "strong recommendation|moderate CoE for seasonal AR and very low CoE for perennial AR"
+  },
+  {
+   "text": "In patients with AR, we suggest using specific INCS (in particular, fluticasone furoate or fluticasone propionate) over others namely beclomethasone, budesonide, ciclesonide, mometasone and triamcinolone",
+   "grade": "conditional recommendation|low‐very low CoE"
+  },
+  {
+   "text": "In patients with AR, we suggest using azelastine‐fluticasone over olopatadine‐mometasone",
+   "grade": "conditional recommendation|moderate CoE"
+  },
+  {
+   "text": "In patients with AR, we suggest against using a combination of an INCS and an intranasal decongestant over an INCS alone",
+   "grade": "conditional recommendation|very low CoE"
+  },
+  {
+   "text": "In patients with AR, we recommend using INAH over no treatment",
+   "grade": "strong recommendation|moderate CoE"
+  },
+  {
+   "text": "In adolescents and adults with AR, we suggest against using intranasal decongestants in the long term (longer than 5 days) over no treatment",
+   "grade": "conditional recommendation|very low CoE"
+  },
+  {
+   "text": "In patients with AR, we suggest using a combination of an INAH+INCS over an INCS alone",
+   "grade": "conditional recommendation|moderate CoE for seasonal AR and very low CoE for perennial AR"
+  },
+  {
+   "text": "In patients with AR, we recommend using INCS over no treatment",
+   "grade": "strong recommendation|moderate CoE"
+  },
+  {
+   "text": "In patients with AR, we suggest using INCS over INAH",
+   "grade": "conditional recommendation|moderate CoE"
+  },
+  {
+   "text": "In patients with AR, we suggest using a combination of an INAH+INCS over an INAH alone",
+   "grade": "conditional recommendation|moderate CoE for seasonal AR and very low CoE for perennial AR"
+  },
+  {
+   "text": "In patients with AR, we suggest using INAH over intranasal chromones",
+   "grade": "conditional recommendation|very low CoE"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "pmid": "39311980",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11420322/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The European Society of Cardiology (ESC)/European Society of Hypertension (ESH) guidelines for the management of hypertension published in 2018 did not recommend RDN outside of clinical trials at all",
+   "grade": "class III indication"
+  },
+  {
+   "text": "We strongly recommend that a hypertension specialist, certified by the ESH or a “Hochdruckspezialist” certified by the Austrian Society of Hypertension takes part in hypertension team meetings."
+  },
+  {
+   "text": "We recommend that operators should first gain experience in vascular interventions before performing RDN."
+  },
+  {
+   "text": "In 2023 the European Society of Hypertension released new guidelines incorporating RDN as a treatment option in patients with an eGFR of > 40 ml/min/1.73 m² with uncontrolled BP despite the use of antihypertensive drug combination treatment or if drug treatment would lead to serious side effects and reduced quality of life",
+   "grade": "class of recommendation II, level of evidence B"
+  },
+  {
+   "text": "Furthermore, RDN can be considered as an additional treatment option in patients with true resistant hypertension and eGFR > 40 ml/min/1.73m² (class of recommendation II, level of evidence B); however, RDN should only be performed in experienced specialized centers and the selection of patients undergoing RDN must incorporate shared decision making (class of recommendation I for both recommendations, expert opinion)."
+  },
+  {
+   "text": "We recommend the establishment of a standard operating procedure that includes acute management in case of complications."
+  }
+ ]
+}

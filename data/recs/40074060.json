@@ -1,0 +1,69 @@
+{
+ "pmid": "40074060",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12489387/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In stable non-bleeding critically ill patients with thrombocytopenia and without high risk of spontaneous bleeding, we suggest transfusing platelets if platelet counts fall below 10 × 10⁹/L",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In stable non-bleeding critically ill patients with thrombocytopenia who are considered at high risk of spontaneous bleeding, we suggest transfusing platelets if platelet counts fall below 30-50 × 10⁹/L",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with thrombocytopenia and serious active bleeding, we suggest transfusing platelets if platelet counts fall below 50 × 10⁹/L",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients at increased risk of bleeding due to thrombocytopenia undergoing a central venous catheter (CVC) or arterial line insertion, we suggest against routine prophylactic platelet transfusion",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients at increased risk of bleeding due to coagulopathy undergoing a CVC or arterial line insertion, we suggest against routine prophylactic fresh frozen plasma (FFP) transfusion",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with increased risk of bleeding due to thrombocytopenia undergoing a bedside thoracentesis or paracentesis, we suggest against routine prophylactic platelet transfusion",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with increased risk of bleeding due to coagulopathy undergoing a bedside thoracentesis or paracentesis, we suggest against routine prophylactic FFP transfusion",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with increased risk of bleeding due to thrombocytopenia undergoing a bedside lumbar puncture, we suggest platelet transfusion if platelets counts are 40-50 × 10⁹/L or lower",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with increased risk of bleeding due to coagulopathy undergoing a bedside lumbar puncture, we suggest FFP transfusion to target international normalized ratio (INR) 1.5-2 before the procedure",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with increased risk of bleeding due to thrombocytopenia undergoing routine flexible bronchoscopy without biopsy, we suggest against routine prophylactic platelet transfusion",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with increased risk of bleeding due to coagulopathy undergoing a routine bedside flexible bronchoscopy without biopsy, we suggest against routine prophylactic FFP transfusion",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with suspected portal hypertension related gastrointestinal (GI) bleeding and increased risk of bleeding due to thrombocytopenia who are undergoing GI-endoscopy, we suggest against routine platelet transfusion",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "In critically ill patients with suspected portal hypertension related bleeding and increased risk of bleeding due to coagulopathy who are undergoing GI-endoscopy, we suggest against routine FFP transfusion",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "Recommendation 7C: In critically ill patients with suspected portal hypertension related GI bleeding and increased risk of bleeding due to thrombocytopenia who are undergoing GI-endoscopy, we suggest against routine platelet transfusion.",
+   "grade": "Conditional Recommendation, Very Low Certainty of Evidence"
+  },
+  {
+   "text": "Recommendation 7D: In critically ill patients with suspected portal hypertension related bleeding at increased risk of bleeding due to coagulopathy who are undergoing GI-endoscopy, we suggest against routine FFP transfusion",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  }
+ ]
+}

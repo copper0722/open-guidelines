@@ -1,0 +1,27 @@
+{
+ "pmid": "41137755",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12704574/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest that corticosteroids and anti‐TNF medication (medication i.e. used to decrease inflammation and treat conditions such as inflammatory bowel disease) be stopped before surgery."
+  },
+  {
+   "text": "The panel suggests the use of alcohol‐based chlorhexidine gluconate",
+   "grade": "very low certainty of evidence"
+  },
+  {
+   "text": "The panel suggests that corticosteroid medication should be discontinued pre‐operatively",
+   "grade": "very low certainty of evidence"
+  },
+  {
+   "text": "The panel suggests anti‐TNF medication should be discontinued pre‐operatively",
+   "grade": "very low certainty of evidence"
+  },
+  {
+   "text": "We recommend an adherence of 80% to interventions."
+  }
+ ]
+}

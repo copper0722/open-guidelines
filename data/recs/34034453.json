@@ -1,0 +1,59 @@
+{
+ "pmid": "34034453",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171173/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that dispatchers use a standard algorithm to determine cardiac arrest situations through emergency calls",
+   "grade": "Class I, Level C-LD"
+  },
+  {
+   "text": "Treatment recommendation has not changed since 2010",
+   "grade": "strong recommendation, low-certainty evidence"
+  },
+  {
+   "text": "We suggest the use of feedback devices that provide directive feedback on chest compression rate, depth, decompression, and hand position for improving the CPR performance."
+  },
+  {
+   "text": "If a feedback device is not available, it may be helpful to use a tonal guidance including music or metronome for feedback to only improve the chest compression rate",
+   "grade": "Class IIa, Level B-R"
+  },
+  {
+   "text": "At least one member of the in-hospital resuscitation team should be included in the certified ALS course, while medical staff and HCPs working in a department with higher CPR incidence should provide ALS training in addition to BLS as part of the certified or complementary education",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "The use of high-fidelity manikins for continuous ALS programs can be effective for learners at training centers with available infrastructure and trained personnel",
+   "grade": "Class IIa, Level C-LD"
+  },
+  {
+   "text": "If high-fidelity manikins are not available, the use of low-fidelity manikins that are suitable for the standard programs to achieve the educational goals may be considered",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "Therefore, these devices and programs should be included in future CPR educational approaches and combined with face-to-face education",
+   "grade": "Class IIb, Level B-NR"
+  },
+  {
+   "text": "In unique circumstances that hinder face-to-face training, such as a pandemic or national disaster, conventional education and evaluation of knowledge and performance using general CPR training programs can be replaced with such tools as virtual reality, augmented reality, or web-based contact platforms",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "For hospitalized adults, RRT can be effective in reducing the incidence of cardiac arrest, especially in general wards",
+   "grade": "Class IIa, Level C-LD"
+  },
+  {
+   "text": "However, it is recommended that the responders in close proximity to patients with suspected cardiac arrest are advised to ask for help by sending their global positioning system location via smartphone applications and social network systems (text messages) with prior consent",
+   "grade": "Class IIa, Level B-R"
+  },
+  {
+   "text": "We suggest a list of TOR rules for adult cardiac arrest patients (prehospital and emergency department settings)."
+  },
+  {
+   "text": "We conditionally recommend the multimodal approach of TOR rules to assist clinicians in deciding whether to discontinue resuscitation efforts out of hospital or to transport to the emergency department with ongoing CPR",
+   "grade": "Conditional recommendation, Level C-LD"
+  }
+ ]
+}

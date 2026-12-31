@@ -1,0 +1,24 @@
+{
+ "pmid": "42297413",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277416/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend using a structured debriefing script or checklist after the simulation to help instructors accurately convey key learning objectives",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "We recommend both methods to improve survival outcomes after cardiac arrest",
+   "grade": "strong recommendation, low certainty of evidence"
+  },
+  {
+   "text": "In addition to basic courses of CPR, healthcare providers should receive ALS training as part of their certification or continuing education, and hospital code teams should include team members trained in ALS",
+   "grade": "strong recommendation, low certainty of evidence"
+  },
+  {
+   "text": "We recommend setting the starting age for CPR training at 10 years (upper elementary) and mandating “hands-only CPR” concepts for younger children."
+  }
+ ]
+}

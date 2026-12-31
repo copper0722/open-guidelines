@@ -1,0 +1,25 @@
+{
+ "pmid": "38389404",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10948982/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Therefore, the procedural choice should be discussed with the patient, along with their advantages and disadvantages",
+   "grade": "KQ5; level of evidence: low; strength of recommendation: conditional for"
+  },
+  {
+   "text": "Therefore, open radical hysterectomy remains the standard treatment, and the choice of surgical method should be made after discussing the advantages and disadvantages with the patient",
+   "grade": "KQ3; level of evidence: moderate; strength of recommendation: conditional against"
+  },
+  {
+   "text": "After primary treatment with CCRT in patients with locally advanced cervical cancer, consideration should be given to not giving chemotherapy or immune checkpoint inhibitors after CCRT based on current evidence, as it does not improve their survival",
+   "grade": "KQ4; level of evidence: low; strength of recommendation: conditional against"
+  },
+  {
+   "text": "Pembrolizumab and nivolumab have been approved for use in patients with SCC or PD-L1 positive status",
+   "grade": "KQ2; level of evidence: strong; strength of recommendation: conditional for"
+  }
+ ]
+}

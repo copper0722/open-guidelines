@@ -1,0 +1,100 @@
+{
+ "pmid": "28450390",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530473/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest adopting the terms hyperplastic polyp (HP), SSL, SSL with dysplasia, traditional serrated adenoma (TSA) or mixed polyp to describe SLs in the colorectum, using the WHO criteria to define SSL",
+   "grade": "weak recommendation, low quality evidence, 82% agreement"
+  },
+  {
+   "text": "We suggest a minimum withdrawal time of 6 min to enhance SL detection."
+  },
+  {
+   "text": "We recommend that colonoscopy is the best current test for SL detection, with other modalities performing less well (faecal occult blood test (FOBT)/faecal immunochemical test (FIT)±stool DNA, CT colonography (CTC), flexible sigmoidoscopy, capsule colonoscopy)",
+   "grade": "strong recommendation, moderate quality evidence, 100% agreement"
+  },
+  {
+   "text": "We suggest that endoscopic resection of proximal SSLs, particularly those ≥10 mm in size, should be undertaken by operators who demonstrate achievement of outcomes for incomplete resection rates, serrated polyp detection rates and expertise in assessment of these at colonoscopy (see BSG-Association of Coloproctology of Great Britain and Ireland (ACPGBI) guideline on large non-pedunculated colorectal polyps (LNPCPs) 2015 and statements 13 and 14)",
+   "grade": "weak recommendation, low quality evidence, 91% agreement"
+  },
+  {
+   "text": "We suggest that given the elevated CRC risk in patients who meet the WHO criteria for serrated polyposis syndrome (SPS), and that effective surveillance appears to reduce CRC risk, these patients should be offered one to two yearly colonoscopic surveillance",
+   "grade": "weak recommendation, low quality evidence, 90% agreement"
+  },
+  {
+   "text": "We suggest that after piecemeal endoscopic mucosal resection (EMR) of a SL ≥20 mm that an examination of the resection site be performed within 2–6 months postresection",
+   "grade": "weak recommendation, low quality evidence, 100% agreement"
+  },
+  {
+   "text": "We suggest that until further evidence on the efficacy or otherwise of surveillance are published, patients with SSLs that appear associated with a higher risk of future neoplasia or CRC (SSLs ≥10 mm or SLs harbouring dysplasia including TSAs) should be offered a one-off colonoscopic surveillance examination at 3 years",
+   "grade": "weak recommendation, low quality evidence, 90% agreement"
+  },
+  {
+   "text": "We suggest that at present for HPs or SSLs <10 mm in size without dysplasia, there is no clear indication for colonoscopic surveillance unless sufficient in size, location and number to meet the criteria for SPS",
+   "grade": "weak recommendation, very low quality evidence, 90% agreement"
+  },
+  {
+   "text": "We suggest that upper GI surveillance for polyposis or extraluminal surveillance for non-GI cancers is not necessary in patients with SPS where other genetic causes have been excluded",
+   "grade": "weak recommendation, very low quality evidence, 100% agreement"
+  },
+  {
+   "text": "We suggest that all patients with SPS should be referred to clinical genetics services or a polyposis registry, where local resources allow",
+   "grade": "w eak recommendation, very low quality evidence, 100% agreement"
+  },
+  {
+   "text": "We suggest that surgery should be considered in patients with SPS who have lesions that are not amenable to colonoscopic resection because of their size, site or number",
+   "grade": "weak recommendation, very low quality evidence, 100% agreeent"
+  },
+  {
+   "text": "We suggest that surgery should aim to remove all lesions that are not amenable to endoscopic resection, and could take the form of: segmental colectomy, total colectomy with ileorectal anastomosis or proctocolectomy (with or without ileoanal pouch formation) depending on the lesion burden and distribution",
+   "grade": "w eak recommendation, very low quality evidence, 100% agreement"
+  },
+  {
+   "text": "We recommend that clinicians involved in the care of patients with serrated polyps, especially endoscopists and pathologists, acquire the knowledge and skills to recognise and differentiate the various types of SLs",
+   "grade": "strong recommendation, moderate quality evidence, 100% agreement"
+  },
+  {
+   "text": "We suggest that benchmarking SL detection rates is challenging and affected by case mix, patient ethnicity, histopathological diagnosis and the inclusion of distal SLs; however, endoscopists who wish to assess their proximal serrated polyp detection rate might aim for a detection rate >5%",
+   "grade": "w eak recommendation, low quality evidence, 88% agreement"
+  },
+  {
+   "text": "We suggest that the current evidence base for clinical decision making for patients with SLs is poor."
+  },
+  {
+   "text": "Clinicians are strongly advised to support prospective studies that will bolster this evidence and avoid empirical management decisions, to allow formal guidelines to be developed",
+   "grade": "w eak recommendation, low quality evidence, 100% agreement"
+  },
+  {
+   "text": "We recommend usage of the WHO criteria to diagnose SSL."
+  },
+  {
+   "text": "We suggest adopting the terms HP, SSL, SSL with dysplasia, TSA or mixed polyp to describe SLs in the colorectum, using the WHO criteria to define SSL",
+   "grade": "weak recommendation, low quality evidence, 82% agreement"
+  },
+  {
+   "text": "We recommend that colonoscopy is the best current test for SL detection, with other modalities performing less well (FOBT/FIT±stool DNA, CTC, flexible sigmoidoscopy, capsule colonoscopy)",
+   "grade": "strong recommendation, moderate quality evidence, 100% agreement"
+  },
+  {
+   "text": "We suggest that resection of large proximal SSPs is optimally dealt with by individuals and centres with expertise in recognition, detailed assessment and therapy of these lesions."
+  },
+  {
+   "text": "We suggest that endoscopic resection of proximal SSLs, particularly those ≥10 mm in size, should be undertaken by operators who demonstrate achievement of outcomes for incomplete resection rates, serrated polyp detection rates and expertise in assessment of these at colonoscopy (see BSG-ACPGBI guideline on LNPCPs 2015, and statements 13 and 14)",
+   "grade": "weak recommendation, low quality evidence, 91% agreement"
+  },
+  {
+   "text": "We suggest that given the elevated CRC risk in patients who meet the WHO criteria for SPS, and that effective surveillance appears to reduce CRC risk, these patients should be offered one to two yearly colonoscopic surveillance",
+   "grade": "weak recommendation, low quality evidence, 90% agreement"
+  },
+  {
+   "text": "We suggest that after piecemeal EMR of a SL ≥20 mm that an examination of the resection site be performed within 2–6 months postresection",
+   "grade": "weak recommendation, low quality evidence, 100% agreement"
+  },
+  {
+   "text": "We therefore recommend that all patients with a clinical diagnosis of SPS are referred to a clinical genetics unit or dedicated polyposis registry to ensure that an alternative diagnosis is not missed."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "pmid": "37171003",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10556400/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1: The panel recommends the pharmacologic treatment with cabergoline as the first-line therapy vs. the alternative dopaminergic drug bromocriptine."
+  },
+  {
+   "text": "Cabergoline should be employed at the lowest effective dose capable of controlling the clinical picture",
+   "grade": "strong recommendation, very low quality of evidence"
+  },
+  {
+   "text": "Recommendation 2: The panel suggests that cabergoline and trans-sphenoidal resection of the adenoma should be offered as alternative therapeutic options to any patient with a fully resectable adenoma (microP or enclosed MP)."
+  },
+  {
+   "text": "This approach allows the patient to select the option that he/she considers more appropriate according to his/her general conditions, values, preferences and accessible resources",
+   "grade": "weak recommendation, very low quality of evidence"
+  },
+  {
+   "text": "Recommendation 3: The panel suggests bromocriptine treatment in patients with intolerance to cabergoline who are not candidates for surgery",
+   "grade": "weak recommendation, very low quality of evidence"
+  },
+  {
+   "text": "Recommendation 5: The panel recommends, in case of uncontrolled tumor growth despite treatment with DA associated with neurosurgery, that a multidisciplinary pituitary team with specific expertise adopts the multimodal approach that is appropriate for the individual patient."
+  },
+  {
+   "text": "The use of repeated surgery + radiotherapy + DA + temozolomide should be considered with a time frame appropriate to the course of the disease",
+   "grade": "strong recommendation, low quality of evidence"
+  }
+ ]
+}

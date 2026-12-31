@@ -1,0 +1,241 @@
+{
+ "pmid": "38247115",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616447/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Consider needle-core biopsy when a surgical approach is either impractical or entails excessive risk or delay.",
+   "grade": "2B"
+  },
+  {
+   "text": "Diagnosis should be made in a reference haematopathology laboratory with access to a full range of phenotypic and molecular investigations.",
+   "grade": "1A"
+  },
+  {
+   "text": "All patients should have a full range of baseline blood tests to include serum lactate dehydrogenase (LDH) and full serology for hepatitis B (including core antibody), hepatitis C and HIV.",
+   "grade": "1A"
+  },
+  {
+   "text": "Consider contrast-enhanced CT of neck, chest, abdomen and pelvis as an alternative if PET-CT is not practicable, or as an additional imaging modality in selected cases.",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider contrast-enhanced MRI of the brain (include spine if clinically indicated) and baseline CSF assessment (to include cytology and immunophenotyping) for those considered at high risk of CNS involvement.",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider staging bone marrow biopsy only where discordant or alternative bone marrow pathology would influence clinical management.",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider a baseline echocardiogram (or alternative imaging) to assess left ventricular function in older patients and those with relevant risk factors",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider referral to relevant specialities (e.g. cardiology, health care of older people, endocrinology) for medical optimisation prior to and/or during treatment.",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider vitamin D supplementation and bisphosphonate treatment according to risk profile. Consider seeking advice from an endocrinologist.",
+   "grade": "2B"
+  },
+  {
+   "text": "Offer primary G-CSF prophylaxis to all patients receiving chemo-immunotherapy with curative intent.",
+   "grade": "1B"
+  },
+  {
+   "text": "Consider primary prophylaxis against herpes simplex/zoster (e.g. aciclovir) and Pneumocystis jirovecii (e.g. co-trimoxazole).",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider well-designed clinical trials as an option for all patients",
+   "grade": "2A"
+  },
+  {
+   "text": "Where more than one treatment approach is suitable, treatment decisions should be guided by the MDT and in accordance with patient preferences.",
+   "grade": "2A"
+  },
+  {
+   "text": "Offer 4 cycles of R-CHOP plus 2 additional infusions of rituximab.",
+   "grade": "1A"
+  },
+  {
+   "text": "Consider combined modality therapy with 3-4 cycles of R-CHOP followed by radiotherapy consolidation (ISRT 30 Gy in 15 fractions).",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider 6 cycles of R-CHOP without radiotherapy where the risks of radiation are considered to be greater than 2-3 further cycles of R-CHOP.",
+   "grade": "2B"
+  },
+  {
+   "text": "Offer 6 cycles of RCHP-polatuzumab vedotin or R-CHOP followed by end-of-treatment PET-CT.",
+   "grade": "1B"
+  },
+  {
+   "text": "Consider radiotherapy consolidation according to baseline disease bulk and distribution, treatment response, and risks of radiation (ISRT 30 Gy in 15 fractions).",
+   "grade": "2B"
+  },
+  {
+   "text": "For some patients with early-stage primary extra-nodal LBCL, the guidance for early-stage disease can be followed with exception of the primary disease locations listed below, which are generally treated with 6 cycles of chemo-immunotherapy and site-specific recommendations.",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider RCHP-polatuzumab vedotin for patients fit for full-dose chemotherapy with ECOG PS 0-2 and IPI 2-5.",
+   "grade": "2B"
+  },
+  {
+   "text": "CNS prophylaxis is recommended in line with the current BSH good practice paper (GPP) on CNS prophylaxis.",
+   "grade": "2B"
+  },
+  {
+   "text": "Offer CNS prophylaxis guided by the current BSH GPP.",
+   "grade": "1B"
+  },
+  {
+   "text": "Offer contralateral testicular radiotherapy following completion of systemic therapy.",
+   "grade": "1B"
+  },
+  {
+   "text": "Consider consolidation radiotherapy to the involved breast to reduce risk of local recurrence in bulky or localised tumours.",
+   "grade": "2C"
+  },
+  {
+   "text": "Where H. pylori is detected, offer eradication therapy as per current guidance.",
+   "grade": "1A"
+  },
+  {
+   "text": "Consider delaying the first rituximab infusion by ≥48 hours after chemotherapy administration to mitigate against the risk of a severe infusion reaction in cycle 1.",
+   "grade": "2B"
+  },
+  {
+   "text": "Offer CNS prophylaxis as per BSH GPP for those with no evidence of CNS disease at baseline.",
+   "grade": "1B"
+  },
+  {
+   "text": "Offer intensive CNS-directed secondary CNS lymphoma protocols for those with evidence of CNS disease at baseline.",
+   "grade": "1B"
+  },
+  {
+   "text": "Offer consolidation radiotherapy to areas of previous bulky disease or localised, non-bulky tumours after completion of chemotherapy.",
+   "grade": "1C"
+  },
+  {
+   "text": "Consider consolidation radiotherapy to reduce risk of local recurrence in bulky or localised tumours.",
+   "grade": "2B"
+  },
+  {
+   "text": "Offer 6 cycles of RCHP-polatuzumab vedotin as first-line treatment for patients with de novo LBCL, fit for full dose chemotherapy, with an ECOG PS ≤2 and an IPI score of 2-5.",
+   "grade": "1A"
+  },
+  {
+   "text": "R-CHOP can also be considered as an option for this group.",
+   "grade": "2A"
+  },
+  {
+   "text": "Offer 6 cycles of R-CHOP as first-line treatment for patients with stage III/IV disease and an IPI score of 1.",
+   "grade": "1A"
+  },
+  {
+   "text": "Consider a corticosteroid pre-phase and/or dose-attenuation (e.g. 50%) of cytotoxic agents for the first treatment cycle for patients with impaired PS and/or significant physiological compromise due to advanced stage disease.",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider more dose-intensive regimens such as R-CODOX-M/R-IVAC for younger patients (e.g. ≤50 years of age) with good performance status with IPI ≥3, particularly for those considered at high-risk of CNS relapse.",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider CNS prophylaxis for carefully selected high-risk patients in line with current BSH GPP.",
+   "grade": "2B"
+  },
+  {
+   "text": "Consider radiotherapy consolidation for bulky disease on a patient-by-patient basis.",
+   "grade": "2B"
+  },
+  {
+   "text": "For selected younger patients (where MYC is translocated to an Ig partner gene and co-exists with a BCL2 rearrangement), more intensive regimens such as DA-EPOCH-R or R-CODOX-M/R-IVAC may be considered.",
+   "grade": "2B"
+  },
+  {
+   "text": "HDT-ASCT consolidation is not recommended as first-line therapy.",
+   "grade": "1B"
+  },
+  {
+   "text": "Consider using a validated frailty index such as the EPI, if practicable, to help inform risks and benefits of therapy",
+   "grade": "2B"
+  },
+  {
+   "text": "Offer a corticosteroid pre-phase (e.g. 1 mg/kg of oral prednisolone) in patients whose performance status is adversely affected by LBCL disease burden.",
+   "grade": "1B"
+  },
+  {
+   "text": "Consider adding vincristine to corticosteroid pre-phase treatment (e.g. a single intravenous 1 mg dose).",
+   "grade": "2B"
+  },
+  {
+   "text": "Offer R-miniCHOP (50% dosing of cyclophosphamide (400 mg/m²), doxorubicin (25 mg/m²) and vincristine (1 mg)) to patients ≥80 years.",
+   "grade": "1A"
+  },
+  {
+   "text": "Consider dose-attenuation (e.g. 50% or 75%) of the chemotherapy components of R-CHOP in patients <80 years with clinically significant non-cardiac co-morbidities or impaired performance status.",
+   "grade": "2B"
+  },
+  {
+   "text": "Offer a non-anthracycline-based regimen for patients with cardiac co-morbidities unsuitable for anthracyclines; options include RGCVP and RCEOP.",
+   "grade": "1B"
+  },
+  {
+   "text": "Consider palliative approaches (low-intensity cytotoxic regimens, rituximab monotherapy, corticosteroids, palliative radiotherapy, or best supportive care alone) for very frail patients.",
+   "grade": "2B"
+  },
+  {
+   "text": "Where interim imaging is planned, consider performing a PET-CT following 2 cycles of chemo-immunotherapy (iPET2) for an early assessment of response quality.",
+   "grade": "2B"
+  },
+  {
+   "text": "A change of treatment should only be considered for those with no response or progressive disease on iPET2.",
+   "grade": "1B"
+  },
+  {
+   "text": "Patients with early stage LBCL on a PET-adapted protocol should follow the appropriate management plan recommended at the outset.",
+   "grade": "1A"
+  },
+  {
+   "text": "For patients without a complete metabolic response on iPET2 (or for patients who have not undergone an iPET2), an end-of-treatment PET-CT scan should be performed.",
+   "grade": "1B"
+  },
+  {
+   "text": "End of treatment response should be assessed 3-6 weeks after the last dose of antibody.",
+   "grade": "1A"
+  },
+  {
+   "text": "Consolidation radiotherapy should commence 6-8 weeks after completion of primary chemo-immunotherapy.",
+   "grade": "1B"
+  },
+  {
+   "text": "After completion of radiotherapy consolidation, re-imaging should be performed at 12 weeks.",
+   "grade": "1B"
+  },
+  {
+   "text": "Metabolic response should be ascertained using the Deauville criteria; DS 1-3 is regarded as CMR.",
+   "grade": "1A"
+  },
+  {
+   "text": "The positive-predictive value of non-CMR is variable; biopsy is therefore strongly recommended prior to second line treatment.",
+   "grade": "1A"
+  },
+  {
+   "text": "Offer biopsy of FDG-avid lesions wherever feasible.",
+   "grade": "1A"
+  },
+  {
+   "text": "Offer a repeat PET-CT at an 8-12-week interval, where tissue biopsy is not possible and there is uncertainty regarding imaging findings.",
+   "grade": "1B"
+  },
+  {
+   "text": "Consider ISRT to single FDG-avid lesions if considered suspicious of residual disease but where tissue biopsy is not feasible. Such decisions require careful patient counselling and close consultation with a radiation oncologist.",
+   "grade": "2B"
+  }
+ ]
+}

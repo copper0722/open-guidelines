@@ -1,0 +1,213 @@
+{
+ "pmid": "29653941",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6204957/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend a careful detailed history to plan investigations",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend screening blood tests for the exclusion of anaemia, coeliac disease, etc as well as stool tests for inflammation",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend making a positive diagnosis of irritable bowel syndrome (IBS) following basic blood and stool screening tests",
+   "grade": "Grade of evidence level 2, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend excluding colorectal cancer in those with altered bowel habit±rectal bleeding by colonoscopy",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "We suggest use of testing for faecal blood loss by faecal immunochemical testing in primary or secondary care, either as an exclusion test or to guide priority of investigations in those with lower gastrointestinal symptoms (chronic diarrhoea) but without rectal bleeding",
+   "grade": "Grade of evidence level 2, Strength of recommendation weak"
+  },
+  {
+   "text": "Faecal calprotectin is recommended to exclude colonic inflammation in those suspected with IBS and under the age of 40",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "If symptoms persist despite normal first-line investigations and treatment, then referral for further investigations is recommended",
+   "grade": "Grade of evidence level 5, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend blood and stool tests to exclude malabsorption and common infections (especially in the immunocompromised or elderly)",
+   "grade": "Grade of evidence level 2, Strength of recommendation strong"
+  },
+  {
+   "text": "In those with functional bowel or IBS-diarrhoea, a positive diagnosis of bile acid diarrhoea should be made either by⁷⁵SeHCAT testing or serum bile acid precursor 7α-hydroxy-4-cholesten-3-one (depending on local availability)",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend colonoscopy with biopsies of right and left colon (not rectal) to exclude microscopic colitis",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "If lactose maldigestion is suspected, we suggest hydrogen breath testing (if available) or withdrawal of dietary lactose/carbohydrates from the diet",
+   "grade": "Grade of evidence level 3, Strength of recommendation weak"
+  },
+  {
+   "text": "MR enterography is recommended for evaluation of small bowel abnormalities depending on availability",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "Video capsule endoscopy (VCE) is recommended for assessing small bowel abnormalities depending on local availability",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "We do not recommend small bowel barium follow through or barium enteroclysis for the evaluation of small bowel abnormalities due to its poor sensitivity and specificity",
+   "grade": "Grade of evidence level 5, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend enteroscopy only for targeted lesions identified by MR enterography or VCE and not for diagnosis of chronic diarrhoea",
+   "grade": "Grade of evidence level 4, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend faecal elastase testing when fat malabsorption is suspected. We do not recommend PABA testing",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "MRI (rather than CT) is recommended for assessing structural anomalies of the pancreas in suspected chronic pancreatitis",
+   "grade": "Grade of evidence level 2, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend use of anorectal manometry and endoanal ultrasound only when other local pathology has been excluded and conservative measures exhausted",
+   "grade": "Grade of evidence level 3, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend radiological modalities for the investigation of fistulae—MRI or CT with contrast follow through",
+   "grade": "Grade of evidence level 3, Strength of recommendation strong"
+  },
+  {
+   "text": "Diarrhoea due to hormone secreting tumours is rare, hence we recommend testing only when other causes of diarrhoea have been excluded",
+   "grade": "Grade of evidence level 4, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend an initial screening blood test (full blood count, ferritin, tissue transglutaminase/EMA and thyroid function test) as well as stool tests for inflammation (faecal calprotectin) should be undertaken in primary care",
+   "grade": "Grade of evidence level 3, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend screening for coeliac disease using serological tests (tissue transglutaminase or EMA), which have a high sensitivity and specificity for the disease",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "If IgA deficient, we recommend either IgG EMA or IgG TTG should be performed",
+   "grade": "Grade of evidence level 2, Strength of recommendation strong"
+  },
+  {
+   "text": "HIV infection should be excluded in those who are immunocompromised and present with chronic diarrhoea",
+   "grade": "Grade of evidence level 2, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend combination testing for Clostridium difficile infection; confirmation of the presence of the organism by glutamate dehydrogenase enzyme immnunoassay or PCR and determining if these are toxin-producing (toxin EIA)",
+   "grade": "Grade of evidence level 2, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend use of faecal calprotectin in younger patients (under 40 years) with chronic diarrhoea in whom inflammation is suspected and not cancer",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "Cut-off of 50 μg/g faeces (assay-dependent) is recommended to distinguish functional bowel disorder from organic/inflammatory bowel disease",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "In patients with typical symptoms of functional bowel disease, normal physical examination and normal screening blood and faecal tests (calprotectin), a positive diagnosis of IBS can be made",
+   "grade": "Grade of evidence level 2, Strength of recommendation strong"
+  },
+  {
+   "text": "For those with lower gastrointestinal symptoms suspicious of colon cancer (without rectal bleeding), we suggest faecal immunological testing as a rule out test to guide need for referral or urgency of investigations either in primary or secondary care;",
+   "grade": "Grade of evidence level 2, Strength of recommendation weak"
+  },
+  {
+   "text": "In patients with chronic diarrhoea, we recommend colonoscopy (with ileoscopy) and biopsy as the preferred investigation of the lower bowel",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "In younger patients (under 40 years) with a normal faecal calprotectin and in whom functional bowel disease is suspected, we recommend a flexible sigmoidoscopy with biopsy",
+   "grade": "Grade of evidence level 3, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend either MR enterography or video capsule endoscopy (VCE) (depending on local availability) rather than CT as first-line investigation for diagnosing inflammation within the small bowel",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "We do not recommend VCE for the diagnosis of coeliac disease due to insufficient evidence",
+   "grade": "Grade of evidence level 5, Strength of recommendation strong"
+  },
+  {
+   "text": "Ultrasonography of the small bowel, while attractive due to its non-invasive nature and absence of radiation exposure, has a limited diagnostic role hence cannot be recommended routinely (unless other modalities are unavailable)",
+   "grade": "Grade of evidence level 4, Strength of recommendation strong"
+  },
+  {
+   "text": "Enteroscopy (±device assisted) has limited diagnostic value for chronic diarrhoea and we recommend its role mainly for targeting predefined lesions",
+   "grade": "Grade of evidence level 4, Strength of recommendation strong"
+  },
+  {
+   "text": "If functional bowel disease or IBS-diarrhoea is suspected, we recommend that bile acid diarrhoea should be excluded with either ⁷⁵SeHCAT testing or fasting serum C4 (7α hydroxy-4-cholesten-3-one) levels. A test and treat approach is recommended as opposed to blind empirical therapy unless no diagnostic test is available",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "Patients with very low ⁷⁵SeHCAT values are most likely to have a response to treatment with bile acid sequestrants. We recommend this is tried if the ⁷⁵SeHCAT value is <15% or the fasting serum C4 is raised above defined laboratory values",
+   "grade": "Grade of evidence level 2, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend colonic biopsies to exclude microscopic colitis. These should be at least from the left side (not rectal) and, as microscopic colitis can be patchy, right-side biopsies may improve diagnostic yield",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "Both glucose and lactulose hydrogen breath tests have poor sensitivity and specificity and are not recommended for the diagnosis of small bowel bacterial overgrowth",
+   "grade": "Grade of evidence level 2, Strength of recommendation strong"
+  },
+  {
+   "text": "The utility of concurrent hydrogen and methane breath testing with measurements of orocaecal transit time could reduce a false positive diagnosis due to variability in intestinal transit, but has not been subject to definitive clinical study hence cannot be recommended",
+   "grade": "Grade of evidence level 4, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend investigating for intestinal transit with manometry only if there is clinical suspicion and failure to respond to therapy",
+   "grade": "Grade of evidence level 4, Strength of recommendation strong"
+  },
+  {
+   "text": "We recommend faecal elastase testing as the preferred non-invasive test for pancreatic function",
+   "grade": "Grade of evidence level 1, Strength of recommendation strong"
+  },
+  {
+   "text": "MRI (with MRCP protocol) is the recommended investigation of choice for diagnosing chronic pancreatitis. If unavailable, CT would be the next modality of choice",
+   "grade": "Grade of evidence level 2, Strength of recommendation strong"
+  },
+  {
+   "text": "In cases where pancreatic insufficiency is strongly suspected but initial screening tests are negative, we suggest further imaging with either EUS or MRCP with secretin (if available)",
+   "grade": "Grade of evidence level 3, Strength of recommendation weak"
+  },
+  {
+   "text": "We suggest culture of small bowel aspirates as it is the most sensitive test for small bowel bacterial overgrowth (SBBO), but methods are poorly standardised and positive results may not reflect clinically significant SBBO",
+   "grade": "Grade of evidence level 2, Strength of recommendation weak"
+  },
+  {
+   "text": "In the absence of an optimal test to confirm the presence of bacterial overgrowth and in those with a high test probability of SBBO, we recommend an empirical trial of antibiotics; the value of this approach has not been subject to definitive study",
+   "grade": "Grade of evidence level 3, Strength of recommendation strong"
+  },
+  {
+   "text": "Faecal impaction with overflow diarrhoea should be considered especially in the elderly. We recommend clinical judgement rather than marker studies to confirm this",
+   "grade": "Grade of evidence level 4, Strength of recommendation strong"
+  },
+  {
+   "text": "For patients with persistent faecal incontinence we recommend anorectal manometry and endoanal ultrasonography once conservative measures have been exhausted",
+   "grade": "Grade of evidence level 3, Strength of recommendation strong"
+  },
+  {
+   "text": "If a fistula is suspected, cross-sectional imaging with contrast is recommended",
+   "grade": "Grade of evidence level 3, Strength of recommendation strong"
+  },
+  {
+   "text": "Hormone secreting tumours in the absence of other findings are a rare cause of diarrhoea and we recommend testing only if all other causes have been sought",
+   "grade": "Grade of evidence level 4, Strength of recommendation strong"
+  },
+  {
+   "text": "Factitious diarrhoea can be difficult to confirm but, if suspected, we suggest a stool screen for laxative abuse",
+   "grade": "Grade of evidence level 5, Strength of recommendation weak"
+  }
+ ]
+}

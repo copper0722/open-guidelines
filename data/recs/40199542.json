@@ -1,0 +1,61 @@
+{
+ "pmid": "40199542",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11977586/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1: For the treatment of mild-to-moderate migraine pain, we recommend using paracetamol (acetaminophen) over no treatment",
+   "grade": "strong recommendation, moderate certainty"
+  },
+  {
+   "text": "Recommendation 2: For the treatment of mild-to-moderate migraine pain, we recommend using ibuprofen over no treatment",
+   "grade": "strong recommendation, moderate certainty"
+  },
+  {
+   "text": "Recommendation 3: For the treatment of moderate-to-severe migraine pain, we suggest using celecoxib over no treatment",
+   "grade": "strong recommendation, moderate certainty"
+  },
+  {
+   "text": "Recommendation 4: For the treatment of moderate-to-severe migraine pain, we suggest using sumatriptan over no treatment",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "Recommendation 5: For the treatment of acute migraine in adults receiving other triptans or ergotamine within 24 hours, we recommend against using rizatriptan",
+   "grade": "strong recommendation, very low certainty"
+  },
+  {
+   "text": "Recommendation 6: For the treatment of acute migraine attacks in adults with nausea and/or vomiting, we suggest using metoclopramide versus not using metoclopramide",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "Recommendation 7: For the treatment of acute migraine in adults receiving other triptans or ergotamine within 24 hours, we recommend against using eletriptan",
+   "grade": "Strong recommendation, very low certainty"
+  },
+  {
+   "text": "Recommendation 8: For the treatment of moderate-to-severe migraine, we suggest using rimegepant over no treatment",
+   "grade": "conditional recommendation, high certainty"
+  },
+  {
+   "text": "Recommendation 9: For the treatment of moderate to severe migraine, we suggest using ubrogepant over no treatment",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "Recommendation 10: For the treatment of moderate to severe migraine pain, we recommend using eletriptan over no treatment",
+   "grade": "strong recommendation, high certainty"
+  },
+  {
+   "text": "Recommendation 11: For the treatment of moderate to severe migraine attacks, we suggest against using lasmiditan",
+   "grade": "conditional recommendation, moderate certainty"
+  },
+  {
+   "text": "Recommendation 12: For the treatment of intractable and status migrainosus, we suggest using valproate over ibuprofen",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "Recommendation 13: For the treatment of acute migraine in the emergency department, we suggest using either valproate or dexamethasone",
+   "grade": "conditional recommendation, very low certainty"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "pmid": "30045853",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6225798/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The panel suggests SOC alone over adding other immunosuppressant (IS) in adult patients with SLE with MSK manifestations",
+   "grade": "weak recommendation based on low certainty of the evidence"
+  },
+  {
+   "text": "It suggests also adding either MTX, LFN, belimumab or ABT to those failing to respond to SOC",
+   "grade": "weak recommendation based on low to moderate certainty of the evidence"
+  },
+  {
+   "text": "The panel suggests SOC alone over adding other IS in adult patients with SLE with cutaneous manifestations",
+   "grade": "weak recommendation based on low certainty of the evidence"
+  },
+  {
+   "text": "It also suggests adding MTX, AZA, MMF, CsA, CYC or belimumab to patients failing to respond to SOC",
+   "grade": "weak recommendation based on low to moderate certainty of the evidence"
+  },
+  {
+   "text": "The panel recommends SOC (GCs and antimalarials (AM)) in addition to an IS (CYC in high or low doses, MMF or TAC) over GCs alone, for induction in patients with SLE-related kidney disease",
+   "grade": "strong recommendation based on moderate certainty of the evidence"
+  },
+  {
+   "text": "The panel recommends AZA or MMF over CYC for maintenance in patients with SLE-related nephritis (strong recommendation based on low certainty of the evidence, since certainty in better efficacy of MMF or AZA over CYC is low but certainty of fewer adverse effects is high)."
+  },
+  {
+   "text": "The panel suggests high-dose GCs plus MMF or CYC over high-dose GCs alone in patients with cLN as induction therapy",
+   "grade": "weak recommendation based on low certainty of the evidence"
+  },
+  {
+   "text": "The panel suggests MMF or AZA over CYC for patients with cLN who responded, partially or completely, to induction therapy",
+   "grade": "weak recommendation based on low certainty of the evidence"
+  },
+  {
+   "text": "The panel suggests SOC plus colchicine over SOC plus NSAIDs or belimumab for patients with acute SLE-related pericarditis (weak recommendation based on low certainty of the evidence) (table 3)."
+  },
+  {
+   "text": "The panel recommends that patients with SLE-related DAH be treated with intravenous GCs plus CYC and/or intravenous Ig and/or TPE and/or RTX over GCs alone",
+   "grade": "strong recommendation based on very low certainty of the evidence, since possible benefits exist in a life-threatening situation"
+  },
+  {
+   "text": "The panel suggests using GCs plus CYC over GCs alone or GCs plus RTX for the treatment of severe neurologic manifestations in patients with SLE",
+   "grade": "weak recommendation based on low certainty of the evidence"
+  },
+  {
+   "text": "The panel suggests using high-dose GCs for patients with severe haemolytic anaemia",
+   "grade": "weak recommendation based on low certainty of the evidence"
+  },
+  {
+   "text": "It also suggests RTX for patients with life-threatening haemolytic anaemia and/or for those in whom high-dose GC treatment fails",
+   "grade": "weak recommendation based on low certainty of the evidence"
+  },
+  {
+   "text": "The panel suggests using high-dose GCs in patients with lupus with severe lupus thrombocytopenia",
+   "grade": "weak recommendation based on moderate certainty of the evidence"
+  },
+  {
+   "text": "It also recommends intravenous Ig with/without GCs or RTX plus GCs for patients who are refractory to high-dose GCs, those with life-threatening bleeding, those requiring urgent surgery and those with infections",
+   "grade": "strong recommendation based on moderate certainty of the evidence"
+  },
+  {
+   "text": "The panel recommends extended AC with vitamin K antagonist therapy for patients with APS with VTD",
+   "grade": "strong recommendation based on moderate certainty of evidence"
+  },
+  {
+   "text": "The panel recommends standard (INR 2.0–3.0) over high-intensity (INR 3.0–4.0) AC for patients with APS with VTD (strong recommendation based on very low certainty of the evidence, since certainty of the effect on VTD recurrence is very low but certainty in bleeding risk is high (significant increase in major bleeding with INR 3.0–4.0))."
+  },
+  {
+   "text": "The panel recommends HCQ plus LMWH plus LDA over HCQ plus LDA or adding GCs or intravenous Ig for pregnant patients with SLE with antiphospholipid antibodies and recurrent pregnancy loss (strong recommendation based on moderate certainty of the evidence (LMWH plus LDA vs other alternatives) and very low certainty of the evidence (GCs and intravenous Ig vs other alternatives), since high certainty of harms related to GCs (increased premature delivery) and intravenous Ig (costs increase, burden related to drug administration) exists)."
+  }
+ ]
+}

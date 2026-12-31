@@ -1,0 +1,29 @@
+{
+ "pmid": "39900344",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790995/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "HIPEC can be administered in advanced EOC patients receiving neoadjuvant chemotherapy and interval debulking surgery because it improves survival rates",
+   "grade": "Level of evidence: I, Grade of recommendation: B"
+  },
+  {
+   "text": "PARP inhibitor with bevacizumab maintenance therapy* is recommended in advanced EOC patients with homologous recombination deficiency (HRD)-positive tumors or BRCA mutations showing a response to first-line platinum-based chemotherapy with bevacizumab after surgery because it improves survival",
+   "grade": "Level of evidence: I, Grade of recommendation: A"
+  },
+  {
+   "text": "RRSO can be performed in asymptomatic carriers of BRCA PVs because it prevents occurrence of ovarian cancer",
+   "grade": "Level of evidence: III, Grade of recommendation: A"
+  },
+  {
+   "text": "MIRV is recommended in patients with platinum-resistant HGSC with high FRα expression because it improves survival rates",
+   "grade": "Level of evidence: I, Grade of recommendation: A"
+  },
+  {
+   "text": "T-DXd can be administered in patients with HER2-expressing locally advanced or metastatic ovarian, endometrial or cervical cancers after ≥1 systemic treatment or without alternative treatments because it has high ORRs",
+   "grade": "Level of evidence: III, Grade of recommendation: C"
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "pmid": "39550033",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618628/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Dermoscopy by an experienced physician is recommended and increases the diagnostic accuracy",
+   "grade": "II, A"
+  },
+  {
+   "text": "Diagnosis should be based on a full thickness complete excision with a minimal margin of clinically uninvolved skin [II, A]. For larger lesions where complete excision is not possible without reconstructive surgery, a biopsy can be taken [II, C]."
+  },
+  {
+   "text": "The histology report should include at least information on the type of melanoma, maximum vertical tumour thickness in millimetres (Breslow, measured to the nearest 0.1 mm), presence of ulceration, microsatellites, lymphovascular invasion, neurotropism/perineural invasion, tumour-infiltrating lymphocytes (TILs), presence of regression and presence or absence of tumour at the deep and peripheral edges of the biopsy [II, A]. Mitotic rate should also be reported [III, B]."
+  },
+  {
+   "text": "A report on the wide excision should also be made available for complete pathological characterisation",
+   "grade": "II, A"
+  },
+  {
+   "text": "Testing for actionable mutations is recommended in patients with resectable or unresectable stage III or IV melanoma [I, A] and should be considered in clinical stage IIB-IIC [V, C] but not for stage I or IIA disease [V, D]."
+  },
+  {
+   "text": "Staging should be according to the eighth edition of the American Joint Committee on Cancer (AJCC) TNM (tumour–node–metastasis) staging system (AJCC8)",
+   "grade": "II, A"
+  },
+  {
+   "text": "Sentinel lymph node biopsy (SLNB) is not routinely recommended for patients with a melanoma of AJCC8 stage pT1a (e.g. with a tumour thickness <0.8 mm and no ulceration)",
+   "grade": "II, E"
+  },
+  {
+   "text": "SLNB is not usually recommended but can be discussed in pT1a for special cases [e.g. 3 mitoses/mm², a positive deep margin or when Breslow thickness cannot be reliably determined (pTx)]",
+   "grade": "III, D"
+  },
+  {
+   "text": "SLNB should be discussed with patients with a melanoma of AJCC8 stage pT1b (i.e. with a tumour thickness of 0.8-1.0 mm or with a tumour thickness of <0.8 mm with ulceration)",
+   "grade": "III, B"
+  },
+  {
+   "text": "For patients with T3b, T4a and T4b melanoma who qualify for adjuvant therapy, omitting SLNB can be discussed with the patient, but the potential benefits of SLNB in terms of staging (especially in patients with a BRAF-mutated, thick primary stage IIB or IIC who could be upstaged to stage III melanoma) and locoregional control should also be discussed",
+   "grade": "V, C"
+  },
+  {
+   "text": "Whole-body physical examination with special attention to the primary tumour residual intact component and other suspicious pigmented cutaneous lesions, tumour satellites, in-transit metastases (ITMs) and regional lymph nodes (LNs) is recommended [IV, A]. In tumour stages IIB or higher, ultrasound (US), computed tomography (CT) and/or positron emission tomography (PET) scans and brain magnetic resonance imaging (MRI) are recommended to ensure proper tumour assessment [III, B]."
+  },
+  {
+   "text": "Full depth, WLE of primary tumours with safety margins of 0.5 cm for in situ melanomas, 1 cm for tumours with a thickness ≤2 mm and 2 cm for tumours >2 mm is recommended",
+   "grade": "III, B"
+  },
+  {
+   "text": "Patients with pT1b-T4b cN0 cM0 melanoma and a positive SLNB should undergo standard follow-up [III, A] ± systemic therapy according to disease stage (see Figure 1) [I, A]."
+  },
+  {
+   "text": "CLND is not recommended for patients with a positive SLNB",
+   "grade": "I, E"
+  },
+  {
+   "text": "Patients with a negative SLNB can be offered standard follow-up [III, A], clinical trial participation [V, A] or anti-PD-1 therapy for 12 months (stages IIB-IIC) [I, A]."
+  },
+  {
+   "text": "Enrolment into a clinical trial wherever possible is preferred",
+   "grade": "V, A"
+  },
+  {
+   "text": "Patients with resectable ITMs should undergo complete excision with clear margins [IV, B]. These patients can also be evaluated for neoadjuvant nivolumab–ipilimumab [I, A; ESMO-Magnitude of Clinical Benefit Scale (ESMO-MCBS) v1.1 score: A; not EMA or FDA approved] followed by adjuvant therapy based on pathological response and BRAF status, neoadjuvant plus adjuvant pembrolizumab [II, A; not EMA or FDA approved] or adjuvant therapy [I, A]."
+  },
+  {
+   "text": "Patients with resectable disease but a short disease-free interval (<6 months), unresectable satellite, ITMs or inoperable primary tumours of the limbs without additional metastases should be treated with systemic therapy",
+   "grade": "III, B"
+  },
+  {
+   "text": "Patients with unresectable satellite or ITMs may be treated with systemic therapy with anti-PD-1 based immunotherapy or BRAFi–MEKi, according to BRAF mutation status",
+   "grade": "I, A"
+  },
+  {
+   "text": "RT can be considered for local tumour control in cases of inadequate resection margins of lentigo maligna",
+   "grade": "III, B"
+  },
+  {
+   "text": "Adjuvant RT to the primary excision site should be considered for patients with desmoplastic or neurotropic melanoma for whom adequate (≥8 mm) pathological resection margins cannot be achieved",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Adjuvant therapy with either pembrolizumab [ESMO-MCBS v1.1 score: A] or nivolumab [ESMO-MCBS v1.1 score: A] for 12 months should be considered for patients with stage IIB-IIC disease; treatment discussions with the patient should include consideration of the RFS benefit but lack of mature OS data",
+   "grade": "I, A"
+  },
+  {
+   "text": "For anti-PD-1-based therapy, treatment discussions with the patient should consider the DMFS and RFS benefits but lack of mature OS data compared with placebo",
+   "grade": "I, A"
+  },
+  {
+   "text": "For dabrafenib–trametinib, these discussions should also consider the DMFS and RFS benefits and potential OS benefit for patients with BRAF V600E-mutated melanoma",
+   "grade": "I, A"
+  },
+  {
+   "text": "These treatments should be given within 12 weeks of complete resection",
+   "grade": "I, A"
+  },
+  {
+   "text": "Targeted therapy should not be offered to patients with BRAF V600K-mutated melanoma in light of the potential detrimental effect on OS reported in the COMBI-AD trial",
+   "grade": "II, D"
+  },
+  {
+   "text": "For patients with AJCC8 stage IIIA and <1 mm tumour burden, adjuvant systemic treatment is generally not recommended",
+   "grade": "I, D"
+  },
+  {
+   "text": "The use of adjuvant nivolumab–ipilimumab is not recommended for resected stage III melanoma [I, D; not EMA or FDA approved]."
+  },
+  {
+   "text": "Patients with resectable stage IV melanoma can be offered systemic therapy [V, A], clinical trial [V, A] or metastasectomy or local ablative therapy [III, B] followed by adjuvant anti-PD-1 therapy [I, A]."
+  },
+  {
+   "text": "The use of adjuvant nivolumab–ipilimumab according to the dosing schedule utilised in the phase II IMMUNED trial may be an option for selected patients with resected stage IV melanoma [II, C; not EMA or FDA approved]."
+  },
+  {
+   "text": "For patients with resectable stage III melanoma and pathologically proven, clinically or radiologically detectable LN metastasis, neoadjuvant nivolumab–ipilimumab [ESMO-MCBS v1.1 score: A; not EMA or FDA approved] followed by surgery should be offered. For patients with an MPR defined according to INMC criteria, adjuvant treatment can be omitted. For patients without an MPR, further treatment should be discussed",
+   "grade": "I, A"
+  },
+  {
+   "text": "Neoadjuvant plus adjuvant pembrolizumab is also recommended for these patients [II, A; not EMA or FDA approved]."
+  },
+  {
+   "text": "Treatment discussions with the patient regarding neoadjuvant therapy should consider the EFS, DMFS and RFS benefits but lack of mature OS data",
+   "grade": "I, A"
+  },
+  {
+   "text": "If no tumour tissue is available, circulating tumour DNA may be an alternative",
+   "grade": "III, C"
+  },
+  {
+   "text": "First-line treatment decisions must take into consideration prior neoadjuvant and/or adjuvant therapy received, timing of recurrence on/after adjuvant therapy, resectability status and suitability to receive ICI therapy, as outlined in Figure 4 [V, A]. Primary or secondary resistance must be considered as this is also an eligibility criterion for clinical trials in pretreated patients [V, A]."
+  },
+  {
+   "text": "For patients with unresectable disease, first-line ipilimumab–nivolumab [ESMO-MCBS v1.1 score: A/4] is a preferred option for all patients regardless of BRAF status when this can be safely delivered for the first few months (i.e. when a rapid response is not required due to aggressive/symptomatic disease)",
+   "grade": "I, A"
+  },
+  {
+   "text": "Nivolumab–relatlimab can be offered as first-line treatment but EMA approval is only for patients with tumour cell PD-L1 expression <1%",
+   "grade": "I, B; ESMO-MCBS v1.1 score: 3; EMA approved for PD-L1 expression <1%, FDA approval is regardless of PD-L1 expression"
+  },
+  {
+   "text": "For patients in whom the decision to treat with targeted therapy has been made, those who cannot receive a MEKi (e.g. due to cardiovascular comorbidities, a recent BM bleeding event, history of retinal detachment or other ophthalmological contraindications) can be offered encorafenib as monotherapy [II, B; not FDA or EMA approved]."
+  },
+  {
+   "text": "For patients with NRAS-mutated melanoma, binimetinib as a single agent can be offered to patients who do not benefit from prior anti-PD-1 therapy",
+   "grade": "III, C"
+  },
+  {
+   "text": "There are currently no systemic treatment options specifically approved for use in treating MBMs; enrolment into a clinical trial wherever possible is preferred",
+   "grade": "V, A"
+  },
+  {
+   "text": "Patients with MBMs should be evaluated for stereotactic radiosurgery (SRS) [III, B]. Early concurrent SRS may be preferred over late SRS as salvage treatment [IV, C]. Since multiple sessions of SRS can be carried out at different time points of the disease course, close monitoring using MRI is recommended so that SRS can be added when indicated [IV, B]."
+  },
+  {
+   "text": "Patients with asymptomatic MBMs should preferably be treated upfront with nivolumab–ipilimumab",
+   "grade": "II, A"
+  },
+  {
+   "text": "If unsuitable for immunotherapy, patients with asymptomatic MBMs and BRAF V600-mutated melanoma can be offered BRAFi–MEKi",
+   "grade": "III, B; ESCAT I-A"
+  },
+  {
+   "text": "BRAFi–MEKi if BRAF V600-mutated can be offered",
+   "grade": "III, A; ESCAT I-A"
+  },
+  {
+   "text": "Nivolumab–ipilimumab (BRAF-mutated or BRAF-WT) can be offered",
+   "grade": "III, A"
+  },
+  {
+   "text": "Neurosurgery should be discussed, especially if an accessible, resectable tumour is causing symptoms as this may render the patient asymptomatic and provide a bridging strategy to nivolumab–ipilimumab",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Best supportive and palliative care should be discussed and activated for all patients with MBMs",
+   "grade": "V, A"
+  },
+  {
+   "text": "Patients with melanoma should be advised to avoid sunburn or unprotected solar exposure or any artificial UV exposure; lifelong regular self-examinations of the skin and peripheral LNs is also recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "Patients must be made aware that family members have an increased melanoma risk",
+   "grade": "III, B"
+  },
+  {
+   "text": "Follow-up should comprise a multidisciplinary approach, including oncologists, dermatologists and other specialties, as required by each individual patient’s prior therapy and needs",
+   "grade": "V, A"
+  },
+  {
+   "text": "During melanoma follow-up, patients should be clinically monitored with whole-body examinations, preferentially by a dermatologist, to detect relapse and to recognise additional skin tumours, especially secondary melanomas, as early as possible",
+   "grade": "III, B"
+  },
+  {
+   "text": "There is no consensus on the optimal follow-up schedule or the utility of imaging and blood tests for patients with resected melanoma; respective national guidelines should be consulted, with adjustment as required, considering available resources, particularly after 3 years of follow-up",
+   "grade": "IV, B"
+  },
+  {
+   "text": "The follow-up schedule should be tailored to each individual patient, considering the disease stage, individual risk and personal needs of the patient, and may include clinical–dermatological examination, LN US, laboratory examinations and imaging, as outlined in Figure 6",
+   "grade": "V, B"
+  }
+ ]
+}

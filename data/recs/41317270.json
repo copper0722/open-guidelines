@@ -1,0 +1,258 @@
+{
+ "pmid": "41317270",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790541/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Breast MRI is also recommended pre- and post-neoadjuvant treatment to define the extent of disease and monitor treatment response",
+   "grade": "III, A"
+  },
+  {
+   "text": "Additional tests include: (i) evaluation of cardiac function, which is imperative when using anthracyclines or anti-human epidermal growth factor receptor 2 (HER2)-targeted therapies (I, A); (ii) laboratory tests (complete blood count, liver and renal function, alkaline phosphatase, and calcium), which can be routinely performed but do not appear to improve detection of occult metastatic disease (III, C); and (iii) additional systemic staging, which should be contemplated when disease is detected in stage III or when signs, symptoms, or laboratory values indicate possible metastasis; this more comprehensive study should include chest, abdominal, and pelvic imaging, and bone scan (III, B)."
+  },
+  {
+   "text": "HER2 status should be determined as per American Society of Clinical Oncology–College of American Pathologists (ASCO-CAP) guidelines",
+   "grade": "I, A"
+  },
+  {
+   "text": "Mastectomy is indicated in the following cases: locally advanced tumors, tumor multi-centricity, small breast size for tumor volume, inability to achieve negative surgical margins after multiple resections, and contraindications to radiotherapy (RT)",
+   "grade": "I, A"
+  },
+  {
+   "text": "In pure ductal carcinoma in situ, the absence of ink in the tumor is not considered a sufficient surgical margin; at least a 2 mm margin is recommended in these cases",
+   "grade": "II, A"
+  },
+  {
+   "text": "Patients with breast cancer and germline BRCA1/2 mutations can be considered for BCS, with local control similar to that of non-carriers of these mutations",
+   "grade": "I, A"
+  },
+  {
+   "text": "Sentinel lymph node biopsy (SLNB) is standard for patients undergoing BCS with clinically negative axilla assessed by ultrasound imaging (I, A), although, according to the SOUND and INSEMA trials, it may be omitted in postmenopausal patients with grade 1–2 HR-positive, HER2-negative cT1N0 tumors without lymphovascular invasion undergoing BCS after multidisciplinary evaluation of the adjuvant plan (I, B)."
+  },
+  {
+   "text": "Axillary lymph node dissection (ALND) should be omitted after SLNB in patients with one or two positive lymph nodes post-BCS for pT1–T2 tumors if adjuvant systemic therapy and breast irradiation are planned",
+   "grade": "I, A"
+  },
+  {
+   "text": "According to the SENOMAC trial, ALND should also be omitted after SLNB with one or two positive lymph nodes following mastectomy of T1–3 tumors, provided that regional nodal irradiation (RNI), including the axilla, is planned",
+   "grade": "I, A"
+  },
+  {
+   "text": "In women undergoing mastectomy with positive sentinel lymph nodes for whom radiation is not planned, complete axillary dissection is recommended",
+   "grade": "III, B"
+  },
+  {
+   "text": "Clinically node-positive patients after NST are advised to undergo complete axillary dissection",
+   "grade": "I, A"
+  },
+  {
+   "text": "In those with a clinically positive axillary node (cN1) who achieve a complete clinical response after NST, axillary dissection can be avoided if ≥ 3 sentinel nodes are identified and all are negative, or when the marked involved node(s) at diagnoses is/are removed, in addition to the sentinel node, and all of them are free of tumor cells",
+   "grade": "II, B"
+  },
+  {
+   "text": "Any residual nodal disease (except for isolated tumor cells, which are not considered as residual disease) after NST on sentinel node biopsy usually warrants ALND (RT vs surgery trials are on-going)",
+   "grade": "I, A"
+  },
+  {
+   "text": "Patients with cN2–N3 axillary disease should undergo ALND, regardless of response to NST",
+   "grade": "I, A"
+  },
+  {
+   "text": "Omission of breast irradiation in elderly patients with low-risk ER-positive tumors is considered a safe option, although a higher incidence of local recurrence is expected",
+   "grade": "I, A"
+  },
+  {
+   "text": "In cases of involvement of ≥ 4 axillary lymph nodes, RNI is recommended, as it increases survival in node-positive breast cancer",
+   "grade": "I, A"
+  },
+  {
+   "text": "In cases of 1–3 positive lymph nodes, if there are adverse prognostic factors, such as triple negativity or HER2 positivity, luminal B cancers, and in women with residual disease after NST, experts recommend RNI, regardless of whether mastectomy or BCS have been performed",
+   "grade": "I, B"
+  },
+  {
+   "text": "Similarly, postmastectomy RT to the chest wall and regional lymph nodes is recommended in cases of ≥ 4 positive nodes",
+   "grade": "I, A"
+  },
+  {
+   "text": "Genomic platforms are not recommended for the following: clinically low-risk tumors (pT1a, b, node-negative, low-grade, ER-high) and/or patients with health conditions who are not candidates for CT or who do not desire CT (I, D)."
+  },
+  {
+   "text": "Genomic platforms are also not recommended for the following: 1–3 involved nodes coexisting with other high-risk factors in most premenopausal patients, or patients with > 3 positive nodes for whom adjuvant CT is indicated",
+   "grade": "I, D"
+  },
+  {
+   "text": "Oncotype DX® is recommended in premenopausal patients with node-negative tumors",
+   "grade": "I, A"
+  },
+  {
+   "text": "In addition, Prosigna® may be used as a standard option in postmenopausal patients with node-negative tumors",
+   "grade": "II, A"
+  },
+  {
+   "text": "Dynamic changes in Ki67 after 2 weeks of perioperative ET in postmenopausal women can be considered a surrogate prognostic factor based on the POETIC trial",
+   "grade": "II, B"
+  },
+  {
+   "text": "Adjuvant ET should be offered to all HR-positive patients regardless of age, menopausal status, CT exposure, hormone expression level (ER or PgR; if any or both are positive defined as ER > 1% and/or PgR > 10%), and/or HER2 status",
+   "grade": "I, A"
+  },
+  {
+   "text": "It should be considered for up to 10 years in patients with higher-risk tumors in the presence of ovarian function (at the expense of greater toxicity)",
+   "grade": "I, B"
+  },
+  {
+   "text": "Luteinizing hormone–releasing hormone (LHRH) analogues should be administered in a monthly or 3-monthly schedule for these patients (depending on patient preference and optimization of ovarian suppression), for a total duration of 2.5–5 years",
+   "grade": "I, A"
+  },
+  {
+   "text": "In patients who become postmenopausal during the first 2–5 years of tamoxifen treatment, a switch to AIs should be considered, depending on risk of late recurrence",
+   "grade": "II, A"
+  },
+  {
+   "text": "The total duration of adjuvant ET should be 7.5–8 years if there is intermediate or high clinical risk of relapse",
+   "grade": "I, A"
+  },
+  {
+   "text": "Extended adjuvant therapy should be discussed with all patients, except for those with a very low risk of relapse",
+   "grade": "I, A"
+  },
+  {
+   "text": "In patients undergoing extended therapy, the optimal duration of ET is 7.5–8 years; and there is only a minimal benefit from the use of AIs for > 8 years",
+   "grade": "I, C"
+  },
+  {
+   "text": "The option of 10 years of tamoxifen could be considered in high-risk postmenopausal patients, or those who decline or have a contraindication to AIs",
+   "grade": "I, A"
+  },
+  {
+   "text": "Bisphosphonates are recommended in women who are postmenopausal, or undergoing ovarian suppression who are at high risk of recurrence and/or treatment-related bone loss",
+   "grade": "I, A"
+  },
+  {
+   "text": "The MAF-Test™ may be an option to identify MAF-negative patients with a higher benefit of adjuvant bisphosphonates and those in whom these treatments should be avoided",
+   "grade": "III, B"
+  },
+  {
+   "text": "Based on updated NATALEE trial results (44-month absolute iDFS benefit 4.9%), adjuvant ribociclib for 3 years in combination with AI-based ET may be considered in high- and intermediate-risk patients, defined according to the NATALEE trial inclusion criteria of stages IIB–III, or stage IIA pN0 with high-risk features (grade 3 or grade 2 plus either high genomic risk or Ki67 > 20%) (I, B)."
+  },
+  {
+   "text": "In patients aged 50 to 55 years and/or of uncertain menopausal status, AMH levels > 10 pg/mL might be useful for decision making regarding use of CT",
+   "grade": "II, C"
+  },
+  {
+   "text": "CT should be administered for 12–24 weeks (4–8 cycles)",
+   "grade": "I, A"
+  },
+  {
+   "text": "Anthracycline-based regimens should not include 5-fluorouracil (5-FU); epirubicin and cyclophosphamide [EC] or doxorubicin and cyclophosphamide (AC) are standard",
+   "grade": "I, A"
+  },
+  {
+   "text": "Since many patients treated with adjuvant CT are included in the high-risk category, the use of dose-dense schedules (with granulocyte colony-stimulating factor support) should be considered in most patients",
+   "grade": "I, A"
+  },
+  {
+   "text": "In selected lower-risk patients, four cycles of taxane-or anthracycline-based CT or cyclophosphamide, methotrexate, and fluorouracil (CMF) may be used",
+   "grade": "II, B"
+  },
+  {
+   "text": "Non-anthracycline regimens may be used in patients at risk for cardiac complications",
+   "grade": "I, A"
+  },
+  {
+   "text": "One-year adjuvant olaparib should be offered to HR-positive, HER2-negative patients carrying a germline pathogenic variant in BRCA1/2 with high-risk features (stage pN2 in patients treated with adjuvant CT, or high-risk defined as clinical and pathological stage and ER status and histologic grade score > 3 without pCR in patients treated with NST), based on the results of the OlympiA trial (I, A)."
+  },
+  {
+   "text": "If a strong contraindication exists for the use of tamoxifen, a combination of an AI plus a LHRH analogue may be considered",
+   "grade": "III, B"
+  },
+  {
+   "text": "CT indications and regimens should follow the same recommendations as those for breast cancer in female patients (discuss with patients higher toxicity and compliance)",
+   "grade": "III, A"
+  },
+  {
+   "text": "Neoadjuvant treatment is recommended in locally advanced tumors and in those situations where a decrease in the extent of surgery is needed",
+   "grade": "I, A"
+  },
+  {
+   "text": "Neoadjuvant endocrine therapy (NET) alone may be offered to those postmenopausal patients with strongly HR-positive tumors (ER > 60%, or RE 40–60% and PgR > 10%)",
+   "grade": "I, A"
+  },
+  {
+   "text": "However, in highly selected patients with luminal A-like tumors and no indication for CT, who are not candidates for optimal surgery, OFS plus an AI can be considered",
+   "grade": "II, C"
+  },
+  {
+   "text": "Different gene expression-based assays have been evaluated in core needle biopsy before neoadjuvant therapy, as good predictors of treatment response, although this approach is currently considered experimental",
+   "grade": "II, C"
+  },
+  {
+   "text": "CT drugs and drug regimens used in the preoperative setting should be selected according to rules identical to those in the postoperative setting",
+   "grade": "I, A"
+  },
+  {
+   "text": "A sequential regimen of anthracyclines and taxanes is recommended for the vast majority of patients",
+   "grade": "I, B"
+  },
+  {
+   "text": "The incidence of significant declines in left ventricular ejection fraction is lower without anthracycline-containing regimens so this could be the chosen CT backbone if seeking to avoid cardiotoxicity",
+   "grade": "II, B"
+  },
+  {
+   "text": "Adjuvant trastuzumab is recommended in all tumors > 1 cm regardless of nodal status (I, A), and might be considered in node-negative tumors of 0.5–1 cm, especially in patients with ER-negative disease, although no level I evidence exists for such use (II, B)."
+  },
+  {
+   "text": "In patients with stage I disease, treatment with paclitaxel for 12 weeks in combination with trastuzumab followed by 1 year of single-agent trastuzumab should be considered, based on the results of the phase II APT trial",
+   "grade": "II, B"
+  },
+  {
+   "text": "Based on this trial, the European Medicines Agency (EMA) approved the use of 18 cycles of dual trastuzumab plus pertuzumab treatment in the high-risk node-positive population, regardless of whether it was initiated in the adjuvant or neoadjuvant setting",
+   "grade": "I, A"
+  },
+  {
+   "text": "For those with pCR, adjuvant anti-HER2 therapy with trastuzumab should be administered until a full year of total anti-HER2 therapy has been completed",
+   "grade": "I, A"
+  },
+  {
+   "text": "Nevertheless, when upfront surgery and adjuvant CT is the preferred option, the regimen should include an anthracycline and a taxane (I, B), although a taxane/cyclophosphamide or taxane/platinum combination can represent a good alternative in patients with potential cardiac toxicity (I, B)."
+  },
+  {
+   "text": "A more recent meta-analysis showed improved long-term DFS and OS with carboplatin, indicating that this agent should be added to CT based on taxane or sequential taxane and anthracycline regimens",
+   "grade": "I, A"
+  },
+  {
+   "text": "In patients with triple-negative cT1cN0 tumors treated with NST, the recommended regimen is CT without pembrolizumab",
+   "grade": "I, A"
+  },
+  {
+   "text": "For cT2-4 N0-3 tumors, based on the updated results of the phase III KEYNOTE-522 trial, which showed a benefit in 5-year OS (86.6% vs 81.7%) and 5-year event-free survival (EFS) in both the pCR (92.2% vs 88.2%) and non-pCR (62.6% vs 52.3%) groups, pembrolizumab should be added to CT in the neoadjuvant setting and continued in the adjuvant setting, irrespective of programmed death-ligand 1 (PD-L1) expression and pCR status",
+   "grade": "I, A"
+  },
+  {
+   "text": "One-year adjuvant olaparib should be offered to patients with TNBC who carry a germline pathogenic variant in BRCA1/2 and without pCR after NST, or after adjuvant CT in patients with tumors > 2 cm (> pT2) or lymph node (> pN1) involvement in primary surgery cases",
+   "grade": "I, A"
+  },
+  {
+   "text": "Although no supportive data are available, adjuvant combined or sequential use of pembrolizumab (with either capecitabine or olaparib) may be considered in patients with residual disease",
+   "grade": "III, C"
+  },
+  {
+   "text": "Although there is no universal sequence or protocol for the follow-up of these patients, taking into account both patient needs and follow-up costs, regular visits are recommended every 3–6 months in the first 2 years, every 6 months after 3–5 years, and annually thereafter",
+   "grade": "III, A"
+  },
+  {
+   "text": "Annual ipsilateral (after BCS) and/or contralateral mammography (after mastectomy) is recommended",
+   "grade": "II, A"
+  },
+  {
+   "text": "An MRI of the breast may be indicated for young patients, especially in cases of dense breast tissue and genetic or familial predisposition",
+   "grade": "II, B"
+  },
+  {
+   "text": "In symptomatic patients or in the case of abnormal findings on examination, appropriate and specific tests should be performed immediately",
+   "grade": "III, A"
+  }
+ ]
+}

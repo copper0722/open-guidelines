@@ -1,0 +1,21 @@
+{
+ "pmid": "32675211",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7366176/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Most experts strongly (54.4%) or conditionally (25.0%) recommended that ACP should be re-evaluated prior to the discharge of recovered COVID-19 patients from hospital",
+   "grade": "figure 1b"
+  },
+  {
+   "text": "Most experts strongly (55.9%) or conditionally (27.9%) recommended that patients presenting with serious COVID-19 and distressing breathlessness, despite optimal treatment of underlying causes, should be given low-dose opioids for the palliative treatment of breathlessness",
+   "grade": "figure 1c"
+  },
+  {
+   "text": "In this round, 5.2% of the respondents gave a strong and 70.7% of the respondents provided a conditional recommendation for benzodiazepines for distressing breathlessness",
+   "grade": "figure 1d"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "pmid": "41843267",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13186868/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In addition, the patient’s overall functional capacity should be assessed, considering performance status, airway patency, speech, dental health, nutrition, psychosocial condition, and the person’s willingness to abandon smoking and alcohol consumption",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Routine esophagoscopy or bronchoscopy is not recommended unless symptoms or diagnostic findings warrant it",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Routine blood tests should include a complete blood count, liver enzymes, serum creatinine, albumin, and TSH (thyroid-stimulating hormone) levels to establish baseline health status before treatment",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Pathological evaluation of surgical specimens must include tumor size, growth pattern, depth of invasion (DOI) (in oral cavity cancer), number and location of lymph nodes removed, presence of ENE, perineural and lymphatic infiltration, and surgical margins (R0-R1 resection)",
+   "grade": "I, A"
+  },
+  {
+   "text": "In these cases, elective neck dissection (END) is recommended over therapeutic neck dissection because END increases overall and disease-free survivals",
+   "grade": "I, A"
+  },
+  {
+   "text": "DOI is a crucial issue in oral cancers, and only tumors with DOI < 2 mm can be observed without neck dissection",
+   "grade": "V, C"
+  },
+  {
+   "text": "In oropharyngeal carcinoma, minimally invasive transoral surgery, such as transoral robotic surgery (TORS) or transoral laser microsurgery (TLM), achieve good results with less morbidity and should be prioritized over open surgery",
+   "grade": "IV, B"
+  },
+  {
+   "text": "In glottic larynx carcinomas, there is no clear OS difference between TLM and RT; however, there may be a trend in favor of TLM for disease-free survival and OS",
+   "grade": "IV, B"
+  },
+  {
+   "text": "In supraglottic larynx cancers, TORS is a safe and effective option and may be superior to TLM (IV, B); however, there are no prospective data upon which to base a decision of whether to opt for conservative surgery, open surgery, or RT (II, B)."
+  },
+  {
+   "text": "END, SLNB, or neck RT (if RT is chosen as primary treatment) is recommended for cT1-2N0 with the exception of cT1-2 glottic cancer",
+   "grade": "I, A"
+  },
+  {
+   "text": "RT alone may be considered when there are multiple positive neck nodes (without ENE), perineural, vascular, or lymphatic invasion, a pT3 or pT4 primary, or oral cavity or oropharyngeal primary cancers with positive level IV or V nodes",
+   "grade": "I, A"
+  },
+  {
+   "text": "Concurrent chemoradiotherapy (CCRT) is recommended for tumors with high-risk pathological features such as affected margins and/or ENE extension",
+   "grade": "I, A"
+  },
+  {
+   "text": "Weekly 40 mg/m² cisplatin can be a non-inferior alternative with better safety profile",
+   "grade": "I, B"
+  },
+  {
+   "text": "In patients unfit for platinum, consider RT alone",
+   "grade": "I, A"
+  },
+  {
+   "text": "There is no evidence to support the use of induction chemotherapy (ICT) before surgery for resectable locally advanced HNC",
+   "grade": "I, A"
+  },
+  {
+   "text": "Based on these results, pembrolizumab was approved by the FDA in June 2025 and EMA in October 2025 for patients with resectable locally advanced HNC whose tumors express PD-L1 by CPS (≥ 1), and is currently awaiting approval from the Spanish Agency of Medicines and Medical Devices (AEMPS) for standard clinical use in Spain",
+   "grade": "I, A"
+  },
+  {
+   "text": "Recommended dose fractionation schedules are 70 Gy in 35 fractions over 7 weeks and 65–66 Gy in 30 fractions over 6 weeks",
+   "grade": "I, A"
+  },
+  {
+   "text": "The CT regimen exhibiting the greatest benefit is cisplatin-based, with recommended total doses > 200 mg/m², administered as 100 mg/m² on days 1, 22, and 43",
+   "grade": "I, A"
+  },
+  {
+   "text": "Cetuximab has not proven non-inferiority to cisplatin, making CCRT the recommended option whenever possible",
+   "grade": "I, A"
+  },
+  {
+   "text": "Salvage neck dissection should be contemplated in patients with complete response of the primary tumor, but persistent nodal disease on PET–CT at 12 weeks post-treatment",
+   "grade": "I, A"
+  },
+  {
+   "text": "Strategies based on salvage surgery should be discussed on a case-by-case basis by a multidisciplinary team",
+   "grade": "III, B"
+  },
+  {
+   "text": "Pembrolizumab plus cisplatin/carboplatin-5-fluorouracil may be preferable when symptom/disease burden indicates greater importance of objective response",
+   "grade": "I, A"
+  },
+  {
+   "text": "Pembrolizumab monotherapy may be considered based on patient characteristics (i.e., comorbidities contraindicating chemotherapy) and preference",
+   "grade": "I, A"
+  },
+  {
+   "text": "TPEX (cisplatin and docetaxel plus cetuximab) when 5-FU is contraindicated (must be eligible for cisplatin)",
+   "grade": "II, B"
+  },
+  {
+   "text": "Data on the efficacy of pembrolizumab in patients with R/M disease and ECOG performance status 2 are limited and has pembrolizumab not been approved for use in this population in Spain. Therefore, individualized use is recommended",
+   "grade": "IV,C"
+  },
+  {
+   "text": "The preferred option is nivolumab (I, A) regardless of PD-L1 expression. Pembrolizumab monotherapy can be considered if TPS > 50%, noting that this use is considered off-label in Spain (II, A)."
+  },
+  {
+   "text": "Data on the efficacy of nivolumab in patients with R/M disease and ECOG performance status 2 are limited; furthermore, this drug has yet to be approved in this patient population in Spain. Therefore, individualized use is recommended",
+   "grade": "IV, C"
+  },
+  {
+   "text": "For patients with prior pembrolizumab monotherapy: for patients with ECOG ≥ 1 and fit for platinum-based chemotherapy, EXTREME/TPEX regimens are preferred options. For ECOG 2 patients or those unfit for platinum, ERBITAX regimen should be considered",
+   "grade": "III, C"
+  },
+  {
+   "text": "For patients with prior pembrolizumab plus platinum and 5-FU: ERBITAX regimen should be considered",
+   "grade": "III, C"
+  },
+  {
+   "text": "Clinical follow-up including head and neck examination by flexible endoscopy should be performed every 2–3 months during the first 2 years, every 6 months for years 3–5, and annually thereafter",
+   "grade": "III, A"
+  }
+ ]
+}

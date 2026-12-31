@@ -1,0 +1,125 @@
+{
+ "pmid": "39655884",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11823365/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For the prevention of fetal death in the general population, it is not recommended to provide advice on bed rest",
+   "grade": "weak recommendation; low quality of evidence"
+  },
+  {
+   "text": "It is not recommended to prescribe vitamin A, vitamin D, or micronutrient supplementation for the sole purpose of reducing the risk of fetal death",
+   "grade": "weak recommendation; low quality of evidence"
+  },
+  {
+   "text": "If fetal death is diagnosed, it is recommended to perform an ultrasound examination, which may be limited to checking fetal presentation, amount of amniotic fluid, placental position, and presence of abruptio placentae",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "It is recommended that systematic questioning combined with physical examination should be performed to guide the etiologic assessment",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Therefore, it is recommended that chromosomal analysis by microarray testing be performed, instead of conventional karyotyping, to increase the likelihood of identifying a potentially causal abnormality",
+   "grade": "strong recommendation; moderate quality of evidence"
+  },
+  {
+   "text": "Because of the greater ease of obtaining a postnatal sample compared with invasive sampling before induction, it is recommended that a postnatal sample be obtained from the placental fetal surface in the event of fetal death",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "If there is any doubt about the sex of the fetus, it is recommended that this not be recorded on the birth certificate, but instead await the results of any fetopathologic or genetic examination",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Thus, it is recommended that a fetopathologic examination be performed to help determine the cause of death",
+   "grade": "strong recommendation; moderate quality of evidence"
+  },
+  {
+   "text": "Therefore, placental pathology is recommended to determine the cause",
+   "grade": "strong recommendation; moderate quality of evidence"
+  },
+  {
+   "text": "When fetal death is diagnosed, it is recommended to perform a hemostatic evaluation in cases of retroplacental hematoma, hypertensive pathology, or sepsis, to look for disseminated intravascular coagulation",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "It is recommended to offer a summary consultation, with the aim of assessing the parents' physical and psychological statuses, reporting results, discussing the cause, and providing information on monitoring a subsequent pregnancy",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "It is recommended that osmotic dilators and prostaglandins not be used concurrently",
+   "grade": "low recommendation; moderate quality of evidence"
+  },
+  {
+   "text": "Perimedullary analgesia should be used at the start of induction, per the woman's wishes, or intravenous morphine analgesia if contraindicated",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Regarding management in the immediate postpartum period, it is recommended that cabergoline be prescribed to prevent lactation onset, regardless of GA at fetal death, after discussing treatment side effects with the patient",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "The length of hospital stay after delivery should be adjusted on a case‐by‐case basis according to the risk or occurrence of maternal complications",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Postpartum consultation should be scheduled before discharge",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "At this point, it may be useful to identify the support of family and friends",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "It is recommended to collect memory traces (photographs, finger and footprints, birth bracelets), which will be made available to the parents",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "All measures that contribute to the humanization of the newborn should be encouraged",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Training in breaking bad news in perinatal care and perinatal bereavement is desirable for staff who care for these parents., The services of a psychologist should be systematically offered",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Couples should be informed about the existence of associations that can help them to cope with perinatal bereavement",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Finally, it is recommended that psychological support be provided during pregnancies following fetal death, for both the woman and her co‐parent",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Therefore, no recommendation can be made regarding the prescription of aspirin during subsequent pregnancies in cases of unexplained fetal death",
+   "grade": "absence of recommendation; very low quality of evidence"
+  },
+  {
+   "text": "It is recommended that the history of fetal death alone should not be used to recommend an optimal delay before initiating a subsequent pregnancy",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Because this risk is equally high in monochorionic pregnancies, it is recommended that the surviving twin be evaluated as soon as the diagnosis of fetal death is made",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "After delivery, cytogenetic, fetopathologic, and placental studies may be recommended as in singleton pregnancies, but the couple should be informed that they may be less useful if there is a long delay between fetal death and delivery",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "In the case of a dichorionic pregnancy, it is recommended to offer monthly ultrasound monitoring because of the risk of mortality",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "It is recommended not to deliver prematurely after the fetal death of a twin",
+   "grade": "expert opinion"
+  },
+  {
+   "text": "Fetal brain imaging with diagnostic ultrasound and MRI is recommended at least 4 weeks after diagnosis of a twin fetal death, depending on GA",
+   "grade": "expert opinion"
+  }
+ ]
+}

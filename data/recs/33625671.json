@@ -1,0 +1,91 @@
+{
+ "pmid": "33625671",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057980/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Tumor testing for BRCA1 and BRCA2 is recommended for patients with metastatic prostate cancer",
+   "grade": "I, A"
+  },
+  {
+   "text": "The assessment of other potential biomarkers of response should be steadily incorporated in clinical practice as further evidence emerges. Consider a broad panel including other HHR and MMR genes (and/or perform MSI assessment)",
+   "grade": "II, B"
+  },
+  {
+   "text": "In symptomatic metastatic patients, ADT should be offered immediately to palliate symptoms and prolong survival",
+   "grade": "I, A"
+  },
+  {
+   "text": "Deferred ADT could be considered in selected well-informed asymptomatic patients to minimize long-term adverse effects",
+   "grade": "II,A"
+  },
+  {
+   "text": "Combination of LHRH with first generation anti-androgens for longer than one month to avoid androgen flare, does not offer clinical benefit",
+   "grade": "I, D"
+  },
+  {
+   "text": "In high-risk or high-volume mHNPC patients, ADT should be combined with docetaxel, abiraterone, enzalutamide or apalutamide, rather than using ADT alone",
+   "grade": "I, A"
+  },
+  {
+   "text": "In low-volume mHNPC patients, RT to the primary tumor combined with systemic therapy is recommended",
+   "grade": "I, B"
+  },
+  {
+   "text": "ADT should be continued in patients with CRPC",
+   "grade": "III, C"
+  },
+  {
+   "text": "For patients with high-risk nmCRPC ADT plus enzalutamide, darolutamide or apalutamide prolong MFS and OS. Selection of systemic therapy should be based on toxicity profile and an overall strategy. In view of the long-term treatment with these AR targeted agents in asymptomatic patients, potential adverse events need to be taken into consideration and the patient informed accordingly",
+   "grade": "I, A"
+  },
+  {
+   "text": "Docetaxel—prednisone should be the first option for symptomatic patients who have received ADT alone. For asymptomatic or mildly symptomatic patients, docetaxel, abiraterone–prednisone or enzalutamide are recommended",
+   "grade": "I, A"
+  },
+  {
+   "text": "In mCRPC patients who have progressed to docetaxel, abiraterone–prednisone, enzalutamide or cabazitaxel are recommended",
+   "grade": "I, A"
+  },
+  {
+   "text": "In mCRPC patients who have progressed to a new generation anti-androgen therapy docetaxel-prednisone are recommended",
+   "grade": "I, B"
+  },
+  {
+   "text": "Cabazitaxel is indicated as third line after a sequence of docetaxel and an androgen-signaling-targeted inhibitor",
+   "grade": "I, A"
+  },
+  {
+   "text": "In mCRPC patients with symptomatic bone metastases and contraindication or progression to docetaxel, radium-223 may be considered",
+   "grade": "I, B"
+  },
+  {
+   "text": "Platinum-based chemotherapy should be considered the first option in mCRPC with clinicopathological characteristics of AVPC",
+   "grade": "II, B"
+  },
+  {
+   "text": "Olaparib is recommended in BRCA1/BRCA2 mutated mCRPC patients after progression on at least one new generation AR targeted therapy",
+   "grade": "I, A"
+  },
+  {
+   "text": "Immune checkpoint inhibitors may be considered in patients with microsatellite instability or mismatch repair deficiency",
+   "grade": "II, B"
+  },
+  {
+   "text": "Currently, insufficient evidence is available in mCRPC to recommend Akt inhibitors [I, C] or radioligand therapy [II, B]."
+  },
+  {
+   "text": "Germline testing for BRCA1/2 and other genes associated with cancer predisposition syndromes is recommended for patients with a family history of cancer [I,A] as well as in all patients with metastatic prostate cancer [III, A]."
+  },
+  {
+   "text": "Patients with somatic pathogenic/likely pathogenic mutations in genes linked to cancer predisposition syndromes (i.e., BRCA2) should undergo germline testing",
+   "grade": "III, A"
+  },
+  {
+   "text": "Genetic counseling by clinicians with specific training or expertise should always be offered before ordering germinal testing",
+   "grade": "III, A"
+  }
+ ]
+}

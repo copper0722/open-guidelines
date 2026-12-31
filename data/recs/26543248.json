@@ -1,0 +1,45 @@
+{
+ "pmid": "26543248",
+ "licence": "CC BY 2.5",
+ "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4631211/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The oxygenator arterial outlet blood temperature is recommended to be used as a surrogate for cerebral temperature measurement during cardiopulmonary bypass (CPB).",
+   "grade": "Class I, Level C"
+  },
+  {
+   "text": "To monitor cerebral perfusate temperature during warming, it should be assumed that the oxygenator arterial outlet blood temperature underestimates cerebral perfusate temperature.",
+   "grade": "Class I, Level C"
+  },
+  {
+   "text": "Surgical teams should limit arterial outlet blood temperature to <37°C to avoid cerebral hyperthermia.",
+   "grade": "Class I, Level C"
+  },
+  {
+   "text": "Temperature gradients between the arterial outlet and venous inflow on the oxygenator during CPB cooling should not exceed 10°C to avoid generation of gaseous emboli.",
+   "grade": "Class I, Level C"
+  },
+  {
+   "text": "Temperature gradients between the arterial outlet and venous inflow on the oxygenator during CPB rewarming should not exceed 10°C to avoid outgassing when blood is returned to the patient.",
+   "grade": "Class I, Level C"
+  },
+  {
+   "text": "The oxygenator arterial outlet blood temperature is recommended to be used as a surrogate for cerebral temperature measurement during CPB.",
+   "grade": "Class I, Level C"
+  },
+  {
+   "text": "To accurately monitor cerebral perfusate temperature during warming, it should be assumed that the oxygenator arterial outlet blood temperature underestimates cerebral perfusate temperature.",
+   "grade": "Class I, Level C"
+  },
+  {
+   "text": "Surgical teams should limit arterial outlet blood temperature to less than 37°C to avoid cerebral hyperthermia.",
+   "grade": "Class I, Level C"
+  },
+  {
+   "text": "Temperature gradients between the arterial outlet and venous inflow on the oxygenator during CPB rewarming should not exceed 10°C to avoid outgassing when warm blood is returned to the patient.",
+   "grade": "Class I, Level C"
+  }
+ ]
+}

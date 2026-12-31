@@ -1,0 +1,69 @@
+{
+ "pmid": "39539543",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11557325/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We strongly recommend HLA-B27 testing in patients suspected of axSpA."
+  },
+  {
+   "text": "We conditionally recommend testing of HLA-B27 subtypes in patients with difficulties in diagnosis of axSpA."
+  },
+  {
+   "text": "We conditionally recommend testing of polygenic risk score (PRS) in patients suspected of axSpA."
+  },
+  {
+   "text": "We strongly recommend against testing of antibodies in patients with axSpA in daily practice, including anti-CD74 antibodies, anti-sclerostin and anti-noggin antibodies, antibodies against microbial targets."
+  },
+  {
+   "text": "We strongly recommend monitoring of CRP and ESR concentrations in patients with axSpA over usual care without CRP or ESR monitoring."
+  },
+  {
+   "text": "We conditionally recommend regular-interval monitoring of SAA in patients with axSpA"
+  },
+  {
+   "text": "We conditionally recommend the testing of leptin and HMW-APN in patients with axSpA."
+  },
+  {
+   "text": "We conditionally recommend the testing of calprotectin in patients with axSpA, especially using the fecal sample to monitor gut inflammation."
+  },
+  {
+   "text": "We conditionally recommend the testing of IL-6, IL-17 and TNF-α in the monitoring of disease activity in patients with axSpA."
+  },
+  {
+   "text": "We conditionally recommend the analysis of peripheral lymphocyte subsets in patients with axSpA."
+  },
+  {
+   "text": "We strongly recommend against testing of non-coding RNAs in patients with axSpA in daily practice."
+  },
+  {
+   "text": "We conditionally recommend testing of bone turnover markers, including CTX-I and PINP, in patients with axSpA."
+  },
+  {
+   "text": "We conditionally recommend testing of sclerostin in patients with axSpA."
+  },
+  {
+   "text": "We conditionally recommend testing of DKK-1 in patients with axSpA."
+  },
+  {
+   "text": "We conditionally recommend against testing of OPG/RANKL/RANK in patients with axSpA."
+  },
+  {
+   "text": "We conditionally recommend against testing of MMP-3 in patients with axSpA."
+  },
+  {
+   "text": "We conditionally recommend genotyping of CYP2C9 alleles before axSpA patients start medication of NSAIDs metabolized by CYP2C9, such as diclofenac, meloxicam and celecoxib."
+  },
+  {
+   "text": "We conditionally recommend genetyping of NAT2 alleles before axSpA patients start medication of sulfasalazine."
+  },
+  {
+   "text": "We conditionally recommend measurement of antidrug antibodies in patients receiving medication of TNF-α inhibitors at the time of clinical non-responses."
+  },
+  {
+   "text": "We conditionally recommend genotyping of CYP2C9 alleles before medication of NSAIDs, and for carriers of CYP2C9*2 or CYP2C9*3 as well as patients identified as slow metabolizers of NSAIDs based on previous medical history, it is advised to start with half the lowest dose."
+  }
+ ]
+}

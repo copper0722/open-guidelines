@@ -1,0 +1,40 @@
+{
+ "pmid": "33875459",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8084554/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The Canadian Task Force on Preventive Health Care recommends screening of sexually active individuals younger than 30 years for chlamydia and gonorrhea annually at primary care visits, as feasible",
+   "grade": "conditional recommendation; very low-certainty evidence"
+  },
+  {
+   "text": "We recommend opportunistic screening of sexually active individuals younger than 30 years who are not known to belong to a high-risk group, annually, for chlamydia and gonorrhea at primary care visits, using a self-or clinician-collected sample",
+   "grade": "conditional recommendation; very low-certainty evidence"
+  },
+  {
+   "text": "Considering benefits relative to harms, surveys and qualitative studies found that individuals considering screening (n = 777)– or undergoing screening (n = 77)– placed greater relative importance on potential reproductive health and decreased transmission benefits than on anxiety or stigma of screening",
+   "grade": "very low-certainty evidence"
+  },
+  {
+   "text": "Considering the relative prioritization of different screening benefits, studies reporting health state utilities found that while utility values are similar across benefit outcomes,,– when considering durations of the health states, the avoidance of infertility and chronic pelvic pain may be more important to females than ectopic pregnancy, pelvic inflammatory disease or cervicitis",
+   "grade": "low-to-moderate certainty"
+  },
+  {
+   "text": "We recommend opportunistic screening of sexually active individuals younger than 30 yr, who are not known to belong to a high-risk group, annually, for chlamydia and gonorrhea, at primary care visits, using a self- or clinician-collected sample",
+   "grade": "conditional recommendation; very low-certainty evidence"
+  },
+  {
+   "text": "The USPSTF recommends screening for chlamydia in sexually active women aged 24 years and younger and in older women who are at increased risk for infection",
+   "grade": "Grade B recommendation"
+  },
+  {
+   "text": "The USPSTF recommends screening for gonorrhea in sexually active women aged 24 years and younger and in older women who are at increased risk for infection",
+   "grade": "Grade B recommendation"
+  },
+  {
+   "text": "The task force conditionally recommends in favour of screening, at primary care visits, sexually active individuals younger than 30 years who are not known to belong to a high-risk group for chlamydia and gonorrhea."
+  }
+ ]
+}

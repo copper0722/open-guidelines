@@ -1,0 +1,62 @@
+{
+ "pmid": "35279975",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8918705/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that clinicians should perform routine and reproducible pain assessments and evaluate responses to pain treatment using the patient’s self-report or Behavioral Pain Scales (BPS). (Grade B) [Update]"
+  },
+  {
+   "text": "The 0–10 Numeric Rating Scale (NRS) is recommended for pain assessment.",
+   "grade": "Grade B"
+  },
+  {
+   "text": "We recommend that the treatment plan and the goal of optimal pain management should be determined individually or personalized and that all participating clinicians should share this information for consistent analgesic therapy.",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Opioids should be used cautiously due to respiratory depression, opioid-induced hypotension, and reduced bowel motility.",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Clinicians should carefully monitor for possible renal failure and gastrointestinal bleeding.",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Clinicians should establish a sedation level and time to discontinue sedatives in each patient and regularly adjust those targets.",
+   "grade": "Grade C"
+  },
+  {
+   "text": "We recommend using the RASS and Sedation-Agitation Scale (SAS) to assess the degree and level of sedation. (Grade B) [Update]"
+  },
+  {
+   "text": "Midazolam use is recommended for shorter time periods because when it is used for more than 48 to 72 hours, it becomes difficult to predict the recovery time or time for extubation.",
+   "grade": "Grade A"
+  },
+  {
+   "text": "Systematically applied reduction or adjustment of the sedative dose to reach the daily goal of sedation level is recommended to avoid unnecessary long-term sedation.",
+   "grade": "Grade A"
+  },
+  {
+   "text": "Serum triglyceride concentrations should be monitored starting two days after propofol administration, and the fat calories in the emulsion should be included in the total calories.",
+   "grade": "Grade B"
+  },
+  {
+   "text": "It is recommended to make and use an appropriate sedative administration guideline and treatment flow chart or protocol for the ICU.",
+   "grade": "Grade B"
+  },
+  {
+   "text": "These drugs should be systematically reduced to prevent withdrawal symptoms.",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Delirium in critically ill ICU patients should be monitored using the Confusion Assessment Method for the ICU (CAM-ICU) and intensive care delirium screening checklist (ICDSC) as valid tools.",
+   "grade": "Grade A"
+  },
+  {
+   "text": "We recommend a multicomponent (ABCDEF bundle) nonpharmacologic intervention strategy for the prevention and treatment of delirium. (Grade B) [Update]"
+  }
+ ]
+}

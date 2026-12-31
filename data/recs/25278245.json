@@ -1,0 +1,45 @@
+{
+ "pmid": "25278245",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4291518/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "ESGE/ESGAR do not recommend barium enema in this setting",
+   "grade": "strong recommendation, high quality evidence"
+  },
+  {
+   "text": "When endoscopy is contraindicated or not possible, ESGE/ESGAR recommend CT colonography (CTC) as an acceptable and equally sensitive alternative for patients with symptoms suggestive of colorectal cancer",
+   "grade": "strong recommendation, high quality evidence"
+  },
+  {
+   "text": "However, it may be proposed as a CRC screening test on an individual basis providing the screenee is adequately informed about test characteristics, benefits, and risks",
+   "grade": "weak recommendation, moderate quality evidence"
+  },
+  {
+   "text": "ESGE/ESGAR strongly recommend CT colonography (CTC) in the case of a positive fecal occult blood or fecal immunochemical test with incomplete or unfeasible colonoscopy, within organized population screening programs",
+   "grade": "strong recommendation, low quality evidence"
+  },
+  {
+   "text": "ESGE/ESGAR suggest CT colonography (CTC) with intravenous contrast medium injection for surveillance after curative-intent resection of colorectal cancer only in patients in whom colonoscopy is unfeasible",
+   "grade": "weak recommendation, low quality evidence"
+  },
+  {
+   "text": "ESGE/ESGAR suggest CT colonography (CTC) in patients with high risk polyps in surveillance after polypectomy only when colonoscopy is unfeasible",
+   "grade": "weak recommendation, low quality evidence"
+  },
+  {
+   "text": "CTC surveillance may be clinically considered if patients do not undergo polypectomy",
+   "grade": "strong recommendation, moderate quality evidence"
+  },
+  {
+   "text": "The implementation of this policy should take into account technical and logistical factors, including patient consent",
+   "grade": "weak recommendation, low quality evidence"
+  },
+  {
+   "text": "In cases when post-colonoscopy radiological confidence for the presence of a ≥10-mm lesion remains high, early repetition of colonoscopy should be considered",
+   "grade": "weak recommendation, low quality evidence"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "pmid": "29116432",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5785602/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Adjuvant radiotherapy is rarely necessary for excised local melanoma and can be considered in the case of inadequate resection margins in lentigo maligno, desmoplastic neurotropic melanommma and also in the case of R1 resections of metastases when wide margins cannot be obtained",
+   "grade": "Grade of recommendation B; level of evidence 2b"
+  },
+  {
+   "text": "This strategy may be considered in selected patients with clinically appreciable nodes and features of high risk of nodal relapse such as extranodal tumor extension, ≥ 3 lymph nodes involvement and/or size of nodal metastasis ≥ 3 cm",
+   "grade": "Grade of recommendation C; level of evidence 1b"
+  },
+  {
+   "text": "In the presence of multiple, inoperable, locorregional cutaneous/subcutaneous metastases on an extremity, regional chemotherapy as isolated limb perfusion comes into consideration",
+   "grade": "Grade of recommendation B, level of evidence 4"
+  },
+  {
+   "text": "Other procedures such as intralesional injection of interleukin-2 (Grade of recommendation B, level of evidence 4) or radiation therapy, electrochemotherapy, cryosurgery, or laser destruction may also be applied for local tumor control (Grade of recommendation C, level of evidence 4)."
+  },
+  {
+   "text": "All tumours should be tested for BRAF-V600 mutation",
+   "grade": "Grade of recommendation A, level of evidence 1a"
+  },
+  {
+   "text": "Single agent BRAF inhibitors (vemurafenib or dabrafenib) can be considered (response rate 50%, time to progression 6–8 months, median overall survival 16–18 months) if the combination with their companion MEK inhibitor cannot be used",
+   "grade": "Grade of recommendation A, level of evidence 1a"
+  },
+  {
+   "text": "Concomitant use with radiotherapy is not recommended due to the risk of increased toxicity",
+   "grade": "Grade of recommendation A, level of evidence 2a"
+  },
+  {
+   "text": "Anti-PD1 therapy can be considered in patients with good performance status who do not need a rapid response",
+   "grade": "Grade of recommendation B, level of evidence 2a"
+  },
+  {
+   "text": "Finally chemotherapy can be considered for patients who have exhausted other options",
+   "grade": "Grade of recommendation D, level of evidence 2b"
+  },
+  {
+   "text": "These treatments must be considered as the first line treatment",
+   "grade": "Grade of recommendation A, level of evidence 1a"
+  },
+  {
+   "text": "Nivolumab and Ipilimumab combination could also be considered as first line treatment but we can’t recommend witch population if any has better outcome",
+   "grade": "Grade of recommendation A, level of evidence 1a"
+  },
+  {
+   "text": "Some reports on the patients that progressed in the first line trial with anti PD-1 therapies suggest that Ipilimumab maintains its response rate as second line and may add increased survival for patients progressing Anti PD-1",
+   "grade": "Grade of recommendation C Level of evidence 2b"
+  },
+  {
+   "text": "Although the most secondary melanomas occur within the first two years after the primary diagnosis of melanoma may even occur more than 30 years after, suggesting a need for life-long, regular dermatologic examinations",
+   "grade": "Grade of recommendation B; level of evidence 3b"
+  },
+  {
+   "text": "The patients should receive instructions on self-examination to detect a new melanoma or recognize a recurrence themselves",
+   "grade": "Grade of recommendation B; level of evidence 3b"
+  },
+  {
+   "text": "Routine blood testing to detect recurrence is not recommended",
+   "grade": "Grade of recommendation D; level of evidence 4"
+  }
+ ]
+}

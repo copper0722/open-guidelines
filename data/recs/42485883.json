@@ -1,0 +1,241 @@
+{
+ "pmid": "42485883",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13425853/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Audiologic evaluation for BAHS candidacy should include air-conduction and bone-conduction pure-tone audiometry to characterize the type and degree of hearing loss.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "BAHS may also be considered in selected cases of SSD.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Speech recognition testing in quiet and noise should be performed whenever possible to estimate functional benefit and guide counseling.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "In uncooperative candidates, ABR/CAEPs may be used to estimate thresholds and support treatment decision-making.",
+   "grade": "Weak recommendation – Low-quality evidence"
+  },
+  {
+   "text": "HRCT of the temporal bone should be obtained when planning implantable BAHS to assess anatomy (bone thickness, relationship to dura mater, sigmoid sinus, and middle ear) and ensure surgical safety.",
+   "grade": "Strong recommendation – High-quality evidence"
+  },
+  {
+   "text": "Adequate bone thickness at the implant site must be ensured; particularly for percutaneous systems, a minimum thickness of approximately 3 mm should be respected, and alternative strategies considered if this criterion is not met.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "A preoperative trial with a non-implantable device (elastic band, headband, adhesive), preferably over a few days, should be performed prior to surgical indication to align expectations and reduce the risk of postoperative dissatisfaction.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Analysis of the MPO of the system should be incorporated into device selection, especially in more severe conductive or mixed hearing loss, to ensure an adequate dynamic margin relative to bone-conduction thresholds.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "In symmetric bilateral hearing loss, bilateral fitting may be considered (provided interaural bone-conduction differences are small); in asymmetric loss, BAHS should preferentially be placed on the side with better bone-conduction thresholds.",
+   "grade": "Weak recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "In children aged < 5-years and in patients without anatomic or clinical conditions for surgery, nonsurgical devices should be prioritized as initial rehabilitation or as a definitive alternative when appropriate.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "When greater hearing capacity is desired, pressure-coupled systems (Softband, Headband, SoundArc) may be preferred over adhesive systems, acknowledging lower tolerance due to compression.",
+   "grade": "Weak recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Adhesive systems should be considered when comfort, pressure tolerance, and adherence are primary priorities, accepting a lower MPO.",
+   "grade": "Weak recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Increasing pressure “beyond necessary” in Softband or Headband systems should not be pursued in expectation of consistent additional hearing gains, given the risk of discomfort and reduced adherence.",
+   "grade": "Weak recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Children using adhesive systems should undergo longitudinal reassessment of benefit and adherence, given the risk of long-term discontinuation and the potential need for alternative strategies.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "SoundBite (intraoral system) may be considered in selected SSD cases when intraoral fitting and feedback management are acceptable, recognizing limited evidence and variable applicability.",
+   "grade": "Weak recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Percutaneous systems should be considered when maximum vibration efficiency and higher functional gain are desired, provided the patient is able to perform adequate self-care and adhere to regular follow-up.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Single-stage surgery for percutaneous devices should be avoided in patients with poor bone quality or bone thickness ≤3 mm; a two-stage approach or alternative technology should be selected instead.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "In patients at increased risk of complications (eg, immunosuppression, prior radiotherapy, limited self-care ability, dermatoses or wound-healing disorders), percutaneous systems should be indicated with caution or avoided, favoring intact-skin alternatives when feasible.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "The MIPS technique may be used for its operative and cosmetic advantages but should not be presented as superior to conventional techniques in terms of complication reduction.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Passive transcutaneous systems may be considered when preservation of intact skin and cosmetic outcomes are a priority and the patient accepts lower MPO due to soft tissue attenuation.",
+   "grade": "Weak recommendation – Low-quality evidence"
+  },
+  {
+   "text": "In passive transcutaneous systems, soft tissue thickness and magnet strength should be carefully assessed and adjusted to balance device retention, performance, and cutaneous safety.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Users of passive systems should be monitored for pain, skin irritation, pressure-related injury, and discontinuation of device use.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Active transcutaneous systems should be considered when preservation of intact skin is desired along with greater vibration efficiency, particularly in patients with greater auditory demands.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "For Bonebridge, planning of the implant site (mastoid, retrosigmoid, or middle fossa) and the use of spacers (“lifts”) should be individualized according to patient anatomy; appropriately indicated variations can maintain acceptable functional performance.",
+   "grade": "Weak recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Osia 2 should be considered for conductive or mixed hearing loss with bone conduction thresholds up to approximately 55 dB HL and for SSD in adults and children aged ≥ 5-years, depending on anatomic feasibility and regulatory context.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "The Sentio system may be considered in experienced centers, with attention to optimization of implant positioning, while recognizing the limitations of independent, long-term evidence and the lack of robust direct comparative studies.",
+   "grade": "Weak recommendation – Low-quality evidence"
+  },
+  {
+   "text": "In unilateral malformations without immediate clinical indication, imaging studies (CT/MRI) may be deferred and scheduled according to treatment planning.",
+   "grade": "Weak recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Children aged < 5-years with microtia/atresia should preferentially use nonsurgical hearing devices; from age 5 onward, implantable BAHSs may be considered based on anatomy and clinical context.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Patients with external/middle ear malformations should undergo comprehensive clinical evaluation to screen for systemic and syndromic abnormalities.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "In isolated unilateral malformations, genetic evaluation may be selectively considered.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Selection of implantable hearing technology should be based on shared decision-making with the patient/family, including discussion of benefits, limitations (including MRI), risks, self-care, and aesthetic preferences.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Staged approaches are also acceptable and may be preferred in cases of complex anatomy.",
+   "grade": "Weak recommendation – Low-quality evidence"
+  },
+  {
+   "text": "In adults with SSD, the CROS system may be offered as an initial option because it is immediate and nonsurgical, with realistic counseling regarding its limitations.",
+   "grade": "Weak recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "In children with SSD, the indication for sound-routing devices should be cautious, recognizing limitations in auditory development and the need for long-term monitoring.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "In pediatric SSD, imaging (preferably high-resolution MRI) should be performed due to the elevated risk of cochlear nerve deficiency and other malformations.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "The contralateral ear in patients with SSD should be followed longitudinally because of the risk of delayed-onset hearing loss.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "BAHS should not be indicated as a primary treatment for tinnitus in patients with SSD and profound unilateral hearing loss.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "HRCT should be used as a complementary modality to assess the IAC, cochlear aperture, and associated malformations.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "In SSD with CND or a nonfunctional nerve, or when cochlear implant is not indicated, BAHS or CROS may be considered as alternatives, with individualized decision-making and realistic counseling.",
+   "grade": "Weak recommendation – Low-quality evidence"
+  },
+  {
+   "text": "In COM, the hearing rehabilitation strategy should be planned in parallel with disease control, considering ear status, postoperative anatomy, recurrence risk, and follow-up requirements.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Middle ear reconstructive interventions (tympanoplasty/ossiculoplasty) should be evaluated and prioritized when feasible before electronic hearing devices.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "In patients with unstable radical cavity (persistent otorrhea) and contraindication or intolerance to air-conduction PSAPs, BAHSs should be considered the preferred rehabilitation option.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Solutions associated with less artifact (percutaneous devices) or non-implantable solutions may be preferred when diagnostic imaging is critical.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "BAHSs/active implants should be reserved for exceptional situations (unfavorable anatomy, only-hearing ear, occupational risk).",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Active transcutaneous systems may be preferred when BAHS is required.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "When a percutaneous device is indicated, placement of the abutment before or at the time of cancer surgery may be considered.",
+   "grade": "Weak recommendation – Low-quality evidence"
+  },
+  {
+   "text": "The Holgers grading system should be used to classify and manage skin reactions in percutaneous systems; a grade ≥2 should prompt active treatment.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Patients with percutaneous BAHS should be followed more intensively during the first 12‒36 months postoperatively, the period associated with the highest incidence of skin reactions and implant failures.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "In children, especially those aged < 5-years and/or with syndromic conditions, percutaneous BAHS should be indicated with caution due to the higher risk of osseointegration failure, extrusion, and need for revision surgery.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "In pediatric candidates for bone-conduction hearing rehabilitation, transcutaneous systems (passive or active) should be prioritized when feasible, given their lower rates of skin complications, implant loss, and revision surgery.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "In patients with risk factors for impaired wound healing (extremes of age, genetic syndromes, smoking, renal failure, prior radiotherapy, skin fragility), percutaneous systems should be avoided or indicated only after careful risk-benefit assessment.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "Passive and active transcutaneous systems should be considered preferred alternatives to percutaneous devices when the primary goal includes reducing skin complications and the need for revision surgery, accepting potential small audiometric differences.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Minor hearing advantages favoring percutaneous systems (≈4‒6 dB) should not, alone, justify their selection when the risk of skin complications and revision surgery is high.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Among transcutaneous systems, the choice between passive and active devices should consider bone-conduction thresholds, the need for high-frequency gain, and device tolerability, as consistent differences in quality of life have not been demonstrated between Bonebridge and Osia.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Osia may be preferred in patients with greater high-frequency demands or higher bone-conduction thresholds compared with other transcutaneous systems.",
+   "grade": "Weak recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "Quality-of-life assessment should be integrated into treatment decision-making when selecting a BAHS, using validated instruments whenever possible.",
+   "grade": "Strong recommendation – Low-quality evidence"
+  },
+  {
+   "text": "In long-term analyses, active transcutaneous systems should be considered cost-effective compared with percutaneous systems, particularly when considering reduced rates of complications and revision surgery.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  },
+  {
+   "text": "In pediatric populations, the lower health care burden associated with transcutaneous systems should be considered a relevant factor in technology selection.",
+   "grade": "Strong recommendation – Moderate-quality evidence"
+  }
+ ]
+}

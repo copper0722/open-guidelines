@@ -1,0 +1,27 @@
+{
+ "pmid": "31709463",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6949208/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend against the use of NSAIDs owing to an increased risk of developing CIN."
+  },
+  {
+   "text": "We recommend that physicians explain CIN to patients with an eGFR < 60 mL/min/1.73 m² who will undergo CAG and that they emphasize the need for appropriate preventive measures such as fluid hydration before and after CAG."
+  },
+  {
+   "text": "We recommend using physiological saline intravenously before and after contrast-enhanced examination in CKD patients, as they are at high risk of developing CIN."
+  },
+  {
+   "text": "We recommend using isotonic solutions to prevent CIN because isotonic 0.9% sodium chloride (physiological saline) is superior to hypotonic 0.45% sodium chloride in preventing CIN."
+  },
+  {
+   "text": "We recommend that patients receive hydration therapy or other established preventive measures rather than relying on oral water intake to prevent CIN."
+  },
+  {
+   "text": "We recommend against the use of loop diuretics for the treatment of CIN because the evidence that loop diuretic administration after CIN onset suppresses the progression of renal dysfunction is poor, and their use may actually cause harm."
+  }
+ ]
+}

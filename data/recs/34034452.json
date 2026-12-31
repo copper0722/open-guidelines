@@ -1,0 +1,167 @@
+{
+ "pmid": "34034452",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171175/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Based on the findings of a large-scale multicenter RCT, cord milking increases the frequency of intraventricular hemorrhage in extremely preterm newborns with a gestational age (GA) <28 weeks; therefore, it is not recommended to milk the cord in such newborns",
+   "grade": "Class III: no benefit, Level B-R"
+  },
+  {
+   "text": "Therefore, sustained inflation of initial breathing should not be performed in preterm newborns with PPV caused by bradycardia or inappropriate breathing at birth",
+   "grade": "Class III: harm, Level C-LD"
+  },
+  {
+   "text": "When initial respiratory support, such as continuous positive airway pressure (CPAP) or PPV, is provided in preterm newborns with a GA <35 weeks, starting with low oxygen concentrations (21%–30%), may be considered instead of high concentrations",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "In term and late preterm newborns (a GA ≥35 weeks) receiving respiratory support at birth, initial use of 21% oxygen is recommended (Class IIb, Level C-LD); 100% oxygen should not be used (Class III: harm, Level C-LD)."
+  },
+  {
+   "text": "For term or late preterm newborns who do not require resuscitation, DCC may be considered until respiration and activity of the newborn are assessed when they are in contact with the mother",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "In preterm newborns who do not require resuscitation, DCC may be effective as it lowers the need for blood pressure management and blood transfusion and improves survival",
+   "grade": "Class IIa, Level B-R"
+  },
+  {
+   "text": "Thus, cord milking should not be performed in such newborns",
+   "grade": "Class III: no benefit, Level B-R"
+  },
+  {
+   "text": "Therefore, body temperature on admission must be measured and recorded as prognostic predictors and quality indicators",
+   "grade": "Class I, Level B-NR"
+  },
+  {
+   "text": "A body temperature of 36.5°C to 37.5°C is recommended on admission and at rest for non-asphyxiated newborns",
+   "grade": "Class I, Level C-EO"
+  },
+  {
+   "text": "In resource-limited settings, the newborn can be wrapped in a plastic bag up to the neck or wiped and wrapped with a cloth to maintain normal body temperature during the transition (1–2 hours after birth)",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "Therefore, routine oropharyngeal or nasopharyngeal suctioning immediately after delivery is not recommended",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "Suctioning may be considered only if the airway appears obstructed or PPV is required",
+   "grade": "Class IIb, Level C-EO"
+  },
+  {
+   "text": "However, endotracheal intubation and tracheal suctioning may be necessary if airway obstruction is suspected during PPV.",
+   "grade": "Class IIa, Level C-EO"
+  },
+  {
+   "text": "During chest compressions, an ECG is recommended to rapidly and accurately assess heart rate",
+   "grade": "Class IIa, Level C-EO"
+  },
+  {
+   "text": "Therefore, sustained inflation of initial breathing should not be performed in preterm newborns with PPV for bradycardia or inadequate breathing effort at birth",
+   "grade": "Class III: harm, Level C-LD"
+  },
+  {
+   "text": "PPV can be effectively induced using a flow-inflating bag, self-inflating bag, and a T-piece resuscitator depending on the level of experience and preference",
+   "grade": "Class IIa, Level B-R"
+  },
+  {
+   "text": "Nevertheless, a T-piece resuscitator may be considered in facilities equipped with compressed gas",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "When facial mask ventilation is inefficient, a laryngeal mask can be used instead of endotracheal intubation",
+   "grade": "Class IIb, Level B-R"
+  },
+  {
+   "text": "The use of a laryngeal mask is recommended when endotracheal intubation fails or is impossible in term newborns and preterm newborns with a GA >34 weeks",
+   "grade": "Class I, Level C-EO"
+  },
+  {
+   "text": "For spontaneously breathing preterm newborns who require respiratory support immediately after delivery, it is recommended to use CPAP, not intubation",
+   "grade": "Class IIb, Level B-R"
+  },
+  {
+   "text": "In term and late preterm newborns (a GA ≥35 weeks) receiving respiratory support at birth, the initial use of 21% oxygen is recommended (Class IIb, Level C-LD); 100% oxygen should not be used (Class III: harm, Level C-LD)."
+  },
+  {
+   "text": "When initial respiratory support, such as CPAP or PPV, is provided in preterm newborns with a GA <35 weeks, starting with low oxygen concentrations (21%–30%) may be considered instead of high oxygen concentrations (60%–100%)",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "Chest compression must be performed on the lower 1/3 of the sternum, and the depth of compression should be at least 1/3 of the anteroposterior diameter of the chest",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "It is recommended to perform synchronized chest compressions and PPV at a ratio of 3:1 (three compressions and one PPV)",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "If cardiopulmonary failure is of cardiac origin, a higher ratio of 15:2 may be used",
+   "grade": "Class IIb, Level C-EO"
+  },
+  {
+   "text": "Nonetheless, when there is no response at low oxygen concentrations during chest compressions, the oxygen concentration may be increased up to 100%",
+   "grade": "Class IIb, Level C-EO"
+  },
+  {
+   "text": "Therefore, the routine use of exhaled CO2 detector and pulse oximeter is not recommended to determine the recovery of spontaneous circulation",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "If the heart rate is <60 beats/min despite optimizing ventilation and chest compressions, 0.01 to 0.03 mg/kg of epinephrine (diluted 1:10,000) must be administered intravenously",
+   "grade": "Class IIa, Level C-LD"
+  },
+  {
+   "text": "If intravascular access is not yet available, higher doses of epinephrine (0.05–0.1 mg/kg) can be administered via an endotracheal tube",
+   "grade": "Class IIa, Level C-LD"
+  },
+  {
+   "text": "If the response to endotracheal epinephrine is inadequate, intravenous administration should be performed as soon as vascular access is obtained, regardless of the interval after any initial endotracheal dose",
+   "grade": "Class IIa, Level C-LD"
+  },
+  {
+   "text": "If the heart rate is consistently below 60 beats/min, additional intravenous administration of epinephrine is recommended every 3 to 5 minutes",
+   "grade": "Class IIa, Level C-LD"
+  },
+  {
+   "text": "Early volume expansion with isotonic crystalloid or red blood cells is indicated for newborns with blood loss or suspected blood loss (pale skin, poor perfusion, and weak pulse) who do not respond to resuscitation",
+   "grade": "Class IIb, Level C-EO"
+  },
+  {
+   "text": "Therefore, it is reasonable to use the umbilical venous route as the primary method of vascular access during neonatal resuscitation in the delivery room",
+   "grade": "Class IIa, Level C-LD"
+  },
+  {
+   "text": "If umbilical venous access is not feasible, the intraosseous route can be accessed as an alternative",
+   "grade": "Class IIa, Level C-LD"
+  },
+  {
+   "text": "Outside the delivery room setting, we suggest that the umbilical venous or intraosseous route be used depending on the equipment, training, and experience",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "Therefore, blood glucose levels should be monitored immediately after resuscitation, and both hypoglycemia and hyperglycemia must be controlled through appropriate treatment",
+   "grade": "Class I, Level C-LD"
+  },
+  {
+   "text": "In newborns born at ≥36 weeks of gestation with evolving moderate-to-severe hypoxic ischemic encephalopathy, therapeutic hypothermia, which must be executed in accordance with clearly defined protocols, i.e., cooling to commence within 6 hours, strict temperature control at 33°C to 34°C for 72 hours and rewarming over at least 4 hours, should be performed in neonatal care facilities with multidisciplinary approaches to treatment and long-term follow-up",
+   "grade": "Class I, Level A"
+  },
+  {
+   "text": "In settings with limited personnel and equipments, therapeutic hypothermia may be considered for term and late preterm newborns with evolving moderate-to-severe encephalopathy",
+   "grade": "Class IIb, Level B-R"
+  },
+  {
+   "text": "The discussion can be considered at 10 to 20 minutes after birth",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "Therefore, briefing and debriefing for neonatal resuscitation are suggested",
+   "grade": "Class IIb, Level C-LD"
+  }
+ ]
+}

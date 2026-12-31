@@ -1,0 +1,56 @@
+{
+ "pmid": "33692120",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7947358/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1) The panel recommends offering treatment with corticosteroids for patients with COVID-19 requiring oxygen, noninvasive ventilation or invasive mechanical ventilation"
+  },
+  {
+   "text": "2) The panel recommends NOT to offer treatment with corticosteroids for patients with COVID-19 requiring hospitalisation but not requiring supplementary oxygen or ventilatory support"
+  },
+  {
+   "text": "3) The panel suggests offering IL-6 receptor antagonist monoclonal antibody therapy to hospitalised patients with COVID-19 requiring oxygen or ventilatory support"
+  },
+  {
+   "text": "4) The panel suggests NOT to offer IL-6 receptor antagonist monoclonal antibody to patients not requiring supplementary oxygen"
+  },
+  {
+   "text": "5) The panel recommends NOT to offer hydroxychloroquine to patients with COVID-19, including hospitalised patients and outpatients"
+  },
+  {
+   "text": "6) The panel suggests NOT to offer azithromycin to hospitalised patients with COVID-19 in the absence of bacterial infection"
+  },
+  {
+   "text": "7) The panel suggests NOT to offer hydroxychloroquine and azithromycin in combination to patients with COVID-19"
+  },
+  {
+   "text": "8) The panel suggests NOT to offer colchicine for hospitalised patients with COVID-19"
+  },
+  {
+   "text": "9) The panel recommends NOT to offer lopinavir–ritonavir to hospitalised patients with COVID-19"
+  },
+  {
+   "text": "11) The panel suggests not to offer remdesivir to patients hospitalised with COVID-19 infection who require invasive mechanical ventilation"
+  },
+  {
+   "text": "12) The panel suggests NOT to offer interferon-β to hospitalised patients with COVID-19"
+  },
+  {
+   "text": "13) The panel recommends offering a form of anticoagulation to hospitalised patients with COVID-19"
+  },
+  {
+   "text": "14) We suggest HFNC or noninvasive CPAP delivered through either a helmet or a facemask for patients with COVID-19 and hypoxaemic acute respiratory failure without an immediate indication for invasive mechanical ventilation"
+  },
+  {
+   "text": "The panel recommends offering a form of anticoagulation for hospitalised patients with COVID-19",
+   "grade": "strong recommendation, very low quality of evidence"
+  },
+  {
+   "text": "We suggest high-flow nasal cannula oxygen (HFNC) or noninvasive continuous positive airway pressure (CPAP) delivered through either a helmet or a facemask for patients with COVID-19 and hypoxaemic acute respiratory failure (hARF) in the absence of immediate indications for invasive mechanical ventilation",
+   "grade": "conditional recommendation, very low quality of evidence"
+  }
+ ]
+}

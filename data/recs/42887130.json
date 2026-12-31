@@ -1,0 +1,89 @@
+{
+ "pmid": "42887130",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13839690/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Surgical diagnosis may be recommended for small high-risk nodules that cannot be sampled by less invasive procedures, including those that are negative on positron emission tomography (PET)-computed tomography (CT)",
+   "grade": "IV, B; consensus = 100%"
+  },
+  {
+   "text": "Tumour PD-L1 testing may be recommended before treatment decision making in patients with stage II-III NSCLC being considered for preoperative or perioperative ChT-ICI",
+   "grade": "IV, B; consensus = 100%"
+  },
+  {
+   "text": "Tumour PD-L1 testing is recommended for all resected stage II-III NSCLC cases if preoperative ChT-ICI was not administered, to inform adjuvant immunotherapy decisions",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "Recommended biomarker testing should be carried out as soon as possible as part of the preoperative evaluation [IV, A]. For markers requiring genomic sequencing, broad NGS testing may be recommended if feasible [V, B; consensus = 100%]."
+  },
+  {
+   "text": "If multiple lung lesions fulfil the criteria for multiple primary tumours, these should be evaluated and treated accordingly",
+   "grade": "III, A; consensus = 100%"
+  },
+  {
+   "text": "In case of multiple tumours with the same histological subtype, NGS analysis can be considered to distinguish between multiple individual primaries and IPM",
+   "grade": "III, C; consensus = 100%"
+  },
+  {
+   "text": "The functional tolerance of patients being considered for curative intent therapy should be assessed by appropriate members of the MDT",
+   "grade": "IV, A; consensus = 100%"
+  },
+  {
+   "text": "Given the complexity of interstitial lung disease (ILD) diagnosis and treatment-related risks, it can be recommended that evaluation of patients with suspected or confirmed ILD should involve multidisciplinary ILD experts, whenever feasible, to guide therapeutic decision making",
+   "grade": "III, B; consensus = 100%"
+  },
+  {
+   "text": "For patients with ppo-FEV1 or ppo-DLCO values <30%, maximal oxygen consumption (VO2 max) should be used to measure exercise capacity and predict post-operative complications",
+   "grade": "IV, A; consensus = 100%"
+  },
+  {
+   "text": "For patients with a VO2 max <10 mL/kg/min, sublobar resection or nonsurgical treatment options should be discussed",
+   "grade": "IV, A; consensus = 100%"
+  },
+  {
+   "text": "Sublobar resection is recommended for patients with a peripherally located, resectable tumour ≤2 cm and no nodal metastases on both CT and PET imaging",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "Anatomical resection is preferred over wedge resection",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "Sublobar resection can be recommended for pure ground-glass lesions",
+   "grade": "III, B; consensus = 100%"
+  },
+  {
+   "text": "A total of six LN stations, including three mediastinal LN stations, should be dissected",
+   "grade": "III, A; consensus = 100%"
+  },
+  {
+   "text": "VATS or RATS is recommended in patients with stage I-II tumours",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "SBRT can be considered for subsets of patients with interstitial pulmonary fibrosis after multidisciplinary consultation and shared decision making with the patient",
+   "grade": "III, C; consensus = 100%"
+  },
+  {
+   "text": "PORT cannot be routinely recommended after R0 resection, if the surgical resection margins are negative",
+   "grade": "I, D; consensus = 100%"
+  },
+  {
+   "text": "Adjuvant cisplatin-based ChT is recommended for patients with completely resected EGFR and ALK wild-type, stage II-III NSCLC who are not eligible for ChT-ICI [I, A]. Carboplatin-based regimens can be recommended for selected patients who are not eligible for cisplatin (e.g. renal, neurological or other contraindication) [II, B; consensus = 100%]."
+  },
+  {
+   "text": "Adjuvant cisplatin-based ChT before targeted therapy is recommended for patients with stage II-III disease who are eligible for ChT [I, A]. Carboplatin-based regimens can be recommended for selected patients who are not eligible for cisplatin [II, B]."
+  },
+  {
+   "text": "Adjuvant ChT before targeted therapy may be considered",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Durvalumab consolidation for 1 year (initiated within 42 days after the end of CRT) can also be recommended after sequential CRT in patients with EGFR wild-type, stage III NSCLC without disease progression [II, B; EMA-approved for tumours with PD-L1 TC ≥1%, not FDA-approved; consensus = 100%]."
+  }
+ ]
+}

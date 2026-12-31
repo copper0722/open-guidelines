@@ -1,0 +1,332 @@
+{
+ "pmid": "42336388",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290301/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "1. People suspected to have SLE should be referred to secondary or tertiary care for diagnosis. Those with a strong suspicion of a new diagnosis of SLE should be prioritised as a 3-week wait target",
+   "grade": "1C"
+  },
+  {
+   "text": "2. SLE should be diagnosed by clinicians experienced in its management and requires a combination of clinical, laboratory and immunological features attributable to SLE",
+   "grade": "2B"
+  },
+  {
+   "text": "3. Current classification criteria (SLICC 2012 or EULAR/ACR 2019) may be used as a guide but not as diagnostic criteria",
+   "grade": "2C"
+  },
+  {
+   "text": "4. Antinuclear antibody (ANA) test should only be performed where there is reasonable clinical suspicion of SLE or related diseases. ANAs are present in 95–99% of people with SLE, so a negative test makes SLE unlikely (results can fluctuate so a negative test does not rule out SLE where there have been past positives)",
+   "grade": "2B"
+  },
+  {
+   "text": "6. In children and young people with symptoms suggestive of SLE but negative ANA, monogenic lupus and complement deficiencies should be considered",
+   "grade": "2C"
+  },
+  {
+   "text": "7. Antiphospholipid antibodies (aPLs) and lupus anticoagulant (LAC) should be tested in all people with SLE at diagnosis (2B). A positive test requires confirmation on two occasions at least 12 weeks apart (2B)."
+  },
+  {
+   "text": "8. Clinical manifestations in people with SLE should be assessed to determine whether they are due to disease activity, damage, drug toxicity, infection, thrombosis or the presence of comorbidities",
+   "grade": "2B"
+  },
+  {
+   "text": "9. People with SLE should be assessed for manifestations in all systems and relevant clinical examination and investigations performed",
+   "grade": "2C"
+  },
+  {
+   "text": "10. The use of a validated disease activity tool such as BILAG-2004 and SLEDAI-2K is recommended",
+   "grade": "2B"
+  },
+  {
+   "text": "11. Validated instruments should be used to categorise disease activity as absent, mild, moderate and severe, with the occurrence of flares",
+   "grade": "2C"
+  },
+  {
+   "text": "12. Urinalysis and blood pressure should be performed at every visit",
+   "grade": "2C"
+  },
+  {
+   "text": "13. In people with SLE with unexplained fever, especially when associated with falling blood counts and high ferritin, evolving HLH/MAS should be considered together with other differentials such as infection or flare. Investigate as per the GIRFT guidance, including calculation of the H-score",
+   "grade": "2C"
+  },
+  {
+   "text": "14. Cognitive impairment affecting daily activities, decisions (and schooling in JSLE), should be assessed in collaboration with a neurologist, neuropsychologist or other experienced professionals",
+   "grade": "2C"
+  },
+  {
+   "text": "16. Body weight should be checked at each visit, and for children and young people with SLE, height should also be checked at each visit to monitor linear growth",
+   "grade": "2C"
+  },
+  {
+   "text": "17. People with SLE with stable low disease activity or in remission can be monitored less frequently. The interval will vary according to age, initial severity, duration of remission and therapy changes, but should be no longer than 12-monthly (adults) or 6-monthly (children)",
+   "grade": "2D"
+  },
+  {
+   "text": "18. People with SLE should have a systematic assessment of disease damage every 12–24 months. The SLICC/ACR damage index may be used",
+   "grade": "2C"
+  },
+  {
+   "text": "19. Immunosuppressive therapy and biologics may lead to toxicities. Close monitoring of drugs by regular laboratory tests and clinical assessment should be performed in accordance with drug monitoring guidelines",
+   "grade": "2D"
+  },
+  {
+   "text": "20. The presence of aPLs is linked to thrombotic events, organ damage and adverse pregnancy outcomes (2B). If previously negative, aPLs should be re-evaluated before pregnancy, major surgery or following a new severe manifestation or vascular event (2D)."
+  },
+  {
+   "text": "21. Anti-Ro/SSA and anti-La/SSB antibodies are associated with neonatal lupus (including congenital heart block) and should be re-assessed prior to pregnancy, and pre-pregnancy counselling provided",
+   "grade": "1A"
+  },
+  {
+   "text": "22. Early diagnosis, regular screening for organ or system involvement, prompt initiation of treatment and regular assessment of adherence is recommended in the management of SLE",
+   "grade": "2C"
+  },
+  {
+   "text": "23. The primary treatment goal should be to achieve remission, or if remission is not possible, Lupus Low Disease Activity State (or cLLDAS in childhood-onset SLE), following a treat-to-target (T2T) approach",
+   "grade": "2C"
+  },
+  {
+   "text": "24. People with SLE and their parents/carers should be offered age, culture and language-appropriate education and self-management support as part of routine care",
+   "grade": "1C"
+  },
+  {
+   "text": "25. Clinicians should promote and monitor adherence. For example: discuss the importance of adherence on disease control and long-term outcomes, monitor prescriptions and drug levels, practice shared decision-making on treatment and route of administration",
+   "grade": "1D"
+  },
+  {
+   "text": "26. People with SLE should be advised at diagnosis and more frequently as necessary to use high sun protection factor (SPF), broad-spectrum UV-A and UV-B sunscreen (1B) and to consider safe sun exposure strategies such as reduced sun exposure and the use of protective clothing (1D)."
+  },
+  {
+   "text": "27. In people with SLE, smoking habits should be assessed, and people guided to cessation strategies",
+   "grade": "1C"
+  },
+  {
+   "text": "29. A healthy, balanced diet, as recommended for people without SLE, should be recommended for people with SLE. More specific advice may be required for those with LN",
+   "grade": "1D"
+  },
+  {
+   "text": "30. Clinicians should recommend that people with SLE take a daily vitamin D supplement throughout the year, particularly in autumn and winter (1B). Where deemed appropriate, vitamin D levels should be tested and additional supplementation recommended if below the normal range (1C)."
+  },
+  {
+   "text": "31. People with SLE are at increased risk of cardiovascular comorbidities, therefore assessment and management of modifiable risk factors (e.g. hypertension, dyslipidaemia, diabetes, high BMI and smoking) should take place at baseline and at least annually, using appropriate risk assessment tool where applicable",
+   "grade": "1B"
+  },
+  {
+   "text": "32. The importance of receiving eligible vaccinations should be emphasised at least annually. Additionally, when boosters or new vaccinations are recommended, this guidance should be reinforced",
+   "grade": "1C"
+  },
+  {
+   "text": "33. Annual assessment and management of bone health should be performed including diet, exercise, lifestyle factors and medications. Vitamin D status and bone density should be assessed where indicated",
+   "grade": "2C"
+  },
+  {
+   "text": "34. Health professionals should incorporate assessment of fatigue severity, impact and coping strategies alongside disease activity assessment during clinical consultations",
+   "grade": "1D"
+  },
+  {
+   "text": "35. Psychological support should be available to people with SLE, whenever possible as part of the multidisciplinary team (MDT)",
+   "grade": "1C"
+  },
+  {
+   "text": "36. Specialist psychology care should be available for specific problems associated with SLE in adults (1A) and children (1C)."
+  },
+  {
+   "text": "37. All healthcare professionals assessing people with SLE should know how to signpost towards and/or refer to mental health services where there is an identified need for support",
+   "grade": "1D"
+  },
+  {
+   "text": "38. Hydroxychloroquine (HCQ) is recommended for all people with SLE unless contraindicated (1A), at long-term target dose of 5 mg/kg/day (based on actual body weight, usual maximum 400 mg/day) (2C). Dose can be individualised based on risk of flare (2B), risk of retinal toxicity (2C) and other adverse events (2D). Dose reduction of 50% may be needed if eGFR<30 mL/min/1.73 m² (2C)."
+  },
+  {
+   "text": "39. If people with SLE suffer persistent non-serious adverse effects with HCQ, consider switching to a HCQ product made by a different manufacturer as excipients may differ",
+   "grade": "2C"
+  },
+  {
+   "text": "40. We recommend following the Royal College of Ophthalmologists (RCOphth) guidelines for HCQ with ocular toxicity monitoring at 5 years, then annually thereafter (1B for adults, 2D for JSLE). For higher risk patients including those on HCQ dose of >5 mg/kg/day based on actual body weight, on tamoxifen, those with renal impairment, and those who have taken chloroquine for greater than one year, annual screening is recommended (2B)."
+  },
+  {
+   "text": "41. Pathways should be established locally to facilitate ocular toxicity monitoring in accordance with the RCOphth Guidelines",
+   "grade": "2D"
+  },
+  {
+   "text": "42. The date of commencement of HCQ and dosing should be recorded in the medical records in a way that is easily retrievable",
+   "grade": "2D"
+  },
+  {
+   "text": "44. Other treatments to be considered for the management of mild non-organ threatening disease that is refractory to HCQ include methotrexate (1B), mepacrine (2C) and azathioprine (2C) (azathioprine especially for those who may become pregnant) (2C)."
+  },
+  {
+   "text": "45. Glucocorticoids (GC) including topical preparations, intra-articular or intra-muscular injections or intravenous methylprednisolone may be used depending on the type and severity of organ involvement, as a bridging therapy to settle a flare and/or while HCQ or a new or increased dose of an immunosuppressant takes effect",
+   "grade": "2C"
+  },
+  {
+   "text": "46. Long-term maintenance treatment with oral GC is not routinely recommended to treat disease activity. If used, target dose should be as low as possible aiming for ≤5 mg/day prednisolone (or equivalent) in adults (0.1 mg/kg/day, up to 5 mg/day in children)",
+   "grade": "1B"
+  },
+  {
+   "text": "48. In people with SLE with moderate-to-severe non-renal disease or the inability to withdraw GC despite the use of at least one immunosuppressant, discuss biological therapy and consider clinical trials with a specialised centre MDT (follow local processes for urgent cases)",
+   "grade": "2C"
+  },
+  {
+   "text": "49. Belimumab is recommended as add-on treatment in autoantibody-positive people with SLE aged five or over with high disease activity [i.e. defined as at least 1 serological biomarker (positive anti-dsDNA or low complement) and a SLEDAI score of ≥10] despite standard treatment",
+   "grade": "1A"
+  },
+  {
+   "text": "51. Intravenous immunoglobulin could be considered for severe autoimmune thrombocytopaenia attributed to SLE",
+   "grade": "1B"
+  },
+  {
+   "text": "53. For remission induction of people with SLE with organ-threatening or life-threatening non-renal disease attributed to disease activity, high-dose GC with intravenous cyclophosphamide (2C), rituximab (2C) or combination of cyclophosphamide and rituximab (2C) should be considered. Plasma exchange and intravenous immunoglobulin could be considered (2D)."
+  },
+  {
+   "text": "55. In people with SLE with cutaneous manifestations, consider drug-induced lupus as a cause",
+   "grade": "2C"
+  },
+  {
+   "text": "56. Scarring and/or refractory cutaneous involvement in SLE should be managed in a timely manner in conjunction with dermatologists",
+   "grade": "1D"
+  },
+  {
+   "text": "57. Offer very potent/potent topical GC as a first-line therapy in cutaneous involvement (non-facial) attributed to SLE, for up to 4 weeks",
+   "grade": "1B"
+  },
+  {
+   "text": "58. Consider topical GC on the face with appropriate dermatology guidance",
+   "grade": "2C"
+  },
+  {
+   "text": "59. Offer topical calcineurin inhibitors in cutaneous involvement (non-facial) attributed to SLE for up to 4 weeks and longer if agreed with dermatologists",
+   "grade": "1B"
+  },
+  {
+   "text": "60. Offer very potent/potent topical GC and/or calcineurin inhibitors as an adjuvant to systemic therapy when there is widespread cutaneous involvement in SLE",
+   "grade": "1B"
+  },
+  {
+   "text": "61. Consider concomitant short-term systemic GC alongside other systemic and topical therapies, especially in people with SLE at high risk of scarring with appropriate guidance by dermatologists",
+   "grade": "2D"
+  },
+  {
+   "text": "62. In refractory cutaneous SLE, optimise hydroxychloroquine by adding mepacrine (2B) and refer to dermatology to consider other therapeutic options; for example, intralesional GC (2D), retinoids (2C), dapsone (2C), clofazimine (2C), thalidomide (2C), lenalidomide (2C) or ciclosporin (2C)."
+  },
+  {
+   "text": "63. For refractory cutaneous involvement in SLE, the best evidence is for anifrolumab and this should be used as first-line biologic if available (1B). If not available, other biologics can be considered as per management of non-renal SLE (2B)."
+  },
+  {
+   "text": "64. All people with lupus nephritis should be managed in combined services with rheumatology and renal expertise for use of adjunctive therapies in addition to immunosuppression, and to ensure optimal management of acute kidney injury and CKD. Consult the KDIGO, EULAR, ACR and SHARE guidelines as appropriate",
+   "grade": "2D"
+  },
+  {
+   "text": "65. A timely kidney biopsy should be included in the initial diagnosis of lupus nephritis",
+   "grade": "2B"
+  },
+  {
+   "text": "69. Following IV methylprednisolone, adults with LN should be treated with one of the KDIGO GC regimens with the taper planned from the outset",
+   "grade": "2B"
+  },
+  {
+   "text": "71. In adults with LN with severe histology, severe extra renal disease, not able to take combination immunosuppressants or poor initial response, the KDIGO moderate (or rarely high dose) GC regimen may be preferable",
+   "grade": "2B"
+  },
+  {
+   "text": "72. For children and young people with SLE, a similar principle should be followed for oral GC prescription in LN induction therapy (prescribing proportionate to patient characteristics and planning GC taper in advance) using weight-based dosing as appropriate",
+   "grade": "2B"
+  },
+  {
+   "text": "73. Planned GC tapering should be supervised by a physician and adjusted as appropriate to response",
+   "grade": "2B"
+  },
+  {
+   "text": "76. People with SLE with new or relapsing pure class V LN with proteinuria >100 mg/mmol should receive a combination immunosuppression regimen consisting of oral GC using the reduced-dose KDIGO regimen and MPAA and calcineurin inhibitor (1A). If not appropriate or tolerated, consider alternative therapies including oral GC + MPAA + anti-CD20 therapies (2B), oral GC + MPAA + belimumab (2C) or oral GC + EuroLupus dose cyclophosphamide + belimumab (2C)."
+  },
+  {
+   "text": "79. In people with LN with a partial response to the induction regimen treatment but not meeting treatment targets, expert opinion, or more specialist advice, should be used to decide on repeat biopsy and whether further induction regimen required or a change of maintenance therapy",
+   "grade": "2B"
+  },
+  {
+   "text": "80. In people refractory to the initial treatment for LN, reasons for suboptimal response should be fully re-assessed including checking adherence, optimising doses of immunosuppressants and checking drug levels, and considering a repeat renal biopsy. Expert opinion, or more specialist advice, must be used to decide therapy",
+   "grade": "2B"
+  },
+  {
+   "text": "82. Maintenance therapy should be continued for at least 3 years (1A). Longer durations may be advantageous in many people with LN and the decision should be individualised based on quality of response, prior relapses, risk associated with relapse, tolerability, biomarkers, extra-renal disease activity and patient preference (2C)."
+  },
+  {
+   "text": "86. If combination therapy cannot be used, then MPAA should be used for maintenance therapy",
+   "grade": "1A"
+  },
+  {
+   "text": "87. If MPAA cannot be taken or pregnancy is planned, then azathioprine (or combination of azathioprine and tacrolimus) can be used for maintenance with closer monitoring for LN flare",
+   "grade": "1A"
+  },
+  {
+   "text": "88. Following the GC induction regimen for LN, full withdrawal of GC should be attempted; use of GC is not recommended for long-term control of disease activity after either full or partial response",
+   "grade": "2B"
+  },
+  {
+   "text": "89. During maintenance therapy, people with LN should continue to be managed by renal services, combined with rheumatology if necessary, to ensure appropriate chronic kidney disease (CKD) management using adjunctive therapies",
+   "grade": "2B"
+  },
+  {
+   "text": "90. Where there is complex multisystem disease, people with SLE should be co-managed with relevant specialties in joint clinics or if not, at least with regular multispecialty/multiprofessional MDT meetings that enable rapid communication",
+   "grade": "1D"
+  },
+  {
+   "text": "92. All people with SLE with severe, complex or refractory disease including those with lupus nephritis, especially those being considered for biologic drugs must be discussed with and/or managed by a specialist lupus centre",
+   "grade": "1D"
+  },
+  {
+   "text": "93. Shared care within secondary care and between primary and secondary/tertiary care should be funded, supported and standardised",
+   "grade": "1D"
+  },
+  {
+   "text": "94. A coordinated transition plan including paediatric and adult specialists should be put in place to manage this high-risk period of SLE in a young person’s journey",
+   "grade": "1C"
+  },
+  {
+   "text": "95. People with SLE should be seen in dedicated/cohorted clinics with specific clinic templates adjusted for complexity to allow adequate time for a full multisystem holistic assessment",
+   "grade": "1C"
+  },
+  {
+   "text": "96. Services should consider and develop ways to address potential health inequalities particularly those faced by minoritised and underserved groups and from low socioeconomic backgrounds to ensure equitable access to optimal management",
+   "grade": "1D"
+  },
+  {
+   "text": "97. Where there are communication barriers including where interpreters are required, longer clinic appointment times are recommended",
+   "grade": "1D"
+  },
+  {
+   "text": "98. Each healthcare organisation should have a lead clinician for the delivery of service for people with SLE, with recognition in job plan for this activity",
+   "grade": "1D"
+  },
+  {
+   "text": "99. Every individual with SLE should have access to a specialist nurse with understanding and expertise in management of lupus with dedicated time within their job plan, including access to a telephone and/or email advice line",
+   "grade": "1C"
+  },
+  {
+   "text": "100. People with SLE with disease flares or possible drug-related side effects should be able to receive timely advice (ideally within 1–2 working days) of contacting their hospital service",
+   "grade": "1C"
+  },
+  {
+   "text": "101. All people with SLE should be given the opportunity of taking part in observational research studies, and if treated with biologic drugs, with their consent should be registered with the National BILAG Biologics Register (BILAG BR) and/or UK Juvenile-onset SLE (JSLE) Cohort Study and Repository",
+   "grade": "1D"
+  },
+  {
+   "text": "The BILAG group therefore recommend that Easy-BILAG should be used for scoring the BILAG-2004 index."
+  },
+  {
+   "text": "We recommend following the Royal College of Ophthalmologists (RCOphth) guidelines for HCQ with ocular toxicity monitoring at 5 years, then annually thereafter (1B for adults, 2D for JSLE). For higher risk patients including those on HCQ dose of >5 mg/kg/day based on actual body weight, on tamoxifen, those with renal impairment, and those who have taken chloroquine for greater than one year, annual screening is recommended (2B) [98.1% (90–100)]."
+  },
+  {
+   "text": "The dose can be individualised based on risk of flare, risk of retinal toxicity (pre-existing macular or retinal disease) and other adverse events",
+   "grade": "2D"
+  },
+  {
+   "text": "We recommend that one of three combination immunosuppressant options is used; obinutuzumab, voclosporin and belimumab each combined with mycophenolate mofetil."
+  },
+  {
+   "text": "We recommend switching to less toxic options once improvement occurs."
+  }
+ ]
+}

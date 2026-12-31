@@ -1,0 +1,61 @@
+{
+ "pmid": "36634669",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9985989/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "(A) If the tumor size is ≥4 cm, (near) total thyroidectomy should be considered regardless of infiltration.",
+   "grade": "Conditional recommendation/moderate-quality evidence"
+  },
+  {
+   "text": "(B) If gross ETE invading the strap muscle is seen in thyroid cancer, (near) total thyroidectomy can be considered.",
+   "grade": "Conditional recommendation/moderate-quality evidence"
+  },
+  {
+   "text": "(C) If gross ETE into major neck structures, such as subcuta-neous soft tissues or the larynx, trachea, esophagus, or RLN is seen, (near) total thyroidectomy should be con-sidered.",
+   "grade": "Conditional recommendation/low-quality evidence"
+  },
+  {
+   "text": "(A) Nerve-preserving procedures can be attempted if the DTC invades the RLN while vocal fold movement is re-tained.",
+   "grade": "Conditional recommendation/low-quality evidence"
+  },
+  {
+   "text": "(B) The RLN may be resected if the DTC invades the RLN and vocal fold palsy is identified.",
+   "grade": "Conditional recommendation/low-quality evidence"
+  },
+  {
+   "text": "(A) Complete resection of the invaded tissue with adequate margins should be performed for DTC with laryngeal framework invasion.",
+   "grade": "Conditional recommendation/low-quality evidence"
+  },
+  {
+   "text": "(B) If outer cortex invasion of thyroid or cricoid cartilage is suspected, shaving resection of the cartilage can be con-sidered.",
+   "grade": "Conditional recommendation/low-quality evidence"
+  },
+  {
+   "text": "(C) If the tumor has penetrated the thyroid or cricoid carti-lage, partial or total resection of the larynx can be con-sidered.",
+   "grade": "Conditional recommendation/low-quality evidence"
+  },
+  {
+   "text": "(A) If tracheal invasion of DTC is suspected, complete resec-tion of the invaded tissue with adequate margins should be performed.",
+   "grade": "Strong recommendation/moderate-quality evidence"
+  },
+  {
+   "text": "(B) Without endoluminal invasion of the trachea, shaving partial resection of the trachea can be considered.",
+   "grade": "Conditional recommendation/low-quality evidence"
+  },
+  {
+   "text": "(C) If endoluminal invasion of DTC is confirmed, window resection or sleeve resection should be considered.",
+   "grade": "Conditional recommendation/low-quality evidence"
+  },
+  {
+   "text": "(A) If a compartment in which lymph nodes have not been dis-sected previously exhibits disease recurrence, nodal clear-ance in a compartmental fashion should be performed.",
+   "grade": "Conditional recommendation/low-quality evidence"
+  },
+  {
+   "text": "(B) If a compartment in which lymph nodes have been dissected previously exhibits disease recurrence, the extent of nodal clearance should be decided after considering the oncolog-ical benefit of compartment nodal clearance and the poten-tial risk of complications associated with revision surgery.",
+   "grade": "Conditional recommendation/low-quality evidence"
+  }
+ ]
+}

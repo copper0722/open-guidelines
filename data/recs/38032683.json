@@ -1,0 +1,57 @@
+{
+ "pmid": "38032683",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest using corticosteroids for patients with ARDS",
+   "grade": "conditional recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "We suggest using venovenous extracorporeal membrane oxygenation (VV-ECMO) in selected patients with severe ARDS",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "We suggest using neuromuscular blockers in patients with early severe ARDS",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "We suggest using higher PEEP without lung recruitment maneuvers (LRMs) as opposed to lower PEEP in patients with moderate to severe ARDS",
+   "grade": "conditional recommendation, low to moderate certainty"
+  },
+  {
+   "text": "We recommend against using prolonged LRMs in patients with moderate to severe ARDS",
+   "grade": "strong recommendation, moderate certainty"
+  },
+  {
+   "text": "We recommend using mechanical ventilation strategies that limit tidal volume (4–8 mL/kg predicted body weight) and inspiratory pressures (plateau pressure <30 cm H2O) in patients with ARDS",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "We recommend prone positioning for >12 hours per day in patients with severe ARDS",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "We recommend against the routine use of high-frequency oscillatory ventilation in patients with moderate or severe ARDS",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "We suggest the use of VV-ECMO in selected patients with severe ARDS",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "We suggest using neuromuscular blockade in patients with early severe ARDS",
+   "grade": "conditional recommendation, low certainty"
+  },
+  {
+   "text": "We suggest using higher PEEP without LRMs rather than lower PEEP in patients with moderate to severe ARDS",
+   "grade": "conditional recommendation, low-moderate certainty"
+  },
+  {
+   "text": "We recommend against using prolonged (PEEP ⩾35 cm H2O for >60 s) LRMs in patients with moderate to severe ARDS",
+   "grade": "strong recommendation, moderate certainty"
+  }
+ ]
+}

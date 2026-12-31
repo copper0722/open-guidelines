@@ -1,0 +1,161 @@
+{
+ "pmid": "37458719",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11251828/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Thus, at this stage, it is recommended to perform genomic typing for the HLA-A, -B, -C, -DRB1, -DQB1 and -DPB1 loci at high resolution on the candidate, with optional typing for the HLA-DRB3/4/5, -DQA1 and -DPA1 loci",
+   "grade": "1C"
+  },
+  {
+   "text": "Any cases of homozygosity detected when typing the blood samples of patients with a high concentration of circulating neoplastic cells must be confirmed by family studies or by repetition of the typing, possibly by another method and/or on biological samples with a reduced number of neoplastic cells (i.e., salivary swabs or peripheral blood samples after disease remission)",
+   "grade": "1A"
+  },
+  {
+   "text": "In these cases, pre-transplant samples or tissue samples lacking leukocyte infiltration (i.e., salivary swabs) should be used",
+   "grade": "2B"
+  },
+  {
+   "text": "When a genotypically identical donor has been identified within the household based on the haplotype segregation, it is suggested to perform typing of the DPB1 locus on the donor-recipient pair to exclude possible genetic recombination events, which are relatively frequent due to the low linkage disequilibrium between the DPB1 locus and other class II regions",
+   "grade": "2B"
+  },
+  {
+   "text": "Typing of other loci can be performed if required by local transplant protocols",
+   "grade": "1A"
+  },
+  {
+   "text": "If one or more mismatches are detected in the donor-recipient pair, i.e., in case of crossing over, anti-HLA antibody screening must be performed on the recipient",
+   "grade": "1C"
+  },
+  {
+   "text": "In such a case, typing must be extended in the same manner as for the genotypically identical donor (section “Transplantation from an HLA-identical or single-locus mismatched family donor”, subparagraph “Extended typing for genotypically identical HLA family donors”)",
+   "grade": "1A"
+  },
+  {
+   "text": "In the absence of unequivocal haplotype segregation, the “haplo-identity” of the donor (phenotypically haploidentical donor) must be confirmed by high-resolution typing of at least the shared haplotype for the HLA-A, -B, -C, -DRB1, -DQB1 and -DPB1 loci",
+   "grade": "1C"
+  },
+  {
+   "text": "In haploidentical donor selection, due to the presence of multiple donor-recipient mismatches, anti-HLA antibody screening must be performed in the recipient to detect the presence of DSA, which are known to affect transplant outcome–",
+   "grade": "1A"
+  },
+  {
+   "text": "In cases where assessment of NK-mediated alloreactivity is required, the haploidentical recipient-donor pair must be evaluated at low resolution for the A locus and at high resolution for the HLA-B and -C loci",
+   "grade": "1C"
+  },
+  {
+   "text": "The donor’s KIR gene pool study should also be performed",
+   "grade": "2C"
+  },
+  {
+   "text": "The unrelated donor transplant candidate must be typed at high resolution for the HLA-A, -B, -C, -DRB1, and -DQB1 loci, with optional typing for the HLA-DRB3/4/5, -DQA1, -DPB1, and -DPA1 loci",
+   "grade": "1A"
+  },
+  {
+   "text": "The immunogenetic data obtained must be entered by the laboratory that performed the typing into IBMDR management software to activate the search",
+   "grade": "1C"
+  },
+  {
+   "text": "Given the clinical relevance of potential anti-HLA antibodies in the patient, particularly those specifically directed against the donor (DSA), it is recommended to perform anti-HLA antibody screening at the beginning of the search and to repeat the analysis at the time of work-up",
+   "grade": "1C"
+  },
+  {
+   "text": "Following the identification of a potential donor in the international registries, IBMDR standards require that the histocompatibility reference laboratory of the transplant center (or Transplant Program, TP) receives a biological sample of the selected donor on which high-resolution genomic typing of the HLA-A, -B, -C, -DRB1, -DQB1 and -DPB1 loci must be performed; typing of the HLA-DRB3/4/5, -DQA1 and -DPA1 loci is optional according to the local transplant protocol",
+   "grade": "1A"
+  },
+  {
+   "text": "The description of mismatches and their directionality in the typing report is therefore suggested",
+   "grade": "2B"
+  },
+  {
+   "text": "The same guidelines in paragraphs “Verification typing” apply to transplantation from adult unrelated donors, considering the first typing of the patient and donor genetic data have already been entered in the registry",
+   "grade": "1A"
+  },
+  {
+   "text": "As for the other transplantation types, the patient’s verification typing must be performed on a second sample to check the previous typing, at least for HLA-A and -B loci at low resolution to discern serological split equivalents and HLA-DRB1 at high resolution",
+   "grade": "1A"
+  },
+  {
+   "text": "Concerning HSCT from umbilical cord units, once a candidate unit has been identified, verification typing must be performed on the attached segment prior to the conditioning regimen",
+   "grade": "1C"
+  },
+  {
+   "text": "In this case, the typing must be repeated by the TP reference histocompatibility laboratory on a sample taken directly from the unit immediately after thawing, providing results as quickly as possible for at least the HLA-A, HLA-B and HLA-DRB1 loci at low resolution",
+   "grade": "1A"
+  },
+  {
+   "text": "HLA antibody screening is recommended at the beginning of the search, when the probability of finding an HLA-identical donor is low",
+   "grade": "1A"
+  },
+  {
+   "text": "For a proper definition of DSA, it is recommended that donor typing is extended to all HLA loci",
+   "grade": "1B"
+  },
+  {
+   "text": "If several equally compatible and similarly eligible donors are present, it is recommended to exclude donors with DSA, especially if they present high titers",
+   "grade": "1B"
+  },
+  {
+   "text": "In HSCT from 10/10-matched MUD, it is suggested to exclude donors if high-titer anti-DP DSA are present",
+   "grade": "2C"
+  },
+  {
+   "text": "In 7/8- or 9/10-matched unrelated HSCT, donors should be excluded if DSA against the mismatched allele is present",
+   "grade": "2B"
+  },
+  {
+   "text": "In cord blood transplantation, it is recommended to exclude units for patients with non-malignant diseases and high-titer DSA",
+   "grade": "1A"
+  },
+  {
+   "text": "For malignant diseases, since the evidence is more controversial, it is suggested to exclude donors if patients have high-titer DSA (or desensitize, see later)",
+   "grade": "2B"
+  },
+  {
+   "text": "For these patients, it is recommended to exclude donors if high-titer DSA are present, especially in the case of child-to-mother; alternatively, desensitization is suggested",
+   "grade": "1A"
+  },
+  {
+   "text": "It is recommended to use the cytometric/Luminex technique for screening and identification of anti-HLA antibodies",
+   "grade": "1A"
+  },
+  {
+   "text": "It is suggested to define the immunological risk on a case-by-case basis in relation to the immunological study and the type of transplant, the donor and the clinical urgency",
+   "grade": "2B"
+  },
+  {
+   "text": "It is therefore suggested to consider MFI >5,000 as an immunological risk cut-off, particularly for high-expressing alleles, whereas low MFI levels (<3,000) probably do not represent risk factors for transplantation",
+   "grade": "2B"
+  },
+  {
+   "text": "It is recommended to exclude donors if the CDC XM test is positive",
+   "grade": "1B"
+  },
+  {
+   "text": "It is recommended to repeat the antibody study, especially if DSA are present, at the donor work-up to define the immunological risk and the indication for possible desensitization",
+   "grade": "1B"
+  },
+  {
+   "text": "In the presence of DSA, desensitization is recommended on a case-by-case basis, particularly for MFI >5,000 or positive FC-XM",
+   "grade": "1B"
+  },
+  {
+   "text": "DSA monitoring in desensitization (target MFI <5,000 or FC-XM neg) is recommended",
+   "grade": "1B"
+  },
+  {
+   "text": "It is suggested to continue DSA monitoring after transplantation, until complete engraftment",
+   "grade": "2B"
+  },
+  {
+   "text": "The analysis of Bw4-type alloreactivity must consider the allelic polymorphism of the KIR3DL1 locus",
+   "grade": "1A"
+  },
+  {
+   "text": "If the analysis performed does not allow for the identification of alleles encoding membrane receptors (thus functional), this information must be included in the report",
+   "grade": "1C"
+  }
+ ]
+}

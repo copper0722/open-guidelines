@@ -1,0 +1,60 @@
+{
+ "pmid": "42496253",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13397931/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest a minimum platelet count of ≥20,000/μL for safe performance of bronchoscopy or bronchoalveolar lavage (without biopsy)."
+  },
+  {
+   "text": "The guidelines also recommended assessing platelet count when clinical risk factors suggest a likelihood of abnormal coagulation",
+   "grade": "also grade D"
+  },
+  {
+   "text": "We suggest that the minimum platelet count required to safely perform bronchoscopy or bronchoscopy with BAL (without biopsy) should be ≥20,000/μL",
+   "grade": "conditional recommendation/low quality of evidence"
+  },
+  {
+   "text": "For patients undergoing biopsy procedures (e.g., EBB, EBUS-TBNA, TBLB, TBLC), the platelet count should be ≥50,000/μL",
+   "grade": "conditional recommendation/very low quality of evidence"
+  },
+  {
+   "text": "The recommendation of a platelet threshold of 20,000/μL for bronchoscopy without biopsy is not definitive",
+   "grade": "it is a conditional recommendation"
+  },
+  {
+   "text": "The 2019 guidelines of the Indian Chest Society, National College of Chest Physicians, and Indian Association for Bronchology do not recommend routine testing of coagulation parameters, platelet count, or hemoglobin levels prior to bronchoscopy",
+   "grade": "conditional recommendation"
+  },
+  {
+   "text": "Clopidogrel, prasugrel, or ticagrelor should be discontinued at least 5 days before EBB and TBLB",
+   "grade": "grade 2A"
+  },
+  {
+   "text": "Consultation with an appropriate specialist is recommended to modify antiplatelet therapy in patients on DAPT and at high risk of thrombosis",
+   "grade": "good practice point"
+  },
+  {
+   "text": "In patients taking aspirin undergoing elective non-cardiac surgery, aspirin should be continued rather than stopped",
+   "grade": "conditional recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "In patients taking aspirin and a P2Y12 inhibitor who have undergone coronary stent placement within the past 3–12 months and are scheduled for elective surgery/invasive procedures, the P2Y12 inhibitor should be stopped before surgery rather than continued",
+   "grade": "conditional recommendation, very low-quality evidence"
+  },
+  {
+   "text": "In patients with coronary stents who require interruption of antiplatelet therapy for elective surgery or invasive procedures, routine bridging with glycoprotein IIb/IIIa inhibitors, cangrelor, or LMWH should not be used",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "In patients requiring DAPT, defined as a prophylactic dose of aspirin combined with a P2Y12 receptor inhibitor (clopidogrel, prasugrel, or ticagrelor), an individualized assessment is recommended. This should weigh the diagnostic benefit of bronchoscopy against the bleeding risk associated with the procedure and the risk of stent thrombosis resulting from antiplatelet discontinuation",
+   "grade": "conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "Bridging therapy with LMWH is recommended in patients on anticoagulation who are at high risk of thrombosis, while BAL can be performed in patients on anticoagulants after careful risk–benefit analysis, preferably during bronchoscopy performed via the oral route",
+   "grade": "good practice point"
+  }
+ ]
+}

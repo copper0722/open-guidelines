@@ -1,0 +1,253 @@
+{
+ "pmid": "42297412",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277417/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For vigorous term and late preterm infants (≥34 weeks’ gestation) who do not require additional resuscitation immediately after birth, DCC for at least 60 seconds is suggested",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "For nonvigorous term and late preterm infants immediately after birth, I-UCM is suggested as an alternative to ECC",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "For preterm infants born at <37 weeks’ gestation who do not require immediate resuscitation at birth, including PPV, DCC for at least 60 seconds is recommended",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "In preterm infants born between 28⁰⁄₇ and 36⁶⁄₇ weeks’ gestation in whom DCC is not performed, I-UCM may be a reasonable alternative to ECC to improve hematologic outcomes, while individual maternal and neonatal circumstances should be considered",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "For preterm infants born at <28 weeks’ gestation, I-UCM is not recommended, which is consistent with previous guidelines",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "For term and late preterm infants (≥34 weeks’ gestation), the use of a delivery room temperature of approximately 23 °C is suggested to maintain normothermia",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "If skin-to-skin care is not feasible, the use of a plastic bag or wrap may be considered to assist with thermal management",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Maintaining a delivery room temperature of ≥23 °C is suggested",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "To maintain body temperature in preterm infants, the use of a plastic bag or wrap and a hat is strongly recommended",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "The use of a thermal mattress may be considered",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "When respiratory support is provided, the use of heated and humidified respiratory gases may be considered, if available",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "If facilities or equipment for thermal care are limited, skin-to-skin contact between the mother and infant may be considered to maintain normothermia",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Routine suctioning of the mouth and nose at birth in newborn infants born through clear amniotic fluid is not recommended",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Positioning and suctioning should be considered when airway obstruction is suspected",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "For newborn infants who are not breathing, have intermittent respirations, or exhibit shallow breathing immediately after birth, the addition of tactile stimulation together with measures to maintain normothermia is suggested",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Accordingly, when ECG equipment is available, the use of a three-lead ECG is suggested for newborn infants requiring resuscitation",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "When an ECG is not available, heart rate may be assessed using a combination of auscultation and pulse oximetry",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "When ECG equipment is unavailable or malfunctioning or when pulseless electrical activity is suspected, auscultation (with or without concurrent pulse oximetry) should be used to assess heart rate",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "For preterm infants with spontaneous breathing at birth who require respiratory support, the use of CPAP as initial respiratory support is preferable to endotracheal intubation and PPV",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "However, if apnea or gasping persists or if the heart rate remains <100/min despite these initial measures, PPV should be initiated within 60 seconds after birth",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Care should be taken to avoid excessive peak inspiratory pressures, as overdistension may increase the risk of lung injury and intraventricular hemorrhage",
+   "grade": "strong recommendation, low certainty of evidence"
+  },
+  {
+   "text": "For preterm infants receiving PPV at birth due to bradycardia or ineffective breathing, the routine use of sustained inflations lasting ≥5 seconds is not recommended",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "When a T-piece resuscitator is available, its use is suggested in preference to a self-inflating bag for newborn infants who require PPV at birth",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "For term and late preterm infants (≥34 weeks’ gestation), in institutions where SGA devices are available and health care providers are adequately trained through simulation (e.g., manikin-based training), the use of an SGA may be considered as an alternative to a face mask when PPV is needed during resuscitation immediately after birth",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "In term and late preterm infants (≥34 weeks’ gestation) in whom face mask ventilation is unsuccessful, an SGA may be used as an alternative to endotracheal intubation",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "When chest compressions are required despite optimized PPV and endotracheal intubation is not feasible or is unsuccessful, ventilation via an SGA during chest compressions may be a reasonable option",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "When resources and educational conditions permit, the use of video laryngoscopy is recommended over direct laryngoscopy for endotracheal intubation, particularly in situations where intubation is performed by less experienced providers",
+   "grade": "conditional recommendation, high certainty of evidence"
+  },
+  {
+   "text": "In addition, a direct laryngoscope should be readily available as a backup device",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "For term and late preterm infants who require respiratory support at birth, initiating respiratory support with an inspired oxygen concentration of 21% is suggested",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "During neonatal chest compressions, the two-thumb encircling hand technique is suggested over the two-finger technique because it is associated with greater compression depth, lower provider fatigue, and more accurate hand positioning",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "A compression to ventilation ratio of 3:1 is suggested, targeting 90 chest compressions and 30 ventilations per minute",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In newborn infants with asystole or severe bradycardia, routine reliance on a single monitoring modality, such as end-tidal carbon dioxide monitoring or pulse oximetry, to confirm the return of spontaneous circulation is not recommended",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "When the heart rate remains <60/min despite optimized ventilation and chest compressions, intravascular epinephrine at a dose of 0.01 to 0.03 mg/kg should be administered",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "If intravascular access is not yet available, endotracheal epinephrine at a higher dose of 0.05 to 0.1 mg/kg may be administered",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "If the response to endotracheal epinephrine is inadequate, intravascular epinephrine should be administered as soon as vascular access is obtained, regardless of the dosing interval",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "If the heart rate remains <60/min, additional doses of epinephrine should be administered every 3 to 5 minutes intravascularly whenever possible",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "However, because occult blood loss may be present, a trial of volume expansion may be considered in newborns who are unresponsive to resuscitation",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "When umbilical venous access is difficult or cannot be established, intraosseous access is recommended as an alternative route for vascular access",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In settings outside the delivery room, either umbilical venous access or intraosseous access may be used for the administration of fluids and medications",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Glucose therapy in newborn infants should be guided by measured blood glucose levels, with the goal of preventing both hypoglycemia and hyperglycemia",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "For newborn infants born at ≥36 weeks’ gestation with moderate to severe HIE, therapeutic hypothermia should be initiated according to clearly defined protocols and provided in centers capable of multidisciplinary care and long-term follow-up",
+   "grade": "strong recommendation, high certainty of evidence"
+  },
+  {
+   "text": "In newborn infants for whom mortality and morbidity are expected to be extremely high, withholding resuscitation may be reasonable, particularly when there has been an opportunity to obtain informed parental agreement in advance",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "The following guidance should be interpreted and applied with consideration of local health care resources and outcomes: when early death is almost certain and an unacceptably high morbidity is likely among rare survivors, withholding resuscitation may be considered",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "A reasonable time point to consider such discussions is approximately 20 minutes after birth, and clear, compassionate communication with the family is essential throughout the decision-making process",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Healthcare provider training should be conducted at least every 12 months, and shorter, more frequent refresher sessions may be needed",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Accordingly, the regular use of briefing and debriefing during neonatal resuscitation is suggested",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "For term and late preterm infants who do not require resuscitation, deferred umbilical cord clamping while assessing breathing and activity during maternal contact may be considered",
+   "grade": "class IIb, level of evidence C-LD"
+  },
+  {
+   "text": "For newborn infants who are vigorous immediately after birth and do not require additional resuscitation, deferred umbilical cord clamping for at least 60 sec is suggested",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "For term infants and late preterm infants who are not vigorous immediately after birth, intact umbilical cord milking is suggested",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "For preterm infants who do not require resuscitation, deferred umbilical cord clamping may be beneficial, as it can reduce the need for blood pressure support and transfusions and may improve survival",
+   "grade": "class IIa, level of evidence B-R"
+  },
+  {
+   "text": "For preterm infants born at <37 wk gestation who do not require immediate resuscitation at birth, deferred umbilical cord clamping for at least 60 sec is recommended",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "For preterm infants receiving PPV at birth due to bradycardia or inadequate breathing, initial sustained inflations should not be used",
+   "grade": "class III: harm, level of evidence C-LD"
+  },
+  {
+   "text": "For preterm infants receiving PPV at birth due to bradycardia or ineffective breathing, the routine use of sustained inflations lasting ≥5 sec is not recommended",
+   "grade": "low certainty of evidence"
+  },
+  {
+   "text": "For term and late preterm infants (≥34 wk gestation) who have spontaneous breathing at birth but exhibit respiratory distress or are at risk of respiratory distress, evidence is insufficient to suggest the routine use of CPAP in the delivery room",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "For term and late preterm infants (≥34 wk gestation) who require PPV during resuscitation immediately after birth, the use of a supraglottic airway as an alternative to a face mask may be considered",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "When chest compressions are required despite optimized PPV, and endotracheal intubation is not feasible or unsuccessful, ventilation via a supraglottic airway during chest compressions may be a reasonable option",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "When resources and educational conditions permit, the use of video laryngoscopy is recommended over direct laryngoscopy for endotracheal intubation, particularly when intubation is performed by less experienced providers",
+   "grade": "conditional recommendation, high certainty of evidence"
+  },
+  {
+   "text": "Initiation of resuscitation with 100% oxygen is not recommended",
+   "grade": "class III: harm, level of evidence C-LD"
+  },
+  {
+   "text": "For preterm infants born at <35 wk gestation receiving initial respiratory support, including CPAP or PPV, initiating support with a lower inspired oxygen concentration (21%–30%) rather than a higher concentration (60%–100%) may be considered",
+   "grade": "class IIb, level of evidence C-LD"
+  },
+  {
+   "text": "Discussion regarding discontinuation of CPR may be considered approximately 10–20 min after birth",
+   "grade": "class IIb, level of evidence C-LD"
+  },
+  {
+   "text": "Discussion regarding discontinuation of CPR may be considered at approximately 20 min after birth",
+   "grade": "weak recommendation, very low certainty of evidence"
+  }
+ ]
+}

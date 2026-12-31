@@ -1,0 +1,56 @@
+{
+ "pmid": "37087199",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10163167/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Ultra-short methods cannot be used alone to diagnose clinical disorders of anxiety or depression in patients with cancer, but they may be considered as a first-stage screen to identify possible cases",
+   "grade": "I, B"
+  },
+  {
+   "text": "All patients with cancer should be regularly screened and assessed for anxiety in all phases of illness",
+   "grade": "III, B"
+  },
+  {
+   "text": "Validated screening tools should be used to assess anxiety on a regular basis",
+   "grade": "II, B"
+  },
+  {
+   "text": "GAD-7 and HADS are suggested tools to screen for anxiety within all clinical cancer settings",
+   "grade": "III, C"
+  },
+  {
+   "text": "All patients with cancer should be regularly screened and assessed for depression (e.g. feeling down, depressed or hopeless; having little interest or pleasure in doing things; thoughts of suicide) in all phases of illness",
+   "grade": "II, B"
+  },
+  {
+   "text": "Validated screening tools should be used to assess depression on a regular basis",
+   "grade": "II, B"
+  },
+  {
+   "text": "BDI-II and the PHQ-9 self-report instrument are suggested within all clinical cancer settings [II, B] and BEDS within palliative care settings [III, B]."
+  },
+  {
+   "text": "The combination of psychotherapeutic and psychopharmacological modalities for the treatment of anxiety and depression is more efficacious than single treatment alone, and is therefore recommended",
+   "grade": "I, A"
+  },
+  {
+   "text": "In patients with anxiety and depressive symptoms the following therapies should be considered: CBT, MBT, psychoeducation and supportive–expressive therapies",
+   "grade": "I, B"
+  },
+  {
+   "text": "Meaning-centred therapy and dignity therapy are recommended in specific cancer settings (e.g. end of life)",
+   "grade": "I, A"
+  },
+  {
+   "text": "Despite limited efficacy data for ADs in patients with cancer, their use is still highly recommended for symptomatic relief given the observed benefits in other settings and their benign side-effect profiles",
+   "grade": "II, A"
+  },
+  {
+   "text": "SSRIs have few significant drug–drug interactions, with the notable exception of tamoxifen metabolism, which is least affected by escitalopram, sertraline and venlafaxine. The only AD to demonstrate a negative clinical outcome is paroxetine, which should be avoided in patients taking tamoxifen",
+   "grade": "II, E"
+  }
+ ]
+}

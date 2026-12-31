@@ -1,0 +1,97 @@
+{
+ "pmid": "35674525",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9345589/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1.1 - We recommend the use of 6 mg dexamethasone intravenously or orally once daily for 10 days in patients who are hospitalized with COVID-19 and using supplemental oxygen",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 1.2 - We suggest against the use corticosteroids in patients hospitalized with COVID-19 who are not using supplemental oxygen",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 2.1 - We recommend the use of anticoagulants at prophylactic doses for VTE in critically ill patients (those using vasoactive drugs and those undergoing renal replacement therapy, HFNC, NIV or IMV) with COVID-19 (nongraded recommendation)"
+  },
+  {
+   "text": "Recommendation 2.2 - We suggest against the use intermediate doses or therapeutic anticoagulation in critically ill COVID-19 patients (those using vasoactive drugs or undergoing renal replacement therapy, HFNC, NIV or IMV) without evidence of thromboembolism",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 2.3 - We suggest the use heparin or enoxaparin in therapeutic doses in noncritical patients (those with no need for vasoactive drugs, renal replacement therapy, HFNC, NIV or IMV) hospitalized with COVID-19",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 3.1 - We recommend against the use antimicrobials in patients with COVID-19 without suspected bacterial infection"
+  },
+  {
+   "text": "Recommendation 4.1 - The use of tocilizumab is clinically indicated for hospitalized patients with COVID-19 using NIV or HFNC; however, it is not possible to recommend it at this time (May 2021), as this use is not indicated in the label and there are uncertainties regarding access to the drug that affect the ability to meet the potential demand",
+   "grade": "no recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 4.2 - We suggest against the use tocilizumab in patients on mechanical ventilation",
+   "grade": "conditional recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 5.1 - We recommend against the use chloroquine or hydroxychloroquine in patients hospitalized with COVID-19",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 6.1 - We recommend against the use azithromycin, with or without chloroquine or hydroxychloroquine, in patients hospitalized with COVID-19",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 7.1 - We suggest against the use casirivimab + imdevimab in patients hospitalized with COVID-19",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 8.1 - We suggest against the use rendesivir in patients hospitalized with COVID-19",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 9.1 - We recommend against the use convalescent plasma in patients hospitalized with COVID-19",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 10.1 - We suggest against the use ivermectin in patients hospitalized with COVID-19",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 11.1 - We recommend against the use colchicine in patients hospitalized with COVID-19",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 12.1 - We recommend against the use lopinavir/ritonavir in patients hospitalized with COVID-19",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 1.1 - We recommend the use of 6mg dexamethasone intravenously (IV) or orally (PO) once daily for 10 days in patients hospitalized with COVID-19 using supplemental oxygen",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 2.1 - We recommend the use of anticoagulants at prophylactic doses for venous thromboembolism (VTE) in critically ill patients (those using vasoactive drugs or receiving renal replacement therapy, high-flow nasal cannula (HFNC), noninvasive ventilation (NIV) or invasive mechanical ventilation (IMV)) with COVID-19 (nongraded recommendation)."
+  },
+  {
+   "text": "Recommendation 2.2 - We suggest against the use intermediate doses or therapeutic anticoagulation in critically ill patients (those using vasoactive drugs or undergoing renal replacement therapy, HFNC, NIV or IMV) with COVID-19 without evidence of thromboembolism",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 2.3 - We suggest the use heparin or enoxaparin in therapeutic doses in noncritical patients (those who do not need vasoactive drugs, renal replacement therapy, HFNC, NIV or IMV) hospitalized with COVID-19",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 3.1 - We recommend against the use antimicrobials in patients with COVID-19 without suspected bacterial infection (nongraded recommendation)."
+  },
+  {
+   "text": "Recommendation 4.1- The use of tocilizumab is clinically indicated in hospitalized patients with COVID-19 using NIV or HFNC; however, it is not possible to recommend it at this time (May 2021) as this use is off label and there are uncertainties regarding access to this drug due to limited ability to meet the potential demand",
+   "grade": "no recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 4.2 - We suggest against the use tocilizumab in patients on MV",
+   "grade": "conditional recommendation, moderate certainty of evidence"
+  }
+ ]
+}

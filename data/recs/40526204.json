@@ -1,0 +1,187 @@
+{
+ "pmid": "40526204",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "At a minimum, clinicians should assess the risks and benefits with each new BZD prescription or BZD prescription renewal",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Tapering is indicated for patients who are likely to be physically dependent when the risks of BZD medication outweigh the benefits",
+   "grade": "Low Certainty, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should consider either discontinuation or a short taper for patients who are unlikely to be physically dependent when the risks of BZD medication outweigh the benefits",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "If significant symptoms emerge, clinicians can consider using medications for symptom management or restarting the BZD medication and initiating a taper",
+   "grade": "Clinical Consensus, Conditional Recommendation"
+  },
+  {
+   "text": "Clinicians should develop the BZD tapering strategy in coordination with patients and their care partners in a shared decision-making process whenever possible",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Patient presentation indicates an imminent risk of significant harm related to continued use of the BZD medication (e.g., medication interaction, overdose, accidents, falls, suicidality or other self-harm) that is unlikely to be rapidly mitigated by the initial dose reduction of the BZD taper",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should generally consider dose reductions of 5 to 10% when determining the initial pace of the BZD taper. The pace of the taper should typically not exceed 25% every 2 weeks",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians can consider transitioning patients without contraindications to a comparable dose of a longer-acting BZD medication for the taper",
+   "grade": "Clinical Consensus, Conditional Recommendation"
+  },
+  {
+   "text": "Clinicians should tailor tapering strategies to each individual patient and adjust the taper based on a patient’s response",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should evaluate patients undergoing tapering for signs and symptoms related to the BZD taper with each dose reduction",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should offer patients undergoing BZD tapering behavioral interventions tailored to their underlying conditions (e.g., cognitive behavioral therapy (CBT), cognitive behavioral therapy for insomnia (CBT-I)) or provide them with referrals to access these interventions",
+   "grade": "Low Certainty, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should first consider pausing or slowing the pace of the BZD taper when patients experience symptoms that significantly interfere with the taper (e.g., sleep difficulty, anxiety). However, clinicians can also consider use of adjunctive medications",
+   "grade": "Clinical Consensus, Conditional Recommendation"
+  },
+  {
+   "text": "Can be considered for BZD withdrawal management in inpatient settings",
+   "grade": "Low Certainty, Strong Recommendation"
+  },
+  {
+   "text": "Should only be conducted by or in consultation with clinicians experienced in the use of these agents for the purpose of BZD withdrawal management",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should avoid rapid BZD reversal agents such as flumazenil for the purpose of BZD tapering due to risks for refractory seizure, cardiac dysrhythmias, and other adverse effects",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should avoid general anesthetics such as propofol or ketamine for the purpose of BZD tapering",
+   "grade": "Clinical Consensus, Conditional Recommendation"
+  },
+  {
+   "text": "Because patients co-prescribed BZDs and opioids are at increased risk of respiratory depression, clinicians should assess the risks and benefits of continued BZD prescribing at least every 3 months or with every related clinical encounter or prescription renewal, whichever is more frequent",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should offer to provide or prescribe opioid overdose reversal medication (e.g., naloxone) for all patients co-prescribed BZDs and opioids",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should consider additional strategies for mitigating risk, including using the lowest effective doses of BZD and opioid medications and optimizing non-opioid interventions",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should consider more frequent assessments of the risks and benefits of continued BZD prescribing for patients with co-occurring SUDs and/or other co-occurring addictions (e.g., behavioral addictions) compared with the general guidance in Recommendation 1",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "When tapering BZD medication in patients with SUD, clinicians should manage the underlying SUD concurrently with the BZD taper",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should not use BZD prescribing or tapering considerations as a reason to discontinue or disrupt a patient’s medications for SUD treatment, including buprenorphine and methadone",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Following the taper, clinicians should continue to monitor and treat any underlying SUDs or refer patients to an appropriate level of care for continuing care",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should offer to provide or prescribe opioid overdose reversal medication (e.g., naloxone) and provide or refer patients for related education",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians can consider providing or referring patients to community services for drug checking or other safe use supplies (e.g., fentanyl test strips, xylazine test strips, sterile syringes) and related education",
+   "grade": "Clinical Consensus, Conditional Recommendation"
+  },
+  {
+   "text": "Clinicians should optimize evidence-based treatment for any psychiatric disorder prior to the BZD taper or concurrently if clinically indicated",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should strongly consider tapering BZD medication in patients with post-traumatic stress disorder",
+   "grade": "PTSD; Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "If patients with a mood and/or psychotic disorder experience significant sleep disturbance, clinicians should pause the taper until the symptoms resolve due to the risk of destabilization",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should generally taper BZD medication in older adults unless there are compelling reasons for continuation",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should weigh the risks and benefits for the maternal–fetal dyad when considering continued BZD prescribing or tapering for pregnant patients",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should consider discontinuation or a short taper for patients who are unlikely to be physically dependent when the risks of BZD medication outweigh the benefits",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Additionally, clinicians should explore patients’ use of nonprescribed opioids and sedatives, as well as their consumption of alcohol (a CNS depressant) and grapefruit juice",
+   "grade": "a strong CYP3 A4 inhibitor"
+  },
+  {
+   "text": "Clinicians should offer patients undergoing BZD tapering behavioral interventions tailored to their underlying conditions (e.g., CBT, CBT-I) or provide them with referrals to access these interventions",
+   "grade": "Low Certainty, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should first consider pausing or slowing the pace of the BZD taper when patients experience symptoms that significantly interfere with the taper (e.g., sleep difficulty, anxiety), although clinicians can also consider use of adjunctive medications",
+   "grade": "Clinical Consensus, Conditional Recommendation"
+  },
+  {
+   "text": "Patients who are experiencing or imminently expected to experience severe acute symptoms of BZD withdrawal should be managed in settings appropriate to their risk (see “Level of Care Considerations”)."
+  },
+  {
+   "text": "The CGC emphasized that this approach should be limited to situations involving imminent patient safety concerns that cannot be appropriately mitigated by an initial dose reduction (see “Level of Care Considerations”)."
+  },
+  {
+   "text": "Because all patients co-prescribed BZDs and opioids are at increased risk of respiratory depression, clinicians should assess the risks and benefits of continued BZD prescribing with every related clinical encounter or prescription renewal and at least every 3 months",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should consider more frequent assessments of the risks and benefits of continued use of BZDs for patients with co-occurring SUDs and/or other co-occurring addictions (e.g., behavioral addictions) who have a prescription for BZD medication compared with the general guidance in Recommendation 1",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Following the taper, clinicians should continue to monitor and treat the underlying SUDs or refer patients to an appropriate level of care for continuing care",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should provide opioid overdose reversal medication (e.g., naloxone) and related education",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians can consider providing drug checking or other safe use supplies (e.g., fentanyl test strips, xylazine test strips, sterile syringes) and related education",
+   "grade": "Clinical Consensus, Conditional Recommendation"
+  },
+  {
+   "text": "Clinicians should consider using existing standards for level of care recommendations such as The ASAM Criteria when considering treatment setting for patients with SUD",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should optimize evidence-based treatment for any psychiatric disorder prior to the taper or concurrently if clinically indicated",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "Clinicians should strongly consider tapering BZD medication in patients with PTSD",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  },
+  {
+   "text": "If patients with a mood and/or psychotic disorder experiences significant sleep disturbance, clinicians should pause the taper until the symptoms resolve due to the risk of destabilization",
+   "grade": "Clinical Consensus, Strong Recommendation"
+  }
+ ]
+}

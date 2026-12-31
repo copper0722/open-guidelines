@@ -1,0 +1,90 @@
+{
+ "pmid": "41326046",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12680393/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend daily oral TDF/FTC 300 mg/200 mg as a PrEP option"
+  },
+  {
+   "text": "We recommend on-demand (2-1-1) oral TDF/FTC 300 mg/200 mg as a PrEP option"
+  },
+  {
+   "text": "We recommend against using on-demand oral TDF/FTC as PrEP"
+  },
+  {
+   "text": "We suggest not routinely using HIV RNA testing to screen for incident HIV infection among people using CAB-LA PrEP"
+  },
+  {
+   "text": "We suggest starter kits be available for HIV-negative individuals in whom PEP is being initiated."
+  },
+  {
+   "text": "We suggest PEP-in-pocket be considered for HIV-negative individuals with infrequent moderate- to high-risk exposures."
+  },
+  {
+   "text": "This information should be framed in a positive light to counteract the stigma and apprehension that sometimes surround PrEP and PEP",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Clinicians are encouraged to assess HIV risk (e.g., using HIV risk-assessment tools) during routine health visits to identify people at increased risk of HIV who would benefit from PrEP, but who do not request it themselves, and to recommend PrEP to them",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "For people suitable for PrEP for the prevention of sexually acquired HIV, whose sex assigned at birth and gender identity (or that of their partners) are not specifically named in the recommendations inTable 1, clinicians should follow recommendations that align with the person’s anatomy and sexual partners",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "We recommend daily oral tenofovir disoproxil fumarate/emtricitabine (TDF/FTC) 300 mg/200 mg as a PrEP option",
+   "grade": "strong recommendation, high-certainty evidence"
+  },
+  {
+   "text": "On-demand (2-1-1) oral TDF/FTC 300 mg/200 mg may be considered as a PrEP option",
+   "grade": "weak recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "On-demand oral TDF/FTC as PrEP is not recommended",
+   "grade": "strong recommendation, very low-certainty evidence"
+  },
+  {
+   "text": "Daily oral tenofovir alafenamide/emtricitabine (TAF/FTC) 25 mg/200 mg may be considered as a PrEP option",
+   "grade": "weak recommendation, high-certainty evidence"
+  },
+  {
+   "text": "Daily oral TAF/FTC 25 mg/200 mg may be considered as a PrEP option",
+   "grade": "weak recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "We recommend long-acting injectable cabotegravir (CAB-LA) 600 mg as a PrEP option",
+   "grade": "strong recommendation, high-certainty evidence"
+  },
+  {
+   "text": "Long-acting CAB 600 mg may be considered as a PrEP option",
+   "grade": "weak recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "We suggest initial follow-up at 1 month to repeat HIV testing, assess tolerability, and reinforce counselling messages, with clinical follow-up every 3–4 months thereafter"
+  },
+  {
+   "text": "The exposed person should undergo baseline HIV testing (fourth-generation antigen–antibody assay or point-of-care third-generation assay, or both) when starting PEP, but PEP initiation should not be delayed while awaiting the result",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Postexposure prophylaxis should not be initiated when the source person is confirmed to be HIV negative, when the source person is of unknown HIV status but from the general population, or in the setting of sexual exposures to people living with HIV with an undetectable viral load",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Consultation with a specialist experienced in this area may be helpful but should not delay initiation of PEP if potentially indicated",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Postexposure prophylaxis should be initiated as soon as possible after an exposure, up to a maximum of 72 hours afterward",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Postexposure prophylaxis should be given for a total of 28 days",
+   "grade": "good practice statement"
+  }
+ ]
+}

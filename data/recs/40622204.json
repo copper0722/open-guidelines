@@ -1,0 +1,33 @@
+{
+ "pmid": "40622204",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The task force recommends that the timing of levothyroxine administration should be in keeping with the patient’s lifestyle."
+  },
+  {
+   "text": "The task force recommends, in non-pregnant patients, retesting TFT before increasing the dose of LT4."
+  },
+  {
+   "text": "7a) The task force recommends that the dose of levothyroxine in patients with primary hypothyroidism should be adjusted to aim for a serum TSH level within the population reference interval."
+  },
+  {
+   "text": "The task force recommends a careful anamnestic interview on the drugs concomitantly used by LT4-treated patients."
+  },
+  {
+   "text": "9a) The task force recommends monitoring TSH, free and total T4 tests in LT4-treated hypothyroid pregnant women at least in each trimester."
+  },
+  {
+   "text": "The task force recommends that LT4 replacement in central hypothyroidism should be monitored by the measurement of free T4 but not TSH value."
+  },
+  {
+   "text": "The task force recommends that LT4 treatment dose in obese patients should be carefully adjusted according to body weight, considering the variations of the ratio between lean to fat mass in these patients."
+  },
+  {
+   "text": "The task force recommends maintaining the LT4 treatment dose in ICU patients and patients with non-thyroidal illness independently from blood tests results, which cannot be interpreted accurately in this situation."
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "pmid": "30793796",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6593704/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that the assessment frequency is managed jointly by the general practitioner and the dermatologist, and is primarily driven by the safety monitoring recommendations",
+   "grade": "Expert opinion"
+  },
+  {
+   "text": "PUVA: use oral psoralen (8‐methoxypsoralen) at 0.6 mg/kg followed 2–3 h later by exposure to UVA irradiation: 2–3 sessions per week, for 20–30 sessions",
+   "grade": "Grade A"
+  },
+  {
+   "text": "A lack of improvement after 20 sessions is considered as a failure",
+   "grade": "Grade D"
+  },
+  {
+   "text": "Number of cumulative sessions of phototherapy during a lifetime should not exceed 200",
+   "grade": "Grade C"
+  },
+  {
+   "text": "One RCT suggests a starting dose of 17.5 mg/week s.c. administration with dose escalation to 22.5 mg/week after 8 weeks if the patient has not achieved PASI 50",
+   "grade": "Grade A"
+  },
+  {
+   "text": "Use the lowest therapeutic dose. Folate supplementation: 5 mg/week of folic acid taken 24 h after administration of MTX",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Interrupting treatment after a given cumulative dose is not recommended if MTX is well‐tolerated and the follow up required is completed",
+   "grade": "Expert opinion"
+  },
+  {
+   "text": "Slow tapering of CSA offers a slight delay in psoriasis relapse",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Consider other treatment options when disease relapses rapidly",
+   "grade": "Expert opinion"
+  },
+  {
+   "text": "Avoid using CSA continuously for more than 2 years unless disease is severe and other treatment options cannot be used, and collaborate with a nephrologist",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Use incremental dosing starting from 10 mg/day to achieve a target dose of 0.3–0.5 mg/kg daily",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Discuss interruption of INFLI prior to major surgery (3–5 half‐lives = 4–7 weeks) in patients with a medical history of healing disorders or wound infections (Grade C). Surgery may be placed between two infusions (Expert opinion)."
+  },
+  {
+   "text": "If inadequate response at W16: possibility of transient increase in the dosing frequency to 40 mg every week (Grade B). The dose should subsequently be reduced again if an adequate response is achieved. If an adequate response is not achieved 4 months after increasing the dosing frequency, ADA should be stopped (Expert opinion)."
+  },
+  {
+   "text": "Suggested dose‐escalation strategy (off‐license): USTK 90 mg every 12 weeks (<100 kg) or USTK 90 mg every 8 weeks (>100 kg)",
+   "grade": "Grade C"
+  },
+  {
+   "text": "No data for skin psoriasis. Can be used in combination with DMARDs in PsA",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Avoid if possible in patients with a history of inflammatory bowel disease",
+   "grade": "Grade C"
+  },
+  {
+   "text": "We recommend interrupting SEC 4 weeks before performing scheduled surgery. Resume medication after healing (American College of Rheumatology and American Association of Hip and Knee Surgeons recommendations)."
+  },
+  {
+   "text": "Intermittent dosing: treatment can be stopped in patients who achieve PGA 0/1 at week 12 and then reintroduced in case of relapse (80 mg every 4 weeks)",
+   "grade": "Grade C"
+  },
+  {
+   "text": "We recommend interrupting IXE 4 weeks before performing scheduled surgery. Resume medication after healing (American College of Rheumatology and American Association of Hip and Knee Surgeons recommendations)."
+  },
+  {
+   "text": "Avoid in patients with psychiatric disorders and/or a history of suicide attempts and/or severe depression",
+   "grade": "Expert opinion"
+  },
+  {
+   "text": "We recommend that if the patient meets one of the criteria for initiating a systemic treatment, then methotrexate should be proposed as the preferred therapeutic option",
+   "grade": "Expert opinion"
+  },
+  {
+   "text": "patients for whom there is a need for short‐term disease control; we recommend that cyclosporin is used instead of methotrexate for treatment of these patients",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Home‐based NBUVB is not currently available for use in France; however, where it is available we recommend that it is offered to compliant and adherent patients who are unable to follow a clinic‐based phototherapy schedule",
+   "grade": "Grade B"
+  },
+  {
+   "text": "For patients with large thick plaques, we recommend the use of psoralen UVA phototherapy (PUVA) or re‐PUVA therapy rather than NBUVB, except in young female patients",
+   "grade": "Grade C"
+  },
+  {
+   "text": "However, we concluded that it may be beneficial to propose acitretin as a treatment option for some patients with methotrexate and cyclosporin contraindications",
+   "grade": "Expert opinion"
+  },
+  {
+   "text": "We recommend that biological agents and apremilast are prescribed only after the contraindication of, intolerance to or failure of two systemic treatments, such as methotrexate, cyclosporin, or phototherapy."
+  },
+  {
+   "text": "Given the low efficacy of apremilast compared to biological agents and the risk of some potentially severe adverse events associated with apremilast therapy, we recommend that therapeutic strategies using biological agents are explored prior to initiating systemic treatment with apremilast",
+   "grade": "Expert opinion"
+  },
+  {
+   "text": "Taking into consideration the short‐term and long‐term efficacies, the long‐term safety and tolerability assessments, the administration regimens and the drug survival rates of the available biological agents, we suggest that adalimumab or ustekinumab should be the preferred first‐line biological agents",
+   "grade": "Expert opinion"
+  },
+  {
+   "text": "If treatment goals are not achieved, switching between these agents (i.e. from ustekinumab to adalimumab or another TNF inhibitor, or vice versa) or initiation of IL‐17 inhibitor therapy should be considered",
+   "grade": "Expert opinion"
+  },
+  {
+   "text": "Acitretin, MTX, and CSA should not be considered as first‐line treatments",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Consider start or maintenance of TNFi if there is no alternative",
+   "grade": "Expert Opinion"
+  },
+  {
+   "text": "If no alternative, consider USTK or TNFi (prefer ETA or ADA)",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Prefer biological agents with a short half‐life or those with fewer associations with an increased infectious risk (Avoid INFLI)",
+   "grade": "Expert opinion"
+  },
+  {
+   "text": "Avoid CSA because of the associated increase in blood pressure",
+   "grade": "Grade A"
+  },
+  {
+   "text": "NYHA I or II CHF: consider TNFi (prefer ETA) or USTK",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Avoid TNFi in NYHA class III or IV CHF (deleterious)",
+   "grade": "Grade A"
+  },
+  {
+   "text": "Consider acitretin if liver enzymes are normal",
+   "grade": "Grade C"
+  },
+  {
+   "text": "In case of active HBV infection (HBV DNA >2000 IU/mL), TNFi must be deferred until the infection is controlled with an adequate antiviral treatment",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Consider CSA only if NBUVB, acitretin or MTX are contraindicated",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Consider ETA (before ADA, UST, INFLI) if no alternative and the viral load is persistently undetectable",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Acitretin and CSA should not be considered as first‐line treatments",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Consider TNFi or USTK in patients with steatosis or compensated cirrhosis",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Avoid CSA because of increased blood pressure",
+   "grade": "Grade A"
+  },
+  {
+   "text": "In case of USTK failure, consider IXE (Grade C) before TNFi, SEC and APR (Expert opinion)."
+  },
+  {
+   "text": "Consider start or maintenance of ETA throughout if there is no alternative (Grade C). ADA or INFLI can be maintained until the 3rd trimester if there is no alternative (Expert opinion)."
+  },
+  {
+   "text": "Consider maintenance of ETA if there is no alternative (Grade C). If there is no alternative, ADA or INFLI can be initiated or continued if necessary but must be discontinued at the end of the second trimester of pregnancy (Expert opinion)."
+  },
+  {
+   "text": "Consider MTX or acitretin only in case of early and moderate renal impairment (GFR > 60 mL/min)",
+   "grade": "Grade C"
+  },
+  {
+   "text": "Consider APR (dosage must be adapted in case of severe renal insufficiency) (Grade C) or consider anti‐IL17 (Grade C)."
+  },
+  {
+   "text": "Consider local PUVA therapy (Grade B) or acitretin (Grade B) or acitretin and local PUVA therapy in combination (Grade B)."
+  },
+  {
+   "text": "In case of failure, consider other TNFi or anti‐IL17",
+   "grade": "Grade B"
+  },
+  {
+   "text": "Consider TNFi (prefer INFLI for speed of action), or USTK or anti‐IL17",
+   "grade": "Grade D"
+  },
+  {
+   "text": "In case of failure, consider switching from USTK to TNFi and vice versa (Grade B) or consider anti‐IL17 (Grade C)."
+  },
+  {
+   "text": "We recommend that apremilast, the therapeutic effect of which appears to be limited with no available data on its impact on peripheral bone structural damage, should only be used in PsA when there are contraindications to biotherapy, or in non‐severe and non‐active forms of the disease."
+  }
+ ]
+}

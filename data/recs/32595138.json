@@ -1,0 +1,401 @@
+{
+ "pmid": "32595138",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7548515/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Three-stage rehabilitation network should be promoted, so that patients can continue lifelong rehabilitation",
+   "grade": "Grade I recommendation, Level A evidence"
+  },
+  {
+   "text": "Stroke rehabilitation units should be established in general hospitals and rehabilitation centres",
+   "grade": "Grade I recommendation, Level A evidence"
+  },
+  {
+   "text": "Patients with chronic stroke should be recommended to transfer to the tertiary rehabilitation institution for subsequent rehabilitation with unified rehabilitation programme",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "It is recommended that patients with acute stroke are admitted to a Stroke Unit of the General Hospital. These patients should immediately undergo a comprehensive assessment, while early rehabilitation should be provided by the rehabilitation team when patients reach stability",
+   "grade": "Grade I recommendation, Level A evidence"
+  },
+  {
+   "text": "When stable, patients with acute stroke should be evaluated for individualised and comprehensive rehabilitation",
+   "grade": "Grade I recommendation, Level A evidence"
+  },
+  {
+   "text": "Patients who had a stroke should rehabilitate as soon as possible when clinically stable (vital signs stable, symptoms and signs no longer progress) through the step-by-step training method",
+   "grade": "Grade I recommendation, Level A evidence"
+  },
+  {
+   "text": "Mobilisation within 24 hours after stroke onset is not recommended because it may reduce the possibility for a good outcome at 3 months",
+   "grade": "Grade III recommendation, Level B evidence"
+  },
+  {
+   "text": "It is reasonable for patients who had a mild and moderate stroke to do bedside rehabilitation and early rehabilitation away from bed 24 hours after stroke onset. Rehabilitation should be conducted in a step-by-step manner, under supervision if necessary",
+   "grade": "Grade IIa recommendation, Level A evidence"
+  },
+  {
+   "text": "The intensity of rehabilitation should be individualised, and the patient’s physical strength, endurance and cardiopulmonary function should be taken into account. The rehabilitation is reasonable to last at least 45 min per day if possible at the early stage, after which it is beneficial to appropriately increase the intensity",
+   "grade": "Grade IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Goal-oriented instructions may be considered to lead to significant increases in the rate of exercise repetitions, as well as an increase in the intensity of practice in stroke rehabilitation",
+   "grade": "Grade IIb recommendation, Level B evidence"
+  },
+  {
+   "text": "Patients who had a stroke in the recovery stage should be admitted to the rehabilitation department in a general hospital and rehabilitation hospital",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "It is recommended to apply standard and effective scales",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "Stroke rehabilitation during the recovery stage should be comprehensive, providing the foundation for a return to home and society",
+   "grade": "Grade I recommendation, Level C evidence"
+  },
+  {
+   "text": "After rehabilitation in general hospital and rehabilitation hospital, patients should seek the community rehabilitation for lifelong rehabilitation",
+   "grade": "Grade I recommendation, Level A evidence"
+  },
+  {
+   "text": "General-disciplinary rehabilitation management, collaborative health management or group management in community rehabilitation are recommended",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "Activities of daily living (ADL) can be significantly improved in the three-stage rehabilitation and is recommended as reinforcement plan",
+   "grade": "Grade I recommendation, Level A evidence"
+  },
+  {
+   "text": "Constraint-induced movement therapy is recommended to improve ADL",
+   "grade": "Grade I recommendation, Level A evidence"
+  },
+  {
+   "text": "Transcranial direct current stimulation combined with virtual reality may be beneficial in improving patients' quality of life",
+   "grade": "Grade IIb recommendation, Level B evidence"
+  },
+  {
+   "text": "A patient who had a stroke should be kept on the bed in a normal limb position. Lateral position on the affected side is recommended",
+   "grade": "Grade I recommendation, Level C evidence"
+  },
+  {
+   "text": "Transfer training should be performed with patients who had a stroke on-bed with the help of attendant or rehabilitation therapist as soon as possible",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "Range of motion training is recommended for patients who had a stroke on-bed, and mechanical injury of the affected limbs should be avoided",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "When clinically stable, patients with acute stroke with paralysis should get out of the bed as soon as possible, and start training standing and walking",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "In the acute stroke phase, the muscle strength training for the paralysed limbs should be emphasised",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "The Modified Ashworth Scale and Modified Tardieu Scale are recommended for the evaluation of spasticity",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "Normal limb position, passive stretching, range of motion training and Chinese medical massages are recommended to alleviate spasticity",
+   "grade": "Class I recommendation, Level C evidence"
+  },
+  {
+   "text": "Neuromuscular electrical stimulation (NMES) and local muscle vibration therapy are recommended",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "Oral medications, including eperisone, baclofen and tizanidine, are recommended, and local botulinum toxin injection is recommended for local muscle spasm after stroke",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "Sensory impairment, including somatosensory, visual and hearing, is recommended for assessment of patients who had a stroke",
+   "grade": "Grade I recommendation, Level C evidence"
+  },
+  {
+   "text": "It is reasonable to use various sensory stimuli for rehabilitation in patients with sensory disturbance after stroke",
+   "grade": "Grade IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "It is reasonable to use TENS in patients with sensory impairment after stroke",
+   "grade": "Grade IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Virtual reality may be considered to improve sensory perception function",
+   "grade": "Grade IIb recommendation, Level C evidence"
+  },
+  {
+   "text": "Virtual reality is reasonable to be considered to improve the visual–spatial function",
+   "grade": "Grade IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "All patients with acute stroke are recommended to undergo screening for the swallowing function before oral feeding and drinking water by a speech therapist or other trained healthcare people",
+   "grade": "Grade I recommendation, Level A evidence"
+  },
+  {
+   "text": "Behavioural intervention is considered a part of swallowing treatment; oral hygiene management can reduce the risk of post-stroke aspiration pneumonia",
+   "grade": "Grade I recommendation, Level B evidence"
+  },
+  {
+   "text": "Acupuncture treatment is reasonable to be considered as a potentially adjuvant treatment for dysphagia",
+   "grade": "Grade IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Patients who had a stroke who could not eat safely and effectively should start enteral nutrition (tube feeding) within 7 days after stroke",
+   "grade": "Grade I recommendation, Level A evidence"
+  },
+  {
+   "text": "Patients who had a stroke who could not eat safely and effectively for more than 4 weeks were suggested percutaneous gastrostomy tube insertions",
+   "grade": "Grade IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Communication assessments should include interviews, dialogues, observations, standardised tests, assessment of speech, language use and reading",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Interventions for motor speech impairment should be individualised, including targeted behavioural techniques and strategies",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "Auxiliary communication devices and treatments for speech therapy should be used as complementary means",
+   "grade": "Class I recommendation, Level C evidence"
+  },
+  {
+   "text": "It is reasonable to use activities that promote social participation and improve psychosocial health",
+   "grade": "Class IIa recommendation, Level C evidence"
+  },
+  {
+   "text": "Communication assessments should include interviews, dialogues, observations, standardised tests or non-standardised projects for assessment of speech, language, cognition, language use, reading and writing; identifying advantages and weaknesses of communication; and identifying useful compensatory strategies",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "It is reasonable to use individualised interventions for the treatment of cognitive-communication disorders",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Aphasia rehabilitation for aphasia patients is recommended",
+   "grade": "Class I recommendation, Level A evidence"
+  },
+  {
+   "text": "Brain stimulation may be considered as an adjunct experimental therapy to behavioural SLT, thus regular use is not recommended",
+   "grade": "Class IIb recommendation, Level B evidence"
+  },
+  {
+   "text": "Use of music is reasonable for aphasia rehabilitation",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Screening for cognitive impairment is recommended for all patients who had a stroke. When screening suggested cognitive impairment, a more detailed neuropsychological assessment should be used",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "Rich environment is recommended to increase participation in cognitive activities",
+   "grade": "Class I recommendation, Level A evidence"
+  },
+  {
+   "text": "It is reasonable to use cognitive rehabilitation to improve attention, memory and executive function",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Compensation strategy can be used to improve memory function",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Strategic training or posture training for limb apraxia should be considered",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Task practice with or without motor imaginary training for limb disability should be considered",
+   "grade": "Class IIa recommendation, Level C evidence"
+  },
+  {
+   "text": "Computerised treatment of self-administration of oral apraxia may be considered",
+   "grade": "Class IIa recommendation, Level C evidence"
+  },
+  {
+   "text": "Repetitive transcranial magnetic stimulation and tDCS may be considered for improvement of neglected symptoms",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Physical activity level and activities related to daily life after stroke should be assessed",
+   "grade": "Class IIa recommendation, Level C evidence"
+  },
+  {
+   "text": "Asymptomatic function assessment and cardiopulmonary function assessment should be performed as soon as possible",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "Post-stroke pneumonia should be first treated with antibiotics. It is reasonable to enhance the management of respiratory secretions",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Individualised rehabilitation programme is recommended for stroke survivors to improve cardiopulmonary function",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "Patients with stroke in bed should receive regular exercise rehabilitation training. Patients with stroke with sufficient strength in lower limb muscles are recommended to strengthen cardiovascular adaptability training",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Patients with severe stroke are advised to do strengthening exercises bedside and respiratory rehabilitation",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Blood oxygen partial pressure, oxygen saturation, vital capacity and 1 s forced respiration after stroke can be used as indicators of lung function",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "In the absence of contraindications, patients with PSD should receive antidepressant treatment",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "It is recommended to use a structural depression scale, such as the Patient Health Questionnaire-2 for routine PSD screening",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "ADRS is reasonable for psychological assessment of patients with PSD. A single assessment should be completed within 24 hours. It is recommended to be assessed once a week",
+   "grade": "Class IIa recommendation, Level C evidence"
+  },
+  {
+   "text": "Serotonin reuptake inhibitors can be used to treat PSD",
+   "grade": "Class I recommendation, Level A evidence"
+  },
+  {
+   "text": "For patients with emotional distress or pseudobulbar affect, selective serotonin reuptake inhibitor or dextromethorphan/quinidine should be considered",
+   "grade": "Class IIa recommendation, Level A evidence"
+  },
+  {
+   "text": "Patient education, counselling services and social support may be considered as part of PSD treatment",
+   "grade": "Class IIb recommendation, Level B evidence"
+  },
+  {
+   "text": "It is recommended to use mindfulness decompression and mindfulness cognitive therapy for PSD",
+   "grade": "Class I recommendation, Level A evidence"
+  },
+  {
+   "text": "Combined drugs and transcranial electromagnetic stimulation, hyperbaric oxygen therapy, exercise therapy and music therapy should be considered for the treatment of PSD",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "It is reasonable to use the Baker Anxiety Scale to assess post-stroke anxiety",
+   "grade": "Class IIa recommendation, Level C evidence"
+  },
+  {
+   "text": "It is recommended to use serotonin reuptake inhibitors to treat post-stroke anxiety",
+   "grade": "Class I recommendation, Level A evidence"
+  },
+  {
+   "text": "It is recommended to use Barthel Index and Modified Barthel Index to assess ADL in patients with stroke",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "Because of high reliability and sensitivity, functional independence measure is recommended",
+   "grade": "Class I recommendation, Level A evidence"
+  },
+  {
+   "text": "Early rehabilitation, occupational therapy, constraint-induced movement therapy, virtual reality rehabilitation training, functional electrical stimulation, repetitive transcranial magnetic stimulation and other methods are recommended for improvement of ADL",
+   "grade": "Class I recommendation, Level A evidence"
+  },
+  {
+   "text": "Semi-structured interviews should be used to understand influencing factors and needs of patients to return to work; assessment and training in the workplace can increase the probability of returning to work",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "Special air bed is recommended to use to avoid skin friction",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "When conservative treatment is ineffective, surgical lysis or orthopaedic adjuvant therapy may be considered",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Patients with DVT should receive regular anticoagulant therapy",
+   "grade": "Class I recommendation, Level A evidence"
+  },
+  {
+   "text": "Compression stockings should not be performed to treat and prevent the development of DVT and pulmonary embolism",
+   "grade": "Class III recommendation, Level B evidence"
+  },
+  {
+   "text": "It is recommended to evaluate bladder function of patients with acute stroke",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "Regular urination and pelvic floor muscle training should be considered for urinary incontinence in patients who had a stroke after discharge",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Intestinal function assessment should include stool hardness, frequency and time of defecation before the stroke, and a history of bowel treatment",
+   "grade": "Class IIa recommendation, Level C evidence"
+  },
+  {
+   "text": "It is recommended to educate patients and their families about post-stroke prevention of shoulder pain and shoulder care",
+   "grade": "Class I recommendation, Level C evidence"
+  },
+  {
+   "text": "Clinical evaluation of hemiplegia shoulder pain includes musculoskeletal assessment, spasm assessment, shoulder subluxation and local sensory disturbance examination",
+   "grade": "Class I recommendation, Level C evidence"
+  },
+  {
+   "text": "For patients with subluxation of the shoulder joint, position fixation and supportive devices and shoulder straps should be considered",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Ultrasound can be used as a diagnostic tool for shoulder soft-tissue injury. Acupuncture, NMES, suprascapular nerve block, and subacromial or shoulder joint injection of corticosteroids can be used as an adjuvant treatment for hemiplegia",
+   "grade": "Class IIb recommendation, Level B evidence"
+  },
+  {
+   "text": "For patients with obvious swelling of the hand, short-term steroid therapy should be considered",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "External compression device should be considered to reduce swelling of the extremity of the limb",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "Individualised choice of CPSP treatment should be tailored according to patients’ needs, treatment response and adverse reactions; multidisciplinary pain management combined with medication may also be effective",
+   "grade": "Class I recommendation, Level C evidence"
+  },
+  {
+   "text": "Amitriptyline and lamotrigine are reasonably considered as first-line treatments, while pregabalin, gabapentin, carbamazepine or phenytoin are considered as second-line treatment",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "It is recommended to implement comprehensive rehabilitation care interventions during rehabilitation to meet the specific needs of patients with stroke",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "It is recommended to provide health education for patients with mild stroke to improve their awareness of changes in their health status, initiative and confidence in the rehabilitation, and improve the overall rehabilitation quality",
+   "grade": "Class I recommendation, Level C evidence"
+  },
+  {
+   "text": "It is reasonable to conduct inspiring interviews and personalised education for patients so as to define individual risk factors, which may be beneficial for the long-term control of stroke risk factors",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "In patients who had a stroke with declined respiratory function and intrapulmonary infection, the bedside respiratory management and pulmonary function rehabilitation should be strengthened",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "During the hospitalisation period, each patient with a stroke should be assessed for fall risks and provided with an individualised fall prevention programme. Patients who are in the community are recommended to participate in balance training, such as Tai Chi, to prevent falls",
+   "grade": "Class I recommendation, Level B evidence"
+  },
+  {
+   "text": "Patients with poor balance, low self-confidence, fear of falling or risks of falling should receive balance function training",
+   "grade": "Class IIa recommendation, Level C evidence"
+  },
+  {
+   "text": "An annual assessment of the risk of falls should be conducted to improve the life and home environment in patients who had a stroke, and to reduce the accident",
+   "grade": "Class IIa recommendation, Level B evidence"
+  },
+  {
+   "text": "It is recommended to perform oropharyngeal care and health assessment in patients who had a stroke, as well as a routine assessment of swallowing ability before oral intake",
+   "grade": "Class I recommendation, Level B evidence"
+  }
+ ]
+}

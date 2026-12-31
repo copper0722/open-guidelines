@@ -1,0 +1,75 @@
+{
+ "pmid": "38779798",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11188867/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The expert panel recommends that a multidisciplinary team (MDT) fully participate in the development and adjustment of neoadjuvant therapy strategies."
+  },
+  {
+   "text": "The expert panel recommends that the standard adjuvant therapy regimen for breast cancer should serve as a reference when formulating neoadjuvant therapy strategies",
+   "grade": "grade IA"
+  },
+  {
+   "text": "During neoadjuvant therapy, the appropriate dosage and duration of treatment should be administered",
+   "grade": "grade IA"
+  },
+  {
+   "text": "The use of immune checkpoint inhibitors, platinum drugs, or poly ADP ribose polymerase (PARP) inhibitors should be individualized",
+   "grade": "grade IA"
+  },
+  {
+   "text": "The expert panel recommends conducting thorough evaluations before administering neoadjuvant therapy in breast cancer patients."
+  },
+  {
+   "text": "A staged evaluation should be conducted following the American Joint Committee on Cancer (AJCC) (version 8), and distant metastasis should be excluded by computed tomography (CT), magnetic resonance imaging (MRI), positron emission tomography (PET)-CT, or radionuclide scans",
+   "grade": "grade IA"
+  },
+  {
+   "text": "The expert panel recommends conducting a description of the breast tumor and/or axillary lymph node diameter before treatment using ultrasound, X-ray, and dynamic enhanced MRI",
+   "grade": "grade IA"
+  },
+  {
+   "text": "Localization and marking of lesions should be conducted using tattoo/tumor description/metal clip implantation before treatment",
+   "grade": "grade IA"
+  },
+  {
+   "text": "Localization and marking of positive axillary lymph nodes should be conducted with metal clip implantation before treatment",
+   "grade": "grade IA"
+  },
+  {
+   "text": "The expert panel recommends evaluating the efficacy of neoadjuvant therapy every two cycles, using the same imaging method as the one used at baseline, following the Response Evaluation Criteria in Solid Tumors (RECIST) (1.1)",
+   "grade": "grade IA"
+  },
+  {
+   "text": "The expert panel strongly recommends performing core needle biopsy (CNB)/vacuum-assisted breast biopsy (VABB) to obtain a histopathological diagnosis of breast lesions/lymph nodes before neoadjuvant therapy",
+   "grade": "grade IA"
+  },
+  {
+   "text": "Secondary CNB and pathological evaluation of lesions can be performed for efficacy evaluation",
+   "grade": "grade IIA"
+  },
+  {
+   "text": "Pathological efficacy evaluations should be conducted using the Miller & Payne/residual tumor burden (RCB) grading system",
+   "grade": "grade IA"
+  },
+  {
+   "text": "The expert panel recommends conducting planned neoadjuvant therapy for ≥4 cycles",
+   "grade": "grade IA"
+  },
+  {
+   "text": "Surgery should be recommended following imaging evaluations of clinical complete response (cCR) to neoadjuvant therapy",
+   "grade": "grade IA"
+  },
+  {
+   "text": "Furthermore, surgery must adhere to the principle of achieving R0 resection",
+   "grade": "grade IA"
+  },
+  {
+   "text": "The expert panel recommends that optional systematic treatment following neoadjuvant therapy should be determined by tumor staging, treatment response, and molecular typing",
+   "grade": "grade IA"
+  }
+ ]
+}

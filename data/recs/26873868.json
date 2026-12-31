@@ -1,0 +1,73 @@
+{
+ "pmid": "26873868",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4789831/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In the latter cases, aspirin discontinuation should be considered on an individual patient basis depending on the risks of thrombosis versus haemorrhage",
+   "grade": "low quality evidence, weak recommendation"
+  },
+  {
+   "text": "For low-risk endoscopic procedures we recommend continuing P2Y12 receptor antagonists (eg, clopidogrel), as single or dual antiplatelet therapy",
+   "grade": "low quality evidence, strong recommendation"
+  },
+  {
+   "text": "For low-risk endoscopic procedures we suggest that warfarin therapy should be continued",
+   "grade": "low quality evidence, weak recommendation"
+  },
+  {
+   "text": "It should be ensured that the International normalised ratio (INR) does not exceed the therapeutic range in the week prior to the procedure",
+   "grade": "low quality evidence, strong recommendation"
+  },
+  {
+   "text": "For low-risk endoscopic procedures we suggest omitting the morning dose of DOACs on the day of the procedure",
+   "grade": "very low quality evidence, weak recommendation"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients at low thrombotic risk, we recommend discontinuing P2Y12 receptor antagonists (eg, clopidogrel) five days before the procedure",
+   "grade": "moderate quality evidence, strong recommendation"
+  },
+  {
+   "text": "In patients on dual antiplatelet therapy, we suggest continuing aspirin",
+   "grade": "low quality evidence, weak recommendation"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients at low thrombotic risk, we recommend discontinuing warfarin 5 days before the procedure",
+   "grade": "high quality evidence, strong recommendation"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients at high thrombotic risk, we recommend continuing aspirin and liaising with a cardiologist about the risk/benefit of discontinuing P2Y12 receptor antagonists (eg, clopidogrel)",
+   "grade": "high quality evidence, strong recommendation"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients at high thrombotic risk, we recommend that warfarin should be temporarily discontinued and substituted with low molecular weight heparin (LMWH)",
+   "grade": "low quality evidence, strong recommendation"
+  },
+  {
+   "text": "For all patients on warfarin we recommend advising that there is an increased risk of post-procedure bleeding compared to non-anticoagulated patients",
+   "grade": "low quality evidence, strong recommendation"
+  },
+  {
+   "text": "For high-risk endoscopic procedures in patients on DOACs, we recommend that the last dose of DOACs be taken at least 48 h before the procedure",
+   "grade": "very low quality evidence, strong recommendation"
+  },
+  {
+   "text": "For patients on dabigatran with a CrCl (or estimated glomerular filtration rate (eGFR)) of 30–50 mL/min we recommend that the last dose be taken 72 h prior to the procedure",
+   "grade": "very low quality evidence, strong recommendation"
+  },
+  {
+   "text": "In any patient with rapidly deteriorating renal function a haematologist should be consulted",
+   "grade": "low quality evidence, strong recommendation"
+  },
+  {
+   "text": "If antiplatelet or anticoagulant therapy is discontinued, then we recommend this should be resumed up to 48 h after the procedure depending on the perceived bleeding and thrombotic risks",
+   "grade": "moderate quality evidence, strong recommendation"
+  },
+  {
+   "text": "For patients on dabigatran with a CrCl (or eGFR) of 30–50 mL/min we recommend that the last dose be taken 72 h prior to the procedure",
+   "grade": "very low quality evidence, strong recommendation"
+  }
+ ]
+}

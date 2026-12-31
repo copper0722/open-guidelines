@@ -1,0 +1,289 @@
+{
+ "pmid": "29478034",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5969363/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "2.1 Counsel all patients about the benefits and risks of dilatation and the likely need for multiple sessions before symptom resolution can be achieved",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "2.3 Provide all patients with written information on oesophageal dilatation before the procedure and obtain written, signed consent. Inform patients about the perforation risk and the potential need for endoscopic or operative intervention should a perforation occur",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "2.6 Perform dilatation in patients with a recent, healed perforation; recent upper gastrointestinal surgery; pharyngeal or cervical deformity; or bleeding disorders after careful consideration of the benefits, risks and alternatives of the procedure",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "3.1 Advise patients to fast for at least 6 hours before the procedure in order to ensure emptying of the oesophagus and stomach. Patients with achalasia are likely to have oesophageal stasis and are therefore required to fast for a longer time based on the clinician’s judgement",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "4.2 Offer patients intravenous sedation with a benzodiazepine and an opioid analgesic as a minimum. Propofol sedation (delivered by a suitably qualified person), or a general anaesthetic are valid alternatives based on the clinician’s and patient’s preference, procedure complexity as well as local availability and expertise",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "1.1 Oesophageal dilatation should be undertaken only by (or under direct supervision of) an experienced operator who performs sufficient numbers to maintain their skills. The operator should be supported by at least two assistants (one of whom must be a trained nurse) in the endoscopy/radiology room",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "1.2 Ensure that trainees performing dilatation have adequate knowledge and understanding of the indications for, contraindications to, and complications of, this therapeutic procedure. An understanding of the steps for recognition and management of complications is required. Trainees should be familiar with different dilatation techniques as well as alternative and complementary treatment options",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "1.4 Units must have an agreed protocol to follow in case of a perforation with clear identification of a qualified surgeon (on or off site) to manage this complication in cases where luminal treatment, such as a covered stent, is not feasible or appropriate",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "2.1 Use either balloon or wire guided bougie dilators to perform oesophageal dilatation",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "3.1 Consider limiting the initial dilatation to 10–12 mm in diameter (corresponding to 30–36F) in cases of very narrow strictures not passable by the adult gastroscope. The target for filiform strictures should be even lower (≤9 mm)",
+   "grade": "GRADE of evidence: very low; strength of recommendation: weak"
+  },
+  {
+   "text": "3.2 Consider using no more than three successively larger diameter increments in a single session for both bougie and balloon dilators. The precise restriction of 3×1 mm diameter increments is not evidence based",
+   "grade": "GRADE of evidence: low; strength of recommendation: low"
+  },
+  {
+   "text": "3.3 Use wire-guided (bougie or balloon) or endoscopically controlled (balloon) techniques for all patients to enhance safety",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "3.4 Do not use weighted (Maloney) bougies with blind insertion, because safer dilators are available",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "3.6 Use fluoroscopic guidance to enhance safety during dilatation of strictures that are either high risk (such as post-radiation and caustic); cannot be passed endoscopically and are long; angulated; or multiple",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "3.7 Perform repeat endoscopy or injection of contrast after dilatation in cases where perforation is suspected, to consider immediate treatment with a fully covered self-expanding metal stent (SEMS)",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "3.8 Use carbon dioxide insufflation instead of air during endoscopy whenever possible, in complex strictures to minimise luminal distension and postprocedural pain",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "3.9 Consider upper oesophageal sphincter dilatation in the treatment of dysphagia with disordered upper oesophageal sphincter opening, post-cricoid web, cricopharyngeal bar with or without the presence of a Zenker’s diverticulum, or to permit passage of radiofrequency ablation (RFA) catheters",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "4.4 Suspect perforation when patients develop pain, breathlessness, fever or tachycardia. Transient chest pain is not uncommon following dilatation but persistent pain should prompt a CT scan with oral contrast to look for perforation",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "4.6 Provide patients with contact information for the on-call team should they experience chest pain, breathlessness or become unwell",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "1.3 Consider repeat dilatation (after the initial series) during follow-up to maintain symptom response",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "1.5 Consider proton pump inhibitor (PPI) therapy after dilatation as the technique has 10–40% rate of symptomatic gastro-oesophageal reflux disease (GORD) or ulcerative oesophagitis after treatment",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "1.6 Consider performing a water-soluble contrast swallow after dilatation to screen for perforation, but it is not essential",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: weak"
+  },
+  {
+   "text": "2.1 Offer PPI therapy to patients with GORD and dysphagia, as this treatment has been shown to reduce the need for oesophageal dilatation",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "2.2 Offer PPI therapy after endoscopic dilatation for peptic strictures in order to reduce recurrence rate",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "2.3 Offer PPI therapy rather than H2 receptor antagonists, which are ineffective in reducing the need for repeat dilatation (stricture recurrence), less effective in healing of oesophagitis and in providing symptom relief from GORD and dysphagia",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "3.1 Do not offer dilatation for asymptomatic Schatzki’s rings incidentally discovered on diagnostic endoscopy or contrast studies (performed for unrelated indication)",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "3.2 Consider exclusion of eosinophilic oesophagitis by distal, mid and proximal oesophageal biopsies in symptomatic Schatzki’s ring",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "3.3 Offer a single dilatation session using graded dilatation to a relatively large diameter (16–20 mm) to treat dysphagia related to Schatzki’s ring",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "3.4 Offer PPI therapy after dilatation, as this reduces the risk of relapse of Schatzki’s ring",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "3.5 Consider electrosurgical incision as an effective alternative treatment to oesophageal dilatation for relieving dysphagia related to Schatzki’s ring",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "4.2 Offer dilatation for the management of symptomatic post-mucosal resection strictures",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "4.3 Inform patients that perforation rates of dilatation for post-ER strictures in the oesophagus can be up to 1.1%",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "4.4 Offer fully covered SEMS in carefully selected patients for the dilatation of refractory strictures after ER",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "4.5 Consider steroid injection at the resection site or oral prednisolone therapy in patients at high risk after large EMR or ESD to reduce stricture formation",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: weak"
+  },
+  {
+   "text": "4.6 Offer fully covered SEMS in carefully selected patients for the prevention of refractory strictures after ESD of large lesions, placing the stent at the same time as the first stricture dilatation",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: weak"
+  },
+  {
+   "text": "4.7 Inform patients that stricture formation requiring dilatation is significantly higher in the following situations: after photodynamic therapy (PDT) (36%) compared with other forms of ablation; where ER has preceded ablation (12% vs 6%); with use of higher doses of energy with RFA for Barrett’s oesophagus (BO); and after RFA for early squamous cell neoplasia (14–23%)",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "4.8 Offer dilatation in patients with clinically significant stricture formation after RFA, with or without previous ER",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "4.9 Offer PPI therapy after ER or ablation to reduce stricture occurrence",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "5.1 Offer dilatation along with other forms of disease modification using diet, topical steroids or other drugs",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "5.2 Start other treatments for eosinophilic oesophagitis (EoE) before dilatation if possible, and those may be continued afterwards to prevent or delay recurrence of symptoms",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "5.3 Offer preliminary topical steroids followed by dilatation as this is more cost-effective than using dilatation alone as first-line treatment",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "5.4 Offer dilatation as first-line treatment in patients with acute symptoms such as food bolus obstruction and daily dysphagia",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "5.5 Offer dilatation to patients with established tight stricture, narrow calibre oesophagus and those who do not respond to diet or drugs",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "5.10 Consider the use of special techniques such as EndoFLIP and Balloon pull through to judge the optimal calibre and position of dilatation",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "6.1 Consider performing upper GI endoscopy, manometry, pH studies and barium swallow first in patients with post-fundoplication dysphagia, to understand the mechanism of dysphagia before dilatation or repeat surgery",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "6.2 Consider treatment of concurrent delayed gastric emptying in order to reduce the need for redilatations",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "6.3 Consider the use of balloon dilatation to 30–40 mm (as with achalasia) in patients with post-Nissen dysphagia",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "6.4 Use steroid injections (0.5 mL aliquots of triamcinolone 40 mg/mL to the four quadrants) to reduce the frequency of repeat dilatations in anastomotic strictures refractory to initial dilatation approaches. This can be performed with a 4mm-long, 23-gauge needle immediately before bougie dilatation while leaving the needle in for at least 1 min to minimise leakage of the drug and ensure delivery of the full dose to the target area",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: weak"
+  },
+  {
+   "text": "6.5 Consider using needle knife incision for anastomotic strictures as an alternative to dilatation",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: weak"
+  },
+  {
+   "text": "7.1 Consider a combined anterograde and retrograde dilatation (CARD) or rendezvous approach under general anaesthetic as an alternative to surgery in treatment of the completely obstructed oesophagus, where local expertise is available",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: weak"
+  },
+  {
+   "text": "7.2 Use fluoroscopic guidance to assist with the rendezvous procedure",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "7.3 Use a guidewire to navigate through the obstruction when using the CARD approach to re-establish luminal patency",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "8.3 Consider avoiding dilatation within 3 weeks of initial caustic ingestion",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "8.4 Consider a time interval between dilatations of <2 weeks",
+   "grade": "GRADE of evidence: very low; strength of recommendation: weak"
+  },
+  {
+   "text": "9.2 Consider discussion with, and/or referral to, centres with expertise in treatment and follow-up of patients with refractory strictures",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "9.4 Consider alternative neuromuscular causes in patients with ongoing dysphagia despite a seemingly adequate oesophageal diameter",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "9.5 Use fluoroscopic guidance during dilatation of refractory oesophageal strictures",
+   "grade": "GRADE of evidence: very low; strength of recommendation: weak"
+  },
+  {
+   "text": "9.6 Use either bougie or balloon dilators with the decision individualised on a case by case basis dependent on the nature (length, location, cause) of the stricture",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "9.7 Use intralesional steroid therapy combined with dilatation in refractory strictures with evidence of inflammation (macro- or microscopically) on the assumption that anti-reflux therapy has been maximised previously with no benefit",
+   "grade": "GRADE of evidence: high; strength of recommendation: strong"
+  },
+  {
+   "text": "9.8 Consider incisional therapy in patients with refractory Schatzki’s rings and anastomotic strictures at centres experienced in the use of such techniques",
+   "grade": "GRADE of evidence: very low; strength of recommendation: weak"
+  },
+  {
+   "text": "9.9 Offer temporary placement of fully covered self-expanding removable stents in patients where previous methods have been unsuccessful in maintaining adequate oesophageal patency",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "9.11 Consider biodegradable stent placement to reduce the frequency of dilatation in selected cases",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "9.12 Consider teaching selected, self-motivated patients, with short proximal strictures to self-bougienage",
+   "grade": "GRADE of evidence: very low; strength of recommendation: weak"
+  },
+  {
+   "text": "9.13 Offer surgery to patients who do not respond or are intolerant to other measures",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "Oesophageal dilatation should only be undertaken only by (or under direct supervision of) an experienced operator who performs sufficient numbers to maintain their skills. The operator should be supported by at least two assistants (one of whom must be a trained nurse) in the endoscopy/radiology room",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "Perform repeat endoscopy or injection of contrast after dilatation in cases where perforation is suspected, to consider immediate treatment with a fully covered self-expandable metal stent",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "Offer PPI therapy after ablation to reduce stricture occurrence",
+   "grade": "GRADE of evidence: low; strength of recommendation: strong"
+  },
+  {
+   "text": "Start other treatments for EoE before dilatation if possible, and those may be continued afterwards to prevent or delay recurrence of symptoms",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: strong"
+  },
+  {
+   "text": "Consider performing upper GI endoscopy, manometry, pH studies and barium swallow first in patients with persistent dysphagia post-fundoplication surgery, in order to assess the integrity of the wrap and understand the cause of dysphagia prior to dilatation or repeat surgery",
+   "grade": "GRADE of evidence: low; strength of recommendation: weak"
+  },
+  {
+   "text": "Consider a combined anterograde and retrograde dilatation (CARD) or rendezvous approach under general anaesthetic as an alternative to surgery in the treatment of the completely obstructed oesophagus, where local expertise is available",
+   "grade": "GRADE of evidence: moderate; strength of recommendation: weak"
+  }
+ ]
+}

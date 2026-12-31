@@ -1,0 +1,104 @@
+{
+ "pmid": "40830237",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12583147/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Non-interventional prospective studies offer a means of obtaining meaningful clinical data, where full phase III randomized controlled trials are not feasible, and are the preferred option over ‘ad-hoc’ procedures",
+   "grade": "level III"
+  },
+  {
+   "text": "In addition to JACIE certification (or equivalent), centres should specifically train staff (physicians, nurses, allied health staff, data managers) in the management of specific RMDs, since it is linked to improved outcomes",
+   "grade": "level III"
+  },
+  {
+   "text": "All autologous and allogeneic HSCT cases should be reported to international registries (e.g. EBMT or other equivalent societies)",
+   "grade": "level III"
+  },
+  {
+   "text": "Age above 65 years should not be a specific limitation for HSCT treatment per se, but co-morbidities may increase with age and should be considered as part of the biological fitness of the patient for HSCT",
+   "grade": "level II"
+  },
+  {
+   "text": "Impact of the conditioning regimen on short- and long-term outcomes is an important consideration in the planning of HSCT in ADs",
+   "grade": "level III"
+  },
+  {
+   "text": "Careful and standardized follow-up procedures (for the first 100 days and at least 6 monthly for the first two years, and afterwards annually if medically stable) after HSCT are important to assess and monitor the AD patient, disease evolution and the immunological reconstitution process. Other healthcare structures, including follow-up and rehabilitation care centres, may be involved with other healthcare service providers (i.e. nutrition and medical equipment)",
+   "grade": "level III"
+  },
+  {
+   "text": "Biobanking within current regulatory frameworks allowing to maximize the utility of stored biological samples should be actively sought",
+   "grade": "level II"
+  },
+  {
+   "text": "Studies using other sources of data (registry and established clinical trials) should be used in evaluating the potential cost-effectiveness of HSCT compared with non-HSCT treatment options",
+   "grade": "level II"
+  },
+  {
+   "text": "Autologous HSC may be derived from peripheral blood or bone marrow. Mobilized PBSC are preferred based on ease of procurement and better engraftment characteristics",
+   "grade": "level II"
+  },
+  {
+   "text": "Mobilization procedures and stem cell processing should be performed in JACIE or FACT (or equivalent) accredited collection centres",
+   "grade": "level III"
+  },
+  {
+   "text": "Priming chemotherapy is recommended to enhance mobilization, whilst maintaining disease control and to prevent potential flare, which may be a consequence of G-CSF alone (level I). The most commonly used dosage for mobilization is cyclophosphamide at 2 g/m² with uromixetan (Mesna) and cautious hyperhydration followed by G-CSF 5–10 µg/kg/day (level II)."
+  },
+  {
+   "text": "Back-up harvest can be considered, especially when graft manipulation has been undertaken",
+   "grade": "level II"
+  },
+  {
+   "text": "When cyclophosphamide primed mobilization exceptionally fails, a second attempt at PBSC mobilization or bone marrow harvest should be considered. Despite the lack of evidence in patients with RMD, the use of plerixafor and G-CSF may be reasonable in poor mobilizers after weighing up the benefits and risks, and glucocorticoids may be considered to prevent disease flare",
+   "grade": "level II"
+  },
+  {
+   "text": "The most commonly used regimen for rheumatologic indications is cyclophosphamide 200 mg/kg (cyclophosphamide 50 mg/kg/day on days –5, –4, –3, –2) in combination with rabbit ATG. Standard conditioning is recommended in presence of: normal cardiac function as assessed by EBMT guidelines, normal electrocardiogram (ECG), normal 24 h Holter-ECG, LVEF > 45% at cardiography, absence of right pulmonary hypertension, and no septal bounce on cardiac MRI",
+   "grade": "level II"
+  },
+  {
+   "text": "Administration of ATG should be done in a slow rate during at least 12 h (ideally 18 h), accompanied by an intermediate dose of glucocorticoids. Details for the dosage, the duration and the tapering of glucocorticoids may vary according to local practise. Based on a recent EBMT-ADWP survey, majority of centres use methylprednisolone (or equivalent, with or without taper) 1 mg/kg/day (37.8% of centres). Fever and other reactions should be promptly treated according to centre policy and protocols",
+   "grade": "level III"
+  },
+  {
+   "text": "Alemtuzumab is not recommended as serotherapy within the conditioning regimen as it is associated with increased mortality and increased risk of developing secondary autoimmune diseases after HSCT",
+   "grade": "level II"
+  },
+  {
+   "text": "Total body irradiation (TBI) is not recommended because it increases TRM and the risks for myeloid as well as solid malignancies",
+   "grade": "level II"
+  },
+  {
+   "text": "It is recommended to perform HSCT within 2 weeks and up to 3 months after apheresis",
+   "grade": "level II"
+  },
+  {
+   "text": "The interval between the last dose of cyclophosphamide and infusion of the graft should be at least 48 h",
+   "grade": "level II"
+  },
+  {
+   "text": "Patients receiving high doses of cyclophosphamide should receive uromixetan (Mesna) and cautious intravenous hydration as prophylaxis of hemorrhagic cystitis",
+   "grade": "level I"
+  },
+  {
+   "text": "The minimum number of CD34⁺ cells reinfused should be 2.0 × 10⁶/kg, irrespective of graft manipulation",
+   "grade": "level II"
+  },
+  {
+   "text": "Consideration should be given to the short- and long-term toxicities of the various type of serotherapy, including serum sickness",
+   "grade": "level II"
+  },
+  {
+   "text": "In-patient accommodation for HSCT period is recommended: all patients should be accommodated in isolation facilities, with appropriate clean air facilities in accordance with JACIE accreditation standards during aplasia/severe neutropenia",
+   "grade": "level II"
+  },
+  {
+   "text": "Current data suggest HSCT in SLE as clinical option in patients with active disease despite immunosuppressive and/or biologic therapies",
+   "grade": "level II"
+  }
+ ]
+}

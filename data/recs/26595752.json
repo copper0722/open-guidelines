@@ -1,0 +1,20 @@
+{
+ "pmid": "26595752",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4743592/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The treatments recommended for these age groups are MST, CBT, family interventions (Level C of evidence) and (at least if both previous therapies are not available) psycho-educational interventions including sexual education (Level D)."
+  },
+  {
+   "text": "Motivational interviewing is also recommended to prevent treatment drop outs",
+   "grade": "Level D"
+  },
+  {
+   "text": "From a pharmacological standpoint and, as a second step, SSRIs are the most common form of pharmacological treatment prescribed in this population, in the dosage ranges recommended in the WFSBP algorithm (see Table IV)",
+   "grade": "Level D of evidence with few case reports"
+  }
+ ]
+}

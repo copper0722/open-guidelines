@@ -1,0 +1,25 @@
+{
+ "pmid": "41661128",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13518092/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In patients with a prior PCI, continuation of low-dose aspirin throughout the perioperative period is recommended when the surgical bleeding risk is acceptable",
+   "grade": "Class I"
+  },
+  {
+   "text": "Elective procedures should ideally be postponed for at least 6 months after PCI",
+   "grade": "Class I"
+  },
+  {
+   "text": "Once the mandatory DAPT period has passed, P2Y12 inhibitors should be withheld according to their pharmacodynamic profiles (3–5 days for ticagrelor, 5 days for clopidogrel and 7 days for prasugrel) prior to surgery",
+   "grade": "Class I"
+  },
+  {
+   "text": "For patients on anticoagulants who are at high thrombotic risk, perioperative bridging may be considered, otherwise bridging is not recommended",
+   "grade": "Class IIb"
+  }
+ ]
+}

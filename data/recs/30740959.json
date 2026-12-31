@@ -1,0 +1,21 @@
+{
+ "pmid": "30740959",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6393630/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The 9-valent HPV vaccine can be co-administered with the meningococcal conjugate vaccine or tetanus, diphtheria, and acellular pertussis (Tdap) Vaccine",
+   "grade": "1A"
+  },
+  {
+   "text": "For women aged 12–26 years who have completed the quadri-valent HPV vaccination, an additional 9-valent HPV vaccination can be clinically determined considering the circumstances of the subject",
+   "grade": "2B"
+  },
+  {
+   "text": "The 9-valent HPV vaccine can be co-administered with the meningococcal conjugate vaccine or Tdap vaccine",
+   "grade": "1A"
+  }
+ ]
+}

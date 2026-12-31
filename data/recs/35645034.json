@@ -1,0 +1,148 @@
+{
+ "pmid": "35645034",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9542828/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Routine testing of coagulation factors to assess the risk of thrombosis is not currently recommended",
+   "grade": "Grade 2C"
+  },
+  {
+   "text": "Genetic testing to identify causative variants responsible for phenotypically identified deficiencies of AT, PC, PS should be performed when the results will influence management",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "Testing for deficiencies of physiological anticoagulants should be performed only after 3 months of anticoagulation for acute thrombosis",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "Genetic testing to predict a first episode of venous thrombosis is not recommended",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "We suggest testing for PNH in patients with thrombosis at unusual sites and abnormal haematological parameters (i.e., cytopenia and abnormal red cell indices) or evidence of haemolysis (i.e., raised lactate dehydrogenase, bilirubin and reticulocyte count)",
+   "grade": "Grade 2C"
+  },
+  {
+   "text": "We recommend testing for MPN panel (including JAK2 V617F, JAK2 exon 12, CALR, MPL mutation analysis) in patients with thrombosis at unusual sites and with full blood count abnormalities suggestive of a myeloproliferative neoplasm",
+   "grade": "Grade 1C"
+  },
+  {
+   "text": "We suggest testing for JAK2 mutation in patients with splanchnic vein thrombosis or CVST in the absence of clear provoking factors and a normal FBC",
+   "grade": "Grade 2C"
+  },
+  {
+   "text": "Screening for antiphospholipid antibodies is recommended following unprovoked VTE because this may alter management including choice of antithrombotic therapy",
+   "grade": "Grade 1B"
+  },
+  {
+   "text": "Screening for antiphospholipid antibodies is suggested in patients with VTE provoked by a minor risk factor as this may alter management including choice of antithrombotic therapy",
+   "grade": "Grade 2C"
+  },
+  {
+   "text": "Patients with acute multiple thrombotic events and evidence of organ failure suggestive of CAPS should be tested for antiphospholipid antibodies",
+   "grade": "Grade 1A"
+  },
+  {
+   "text": "As APS is an acquired thrombophilia, screening for antiphospholipid antibodies is not recommended in family members of patients with thrombosis",
+   "grade": "Grade 1A"
+  },
+  {
+   "text": "Testing for heritable thrombophilic traits after a venous thrombotic event is not recommended as a routine to guide management decisions",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "We do not recommend offering routine thrombophilia testing to first‐degree relatives of people with a history of VTE",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "We suggest selective testing of asymptomatic first‐degree relatives of probands with protein C, protein S and antithrombin deficiency where this may influence the management and life choices depending on personal circumstances",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "Genetic testing for variants in genes (e.g., MTHFR, SERPINE1 variants (PAI‐1plasma level)) without a clinically significant link to thrombosis is not recommended (Grade 2C)."
+  },
+  {
+   "text": "We do not recommend testing for heritable thrombophilia in patients with thrombosis if the only indication is thrombosis at an unusual site because the association is weak, and management would not be changed by their presence",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "We recommend testing with MPN panel in patients with thrombosis at unusual sites with full blood count abnormalities suggestive of a myeloproliferative neoplasm",
+   "grade": "Grade 1C"
+  },
+  {
+   "text": "We suggest genetic testing with JAK2 mutation in patients with splanchnic vein thrombosis or CVST in the absence of clear provoking factors and a normal FBC",
+   "grade": "Grade 2C"
+  },
+  {
+   "text": "We recommend testing for antiphospholipid antibodies in patients with thrombosis at unusual sites in the absence of clear provoking factors as the type and duration of anticoagulation are affected by the presence of these antibodies",
+   "grade": "Grade 1A"
+  },
+  {
+   "text": "We suggest considering testing for PNH in patients with thrombosis at unusual sites and abnormal haematological parameters (i.e. cytopenia and abnormal red cell indices) or evidence of haemolysis (i.e. raised lactate dehydrogenase, bilirubin and retics count)",
+   "grade": "Grade 2C"
+  },
+  {
+   "text": "Testing for antiphospholipid antibodies may be considered in patients with RVO in the absence of any other risk factors associated with RVO",
+   "grade": "Grade 2C"
+  },
+  {
+   "text": "Testing for heritable thrombophilia is not recommended in patients with arterial thrombosis as the association between heritable thrombophilia and arterial thrombosis in adults is weak and does not alter the management",
+   "grade": "Grade 1B"
+  },
+  {
+   "text": "We recommend testing for antiphospholipid antibodies in patients with arterial thrombosis in the absence of other vascular risk factors",
+   "grade": "Grade 1B"
+  },
+  {
+   "text": "In patients with arterial thrombosis and relevant abnormal blood parameters consider testing with an MPN panel and for PNH",
+   "grade": "Grade 2C"
+  },
+  {
+   "text": "Testing for heritable thrombophilia is not recommended in patients with stroke, regardless of age",
+   "grade": "Grade 1A"
+  },
+  {
+   "text": "Testing for antiphospholipid antibodies should be considered in young (<50 years of age) patients in the absence of identifiable risk factors for cardiovascular disease because this may alter management including choice of antithrombotic therapy",
+   "grade": "Grade 1A"
+  },
+  {
+   "text": "In patients with stroke, an abnormal full blood count should prompt consideration for testing with an MPN panel and for PNH",
+   "grade": "Grade 2C"
+  },
+  {
+   "text": "Neonates and children with purpura fulminans should be tested urgently for protein C and S deficiency",
+   "grade": "Grade 1B"
+  },
+  {
+   "text": "Thrombophilia screening is not routinely recommended for neonatal stroke",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "In neonates with multiple unexplained thrombosis, especially with clinical evidence suggestive of CAPS, testing for antiphospholipid antibodies and heritable thrombophilia should be considered",
+   "grade": "Grade 2D"
+  },
+  {
+   "text": "Testing for antithrombin deficiency may be considered in pregnant women with a known family history of this deficiency or evidence of heparin resistance",
+   "grade": "Grade 2C"
+  },
+  {
+   "text": "In women with a history of unprovoked VTE, testing for antiphospholipid antibodies should be performed outside pregnancy",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "We recommend against heritable thrombophilia screening in women with pregnancy complications, such as recurrent miscarriage or adverse pregnancy outcomes",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "For women with recurrent or late pregnancy loss, screening for antiphospholipid antibodies can be considered as the results aid risk stratification and treatment decisions",
+   "grade": "Grade 2B"
+  },
+  {
+   "text": "Antiphospholipid antibody testing should be avoided during pregnancy as the results may not be reliable",
+   "grade": "Grade 2B"
+  }
+ ]
+}

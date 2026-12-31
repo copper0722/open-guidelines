@@ -1,0 +1,52 @@
+{
+ "pmid": "41912243",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13035393/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest that individuals with atrial fibrillation be screened using a validated screening tool to identify those at risk for cognitive impairment."
+  },
+  {
+   "text": "We suggest that individuals with coronary artery disease be screened for depression using a validated screening tool."
+  },
+  {
+   "text": "We suggest treatment with other evidence-based therapies, such as cognitive behavioural therapy, based on disease severity."
+  },
+  {
+   "text": "We recommend that individuals who have a systolic blood pressure between 130 mm Hg and 180 mm Hg and an increased cardiovascular risk (defined as having clinical or subclinical cardiovascular disease, chronic kidney disease, a Framingham Risk Score of ≥ 15%, or age ≥ 75 yr) undergo intensive blood pressure lowering to < 120 mm Hg to reduce the risk for cognitive impairment."
+  },
+  {
+   "text": "We recommend that individuals with coronary artery disease with LDL-C levels above the threshold of 1.8 mmol/L undergo intensification of therapy to bring the LDL-C below target, to prevent stroke and reduce cardiovascular risk."
+  },
+  {
+   "text": "We suggest that individuals with stroke with LDL-C levels above the threshold of 1.8 mmol/L undergo intensification of therapy to bring the LDL-C below target, to reduce the risk of major cardiovascular events."
+  },
+  {
+   "text": "We suggest routinely offering all individuals, particularly those older than 65 years, vaccination against influenza to reduce the risk of cardiovascular death and stroke and possibly dementia."
+  },
+  {
+   "text": "We suggest routinely offering all individuals, particularly those older than 65 years, the pneumococcal vaccine to reduce the risk of MI and stroke."
+  },
+  {
+   "text": "We suggest routinely offering all individuals, particularly those older than 65 years, vaccination against herpes zoster to reduce the risk of MI and stroke, and possibly dementia."
+  },
+  {
+   "text": "We recommend that clinicians support individuals with or at risk of brain and heart conditions to actively participate in decision-making about their care by using evidence-based decision aids in preparation for and during consultations, to facilitate the shared decision-making process."
+  },
+  {
+   "text": "In individuals with coronary artery disease, if a depression diagnosis is confirmed, we recommend treatment be initiated with a selective serotonin reuptake inhibitor (level of evidence 1A, strength of recommendation A), or we suggest treatment with other evidence-based therapies, such as cognitive behavioural therapy, based on disease severity (level of evidence 1B, strength of recommendation C)."
+  },
+  {
+   "text": "We recommend that individuals who have a systolic blood pressure between 130 mm Hg and 180 mm Hg and an increased cardiovascular risk (defined as having clinical or subclinical cardiovascular disease, chronic kidney disease, a Framingham Risk Score of ≥ 15%, or age ≥ 75 yr) undergo intensive blood pressure lowering to less than 120 mm Hg to reduce the risk for cognitive impairment",
+   "grade": "level of evidence 1B, strength of recommendation A"
+  },
+  {
+   "text": "We recommend that individuals with coronary artery disease with low-density lipoprotein cholesterol (LDL-C) levels above the threshold of 1.8 mmol/L undergo intensification of therapy to bring the LDL-C below target, to prevent stroke and reduce cardiovascular risk (level of evidence 1A, strength of recommendation A); and we suggest that individuals with stroke with LDL-C levels above the threshold of 1.8 mmol/L undergo intensification of therapy to bring the LDL-C below target, to reduce the risk of major cardiovascular events (level of evidence 1B, strength of recommendation B)."
+  },
+  {
+   "text": "We suggest routinely offering all individuals, particularly those older than 65 years, vaccination against influenza to reduce the risk of cardiovascular death and stroke (level of evidence 2A, strength of recommendation C) and possibly dementia (level of evidence 3, strength of recommendation C); pneumococcal vaccine to reduce the risk of MI and stroke (level of evidence 2A, strength of recommendation B); and vaccination against herpes zoster to reduce the risk of MI and stroke (level of evidence 2A, strength of recommendation B), and possibly dementia (level of evidence 3, strength of recommendation C)."
+  }
+ ]
+}

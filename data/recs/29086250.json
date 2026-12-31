@@ -1,0 +1,33 @@
+{
+ "pmid": "29086250",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5785619/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Initial assessment ideally should include magnetic resonance imaging (MRI)",
+   "grade": "II, B"
+  },
+  {
+   "text": "MGMT promoter methylation status can be assessed by different methodologies, pyrosequencing and methylatio-specific PCR being the most frequently used in clinical practice are",
+   "grade": "II, A"
+  },
+  {
+   "text": "The most common acute toxicity are: nausea and vomiting (antiemetic treatment is advised); neutropenia and thrombocytopenia (hematologic control is required) and lymphopenia (prophylaxis against pneumocystis is recommended, specially if chronic use of corticosteroids)",
+   "grade": "II, B"
+  },
+  {
+   "text": "The regimen was well tolerated and there were no differences in quality of life, thus this strategy can be considered the new standard of care for patients > 70 years",
+   "grade": "I, A"
+  },
+  {
+   "text": "For recurrent GB, the decision of reoperation must be individualized and based on PS, age, and surgical feasibility",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Prophylactic use of antiepileptic drugs outside the perioperative period is not indicated",
+   "grade": "III, C"
+  }
+ ]
+}

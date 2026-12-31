@@ -1,0 +1,252 @@
+{
+ "pmid": "25741189",
+ "licence": "CC BY-NC 3.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4347263/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "If patients have interpretable ECG and are capable of exercise, coronary CT angiography is recommended for patients with intermediate pretest probability (Appropriateness Criteria A, Level of Evidence A), and can be considered for patients with low pretest probability (Appropriateness Criteria U, Level of Evidence A). However, coronary CT angiography is inappropriate for patients with high pretest probability (Appropriateness Criteria I, Level of Evidence B)."
+  },
+  {
+   "text": "If patients have uninterpretable ECG or are unable to exercise, coronary CT angiography is recommended for patients with low to intermediate pretest probability (Appropriateness Criteria A, Level of Evidence A), and can be considered for patients with high pretest probability (Appropriateness Criteria U, Level of Evidence B)."
+  },
+  {
+   "text": "In cases where myocardial infarction has been excluded and persistent ECG ST-segment elevation is observed, coronary CT angiography can be considered",
+   "grade": "Appropriateness Criteria U, Level of Evidence B"
+  },
+  {
+   "text": "For acute chest pain patients with normal ECG and normal myocardial enzyme levels, coronary CT angiography is recommended",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "For low or intermediate pretest probability patients with uninterpretable ECG results, coronary CT angiography is recommended (Appropriateness Criteria A, Level of Evidence A) and can be considered in high pretest probability patients (Appropriateness Criteria U, Level of Evidence B)."
+  },
+  {
+   "text": "In patients with non-diagnostic ECGs or unclear myocardial enzyme levels, coronary CT angiography is recommended for patients with a low or intermediate pretest probability (Appropriateness Criteria A, Level of Evidence A) and can be considered for patients with a high pretest probability (Appropriateness Criteria U, Level of Evidence B)."
+  },
+  {
+   "text": "Coronary calcium scoring is recommended in patients with a family history of premature CAD",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Coronary calcium scoring is recommended in patient at intermediate risk of CAD",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Coronary calcium scoring can be considered in patients at high risk of CAD",
+   "grade": "Appropriateness Criteria U, Level of Evidence A"
+  },
+  {
+   "text": "Coronary CT angiography can be considered in patients at intermediate risk for CAD",
+   "grade": "Appropriate Criteria U, Level of Evidence A"
+  },
+  {
+   "text": "Coronary CT angiography is recommended in patients at high risk for CAD",
+   "grade": "Appropriate Criteria A, Level of Evidence C"
+  },
+  {
+   "text": "Coronary CT angiography is recommended for the confirmation of coronary allograft vasculopathy after cardiac transplantation",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Coronary CT angiography is recommended in patients with low or intermediate pretest probability and with reduced left ventricular ejection fraction (Appropriateness Criteria A, Level of Evidence A), and can be considered in patients with high pretest probability (Appropriateness Criteria U, Level of Evidence A)."
+  },
+  {
+   "text": "Coronary CT angiography can be considered in patients with normal left ventricular ejection fraction",
+   "grade": "Appropriateness Criteria U, Level of Evidence C"
+  },
+  {
+   "text": "Coronary CT angiography is recommended for the preoperative assessment of the coronary artery prior to non-coronary cardiac surgery",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Coronary CT angiography can be considered for non-sustained ventricular tachycardia",
+   "grade": "Appropriateness Criteria U, Level of Evidence C"
+  },
+  {
+   "text": "Coronary CT angiography can be considered in cases of syncope",
+   "grade": "Appropriateness Criteria U, Level of evidence C"
+  },
+  {
+   "text": "Coronary CT angiography can be considered in cases where troponin levels are elevated with no other evidence of acute coronary syndrome or with no symptoms of CAD",
+   "grade": "Appropriateness Criteria U, Level of Evidence C"
+  },
+  {
+   "text": "Coronary CT angiography is recommended in the evaluation of coronary artery lesions (e.g., chronic total occlusion, bifurcation lesion) before PCI",
+   "grade": "Appropriateness Criteria A, Level of Evidence B"
+  },
+  {
+   "text": "Coronary CT angiography is recommended if symptoms continue despite a previous normal exercise ECG",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Coronary CT angiography is recommended for patients with intermediate risk on the Duke Treadmill Score of a previous exercise ECG",
+   "grade": "Appropriateness Criteria A, Level of Evidence B"
+  },
+  {
+   "text": "Coronary CT angiography is recommended when there are discordant results for the exercise ECG and the stress imaging procedures",
+   "grade": "Appropriateness Criteria A, Level of Evidence B"
+  },
+  {
+   "text": "Coronary CT angiography is recommended for cases in which results for the stress imaging studies are equivocal or mild",
+   "grade": "Appropriateness Criteria A, Level of Evidence B"
+  },
+  {
+   "text": "Coronary CT angiography can be considered in patients who have had a CAC of 0 for the past 5 years or more",
+   "grade": "Appropriateness Criteria U, Level of Evidence A"
+  },
+  {
+   "text": "Coronary CT angiography is recommended in symptomatic patients with a CAC less than or equal to 400",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Coronary CT angiography can be considered in symptomatic patients with a CAC of 400 or higher",
+   "grade": "Appropriateness Criteria U, Level of Evidence A"
+  },
+  {
+   "text": "Periodic repeated use of coronary CT angiography is inappropriate after stress imaging procedures or coronary angiography in asymptomatic patients or patients with stable symptoms with no known history of CAD",
+   "grade": "Appropriateness Criteria I, Level of Evidence C"
+  },
+  {
+   "text": "Periodic repeated use of coronary CT angiography is inappropriate after stress imaging procedures or coronary angiography in asymptomatic patients or patients with stable symptoms with known history of CAD",
+   "grade": "Appropriateness Criteria I, Level of Evidence C"
+  },
+  {
+   "text": "Coronary CT angiography is recommended in patients with normal results on previous stress imaging procedures who have new or worsening symptoms",
+   "grade": "Appropriateness Criteria A, Level of Evidence C"
+  },
+  {
+   "text": "Coronary CT angiography can be considered in patients who have had abnormalities detected on previous stress imaging procedures who have new or worsening symptoms",
+   "grade": "Appropriateness Criteria U, Level of Evidence C"
+  },
+  {
+   "text": "Coronary CT angiography can be considered in patients with more than one clinical risk factor and with functional capacity less than 4 METs",
+   "grade": "Appropriateness Criteria U, Level of Evidence C"
+  },
+  {
+   "text": "Coronary CT angiography can be considered for patients with one or more clinical risk factors and with a functional capacity less than 4 METs",
+   "grade": "Appropriateness Criteria U, Level of Evidence C"
+  },
+  {
+   "text": "CT is recommended in the evaluation of graft patency in patients suspected of ischemic chest pain after CABG",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "CT is recommended in the evaluation of stents with a diameter 3 mm or larger in patients suspected of ischemic chest pain after PCI",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "CT can be considered in stents with a diameter smaller than 3 mm or of unknown diameter for patients suspected of ischemic chest pain after PCI",
+   "grade": "Appropriateness Criteria U, Level of Evidence A"
+  },
+  {
+   "text": "CT is recommended in asymptomatic patients if more than 5 years have passed since CABG was performed",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "CT can be considered in asymptomatic patients if it has been less than 5 years since CABG was performed",
+   "grade": "Appropriateness Criteria U, Level of Evidence A"
+  },
+  {
+   "text": "CT is recommended for patients with a LM coronary artery stent 3 mm or larger in diameter",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Cardiac CT is recommended in the assessment of congenital anomalies of the coronary artery or other parts of the thoracic arteries or vessels",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Cardiac CT is recommended in adults with complex congenital heart diseases",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "CT can be considered as a first-choice assessment tool for left ventricle function after acute myocardial infarction or heart failure",
+   "grade": "Appropriateness Criteria U, Level of Evidence C"
+  },
+  {
+   "text": "When images from other noninvasive imaging methods are not adequate, CT is recommended to evaluate the left ventricle function after acute myocardial infarction or in heart failure",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "CT is recommended to quantitatively analyze right ventricle function",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "In patients suspected of ARVD/C, CT is recommended to evaluate the structure of the right ventricle",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "If other imaging test results are insufficient or are contraindicated, CT can be considered in ischemic left-sided heart failure patients to assess myocardial viability before PCI",
+   "grade": "Appropriateness Criteria U, Level of Evidence B"
+  },
+  {
+   "text": "CT can be considered after acute myocardial infarction to evaluate the extent of myocardial infarction as well as 'no-reflow' zones",
+   "grade": "Appropriateness Criteria U, Level of Evidence C"
+  },
+  {
+   "text": "CT is recommended for comprehensive assessment as a 'one-stop shop' for ischemic heart disease",
+   "grade": "Appropriateness Criteria A, Level of Evidence C"
+  },
+  {
+   "text": "Cardiac CT is recommended when valvular disease is suspected and other noninvasive test methods are not appropriate",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Cardiac CT is recommended when prosthetic valve dysfunction is suspected and no other noninvasive test methods are appropriate",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Cardiac CT can be considered as a primary method of evaluating the presence of cardiac mass (tumor or emboli)",
+   "grade": "Appropriateness Criteria U, Level of Evidence C"
+  },
+  {
+   "text": "Cardiac CT is recommended when evaluating cardiac mass (tumor or emboli) that cannot be assessed with other noninvasive methods",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Cardiac CT is recommended in anatomic assessment of the pericardium",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Cardiac CT is recommended to evaluate the anatomy of the pulmonary vein before ablation therapy for atrial fibrillation",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Cardiac CT is recommended to observe the anatomy of the cardiac veins before a biventricular pacemaker is inserted",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Cardiac CT is recommended to confirm structural information about the blood vessels or retrosternal area before repeat surgery",
+   "grade": "Appropriateness Criteria A, Level of Evidence A"
+  },
+  {
+   "text": "Cardiac CT is recommended before procedures for atrial/ventricular septal defects or before transcatheter aortic valve implantation to confirm the anatomical structure of the heart",
+   "grade": "Appropriateness Criteria A, Level of Evidence B"
+  },
+  {
+   "text": "Cardiac CT is recommended when confirming anatomical malformations (e.g., coronary artery anomalies, great vessel anomalies, atrium/ventricle anomalies) in complex congenital heart disease",
+   "grade": "Appropriateness Criteria A, Level of Evidence B"
+  },
+  {
+   "text": "Cardiac CT is recommended to evaluate postoperative abnormalities (e.g., residual pulmonary artery stenosis, ventricular septal defect, bypass graft patency) in congenital heart disease patients",
+   "grade": "Appropriateness Criteria A, Level of Evidence C"
+  },
+  {
+   "text": "For asymptomatic Kawasaki disease patients who have not undergone previous testing, coronary CT angiography can be considered",
+   "grade": "Appropriateness Criteria U, Level of Evidence C"
+  },
+  {
+   "text": "For asymptomatic Kawasaki disease patients who have coronary aneurysm or stenosis confirmed with previous tests (coronary angiography, cardiac MRI, coronary CT angiography), coronary CT angiography is recommended for follow-up",
+   "grade": "Appropriateness Criteria A, Level of Evidence C"
+  },
+  {
+   "text": "For symptomatic Kawasaki disease patients with no previous tests, coronary CT angiography is recommended",
+   "grade": "Appropriateness Criteria A, Level of Evidence C"
+  },
+  {
+   "text": "For symptomatic Kawasaki disease patients who have coronary aneurysm or stenosis confirmed with previous tests (coronary angiography, cardiac MRI, coronary CT angiography), coronary CT angiography is recommended for follow-up",
+   "grade": "Appropriateness Criteria A, Level of Evidence C"
+  }
+ ]
+}

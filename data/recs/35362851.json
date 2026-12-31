@@ -1,0 +1,21 @@
+{
+ "pmid": "35362851",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8986692/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Genetic susceptibility to breast or ovarian cancer might also be associated with mutations in other high and moderate penetrance genes, some of which are associated with known hereditary cancer syndromes, such as p53, PTEN, NF1, CDH1, STK11, MLH1, MSH2, MSH6 and PMS2, BARD1, PALB2, CHEK2, ATM, RAD51C, RAD51D and BRIP1.Therefore, HBOC germline panels including these genes are recommended",
+   "grade": "II, A"
+  },
+  {
+   "text": "Consider cancer predisposition next-generation sequencing (NGS) panel testing, which includes BRCA1, BRCA2, ATM, PALB2, CHEK2, MLH1, MSH2, MSH6, and PMS2 in patients with prostate cancer who meets criteria",
+   "grade": "III, A"
+  },
+  {
+   "text": "Patients with multiple colorectal adenomas (> 10) should be considered for panel germline genetic testing that includes APC, MUTYH, POLE, POLD1, GREM1 and NTHL1 genes",
+   "grade": "III, A"
+  }
+ ]
+}

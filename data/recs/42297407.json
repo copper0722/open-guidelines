@@ -1,0 +1,164 @@
+{
+ "pmid": "42297407",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277415/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In adult patients with cardiac arrest, intravenous access should be attempted first for drug administration rather than intraosseous access",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "If intravenous access cannot be established during cardiopulmonary resuscitation (CPR), intraosseous access may be considered as an alternative route",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "In adult patients with in-hospital cardiac arrest, the routine addition of vasopressin and corticosteroids to standard resuscitation therapy during CPR is not recommended",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Similarly, the routine administration of vasopressin and corticosteroids is not recommended for adult patients with out-of-hospital cardiac arrest",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In the absence of specific indications, routine use of buffering agents, such as sodium bicarbonate, is not recommended during resuscitation of adult patients with out-of-hospital cardiac arrest",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Similarly, in the absence of specific indications, routine administration of buffering agents is not recommended for the management of adult patients with in-hospital cardiac arrest",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Routine administration of calcium is not recommended for adult patients with out-of-hospital cardiac arrest",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Similarly, the routine use of calcium is not recommended in adult patients with in-hospital cardiac arrest",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Effective ventilation should be confirmed; if adequate ventilation cannot be ensured, providers should switch to manual ventilation",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Sedatives, analgesics, or a combination of both may be considered at the lowest effective dose to relieve pain and distress",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Administration of neuromuscular blocking agents alone in conscious patients during CPR is not recommended",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "The optimal regimen for sedation and analgesia during CPR remains uncertain; therefore, medication selection may be guided by regimens commonly used in critical care practice and local institutional protocols",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Therefore, intravenous access should be attempted first rather than intraosseous access for drug administration in adult patients under cardiac arrest",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "If intravenous access cannot be established during CPR, intraosseous access may be considered as an alternative route",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Therefore, in adult patients under cardiac arrest, experienced physicians may consider central venous access when intravenous and intraosseous access are unsuccessful or not feasible",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Therefore, administration of 1 mg of epinephrine every 3 to 5 minutes is recommended for adult patients under cardiac arrest regardless of arrest rhythm",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Therefore, routine administration of high-dose epinephrine is not recommended",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Therefore, routine administration of vasopressin, either alone or with epinephrine, during CPR in adult patients under cardiac arrest is not recommended",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Therefore, the routine addition of vasopressin and corticosteroids to standard resuscitation therapy during CPR is not recommended for patients with in-hospital cardiac arrest",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Similarly, routine combined administration of vasopressin and corticosteroids is not recommended for patients with out-of-hospital cardiac arrest",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Therefore, in the absence of specific indications, routine use of buffering agents, such as sodium bicarbonate, is not recommended during the treatment of out-of-hospital cardiac arrest",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Similarly, in the absence of specific indications, the routine administration of buffering agents is not recommended during the management of in-hospital cardiac arrest",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Accordingly, the routine administration of calcium is not recommended for adult patients with out-of-hospital cardiac arrest",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Similarly, routine calcium use is not recommended for adult patients with in-hospital cardiac arrest",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "In earlier guidelines up to 2011, magnesium sulfate was recommended for cardiac arrest caused by polymorphic ventricular tachycardia when hypomagnesemia was suspected; however, the updated recommendations do not support routine use of magnesium in adult patients under cardiac arrest",
+   "grade": "strong recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Accordingly, an initial single-shock strategy is recommended rather than three stacked shocks",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Accordingly, the routine use of double sequential defibrillation in cardiac arrest with shockable rhythm is not currently recommended",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "(1) Healthcare providers may use either bag-mask ventilation or the placement of an advanced airway device during CPR in adult patients under cardiac arrest",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "In adult out-of-hospital cardiac arrest, when an advanced airway is placed during CPR, supraglottic airway devices are recommended by emergency medical personnel who lack sufficient training and experience in endotracheal intubation, whereas endotracheal intubation should only be performed by emergency medical personnel with adequate training and experience in endotracheal intubation",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "(2) During CPR in adult patients with in-hospital cardiac arrest, either a supraglottic airway device or endotracheal intubation may be considered as an advanced airway management strategy",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Therefore, when standard airway management strategies fail, cricothyroidotomy may be considered, and appropriately trained rescuers may attempt to establish a surgical airway through cricothyroidotomy",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "As evidence demonstrating the superiority of mechanical CPR devices over manual chest compressions is insufficient, routine replacement of manual CPR with mechanical CPR devices is not recommended for out-of-hospital cardiac arrest (weak recommendation, low certainty of evidence) or in-hospital cardiac arrest (weak recommendation, very low certainty of evidence)."
+  },
+  {
+   "text": "Mechanical CPR devices may be considered when maintaining high-quality CPR is difficult or when provider safety is at risk",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Therefore, the routine use of POCUS during CPR to diagnose reversible causes of cardiac arrest is not recommended",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "If an experienced POCUS operator can perform ultrasound without interrupting CPR, it may be considered an adjunctive diagnostic tool when reversible causes of cardiac arrest are clinically suspected",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "The use of POCUS during CPR should be carefully considered with awareness of the high risk of interrupting chest compressions and the potential for misinterpretation of ultrasound findings",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "In patients who do not achieve ROSC during CPR but temporarily regain consciousness due to chest compressions and interfere with high-quality CPR or pose a risk of harm to themselves or rescuers, administration of sedative agents or analgesics, alone or in combination, may be considered at the lowest effective dose to alleviate pain and distress",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Administration of neuromuscular blocking agents alone to conscious patients during CPR is not recommended",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Because the optimal sedation and analgesia regimen during CPR has not been established, medication selection may be guided by critical care practice and local institutional protocols",
+   "grade": "good practice statement"
+  }
+ ]
+}

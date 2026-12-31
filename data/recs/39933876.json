@@ -1,0 +1,19 @@
+{
+ "pmid": "39933876",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12320588/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend the use of EMLA cream or patch in children who need to undergo a needle-related procedure."
+  },
+  {
+   "text": "We suggest the use of tetracaine-containing creams or patches in children when rapid cannulation or puncture (within 30–60 min) is required."
+  },
+  {
+   "text": "We recommend the use of EMLA (as standard of care) in children who need to undergo a minor procedure",
+   "grade": "strong recommendation, very low quality of evidence"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "pmid": "35049696",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8774918/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For women with stage III or IV EOC who may have a high-risk profile for primary cytoreductive surgery as determined by a gynecologic oncologist, neoadjuvant chemotherapy with three to four cycles of intravenous (i.v.) three-weekly paclitaxel (175 mg/m² over 3 h) and carboplatin (area under the curve [AUC] = 5/6), then interval cytoreductive surgery, followed in turn by three to four cycles of i.v. three-weekly paclitaxel (175 mg/m² over 3 h) and carboplatin (AUC = 5/6) can be recommended as an option",
+   "grade": "Strength: weak recommendation"
+  },
+  {
+   "text": "For women with stage II, III, or IV EOC and potentially resectable disease as determined by a gynecologic oncologist, primary cytoreductive surgery, followed by six to eight cycles of i.v. three-weekly paclitaxel (175 mg/m² over 3 h) and carboplatin (AUC = 5/6) is recommended",
+   "grade": "Strength: strong recommendation"
+  },
+  {
+   "text": "The addition of a third chemotherapy agent to standard paclitaxel and carboplatin is not recommended for use as adjuvant therapy in women with stage II, III, or IV EOC",
+   "grade": "Strength: strong recommendation"
+  },
+  {
+   "text": "The incorporation of bevacizumab concurrent with paclitaxel and carboplatin is not recommended for use as adjuvant therapy unless bevacizumab is continued as maintenance therapy in women with stage III or IV EOC",
+   "grade": "Strength: strong recommendation"
+  },
+  {
+   "text": "i.v. paclitaxel (135 mg/m² over 24 h) plus intraperitoneal (i.p.) cisplatin (100 mg/m²) and paclitaxel (60 mg/m²) can be considered for stage III optimally debulked women (≤1 cm residual disease) who did not receive neoadjuvant chemotherapy",
+   "grade": "Strength: weak recommendation"
+  },
+  {
+   "text": "i.p. administration of chemotherapy with bevacizumab should not be considered as an option for stage II to IV optimally debulked women (≤1 cm residual disease)",
+   "grade": "Strength: strong recommendation"
+  }
+ ]
+}

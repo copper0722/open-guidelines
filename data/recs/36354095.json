@@ -1,0 +1,44 @@
+{
+ "pmid": "36354095",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9825724/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In clinical practice, cancer-related fatigue should be regularly and continuously monitored, managed/treated, prevented and reassessed. Assessment of cancer-related fatigue should be conducted for cancer patients during their first visit, for hospitalized patients every day, and for outpatients at each return visit. Patients may assess and record their own fatigue levels using a fatigue diary.",
+   "grade": "Level of evidence: IV; Grade of recommendation: D."
+  },
+  {
+   "text": "Considering that fatigue is a prevalent but often overlooked issue in cancer patients, upon diagnosis of cancer and at return visits thereafter, all patients should undergo a simple fatigue assessment. Patients should be asked if they feel fatigued, after which they can express their fatigue levels using the Visual Analog Scale or Numerical Rating Scale. Mild fatigue can be addressed through non-pharmacological management, but for moderate to severe fatigue with a Numerical Rating Scale score ≥ 4, special attention is required, and a comprehensive fatigue assessment is needed, followed by the development of a treatment strategy in which the addition of pharmacological therapies should be considered. After the start of treatment, the frequency of assessment is at the discretion of the attending physician.",
+   "grade": "Level of evidence: IV; Grade of recommendation: D."
+  },
+  {
+   "text": "Maintaining regular exercise during and after cancer treatment is helpful for improving cancer-related fatigue in all types of cancer patients. When designing exercise programs, it is recommended to increase exercise intensity gradually, in increments of less than 60–75% of heart rate for the previous session; moreover, all exercise should include a 5-min warm-up before and a 5-min cool-down afterward, to ensure safe execution of the exercise program. Patient limitations should be noted during exercise, and patients should be referred to the relevant professional personnel when necessary.",
+   "grade": "Level of evidence: IA; Grade of recommendation: A."
+  },
+  {
+   "text": "Clinical evidence shows that high-fiber and low-fat diets rich in fruits, vegetables, whole-grains and foods containing large amounts of omega-3 polyunsaturated fatty acids can help to improve cancer-related fatigue, and consultation or referral to a dietician for dietary planning is recommended.",
+   "grade": "Level of evidence: IB; Grade of recommendation: B."
+  },
+  {
+   "text": "Preliminary clinical evidence shows that acupuncture, acupressure and massage can help to improve cancer-related fatigue; however, the attending physician should be informed before undergoing any complementary therapies, and consultation or referral to the relevant professional personnel should be conducted if necessary.",
+   "grade": "Level of evidence: IB; Grade of recommendation: B."
+  },
+  {
+   "text": "Clinical evidence shows that methylphenidate might be effective for patients with severe fatigue or advanced disease; however, dosage, treatment duration, risk of abuse and individual disease characteristics should be carefully considered prior to initiating treatment, to ensure that associated risks and benefits are fully evaluated.",
+   "grade": "Level of evidence: IA; Grade of recommendation: A."
+  },
+  {
+   "text": "Clinical evidence indicates that steroids are able to improve fatigue and quality of life for cancer patients. However, the long-term use of steroids carries safety risks, and thus treatment is only recommended for cancer patients with terminal disease, combined with fatigue, anorexia or pain caused by brain or bone metastasis.",
+   "grade": "Level of evidence: IB; Grade of recommendation: B."
+  },
+  {
+   "text": "Clinical trials indicate that ginseng can improve cancer-related fatigue; however, because traditional Chinese medicine may be influenced by factors such as preparation processes of raw materials, it is recommended that the patient’s healthcare team should be consulted before initiating treatment.",
+   "grade": "Level of evidence: IB; Grade of recommendation: B."
+  },
+  {
+   "text": "The consensus committee therefore recommends that methylphenidate might be useful for the relief of CRF, but also notes that RCTs involving the use of methylphenidate at doses lower than 10–30 mg/day or at a duration shorter than 6 weeks showed that such treatment was not effective for the relief of CRF, and therefore, appropriate dosage and duration is needed."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "pmid": "30192314",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6250289/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The TDM of VRZ is recommended for patients with hepatic dysfunction, concomitant drugs that potentially influence VRZ PK, CYP450 2C19 mutations, poor clinical response or VRZ adverse events, or life-threatening fungal infections",
+   "grade": "1D-E, strong recommendation, very low quality of evidence to expert opinion"
+  },
+  {
+   "text": "TDM of VRZ is suggested for all pediatric and Chinese adult patients who are not mentioned in Recommendation 1",
+   "grade": "2B-D, conditional recommendation, moderate to very low quality of evidence"
+  },
+  {
+   "text": "The steady-state trough blood concentration of VRZ is recommended to be monitored",
+   "grade": "1B, strong recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "When the loading dose of VRZ is given, an initial blood sample is suggested to be obtained no earlier than immediately before the fifth dose (on the third day of treatment)",
+   "grade": "2D, conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "The trough blood concentration of VRZ is recommended to be maintained above 0.5 mg·L⁻¹",
+   "grade": "1B, strong recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "The trough blood concentration of VRZ is recommended to be maintained below 5 mg·L⁻¹ for Chinese population",
+   "grade": "1B, strong recommendation, moderate quality of evidence"
+  },
+  {
+   "text": "TDM of VRZ is recommended to be repeated when adjusting the VRZ dosing regimen, patients show a poor clinical response or VRZ adverse events, or when initiating or holding concomitant drugs that potentially influence VRZ PK",
+   "grade": "1E, strong recommendation, expert opinion"
+  },
+  {
+   "text": "Population PK methods are suggested to be used to adjust the VRZ dosing regimen when a population PK model based on a native population is available",
+   "grade": "2E, conditional recommendation, expert opinion"
+  },
+  {
+   "text": "If the patients' steady-state trough blood concentration of VRZ is below 0.5 mg·L⁻¹ or the clinical response is poor, maintenance dosage of VRZ is suggested to be increased by 50%, followed by dosage adjustment based on the blood concentration",
+   "grade": "2D, conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "If the patients' steady-state trough blood concentration of VRZ is within 5–10 mg·L⁻¹ without ≥grade 2 adverse events, maintenance dosage of VRZ is suggested to be decreased by 20%, followed by dosage adjustment based on the blood concentration",
+   "grade": "2D, conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "If the patients' steady-state trough blood concentration of VRZ is above 10 mg·L⁻¹ or has grade 2 adverse events, VRZ administration is suggested to be skipped once, with the maintenance dosage decreased by 50%, followed by dosage adjustment based on the blood concentration",
+   "grade": "2D, conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "After balancing the benefits and harms, VRZ can be used for these patients under rigorous TDM and hepatic function monitoring",
+   "grade": "2D, conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "Temporarily holding VRZ, TDM, and supportive treatment with evident adverse events are recommended to rescue VRZ overdose",
+   "grade": "1D, strong recommendation, very low quality of evidence"
+  },
+  {
+   "text": "The recommended indications to withdraw VRZ are as follows: alanine aminotransferase, aspartate transaminase, alkaline phosphatase, or gamma-glutamyl transferase level 5 times above the upper limits; total bilirubin (T-Bil) level 3 times above the upper limits; severe neurologic, psychiatric, or eyesight symptoms with limiting self-care activities of daily living (ADLs); skin rash covering >10% body surface area, with limiting instrumental use or self-care ADL or with oral medications indicated",
+   "grade": "1E, strong recommendation, expert opinion"
+  },
+  {
+   "text": "T-Bil levels 1.5 times above the upper limits; moderate neurologic, psychiatric, or eyesight symptoms with limiting instrumental use ADL",
+   "grade": "2E, conditional recommendation, expert opinion"
+  },
+  {
+   "text": "Intravenous VRZ is recommended to be administered alone and is incompatible with any other drugs",
+   "grade": "1E, strong recommendation, in vitro evidence"
+  },
+  {
+   "text": "On the condition of pathogens being sensitive to VRZ, VRZ is suggested to treat the following infections: fungal keratitis, fungal endophthalmitis, bone and joint fungal infections, fungal peritonitis, and fungal endocarditis",
+   "grade": "2D, conditional recommendation, very low quality of evidence"
+  },
+  {
+   "text": "Due to their significant impacts on VRZ, the following drugs are not recommended to be used concomitantly with VRZ: efavirenz (400 mg every day), ritonavir (400 mg Q12H), rifampin, phenobarbital, and St. John's wort",
+   "grade": "1A–D, strong recommendation, high to very low quality of evidence"
+  },
+  {
+   "text": "Due to their significant impacts on VRZ, the following drugs are not suggested to be used concomitantly with VRZ: secobarbital and amobarbital",
+   "grade": "2E, conditional recommendation, expert opinion"
+  },
+  {
+   "text": "The VRZ dosage is recommended to be increased to 400 mg Q12H when used concomitantly with the following drugs: efavirenz (300 mg every day) and phenytoin",
+   "grade": "1D, strong recommendation, very low quality of evidence"
+  },
+  {
+   "text": "For rifabutin, the VRZ dosage is suggested to be increased to 350 mg Q12H",
+   "grade": "2D-E, conditional recommendation, very low quality of evidence to expert opinion"
+  },
+  {
+   "text": "The efficacy and safety of VRZ are recommended to be closely monitored when used concomitantly with the following drugs: glucocorticoids and cimetidine",
+   "grade": "1D, strong recommendation, very low quality of evidence"
+  },
+  {
+   "text": "The efficacy and safety of VRZ are suggested to be closely monitored when used concomitantly with the following drugs: omeprazole, esomeprazole, pantoprazole, rabeprazole, lansoprazole, norethindrone/ethinyl estradiol, ritonavir (100 mg Q12H), indinavir, atazanavir, saquinavir, rilpivirine, etravirine, Ginkgo biloba, erythromycin, azithromycin, and clarithromycin",
+   "grade": "2B–E, conditional recommendation, moderate quality of evidence to expert opinion"
+  },
+  {
+   "text": "VRZ has a significant pharmacokinetic impact on the following drugs, whose efficacy and safety are recommended to be closely monitored when used concomitantly with VRZ: oxycodone, methadone, fentanyl, alfentanyl, midazolam, etravirine, efavirenz, cyclosporine, tacrolimus, sirolimus, everolimus, vincristine, simvastatin, norethindrone, ethinyl estradiol, nifedipine, diclofenac, etoricoxib, meloxicam, warfarin, and glimepiride",
+   "grade": "1A–D, strong recommendation, high to very low quality of evidence"
+  },
+  {
+   "text": "VRZ has a significant pharmacokinetic impact on the following drugs, whose efficacy and safety are suggested to be closely monitored when used concomitantly with VRZ: tilidine, buprenorphine, venlafaxine, zolpidem, diazepam, estazolam, alprazolam, triazolam, rilpivirine, nevirapine, indinavir, saquinavir, ritonavir, atazanavir, lovastatin, atorvastatin, ergot alkaloid, ibuprofen, tolbutamide, glipizide, gliclazide, glibenclamide, gliquidone, acenocoumarol, cisapride, quinidine, terfenadine, and digoxin",
+   "grade": "2B-E, conditional recommendation, moderate quality of evidence to expert opinion"
+  }
+ ]
+}

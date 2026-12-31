@@ -1,0 +1,30 @@
+{
+ "pmid": "41115725",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534120/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The Canadian Task Force on Preventive Health Care recommends against routine instrument-based depression screening (using a questionnaire with a cut-off score to distinguish “screen positive” and “screen negative” status) administered to adults aged 18 years and older",
+   "grade": "strong recommendation, very low-certainty evidence"
+  },
+  {
+   "text": "The Canadian Task Force on Preventive Health Care recommends against routine instrument-based depression screening (using a questionnaire with a cut-off score to distinguish “screen positive” and “screen negative” status) administered for adults aged 18 years and older",
+   "grade": "strong recommendation, very low-certainty evidence"
+  },
+  {
+   "text": "For adults at average risk for depression, the task force recommends not routinely screening for depression",
+   "grade": "weak recommendation, very low-quality evidence"
+  },
+  {
+   "text": "The USPSTF recommends screening for depression in the adult population, including pregnant and postpartum people, as well as older adults."
+  },
+  {
+   "text": "The UK national screening committee recommends against screening for depression."
+  },
+  {
+   "text": "The committee recommends being alert to possible depression and describes steps to take to investigate suspected depression."
+  }
+ ]
+}

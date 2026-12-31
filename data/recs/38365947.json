@@ -1,0 +1,27 @@
+{
+ "pmid": "38365947",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11139525/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The exception to this rule is adult patients with a history of CVD, predominantly coronary artery disease, in whom drug treatment should be initiated in the high-normal BP range (SBP ≥130 or DBP ≥80 mmHg)",
+   "grade": "CoR I, LoE A"
+  },
+  {
+   "text": "In patients ≥80 years old, the recommended office SBP threshold for initiation of drug treatment is 160 mmHg (CoR I, LoE A), but a lower SBP threshold of 140–159 mmHg may be considered (CoR II, LoE B)."
+  },
+  {
+   "text": "Actively targeting an office SBP target of <120 mmHg and DBP <70 mmHg cannot be recommended because of the absence of relevant evidence and the potential to induce harm",
+   "grade": "CoR III, LoE C"
+  },
+  {
+   "text": "Use of an SGLT2i is recommended in patients with diabetic and in patients with nondiabetic CKD with a moderate or severe increase of albuminuria if eGFR is at least 20 mL/min/1.73 m², with respect to current marketing authorizations of each agent (CoR I, LoE A), while use of finerenone is recommended in patients with CKD associated with T2DM and moderate or severe albuminuria, if eGFR is at least 25 mL/min/1.73 m² and serum potassium is <5.0 mmol/L (CoR I, LoE A)."
+  },
+  {
+   "text": "A target BP of <130/80 mmHg is considered as a reasonable target for KTRs",
+   "grade": "CoR II, LoE B"
+  }
+ ]
+}

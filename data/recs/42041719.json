@@ -1,0 +1,33 @@
+{
+ "pmid": "42041719",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13115210/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "However, due to current global practices, consideration can be given to neoadjuvant treatment followed by surgery and adjuvant treatment.",
+   "grade": "Moderate recommendation."
+  },
+  {
+   "text": "Although neoadjuvant treatment is preferred, for those patients who are treated with upfront surgery and are then found to have nodal disease in the pathological specimen (pN+), the standard of care is adjuvant trastuzumab + chemotherapy followed by trastuzumab, with consideration given to the addition of pertuzumab for a total of 1 year.",
+   "grade": "Moderate recommendation."
+  },
+  {
+   "text": "T-DXd * + pertuzumab could be considered with shared decision-making.",
+   "grade": "Moderate recommendation."
+  },
+  {
+   "text": "For triple-positive disease only, trastuzumab + pertuzumab + taxane chemotherapy, followed by maintenance palbociclib + endocrine therapy (aromatase inhibitor or fulvestrant ± ovarian suppression) + trastuzumab + pertuzumab, could be considered.",
+   "grade": "Moderate recommendation."
+  },
+  {
+   "text": "For patients with HER2+ metastatic breast cancer whose disease has progressed after at least 2 HER2-directed therapies (one of which was an ADC), the recommendation for treatment is tucatinib + capecitabine + trastuzumab (can be considered earlier if brain metastasis is present).",
+   "grade": "Strong recommendation."
+  },
+  {
+   "text": "If T-DXd has already been used: tucatinib + capecitabine + trastuzumab (preferred) or T-DM1 may be considered.",
+   "grade": "Strong recommendation."
+  }
+ ]
+}

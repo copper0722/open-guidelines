@@ -1,0 +1,57 @@
+{
+ "pmid": "37581410",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10449064/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For adults with stable chronic obstructive pulmonary disease (COPD), we recommend participation in pulmonary rehabilitation",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For adults with COPD, we recommend participation in pulmonary rehabilitation after hospitalization for an exacerbation of COPD",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For adults with interstitial lung disease, we recommend participation in pulmonary rehabilitation",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For adults with pulmonary hypertension, we suggest participation in pulmonary rehabilitation",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "For adults with stable chronic respiratory disease, we recommend offering the choice of center-based pulmonary rehabilitation or telerehabilitation",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For adults with COPD, we suggest either supervised maintenance pulmonary rehabilitation or usual care after initial pulmonary rehabilitation",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "ATS recommendation: For adults with stable COPD, we recommend participation in PR",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For adults with COPD, we recommend participation in PR after hospitalization for an AECOPD",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "ATS recommendation: For adults with ILD, we recommend participation in PR",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "ATS recommendation: For adults with PH, we suggest participation in PR",
+   "grade": "conditional recommendation, low-quality evidence"
+  },
+  {
+   "text": "ATS recommendation: For adults with stable CRD, we recommend offering the choice of center-based PR or telerehabilitation",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "ATS recommendation: For adults with COPD, we suggest either supervised maintenance PR or usual care after initial PR",
+   "grade": "conditional recommendation, low-quality evidence"
+  }
+ ]
+}

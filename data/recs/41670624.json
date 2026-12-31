@@ -1,0 +1,65 @@
+{
+ "pmid": "41670624",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13366310/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For adolescents and young adults (AYAs) with relapsed/refractory B-cell acute lymphoblastic leukemia (B-ALL), the American Society of Hematology (ASH) guideline panel recommends the use of blinatumomab over chemotherapy",
+   "grade": "strong recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For AYAs with relapsed/refractory B-ALL, the ASH guideline panel recommends the use of inotuzumab over chemotherapy",
+   "grade": "strong recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For AYAs who are HSCT naïve with relapsed B-ALL who achieve a second (or greater) remission (CR2) with US Food and Drug Administration (FDA)-approved autologous CD19 CAR T-cell products (tisagenlecleucel and brexucabtagene autoleucel), the ASH guideline panel suggests further consolidation with allo-HSCT",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with relapsed B-ALL who achieve a CR2 (or greater), the ASH guideline panel suggests allo-HSCT over chemotherapy alone as definitive consolidation treatment",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with relapsed/refractory ALL proceeding with allo-HSCT, the ASH guideline panel suggests myeloablative conditioning regimens that include total body irradiation (TBI), rather than chemotherapy alone",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with isolated central nervous system (CNS) relapse of ALL, the ASH guideline panel recommends that patients receive CNS-directed therapy (intrathecal chemotherapy) in the context of systemic therapy",
+   "grade": "strong recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with isolated CNS relapse of ALL, the ASH guideline panel recommends against patients receiving CNS radiation alone (without systemic chemotherapy with intrathecal chemotherapy)",
+   "grade": "strong recommendation against the intervention based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with relapsed/refractory T-cell acute lymphoblastic leukemia (T-ALL), the ASH guideline panel suggests the use of a nelarabine-based regimen",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with relapsed/refractory B-ALL, the ASH guideline panel recommends the use of blinatumomab over chemotherapy",
+   "grade": "strong recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For AYAs who were HSCT naïve with relapsed B-ALL who achieve a CR2 (or greater) with FDA-approved autologous CD19 CAR T-cell products (tisagenlecleucel and brexucabtagene autoleucel), the ASH guideline panel suggests further consolidation with allo-HSCT",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with relapsed/refractory ALL proceeding with allo-HSCT, the ASH guideline panel suggests myeloablative conditioning regimens that include TBI, rather than chemotherapy alone",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For AYAs with isolated CNS relapse of ALL, the ASH guideline panel recommends that patients receive CNS-directed therapy (intrathecal chemotherapy) in the context of systemic therapy",
+   "grade": "strong recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "Thus, the panel recommended that such patients should receive CNS-directed therapy (intrathecal chemotherapy) in the context of systemic therapy, and that such patients should not receive cranial radiation alone",
+   "grade": "both strong recommendations based on very low certainty evidence"
+  },
+  {
+   "text": "For AYAs with relapsed/refractory T-ALL, the ASH guideline panel suggests the use of a nelarabine-based regimen",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "pmid": "41037070",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12963196/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend using simultaneous Multi-Slice Imaging (also known as multi-band imaging) to reduce the minimum TR and scan time by acquiring slices concurrently."
+  },
+  {
+   "text": "We recommend parallel imaging (e.g., SENSE and GRAPPA) to reduce TE and EPI spatial distortions; however, it lowers SNR."
+  },
+  {
+   "text": "We recommend the ADC map computed from three to four DWIs acquired along different directions and/or the 4-scan trace image, as a practical compromise between speed and reduced anisotropy bias (Fig. 4), though residual errors may persist in highly anisotropic tissues due to cross-terms between imaging and diffusion gradient pulses, which cannot be neglected."
+  },
+  {
+   "text": "We recommend using DWI for detecting acute brain ischaemia and differentiating the infarct core from the penumbra."
+  },
+  {
+   "text": "We recommend non-EPI imaging to avoid EPI-related artefacts at the skull base."
+  },
+  {
+   "text": "We recommend using ADC maps and high b-value images to enhance lesion conspicuity and improve confidence in distinguishing clinically significant cancer from benign conditions such as prostatitis or hyperplasia."
+  },
+  {
+   "text": "We recommend whole-body DWI for screening high-risk populations, evaluating the extent of disease, and assessing treatment response through tracking ADC changes, especially in cancers affecting the skeleton, e.g., prostate cancer with bone metastases or multiple myeloma."
+  }
+ ]
+}

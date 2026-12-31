@@ -1,0 +1,49 @@
+{
+ "pmid": "43021743",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13771373/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Statement 2. AIP may be suspected when characteristic serologic or imaging findings are present in a patient with clinical manifestations such as obstructive jaundice, abdominal pain, weight loss, or new-onset or worsening diabetes mellitus.",
+   "grade": "Recommendation: Strong, Evidence: B"
+  },
+  {
+   "text": "Statement 4. Elevated serum pancreatic and hepatobiliary enzyme levels may be observed in patients with AIP, while increased serum IgG4 concentrations may be present in patients with type 1 disease.",
+   "grade": "Recommendation: Strong, Evidence: C"
+  },
+  {
+   "text": "Statement 5. Histopathologic evaluation should be considered in patients with suspected AIP who lack typical imaging or serologic findings or require differentiation from pancreatic cancer.",
+   "grade": "Recommendation: Strong, Evidence: C"
+  },
+  {
+   "text": "Statement 6. Representative manifestations of OOI that support the diagnosis of type 1 AIP include sclerosing cholangitis, sclerosing sialadenitis and dacryoadenitis, retroperitoneal fibrosis, and renal lesions, all of which may be considered during the diagnostic evaluation of AIP.",
+   "grade": "Recommendation: Strong, Evidence: A"
+  },
+  {
+   "text": "Statement 7. A 2-week diagnostic steroid trial may be considered in patients in whom AIP remains difficult to differentiate from malignancy despite a comprehensive diagnostic evaluation, including tissue biopsy.",
+   "grade": "Recommendation: Strong, Evidence: A"
+  },
+  {
+   "text": "Statement 8. Accurate differentiation between AIP and pancreatic cancer is essential, and an integrated assessment of serologic tests, including CA 19-9, imaging findings, response to a diagnostic steroid trial, and histopathologic findings is recommended.",
+   "grade": "Recommendation: Strong, Evidence: B"
+  },
+  {
+   "text": "Statement 9. Treatment should be considered in patients with AIP who have symptoms such as obstructive jaundice, abdominal pain, or back pain; OOI; a persistent pancreatic mass on imaging; or severe pancreatic exocrine or endocrine insufficiency.",
+   "grade": "Recommendation: Strong, Evidence: A"
+  },
+  {
+   "text": "Statement 10. Oral prednisolone at 0.6–1.0 mg/kg/day, typically 30–40 mg/day, is recommended as initial treatment. After maintaining the initial dose for 2–4 weeks, the dose should be reduced by 5 mg every 1–2 weeks to reach a maintenance dose of 5–10 mg/day or less within 3–6 months.",
+   "grade": "Recommendation: Strong, Evidence: A"
+  },
+  {
+   "text": "Statement 11. Maintenance steroid therapy may be considered in patients at high risk of relapse, including those with multiple biliary strictures, concomitant IgG4-related involvement of other organs, or a history of multiple relapses.",
+   "grade": "Recommendation: Strong, Evidence: C"
+  },
+  {
+   "text": "Statement 13. Steroid re-administration is recommended for patients who relapse after achieving remission with steroid therapy. In patients with steroid failure or steroid resistance, combination therapy with steroids and an immunomodulator or treatment with rituximab may be considered.",
+   "grade": "Recommendation: Strong, Evidence: C"
+  }
+ ]
+}

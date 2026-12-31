@@ -1,0 +1,135 @@
+{
+ "pmid": "39089768",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11360427/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Clinical assessment of the primary tumour should record size, morphology and relationship to adjacent structures",
+   "grade": "III, A"
+  },
+  {
+   "text": "The use of MRI or US combined with an intracavernosal injection of prostaglandin E1 is useful to assess the primary lesion",
+   "grade": "III, B"
+  },
+  {
+   "text": "FNAC should be used in clinically impalpable inguinal nodes when they are detected as morphologically abnormal on US",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Clinicians should carry out percutaneous FNAC for palpable inguinal nodes and repeat the FNAC or carry out an excisional biopsy in case of negative findings for clinically suspicious nodes",
+   "grade": "III, A"
+  },
+  {
+   "text": "CT is advised in all cases for the assessment of distant metastases [III, A]. MRI or CT fusion PET can be used in patients with high-risk disease [IV, B]."
+  },
+  {
+   "text": "The following are recommended for disease staging classification: WHO 2022, UICC eighth edition or AJCC eighth edition",
+   "grade": "I, A"
+  },
+  {
+   "text": "Pathological assessment should include HPV status, histological grade and tumour type",
+   "grade": "III, A"
+  },
+  {
+   "text": "The WHO system is recommended for disease grading",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Circumcision is recommended as the initial treatment in any biopsy-proven PeIN located on the glans or prepuce",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Following circumcision, any residual PeIN can be treated using topical agents, such as 5-FU or imiquimod. Alternatively, CO2 laser ablation can be used",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Wide local excision of lesions involving the glans or a glans resurfacing procedure is recommended, with reconstruction using SSG or penile shaft skin",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Brachytherapy is an alternative to surgery in pT1 disease and patients should be referred to specialist centres for multidisciplinary consideration of the suitability of surgery or brachytherapy in this context",
+   "grade": "III, A"
+  },
+  {
+   "text": "In T2 tumours of the glans penis, glansectomy with or without distal urethrectomy and SSG reconstruction is recommended",
+   "grade": "III, A"
+  },
+  {
+   "text": "Partial or total penectomy with perineal urethrostomy is recommended where the cancer infiltrates proximally into the corpus cavernosum (T3-T4)",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Clinical surveillance of the inguinal nodes is recommended in patients presenting with cN0 tumours with low-risk features (pTa/pTis and pT1G1)",
+   "grade": "III, A"
+  },
+  {
+   "text": "For patients with cN0 intermediate or high-risk disease (pT1G2, pT1-4G3/G4 or lymphovascular invasion), DSLNB should be carried out before proceeding to a radical inguinal lymphadenectomy in the presence of metastatic nodes",
+   "grade": "III, A"
+  },
+  {
+   "text": "In patients with cN1-2 disease, radical inguinal lymphadenectomy is recommended to remove the superficial and deep inguinal LNs with preservation of the long saphenous vein and the fascia lata where possible",
+   "grade": "III, A"
+  },
+  {
+   "text": "For bulky or ulcerated disease (cN3), neoadjuvant ChT followed by ipsilateral radical inguinal lymphadenectomy, with or without pelvic lymphadenectomy in responders, should be discussed for eligible patients",
+   "grade": "II, B"
+  },
+  {
+   "text": "Unilateral pelvic lymphadenectomy is recommended in patients with two or more ipsilateral inguinal metastases, metastasis with a diameter of ≥30 mm or extranodal extension",
+   "grade": "III, A"
+  },
+  {
+   "text": "Clinicians may recommend salvage inguinal lymphadenectomy with myocutaneous flap reconstruction in recurrent inguinal disease [IV, B]. Salvage ILND should be considered as part of multimodal treatment which should also include neoadjuvant or adjuvant ChT [III, A]."
+  },
+  {
+   "text": "Low-volume residual disease can be treated with 38.4 Gy in 12 fractions but for intact tumours, the most frequently proposed schedule is 42-45 Gy in 12-14 fractions",
+   "grade": "III, C"
+  },
+  {
+   "text": "Patients with cN3 fixed nodes should be considered for neoadjuvant ChT with triplet regimens such as TIP or TPF",
+   "grade": "III, B"
+  },
+  {
+   "text": "Responders should be considered for consolidation surgery (bilateral and deep ILND and ipsilateral PLND if possible)",
+   "grade": "III, C"
+  },
+  {
+   "text": "Patients with disease progression or unresectable LNs may consider additional systemic ChT, local-field RT or participation in a clinical trial",
+   "grade": "III, C"
+  },
+  {
+   "text": "Patients with pN2 and pN3 disease following LND should be considered for adjuvant ChT following surgery",
+   "grade": "III, B"
+  },
+  {
+   "text": "For recurrences without invasion of the corpora cavernosa, salvage penile-sparing options can be considered",
+   "grade": "IV, C"
+  },
+  {
+   "text": "For regional recurrences in the inguinal and pelvic LNs, consider systemic ChT, EBRT, surgery or a combination",
+   "grade": "III, C"
+  },
+  {
+   "text": "For those with no response or disease progression, second-line systemic ChT or RT for local control and/or best supportive care or a clinical trial may be considered",
+   "grade": "IV, C"
+  },
+  {
+   "text": "Palliative RT or RT with concurrent ChT for sites requiring local control should be considered",
+   "grade": "V, C"
+  },
+  {
+   "text": "Biomarker-selected clinical trials should be considered where available",
+   "grade": "V, C"
+  },
+  {
+   "text": "In selected patients whose tumours have a high TMB, MSI-H or dMMR, the use of anti-PD-L1 immunotherapy can be considered",
+   "grade": "V, C"
+  },
+  {
+   "text": "Follow-up should include clinical examination as well as imaging, which may include US of the inguinal LNs if the patient has undergone DSLNB or regular CT surveillance if the patient has undergone radical inguinal lymphadenectomy for pN+ disease",
+   "grade": "IV, A"
+  }
+ ]
+}

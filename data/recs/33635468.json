@@ -1,0 +1,32 @@
+{
+ "pmid": "33635468",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057973/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Transoral resection is preferred over RT in oral cavity because of the decreased long-term morbidity",
+   "grade": "II, B"
+  },
+  {
+   "text": "In oropharyngeal carcinoma, minimally invasive transoral surgery such as robot (TORS) or laser (TLM), in selected patients, should be prioritized over open surgery",
+   "grade": "II, B"
+  },
+  {
+   "text": "In both locations, cervical lymph nodes should be treated with prophylactic radiation or elective neck dissection (bilaterally in tumors that arise in or near the midline and guided by location and depth in oral carcinoma)",
+   "grade": "II, B"
+  },
+  {
+   "text": "Recent data recommend treatment based on sentinel node biopsy for oral cavity and oropharynx tumors (T1–2 N0), since it obtains the same neck-relapse-free survival at 2 years than the neck dissection, with less morbidity during first year post-surgery",
+   "grade": "I, A"
+  },
+  {
+   "text": "When cervical dissection is indicated, we would recommend elective neck dissection over therapeutic neck dissection due to similar efficacy with less morbidity associated",
+   "grade": "I,A"
+  },
+  {
+   "text": "Elective treatment of the neck in hypopahrynx and supraglottic cancer is recommended (II, B), but not in glottic neoplasm (III, C)."
+  }
+ ]
+}

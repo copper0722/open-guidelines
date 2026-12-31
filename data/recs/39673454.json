@@ -1,0 +1,140 @@
+{
+ "pmid": "39673454",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12209846/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "2-Recommendation: Single pathogenic variants in COL4A3/COL4A4 are relatively frequent in the general population and therefore their presence should not be regarded as the only cause of the kidney disease and other/additional diagnoses (e.g. IgA nephropathy) should be considered.",
+   "grade": "Grade B, strong"
+  },
+  {
+   "text": "When genetic testing is done to investigate proteinuric kidney disease, cystic kidney disease, unexplained KF, or hearing loss, COL4A3/4/5 gene testing should be included (Box 2).",
+   "grade": "Grade B, strong"
+  },
+  {
+   "text": "4.2-Recommendation: The experts support the need for genetic testing in minors presenting signs of renal and/or extra-renal impairment belonging to Alport spectrum but refrain from proposing genetic testing in an asymptomatic child (including absence of haematuria), without the family having received genetic counselling.",
+   "grade": "Grade B, strong"
+  },
+  {
+   "text": "5.1-Suggestion: Where the molecular diagnosis of AS is established in an index case, genetic testing for that variant could be offered to all adult relatives at risk of inheriting the disease.",
+   "grade": "Grade D, expert opinon"
+  },
+  {
+   "text": "6-Recommendation: Where genetic testing is done to investigate proteinuric kidney disease, unexplained KF or possibly cystic kidney disease, COL4A3/4/5 gene testing should be included.",
+   "grade": "Grade B, strong"
+  },
+  {
+   "text": "7-Suggestion: Where genomic testing was performed for an indication other than to investigate kidney disease, a secondary finding of pathogenic variants in the COL4A5 gene and cases with two or more pathogenic variants in COL4A3/COL4A4 should be reported.",
+   "grade": "Grade C, moderate"
+  },
+  {
+   "text": "The interval of screening should be individualized based on age, familial history, and comorbidities.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "In individuals with CKD G2–G5, the interval for eGFR and UACR/UPCR monitoring should be adjusted to CKD stage and treatments.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "12.3-Suggestion: In at-risk children and in children diagnosed with heterozygous P/LP COL4A3/COL4A4 variants (for instance diagnosed in the setting of persistent haematuria), we suggest monitoring urinalysis every 1–4 years from 4–6 years old.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "We recommend hearing screening until the age of 50 and testing based on symptoms afterwards.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "13.2-Suggestion: We do not recommend regular hearing evaluation in individuals with a heterozygous P/LP COL4A3/COL4A4 variant and only suggest testing in patients with subjective hearing loss.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "13.3-Suggestion: In female patients with XLAS we suggest hearing evaluation at diagnosis or when reaching adulthood and then every 5 years in the absence of hearing loss symptoms.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "13.4-Suggestion: We suggest pure tone audiometry as a standard hearing test.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "We recommend pure tone audiometry in all patients."
+  },
+  {
+   "text": "16.1-Suggestion: A kidney biopsy is not needed in individuals with a genetic diagnosis of XLAS or ARAS.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "16.2-Suggestion: A kidney biopsy can sometimes be useful in individuals with heterozygous P/LP COL4A3/COL4A4 variants because other aetiologies of glomerular diseases may coexist.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "16.3-Suggestion: In individuals with heterozygous P/LP COL4A3/COL4A4 variants and no microalbuminuria, over 40 years of age, who have been informed about the risk of subsequent development of CKD and want to donate a kidney, a kidney biopsy with electron microscopy should be discussed to evaluate the risk of developing severe CKD post-donation.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "17.1-Recommendation: Early initiation of RAS blockade treatment is recommended in AS, with the most extensive evidence for ramipril due to the most abundant preclinical and clinical studies on safety and efficacy.",
+   "grade": "Grade B, strong"
+  },
+  {
+   "text": "17.2-Recommendation: RAS blockers should be initiated and titrated to maximum dose when microalbuminuria is detected irrespective of the genetic subgroup.",
+   "grade": "Grade B, strong"
+  },
+  {
+   "text": "17.3-Suggestion: In males with XLAS and in both sexes with ARAS, after 2 years of age, we suggest initiating RAS blockers as soon as microscopic haematuria is detected.",
+   "grade": "Grade C, moderate"
+  },
+  {
+   "text": "17.4-Suggestion: In heterozygous individuals with autosomal AS or females with heterozygous XLAS, we suggest not to start RAS blockers if they only show isolated microscopic haematuria.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "18.1-Statement: Existing evidence supports the use of SGLT2-inhibitors (SGLT2i) in adults with proteinuria and CKD and this benefit is likely to apply to individuals with AS.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "18.2-Suggestion: In adults with AS and CKD G2A3 or higher (G3A1–3 and G4A1–3) with albuminuria, despite RAS blockers, the addition of a SGLT2i should be considered.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "18.3-Statement: SGLT2i have not been trialled in children with CKD (no data available) and therefore a recommendation cannot be made on their use in children.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "18.4-Suggestion: We suggest not to use SGLT2i as monotherapy without underlying RAS blockade.",
+   "grade": "Grade C, moderate"
+  },
+  {
+   "text": "19.1-Suggestion: A kidney biopsy is suggested in an individual with a P/LP COL4A3/4/5 variant if the onset of nephrotic syndrome is abrupt or the degree of proteinuria does not match the expected clinical presentation of the disease.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "19.2-Suggestion: In the presence of an unexpected nephrotic syndrome and a non-specific kidney biopsy, we suggest expanding genetic testing by using a genetic panel test that includes all genes associated with inherited kidney disease or exome sequencing.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "20.1-Recommendation: We recommend determining the exact genotype in all possible donors.",
+   "grade": "Grade B, strong"
+  },
+  {
+   "text": "20.2-Suggestion: All relatives with heterozygous AS variants (males or females with heterozygous P/LP variants in COL4A3/COL4A4 or females with a variant in COL4A5) should only be considered as the last possible resource for living kidney donation.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "20.3-Suggestion: Living kidney donation is not advisable in individuals heterozygous for a single P/LP variant in COL4A3, COL4A4, or COL4A5 aged under 40 years, or at any age if there is clinical or histological evidence of kidney damage (e.g. albuminuria, reduced eGFR or interstitial fibrosis/tubular atrophy greater than what would be normal for their age).",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "A decision to proceed with donation should only be made after careful consideration of the risks and benefits for that individual/family.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "20.5-Suggestion: Lifelong monitoring (with prompt nephroprotective RAS blockade therapy if microalbuminuria or hypertension develop) could be offered to individuals heterozygous for a single P/LP variant in COL4A3 or COL4A4 or COL4A5 who have donated a kidney, as for all living kidney donors.",
+   "grade": "Grade D, expert opinion"
+  },
+  {
+   "text": "21-Statement: While the risk of anti-GBM disease following a kidney transplant for AS without immunosuppressive therapy may be significant, current immunosuppressive treatments reduce this risk to less than 3%.",
+   "grade": "Grade D, expert opinion"
+  }
+ ]
+}

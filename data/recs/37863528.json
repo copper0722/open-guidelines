@@ -1,0 +1,41 @@
+{
+ "pmid": "37863528",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10619142/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "LM should be considered, particularly in patients with breast or lung cancer or melanoma who present with neurological symptoms or signs",
+   "grade": "EANO: III, C; ESMO: IV, B"
+  },
+  {
+   "text": "The clinical work-up in cases of suspected LM should include a detailed neurological evaluation, cerebrospinal MRI and CSF studies using optimised analysis conditions",
+   "grade": "EANO: III, B; ESMO: IV, B"
+  },
+  {
+   "text": "Typical clinical signs of LM, such as headache, nausea and vomiting, mental changes, gait difficulties, cranial nerve palsies with diplopia, visual disturbances, hearing loss, sensorimotor deficits of extremities and cauda equina syndrome, radicular, neck and back pain, especially in a patient with cancer, should alert clinicians to consider LM",
+   "grade": "EANO: III, B; ESMO: IV, B"
+  },
+  {
+   "text": "Brain MRI should include axial T1-weighted, axial FLAIR, axial diffusion-weighted, axial T2-weighted, post-gadolinium 3D T1-weighted and post-gadolinium 3D FLAIR sequences. Spinal MRI should include post-gadolinium sagittal T1-weighted sequences. Spine sagittal T1-weighted sequences without contrast and sagittal fat-suppression T2-weighted sequences, combined with axial T1-weighted images with contrast of regions of interest, may also be considered",
+   "grade": "EANO: III, B; ESMO: III, B"
+  },
+  {
+   "text": "The use of standardised diagnostic criteria to define cohorts of patients with LM is highly recommended",
+   "grade": "EANO: III, C; ESMO: IV, A"
+  },
+  {
+   "text": "Only patients with confirmed or probable LM after a complete clinical, cerebrospinal MRI and CSF analysis should be enrolled into LM-specific clinical trials",
+   "grade": "EANO: IV, NA; ESMO: IV, B"
+  },
+  {
+   "text": "Trials enrolling patients with LM should be dedicated to patients with LM, ideally newly diagnosed LM, or have a pre-planned arm or subgroup analysis for patients with LM with adequate assessment tools and statistical power",
+   "grade": "EANO: IV, NA; ESMO: IV, C"
+  },
+  {
+   "text": "Intra-CSF pharmacotherapy should be considered for patients with type IA/C LM",
+   "grade": "EANO: III, B; ESMO: III, B"
+  }
+ ]
+}

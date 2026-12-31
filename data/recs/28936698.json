@@ -1,0 +1,232 @@
+{
+ "pmid": "28936698",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5717127/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "CPAP may be considered if there are no contra-indications (strong agreement) as initial support in mixed disease (strong agreement) and mild-to-moderate cardiorespiratory failure",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "There is insufficient data to recommend on the optimal interface for CPAP",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "NIV can be considered before resorting to intubation in obstructive airway (strong agreement), restrictive disease (93% agreement), mild-to-moderate PARDS (strong agreement) or cardiorespiratory failure",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "NIV should not delay endotracheal intubation, but no specific limits can be provided in any disease condition",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "There are no data to recommend on any method or timing of NIV",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We cannot make recommendations on any mode of mechanical ventilation for children with normal lungs (strong agreement), obstructive airway (strong agreement), restrictive (strong agreement), mixed disease (strong agreement), chronically ventilated children (strong agreement), cardiac children (strong agreement) or children with lung hypoplasia",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "If used, the sensitivity of the flow cycling and rise time should be set to obtain an appropriate inspiratory time",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "There are no outcome data to recommend on closed-loop ventilation",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "Particular caution is advised in children with passive pulmonary blood flow or right ventricular dysfunction",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "There are insufficient data to recommend on high-frequency jet or high-frequency percussive ventilation (strong agreement) or airway pressure release ventilation",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "HFJV should not be used in obstructive airway disease because of the risk of dynamic hyperinflation",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend considering extra-corporeal devices (ECMO or other devices) where available in reversible diseases if conventional and/or HFOV fails."
+  },
+  {
+   "text": "If no ECMO is available, early consultation of an ECMO centre is recommended because transporting patients who need ECMO can be hazardous",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend targeted patient ventilator synchrony in any triggered (non-invasive) positive pressure ventilation",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend setting the inspiratory time and respiratory rate related to respiratory system mechanics and disease trajectory."
+  },
+  {
+   "text": "In restrictive lung disease, we recommend a higher respiratory rate to compensate for low tidal volume and maintain minute ventilation",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend that all children on respiratory support preferably should breathe spontaneously, with the exception of the most severely ill child with obstructive airway (strong agreement), restrictive (strong agreement) or mixed disease (strong agreement) requiring very high ventilator settings and intermittent neuromuscular blockade",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "In these children, controlled mechanical ventilation (pressure or volume) should be preferred, mandating the need for continuous sedation and/or muscle relaxants",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "Caution is advised when using sedation and relaxation in the presence of cardiac dysfunction",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "In the absence of transpulmonary pressure measurements, we recommend limiting the plateau pressure (Plat) ≤28 cmH2O (87% agreement) or ≤29–32 cmH2O if the chest wall elastance is increased in restrictive lung disease (93% agreement), mixed disease (strong agreement) and children with congenital/chronic disorders",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend limiting Pplat ≤30 cmH2O in obstructive airway disease",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend delta pressure (i.e. the difference between end inspiratory and end expiratory pressure) <10 cmH2O if there is no lung pathology",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "There are no data to recommend any acceptable delta pressure in restrictive (strong agreement), obstructive airway (strong agreement) or mixed disease",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend targeting physiologic Vt (strong agreement) and to avoid Vt > 10 mL/kg ideal bodyweight",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "In children with lung hypoplasia syndromes, optimal Vt may be smaller than physiologic because of the lower lung volumes",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend PEEP to prevent alveolar collapse."
+  },
+  {
+   "text": "Physiological data in children without lung injury suggests 3–5 cmH2O",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend using high PEEP to stabilise airways in ventilated children with trachea- and/or bronchomalacia."
+  },
+  {
+   "text": "Careful titration of PEEP is mandated to avoid cardiovascular compromise",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "There are insufficient data to recommend any lung recruitment manoeuvre in children with (strong agreement) or without (strong agreement) lung injury or in cardiac children",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We cannot recommend a specific lower or upper limit for SpO2 for any ventilated non-cardiac child with obstructive airway, restrictive or mixed disease",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "SpO2 >95% at room air should be expected in children without lung injury and extra-pulmonary manifestations",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend adhering to the PALICC guidelines for PARDS (i.e. SpO2 92–97% when PEEP <10 cmH2O and 88–92% when PEEP ≥10)",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "In children with cardiorespiratory failure, oxygen therapy should be titrated, balancing pulmonary disease against the underlying cardiac disorder, as well as in some conditions (e.g., single ventricle physiology) balancing pulmonary versus systemic blood flow",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "Increasing FiO2 up to 1.0 in life-threatening acute pulmonary hypertension crisis may be required",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend achieving normal CO2 levels in children with normal lungs",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend permissive hypercapnia targeting a pH > 7.20",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "In children at risk for pulmonary hypertension, we recommend to maintain normal pH",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend using pH as non-pharmacologic tool to modify pulmonary vascular resistance for specific disease conditions",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "There are insufficient data to recommend on the timing of initiation (strong agreement) and approach to weaning (strong agreement) and the routine use of any extubation readiness testing that is superior to clinical judgement",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "However, early application of NIV combined with cough-assist techniques should be considered in neuromuscular diseases to prevent extubation failure",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend airway humidification in ventilated children, but there are insufficient data to recommend any type of humidification",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "There are insufficient data to recommend on the approach to endotracheal suctioning (strong agreement), but the likelihood of derecruitment during suctioning needs to be minimised",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "The routine instillation of isotonic saline prior to endotracheal suctioning is not recommended",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "There are insufficient data to recommend chest physiotherapy as a standard of care",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "Use of cough-assist techniques should be considered for patients with neuromuscular disease on NIV to prevent failure",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend that all children should be maintained with the head of the bed elevated to 30–45°, unless specific disease conditions dictate otherwise",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "Meticulous attention to cuff pressure monitoring is indicated",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "Dead space apparatus should be reduced as much as possible by using appropriate patient circuits and reduction of swivels",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We recommend avoiding routine use of hand-ventilation."
+  },
+  {
+   "text": "If needed, pressure measurements and pressure pop-off valves should be used",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "Recommendations for children with acute restrictive, obstructive or mixed disease should also be applied to children with lung hypoplasia syndromes who suffer from acute deterioration",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "In severe or progressive underlying disease, we recommend considering whether or not invasive ventilation is beneficial for the particular child",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "For chronic neuromuscular children and other children on chronic ventilation with acute deterioration, the same recommendations as for children with normal lungs, acute restrictive, acute obstructive or mixed disease are applicable",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "Preservation of spontaneous breathing should be aimed for in these children",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "In cardiac children with or without lung disease, the principles for any specific pathology will apply, but titration of ventilator settings should be carried out even more carefully",
+   "grade": "strong agreement"
+  },
+  {
+   "text": "We cannot recommend on a specific level of PEEP in cardiac children with or without lung disease, irrespective of whether or not there is increased pulmonary blood flow, but sufficient PEEP should be used to maintain end-expiratory lung volume",
+   "grade": "strong agreement"
+  }
+ ]
+}

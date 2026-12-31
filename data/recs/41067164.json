@@ -1,0 +1,63 @@
+{
+ "pmid": "41067164",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546840/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Somatic KRAS testing in unresectable PDAC patients and germline BRCA testing in PDAC patients are generally recommended [IV, B]. Somatic BRCA testing in unresectable PDAC can be considered [IV, C; consensus = 100%]."
+  },
+  {
+   "text": "Standard lymphadenectomy is recommended and should involve the removal and pathological examination of ≥16 lymph nodes to allow adequate pathological staging of the disease",
+   "grade": "IV, A; consensus = 100%"
+  },
+  {
+   "text": "Patients undergoing surgery should receive perioperative thromboprophylaxis with either unfractionated heparin or low-molecular-weight heparin, unless contraindicated",
+   "grade": "I, A; consensus = 100%"
+  },
+  {
+   "text": "In resectable disease, if the bilirubin level is >250 μmol/l, endoscopic drainage is recommended in patients with cholangitis or those in whom surgery will be delayed for longer than 2 weeks",
+   "grade": "I, B; consensus = 100%"
+  },
+  {
+   "text": "Neoadjuvant therapy is generally not recommended for resectable pancreatic cancer due to limited published phase III evidence, except in the context of clinical trials",
+   "grade": "II, D; consensus = 100%"
+  },
+  {
+   "text": "Adjuvant mFOLFIRINOX or S-1 are recommended for patients with resected pancreatic cancer and ECOG PS 0-1",
+   "grade": "I, A; ESMO-MCBS v1.1 score for mFOLFIRINOX: A; ESMO-MCBS v1.1 score for S-1: A; consensus = 100%"
+  },
+  {
+   "text": "Adjuvant gemcitabine or 5-FU–LV can be considered for patients with resected pancreatic cancer who are not candidates for S-1 or combination ChT",
+   "grade": "IV, B; consensus = 100%"
+  },
+  {
+   "text": "A period of induction ChT (FOLFIRINOX/mFOLFIRINOX or GN) and subsequent surgery, is recommended [II, B]. CRT with S-1 can be considered as an option [II, C; consensus = 100%]."
+  },
+  {
+   "text": "A conversion surgery strategy utilising the standard of care of (up to) 6 months of combination ChT (FOLFIRINOX/mFOLFIRINOX or GN) can be chosen",
+   "grade": "IV, B; consensus = 100%"
+  },
+  {
+   "text": "For patients with ECOG PS 2, KPS <70 and/or bilirubin level >1.5 times the ULN, gemcitabine or S-1 monotherapy can be considered",
+   "grade": "IV, B; consensus = 100%"
+  },
+  {
+   "text": "Oxaliplatin-based second-line treatment (mFOLFOX6 or OFF) remains controversial but may be considered as an alternative in patients with ECOG PS 0-2 if not given previously",
+   "grade": "II, C; consensus = 100%"
+  },
+  {
+   "text": "In patients with an NTRK fusion, larotrectinib, entrectinib, or repotrectinib are recommended",
+   "grade": "III, A; ESMO-MCBS v1.1 score for larotrectinib and entrectinb: 3; ESCAT score: I-C; consensus = 100%"
+  },
+  {
+   "text": "For patients with resected pancreatic cancer, regular follow-up is suggested",
+   "grade": "III, B; consensus = 100%"
+  },
+  {
+   "text": "Primary thromboprophylaxis can be considered in advanced pancreatic cancer patients receiving ChT in the absence of contraindications",
+   "grade": "I, C; consensus = 100%"
+  }
+ ]
+}

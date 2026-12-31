@@ -1,0 +1,259 @@
+{
+ "pmid": "29574408",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5890653/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Serum cancer antigen (CA) 19.9 may be considered in IPMN where there is concern for malignant transformation",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "In cases in which the diagnosis is unclear, and a change in diagnosis will alter management, analysis of these mutations using highly sensitive techniques, such as next-generation sequencing (NGS), may be considered",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Currently, there is insufficient evidence to support the use of RNA or non-carcinoembryonic antigen (CEA) protein markers in pancreatic cysts",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "Multimodality imaging should be considered in cases where the identification of calcification is important, for tumour staging, or for diagnosing postoperative recurrent disease",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "No definite MRI or CT protocol can be recommended for the diagnosis or surveillance of patients with PCN because of the wide spread of published data and the lack of dedicated comparative studies",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "EUS is recommended as an adjunct to other imaging modalities",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "EUS is recommended if the PCN has either clinical or radiological features of concern identified during the initial investigation or follow-up",
+   "grade": "GRADE 2C strong agreement"
+  },
+  {
+   "text": "The presence of hyperenhancement of a mural nodule, solid mass, or septations on CH-EUS raises concern for malignant transformation, and EUS-fine needle aspiration (FNA) of the lesion should be considered",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "EUS-FNA should only be performed when the results are expected to change clinical management",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "EUS-FNA should not be performed if the diagnosis is already established by cross-sectional imaging, or where there is a clear indication for surgery",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Relative contraindications for EUS-FNA in PCN is a distance of >10 mm between the cyst and the transducer, the presence of a high-risk of bleeding due to bleeding disorder, or the use of dual antiplatelet drugs",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Evaluation of cyst fluid CEA, combined with cytology, or KRAS/GNAS mutation analyses (although the latter is not yet standard management), may be considered for differentiating an IPMN or MCN from other PCN",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "To differentiate benign PCN from those harbouring high-grade dysplasia or cancer, EUS-FNA may be considered, and any solid component or thickened cyst wall targeted for cytology",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "EUS-FNA is recommended to achieve a better performance for diagnosing PCN",
+   "grade": "GRADE 1C, strong agreement"
+  },
+  {
+   "text": "No specific measures are suggested to minimise the risk of complications in EUS-FNA",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "ERCP should not be used as a diagnostic modality for differentiating PCN",
+   "grade": "GRADE 1C, strong agreement"
+  },
+  {
+   "text": "Pancreatoscopy may be used in selected cases to provide information on the location and extent of main duct (MD)-IPMN and can be useful in differentiating chronic pancreatitis from MD-IPMN",
+   "grade": "GRADE 2C, weak agreement"
+  },
+  {
+   "text": "nCLE should not be used for the differential diagnosis of PCN",
+   "grade": "GRADE 1C, weak agreement"
+  },
+  {
+   "text": "Jaundice, the presence of an enhancing mural nodule (≥5 mm) or a solid component, positive cytology, or a MPD measuring ≥10 mm are highly predictive of malignancy and should be evaluated in all patients fit for surgery",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "Changes in clinical symptoms should trigger investigations",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "For patients with relative indication for surgery (see statement 4.12), the ‘elderly’, and those affected by severe comorbidity, a 6-month follow-up is recommended.",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "The risk of IPMN progression increases over the time, therefore patients affected by IPMN without indication for surgery should be followed up until they are no longer fit for surgery",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "Patients with IPMN are at risk of developing pancreatic cancer and attention should be paid to its concomitant development even when an IPMN has been successfully resected",
+   "grade": "GRADE 1C, strong agreement"
+  },
+  {
+   "text": "Patients with MD-IPMN who are fit for surgery should undergo resection",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "MT-IPMN carries a risk of malignant transformation that is comparable to MD-IPMN, and resection is therefore advised in patients who are fit for surgery",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Pancreatoduodenectomy with frozen section analysis of the resection margins is recommended for patients with MPD dilatation comprising the entire length of the pancreas",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "In cases in which there is a mural nodule within the MPD further along the duct, or in patients with an increased risk for malignancy (ie, patients with familial pancreatic cancer), a total pancreatectomy can be considered",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "The presence of jaundice, cytology positive for high-grade dysplasia or cancer, the presence of a contrast-enhancing mural nodule (≥5 mm) or solid mass should be considered as absolute indications for surgery",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "Growth rate ≥5 mm/year, increased serum CA 19.9 level (>37 U/mL in the absence of jaundice), MPD diameter between 5 and 9.9 mm, cyst diameter ≥40 mm, symptoms (new-onset of diabetes mellitus or acute pancreatitis), and contrast- enhancing mural nodules <5 mm can be considered relative indications for surgical resection",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Frozen section analysis of the pancreatic resection margin should be performed for all partial pancreatectomies and PSP in patients with IPMN",
+   "grade": "GRADE 1C, strong agreement"
+  },
+  {
+   "text": "No extension of the resection margin is indicated for low-grade dysplasia",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "The surgical strategy should be individualised for each patient, based on the type of surgical resection, the patients’ age, comorbidities, and the patient’s preference",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Follow-up imaging using MRI or EUS is recommended",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "The diagnostic investigation for an IPMN-associated invasive cancer should follow the same algorithm used for pancreatic cancer",
+   "grade": "GRADE 1C, strong agreement"
+  },
+  {
+   "text": "We recommend that the management of asymptomatic patients with an IPMN and a positive family history of pancreatic cancer is the same as that of patients with a sporadic IPMN",
+   "grade": "GRADE 2C, weak agreement"
+  },
+  {
+   "text": "We recommend that surveillance of patients who have undergone an organ transplant and have an IPMN should be the same as for non-transplanted patients",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "Resection is also recommended for MCN which are symptomatic or have risk factors (ie, mural nodule) irrespective of their size",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "We therefore recommend similar surveillance for MCN and IPMN measuring <3 cm."
+  },
+  {
+   "text": "Patients with an MCN measuring <40 mm and with no concerning features or symptoms should have lifelong surveillance as long as they are fit for surgery",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "To avoid incomplete treatment of invasive carcinoma, a standard oncologic resection (distal pancreatectomy in 90–95% of MCN) with lymph node dissection and splenectomy is indicated for any MCN with imaging features indicating high-grade dysplasia or cancer",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "MCN without suspect features with a low risk of malignancy can be treated with a non-oncological resection (distal pancreatectomy with splenic preservation with or without preservation of splenic vessels, or PSP)",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "A PSP may be considered in selected patients to decrease the long-term risk of diabetes, provided the anatomical location is favourable",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "After 1 year, symptom-based follow-up is recommended",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "In these cases, a patient should undergo the same follow-up as for a BD-IPMN (see section 4.15, and figure 1 for details)",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "When the diagnosis of SCN is clear, surgery is recommended only in patients with symptoms related to the compression of adjacent organs (ie, bile duct, stomach, duodenum, portal vein)",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Cysts measuring ≥15 mm should be followed up every 6 months during the first year and annually thereafter",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Patients with undefined cysts should undergo lifelong follow-up, unless the patient is unwilling, or unfit to undergo pancreatic surgery",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Radical resection should be performed for all SPN",
+   "grade": "GRADE 1B, strong agreement"
+  },
+  {
+   "text": "In cases of locally advanced, metastatic or recurrent SPNs, an aggressive surgical approach, with complete resection is indicated",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "A preoperative diagnosis is often suspected based on particular features of cross-sectional imaging, and can be confirmed by EUS-guided cytology",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "For asymptomatic cystic PNEN ≤2 cm, in the absence of signs of malignant behaviour, surveillance is recommended",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Surgery may be necessary if the diagnosis remains unclear",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Adjuvant systemic chemotherapy is recommended for IPMN with an associated invasive carcinoma with or without positive lymph node status, as they have more aggressive biological behaviour",
+   "grade": "GRADE 1C, strong agreement"
+  },
+  {
+   "text": "No recommendation can be made for neoadjuvant treatment of locally advanced IPMN- or MCN-associated invasive carcinoma, as there are insufficient data",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Neoadjuvant therapy for SPN is not routinely recommended, as there are no studies proving its efficacy",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Systemic palliative chemotherapy for non-resectable or recurrent malignant cystic tumours may be considered as for pancreatic adenocarcinoma, although there is no evidence available to support or refute this approach",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Surgical resection of metastasis, or local recurrence cannot be recommended because there are no studies evaluating this",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "The spatial relationship and distance of the cancer from the cystic lesion should be recorded.",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "Sampling of the resection margins should be conducted as recommended for pancreatic specimens resected for pancreatic ductal adenocarcinoma",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "In cases of multifocal BD-IPMNs, the largest diameter of each lesion should be reported",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "For grading of dysplasia in an IPMN, the use of a two-tiered classification system (low-grade vs high-grade dysplasia) is recommended (GRADE 2C, strong agreement)."
+  },
+  {
+   "text": "If transition from an IPMN to invasive carcinoma is not demonstrable, complete sampling of the intervening tissues should be conducted to substantiate whether the IPMN and invasive carcinoma are truly separate.",
+   "grade": "GRADE 2C, strong agreement"
+  },
+  {
+   "text": "The terms malignant MCN, invasive MCN, or mucinous cystadenocarcinoma should be abandoned and replaced by ‘MCN with associated invasive carcinoma’, according to the WHO and UICC recommendations",
+   "grade": "GRADE 2C, strong agreement"
+  }
+ ]
+}

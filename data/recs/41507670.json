@@ -1,0 +1,57 @@
+{
+ "pmid": "41507670",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13053593/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest that age alone not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; low-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest the extent of comorbidities (as measured by the CCI) alone not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; moderate-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest an acute symptomatic or a potentially fatal etiology alone not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; very-low-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest a history of previous seizures/epilepsy alone not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; very-low-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest seizure type/semiology alone not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; very-low-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest the level of consciousness before treatment alone not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; very-low-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest SE duration alone not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; very-low-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest development of RSE alone not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; very-low-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest development of SRSE/need for treatment with anesthetics alone not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; very-low-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest the STESS not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; low-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest the mSTESS not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; low-quality evidence"
+  },
+  {
+   "text": "When counseling surrogates of patients with SE, we suggest the EMSE not be considered a reliable predictor of in-hospital mortality",
+   "grade": "weak recommendation; moderate-quality evidence"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "pmid": "41563477",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12823726/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend stringent testing of symptomatic patients for influenza viruses, RSV, hPIV and SARS-CoV-2 (AIIt)."
+  },
+  {
+   "text": "We therefore recommend with moderate strength repetitive testing of immunosuppressed patients with known CARV infection to detect viral shedding (BIIu), to guide ongoing infection control measures in hospitalized patients."
+  },
+  {
+   "text": "We therefore strongly recommend the use of face masks to prevent transmission of CARV in patients with cancer (AIIt)."
+  },
+  {
+   "text": "We therefore recommend treatment with oseltamivir and zanamivir with moderate strength in patients with cancer and influenza virus infection to shorten duration of infection and to prevent LRTD (BIIt, Table 4)."
+  },
+  {
+   "text": "We therefore recommend to administer post-exposure prophylaxis promptly after exposure (ideally within 72 h) in immunocompromised patients with cancer (BIIt)."
+  },
+  {
+   "text": "We therefore recommend to initiate antiviral therapy in immunocompromised patients with symptomatic RSV infection as soon as possible, ideally at the stage of upper respiratory tract infection to prevent progression to LRTD and reduce mortality."
+  },
+  {
+   "text": "We recommend antiviral treatment with ribavirin in immunocompromised patients with cancer and symptomatic RSV infection with moderate strength (BIIu, Table 4)."
+  },
+  {
+   "text": "We recommend palivizumab with marginal strength in severely immunocompromised adult patients with cancer with RSV disease (CIItu)."
+  },
+  {
+   "text": "We strongly recommend early antiviral therapy with nirmatrelvir/ritonavir as soon as symptoms develop, ideally within 72 h of symptom onset, to prevent disease progression, hospitalization and/or death in non-hospitalized cancer patients (AIIt, Table 5)."
+  },
+  {
+   "text": "We therefore recommend treatment with remdesivir for 5–10 days in hospitalized patients with cancer and moderate COVID-19 with moderate strength (BIIt)."
+  }
+ ]
+}

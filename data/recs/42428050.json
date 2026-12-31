@@ -1,0 +1,55 @@
+{
+ "pmid": "42428050",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13346748/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "It is recommended that imaging evaluations (CT and/or MRI) are conducted at least every 6–12 weeks, with adjustments based on patient condition."
+  },
+  {
+   "text": "It is recommended to perform tumor marker evaluations (CEA ± CA 19-9) at least every 12 weeks, with frequency adjusted based on patient condition."
+  },
+  {
+   "text": "It is recommended to consider local therapies during systemic treatment for patients with oligometastatic or stable disease to improve disease control."
+  },
+  {
+   "text": "It is recommended to prioritize agents not previously used in earlier lines of therapy, in alignment with established international guidelines (NCCN/ESMO), health insurance coverage, biomarker-directed strategies, and available clinical trials."
+  },
+  {
+   "text": "It is recommended that for patients receiving FTD/TPI-based therapy, the 5–9 dosing schedule (5-day on/9-day off, every 2 week) is considered alongside the standard 2-week-on/2-week-off regimen every 4 week to improve treatment tolerance and reduce adverse effects."
+  },
+  {
+   "text": "It is recommended that for patients receiving regorafenib-based therapy, a modified dose-escalation strategy—starting with a lower initial dose and gradually increasing it based on patient tolerance to the full-dose 160 mg daily—is considered to improve adherence and maintain treatment efficacy without compromising safety."
+  },
+  {
+   "text": "It is recommended that fruquintinib be considered as a treatment option for patients who have progressed after at least two prior lines of therapy, in accordance with its current regulatory approval in Taiwan."
+  },
+  {
+   "text": "It is recommended that for mCRC patients undergoing third-line treatment, comprehensive genetic testing be conducted if not previously performed. This should include assessment of KRAS/NRAS and BRAF mutations, HER2 amplification, and MSI/MMR status, using either individual assays or NGS panels where feasible."
+  },
+  {
+   "text": "It is recommended that patients with mCRC who remain medically fit should be offered subsequent lines of therapy beyond the third-line setting."
+  },
+  {
+   "text": "It is recommended that patients with mCRC receiving third-line and beyond treatments be considered for rechallenge with previously effective therapies or the introduction of new combination regimens."
+  },
+  {
+   "text": "It is recommended that imaging evaluations (computed tomography (CT) and/or magnetic resonance imaging (MRI)) are conducted at least every 6–12 weeks, with adjustments based on patient condition",
+   "grade": "IV, A"
+  },
+  {
+   "text": "It is recommended to perform tumor marker evaluations (carcinoembryonic antigen (CEA) ± carbohydrate antigen 19-9 (CA 19-9)) at least every 12 weeks, with frequency adjusted based on patient condition",
+   "grade": "I, A"
+  },
+  {
+   "text": "It is recommended that for patients receiving FTD/TPI-based therapy, the 5–9 dosing schedule (5-day-on/9-day-off, every 2 weeks) is considered alongside the standard 2-week-on/2-week-off regimen every 4 weeks to improve treatment tolerance and reduce adverse effects",
+   "grade": "II, A"
+  },
+  {
+   "text": "This should include assessment of KRAS/NRAS and BRAF mutations, HER2 amplification, and MSI/MMR status, using either individual assays or next-generation sequencing (NGS) panels where feasible",
+   "grade": "I, A"
+  }
+ ]
+}

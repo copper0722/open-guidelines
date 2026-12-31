@@ -1,0 +1,57 @@
+{
+ "pmid": "40419299",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12150426/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Blood pressure assessment with a validated automated device and using a standardized method is recommended",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "Out-of-office BP assessment is recommended to confirm the diagnosis of hypertension or to detect white-coat hypertension and masked hypertension",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "The definition of hypertension in adults is recommended as BP ≥ 130/80 mm Hg when measured with a validated device under optimal conditions",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "Healthy lifestyle changes are recommended for all adults with hypertension",
+   "grade": "strong recommendation, high-certainty evidence"
+  },
+  {
+   "text": "The WHO advises restriction of dietary sodium intake to less than 2 g per day."
+  },
+  {
+   "text": "The WHO advises at least 150–300 minutes of moderate aerobic activity per week.,"
+  },
+  {
+   "text": "Pharmacotherapy initiation for hypertension is recommended for adults with BP ≥ 140/90 mm Hg and for adults with systolic BP 130–139 mm Hg at high cardiovascular disease risk",
+   "grade": "strong recommendation, high-certainty evidence"
+  },
+  {
+   "text": "Treatment, including healthy lifestyle changes with or without pharmacotherapy, is recommended for adults with hypertension to achieve a target systolic BP < 130 mm Hg, provided the treatment is well tolerated",
+   "grade": "strong recommendation, high-certainty evidence"
+  },
+  {
+   "text": "For adults with hypertension requiring pharmacotherapy, low-dose combination therapy (ideally as a single-pill combination) is recommended as initial treatment, which includes drugs from 2 of the following 3 complementary classes of medications: angiotensin-converting enzyme inhibitors or angiotensin II receptor blockers, thiazide or thiazide-like diuretics, and long-acting dihydropyridine calcium channel blockers",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "We recommend upfront combination therapy (ideally as a single-pill combination) with an ACEI or ARB plus either a thiazide or thiazide-like diuretic or a dihydropyridine CCB for adults with hypertension requiring pharmacologic treatment."
+  },
+  {
+   "text": "If BP remains above target despite 2-drug combination therapy, 3-drug combination therapy consisting of an angiotensin-converting enzyme inhibitor or angiotensin II receptor blocker, a thiazide or thiazide-like diuretic, and a long-acting dihydropyridine calcium channel blocker is recommended",
+   "grade": "strong recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "If BP remains above target despite 3-drug combination therapy consisting of an angiotensin-converting enzyme inhibitor or angiotensin II receptor blocker, a thiazide or thiazide-like diuretic, and a long-acting dihydropyridine calcium channel blocker at their maximally tolerated doses, the addition of spironolactone is suggested",
+   "grade": "conditional recommendation, moderate-certainty evidence"
+  },
+  {
+   "text": "We advise monitoring serum potassium 2–4 weeks after spironolactone initiation and with any dose adjustment."
+  }
+ ]
+}

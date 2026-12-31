@@ -1,0 +1,156 @@
+{
+ "pmid": "34144781",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8233663/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Defining cachexia as disease-related malnutrition based on the GLIM definition of malnutrition and the presence of systemic inflammation is recommended",
+   "grade": "V, A"
+  },
+  {
+   "text": "Standardised screening for nutritional risk at regular intervals is recommended for all patients undergoing anticancer treatment and those with a life expectancy of at least a few (i.e. 3-6) months; a validated screening tool should be applied",
+   "grade": "V, B"
+  },
+  {
+   "text": "Offering supportive nutritional advice and education about cachexia, as well as psychological and palliative support, is recommended for all patients experiencing eating-related distress",
+   "grade": "V, B"
+  },
+  {
+   "text": "Patients found to be at no immediate risk of malnutrition by screening should be re-screened at regular intervals (typically every 3 months or at staging for anticancer treatment) or, in cases where anticancer treatment with a high risk of inducing malnutrition is planned (e.g. combined-modality treatments, high-dose chemotherapy, highly emetogenic agents), prophylactic nutritional support should be considered",
+   "grade": "V, B"
+  },
+  {
+   "text": "For patients identified as being at nutritional risk, an objective assessment of nutritional and metabolic status (including weight, weight loss, body composition, inflammatory state, nutritional intake and physical activity) and examination for the presence of factors interfering with the maintenance or improvement of this status (including nutrition impact symptoms, GI dysfunction, chronic pain and psychosocial distress) is recommended. Repeating nutritional assessments at regular intervals, typically monthly, is also recommended to guide multi-component anti-cachexia treatment",
+   "grade": "V, B"
+  },
+  {
+   "text": "Every patient with cachexia should be offered interventions with the goal of either improving or alleviating the consequences of cachexia",
+   "grade": "II, B"
+  },
+  {
+   "text": "Cachexia treatment requires a multimodal approach aimed at relieving symptoms impacting on food intake, ensuring adequate energy and nutrient intake, minimising catabolic alterations, supporting muscle training and offering psychological and social support",
+   "grade": "II, B"
+  },
+  {
+   "text": "During anticancer treatment and in patients with a life expectancy of more than a few (i.e. 3-6) months, interventions to both antagonise deterioration of body resources and metabolism, and to alleviate debilitating symptoms, are recommended",
+   "grade": "IV, B"
+  },
+  {
+   "text": "If expected survival is less than a few (i.e. 3-6) weeks, focussing on anti-cachexia interventions aimed at alleviating distressing symptoms like thirst, nausea, vomiting and dysphagia, and psychological and existential distress, as well as distress to family members, is recommended",
+   "grade": "IV, B"
+  },
+  {
+   "text": "In situations where it is difficult to decide on appropriate anti-cachexia intervention strategies, a tentative intervention for a limited period may be considered to evaluate the likelihood of improvement",
+   "grade": "IV, C"
+  },
+  {
+   "text": "In patients with inadequate food intake, nutritional interventions are recommended. In patients with an expected survival of more than several months and in those receiving anticancer therapy, these interventions should be escalated, as required. In other situations, low-risk interventions (e.g. counselling and ONSs) are preferred",
+   "grade": "II, A"
+  },
+  {
+   "text": "If safe, the oral route should be the first option for nutritional support. Enteral tube feeding may be used in cases of dysphagia if the small bowel function is preserved. PN should be considered if oral intake and tube feeding are not tolerated or remain inadequate",
+   "grade": "II, A"
+  },
+  {
+   "text": "Nutritional interventions should aim to fulfil energy and nutrient requirements",
+   "grade": "III, B"
+  },
+  {
+   "text": "Nutritional interventions should be accompanied by muscle training and efforts to normalise metabolic state (diminish systemic inflammation, alleviate distress)",
+   "grade": "III, B"
+  },
+  {
+   "text": "To maintain nutritional status, at least 25-30 kcal/kg BW/day is recommended, adjusting the regimen as required",
+   "grade": "V, B"
+  },
+  {
+   "text": "At least 1.2 g protein/kg BW/day should be provided",
+   "grade": "V, B"
+  },
+  {
+   "text": "In patients with cachexia, regimens with fat accounting for half of the non-protein calories are recommended",
+   "grade": "II, B"
+  },
+  {
+   "text": "Dietary counselling should be the first choice of nutritional support offered to improve oral intake and possibly weight gain in cachectic or at-risk patients who are able to eat. Dietary counselling should emphasise protein intake, an increased number of meals per day, treatment of nutrition impact symptoms and offering nutritional supplements when necessary. An adequately trained professional should guide this advice",
+   "grade": "II, B"
+  },
+  {
+   "text": "ONSs can be supplied as part of dietary counselling to improve energy intake and induce weight gain",
+   "grade": "II, B"
+  },
+  {
+   "text": "Patients receiving chemotherapy, radiotherapy or chemoradiotherapy may be offered N3P-ONSs to increase BW, attenuate loss of lean body mass and improve QoL",
+   "grade": "II, C"
+  },
+  {
+   "text": "For patients with head and neck or upper GI cancers, especially those undergoing anticancer treatment, tube feeding to maintain BW or to reduce weight loss is recommended if oral feeding including ONSs is expected to remain inadequate for more than a few days",
+   "grade": "I, A"
+  },
+  {
+   "text": "In patients requiring >4 weeks of enteral feeding, PEG rather than NTF is recommended",
+   "grade": "II, C"
+  },
+  {
+   "text": "In patients requiring tube feeding, screening for and management of dysphagia is recommended along with encouragement and education to patients regarding how to maintain their swallowing function",
+   "grade": "II, B"
+  },
+  {
+   "text": "Home PN should be offered to patients if their QoL and/or length of survival is expected to be severely compromised by progressive malnutrition. Indicators of a potential benefit are ECOG/WHO PS 0-2, a low level of systemic inflammation (normal levels of serum albumin, modified Glasgow Prognostic Score <2) and the absence of metastatic disease",
+   "grade": "V, B"
+  },
+  {
+   "text": "There is insufficient evidence to routinely recommend supplemental PN in hypophagic, malnourished patients receiving chemotherapy to improve QoL and nutrition parameters",
+   "grade": "V, B"
+  },
+  {
+   "text": "When guided by professional experts, moderate physical exercise is safe in patients with cancer cachexia and is recommended to maintain and improve muscle mass",
+   "grade": "II, B"
+  },
+  {
+   "text": "Resistance exercise two to three times per week as well as moderate aerobic (endurance) training should be offered to all patients with cachexia. The exercise prescription should involve a physiotherapist or an adequately trained professional and comprise a structured approach, including mode (aerobic, resistance, flexibility), frequency, intensity and duration as well as defined time points for reassessment",
+   "grade": "II, B"
+  },
+  {
+   "text": "Corticosteroids may be used to increase appetite for a short period of up to 2-3 weeks. Effects on appetite usually disappear with longer treatment",
+   "grade": "I, B"
+  },
+  {
+   "text": "There is insufficient evidence to support the use of medical cannabis or its derivatives to alleviate anorexia or early satiety in patients with cancer cachexia",
+   "grade": "II, C"
+  },
+  {
+   "text": "As there is evidence of no beneficial effect in terms of improvement in muscle mass, androgens are not recommended",
+   "grade": "II, D"
+  },
+  {
+   "text": "There is moderate evidence to suggest considering the use of olanzapine to treat appetite and nausea in patients with advanced cancer",
+   "grade": "II, B"
+  },
+  {
+   "text": "Health care professionals should routinely assess patients and their families to permit timely identification of any psychosocial distress",
+   "grade": "V, B"
+  },
+  {
+   "text": "Health care professionals should provide tailored information according to the stage of cachexia and empower patients and their families to understand its nature, course and biological mechanisms, and to acknowledge its negative effects (e.g. weight loss, reduced appetite, early satiety), thereby promoting greater awareness about the clinical condition and the need for early multidisciplinary intervention",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Psychosocial interventions should be considered as early as possible in cachexia management. They should be conducted by trained health care professionals and aim to help patients and their families to cope with involuntary weight loss and to strengthen the dyadic coping resources",
+   "grade": "III, B"
+  },
+  {
+   "text": "In patients with cachexia, combining nutritional support with exercise training and psychological support is proposed [II, B]. Anti-inflammatory interventions should also be considered [V, C]."
+  },
+  {
+   "text": "Screening for cachexia should be integrated into routine cancer care, supported by accountable professionals and linked to immediate access to cachexia care interventions",
+   "grade": "V, B"
+  },
+  {
+   "text": "Cachexia care should be delivered utilising a combination of nutrition, physical activity, psychological, oncological, palliative/supportive/rehabilitative care and oncologist competencies",
+   "grade": "V, B"
+  }
+ ]
+}

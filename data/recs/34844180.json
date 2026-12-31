@@ -1,0 +1,175 @@
+{
+ "pmid": "34844180",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8710460/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Rigid head and neck endoscopy, head and neck contrast-enhanced computed tomography (CE-CT) and/or magnetic resonance imaging (MRI) and chest imaging (with CT and/or [18F]2-fluoro-2-deoxy-d-glucose-positron emission tomography (FDG-PET) are strongly recommended",
+   "grade": "IV, A"
+  },
+  {
+   "text": "For oropharyngeal cancer, p16 immunohistochemistry (IHC) is strongly recommended",
+   "grade": "I, A"
+  },
+  {
+   "text": "For SCCHN of unknown primary, p16 and Epstein–Barr-encoded RNA (EBER) are recommended. If p16 staining is positive, another specific HPV test may be carried out to confirm the HPV status",
+   "grade": "III, B"
+  },
+  {
+   "text": "On the surgical specimens, depth of invasion of oral cavity cancer, assessment of the number of invaded lymph nodes as well as the presence extracapsular extension, perineural and lymphatic infiltration and the surgical margins must be evaluated",
+   "grade": "I, A"
+  },
+  {
+   "text": "For recurrent and/or metastatic SCCHN, tumour programmed death-ligand 1 (PD-L1) expression should be evaluated",
+   "grade": "II, B"
+  },
+  {
+   "text": "1b. Rigid head and neck endoscopy, head and neck CE-CT and/or MRI and chest imaging (with CT and/or FDG-PET) are strongly recommended",
+   "grade": "IV, A"
+  },
+  {
+   "text": "1c. For oropharyngeal cancer, p16 IHC is strongly recommended",
+   "grade": "I, A"
+  },
+  {
+   "text": "1d. For SCCHN of unknown primary, p16 and EBER are recommended. If p16 staining is positive, another specific HPV test may be carried out to confirm the HPV status",
+   "grade": "III, B"
+  },
+  {
+   "text": "1e. On the surgical specimens, DOI of oral cavity cancer, assessment of the number of invaded lymph nodes as well as the presence extracapsular extension, perineural and lymphatic infiltration and the surgical margins must be evaluated",
+   "grade": "I, A"
+  },
+  {
+   "text": "1f. For recurrent and/or metastatic SCCHN, tumour PD-L1 expression should be evaluated",
+   "grade": "II, B"
+  },
+  {
+   "text": "3a. Ideally the optimal treatment strategy should be discussed in an MDT including not only the treating physicians but all the supportive specialities",
+   "grade": "III, A"
+  },
+  {
+   "text": "3b. Patients should be treated at high-volume facilities",
+   "grade": "II, A"
+  },
+  {
+   "text": "3c. In the case of RT, all patients should be treated by IMRT or VMAT",
+   "grade": "I, A"
+  },
+  {
+   "text": "3d. The treatment strategy for HPV-positive SCCHN should be the same as for HPV-negative SCCHN",
+   "grade": "I, A"
+  },
+  {
+   "text": "3e. The recommended treatment option should be based on patient- and treatment-related factors (e.g. side-effects, complications, etc.) since conservative surgery and RT may often provide similar locoregional control",
+   "grade": "IV, A"
+  },
+  {
+   "text": "3f. Early disease should be treated as much as possible with a single-modality treatment",
+   "grade": "IV, A"
+  },
+  {
+   "text": "3i. A hypoxic radiosensitiser, if available, might be considered to increase locoregional control and disease-free survival compared with RT alone",
+   "grade": "I, C"
+  },
+  {
+   "text": "3o. Neck dissection is not recommended in cases of negative FDG-PET and normal size lymph nodes at 12 weeks after CRT",
+   "grade": "I, A"
+  },
+  {
+   "text": "3p. Post-operative RT is recommended for patients with pT3-4 tumours, resection margins with macroscopic (R2) or microscopic (R1) residual disease, perineural infiltration, lymphatic infiltration, >1 invaded lymph node and the presence of extracapsular infiltration",
+   "grade": "II, A"
+  },
+  {
+   "text": "3q. Post-operative CRT is recommended for patients with an R1 resection and extranodal extension",
+   "grade": "I, A"
+  },
+  {
+   "text": "3r. Every effort should be made to ensure that the administration of post-operative RT or CRT starts within 6 weeks of surgery",
+   "grade": "II, A"
+  },
+  {
+   "text": "3s. Pembrolizumab in combination with platinum/5-FU and pembrolizumab monotherapy are two approved regimens for patients with R/M SCCHN expressing PD-L1 (CPS ≥1) [I, A; ESMO-MCBS v1.1 score: 4]. The choice of pembrolizumab monotherapy or chemotherapy plus pembrolizumab may be based on CPS, tumour burden and symptoms [V, C]."
+  },
+  {
+   "text": "3v. According to the specific genetic profile of the Asian patient population, DPD genotyping or phenotyping may be considered before initiating fluoropyrimidine-based therapy",
+   "grade": "III, C"
+  },
+  {
+   "text": "4a. Clinical follow-up including head and neck examination by flexible endoscopy should be carried out every 2-3 months during the first 2 years, every 6 months for years 3-5 and annually thereafter",
+   "grade": "III, A"
+  },
+  {
+   "text": "4b. Imaging should be carried out if symptoms occur or in cases of abnormalities found at the clinical examination",
+   "grade": "III, A"
+  },
+  {
+   "text": "4c. FDG-PET/CT is recommended 3 months after CRT for patients with node-positive disease to assess the necessity of neck dissection",
+   "grade": "I, A"
+  },
+  {
+   "text": "Ideally the optimal treatment strategy should be discussed in an MDT including not only the treating physicians but all the supportive specialities",
+   "grade": "III, A; consensus = 100%"
+  },
+  {
+   "text": "Patients should be treated at high-volume facilities",
+   "grade": "II, A"
+  },
+  {
+   "text": "In the case of radiotherapy (RT), all patients should be treated by intensity modulated radiotherapy (IMRT) or volumetric modulated arc therapy (VMAT)",
+   "grade": "I, A"
+  },
+  {
+   "text": "The treatment strategy for HPV-positive SCCHN should be the same as for HPV-negative SCCHN",
+   "grade": "I, A"
+  },
+  {
+   "text": "The recommended treatment option should be based on patient- and treatment-related factors (e.g. side-effects, complications, etc.) since conservative surgery and RT may often provide similar locoregional control",
+   "grade": "IV, A; consensus = 100%"
+  },
+  {
+   "text": "Early disease should be treated as much as possible with a single-modality treatment",
+   "grade": "IV, A; consensus = 100%"
+  },
+  {
+   "text": "A hypoxic radiosensitiser, if available, might be considered to increase locoregional control and disease-free survival compared with RT alone",
+   "grade": "I, C; consensus = 100%"
+  },
+  {
+   "text": "Neck dissection is not recommended in cases of negative FDG-PET and normal size lymph nodes at 12 weeks post-CRT",
+   "grade": "I, A"
+  },
+  {
+   "text": "Post-operative RT is recommended for patients with pT3-4 tumours, resection margins with macroscopic (R2) or microscopic (R1) residual disease, perineural infiltration, lymphatic infiltration, >1 invaded lymph node and the presence of extracapsular infiltration",
+   "grade": "II, A"
+  },
+  {
+   "text": "Post-operative CRT is recommended for patients with an R1 resection and extranodal extension",
+   "grade": "I, A"
+  },
+  {
+   "text": "Every effort should be made to ensure that the administration of post-operative RT or CRT starts within 6 weeks of surgery",
+   "grade": "II, A; consensus = 100%"
+  },
+  {
+   "text": "Pembrolizumab in combination with platinum/5-FU and pembrolizumab monotherapy are two approved regimens for patients with R/M SCCHN expressing PD-L1 (CPS ≥1) [I, A; ESMO-MCBS v1.1 score: 4]. The choice of pembrolizumab monotherapy or chemotherapy plus pembrolizumab may be based on CPS, tumuor burden and symptoms [V, B; consensus = 100%]."
+  },
+  {
+   "text": "According to the specific genetic profile of the Asian patient population, DPD genotyping or phenotyping may be considered before initiating fluoropyrimidine-based therapy",
+   "grade": "III, C; consensus = 100%"
+  },
+  {
+   "text": "Clinical follow-up, including head and neck examination by flexible endoscopy, should be carried out every 2-3 months during the first 2 years, every 6 months for years 3-5 and annually thereafter",
+   "grade": "III, A"
+  },
+  {
+   "text": "Imaging should be carried out if symptoms occur or in cases of abnormalities found at the clinical examination",
+   "grade": "III, A"
+  },
+  {
+   "text": "FDG-PET/CT is recommended 3 months after CRT for patients with node-positive disease to assess the necessity of neck dissection",
+   "grade": "I, A"
+  }
+ ]
+}

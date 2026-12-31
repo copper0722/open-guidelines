@@ -1,0 +1,101 @@
+{
+ "pmid": "40128355",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12316754/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Molecular testing is recommended for all DTCs, especially for DHGTC and PDTC, to guide the prediction of RAIR and subsequent treatment management",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "Comprehensive clinical evaluations should be regularly performed in patients with RAIR-DTC, and individualized management should be developed based on patient-related and disease-related factors",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "For patients with RAIR-DTC whose disease is stable or minimally progressive, active monitoring under TSH suppressive therapy is recommended",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For patients with RAIR-DTC, TSH levels should be maintained below 0.1 mIU/L",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "Surveillance and close monitoring during TSH suppressive therapy are recommended for patients with RAIR-DTC, and timely adjustments of the thyroid hormone dosage are essential to maintain appropriate TSH levels",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "For solitary lesions, lesions with local symptoms, or lesions with potential risks of invading important adjacent organs and tissues, local treatments can be considered",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "The local treatment strategies for RAIR-DTC include surgical resection, external irradiation, ablation, etc. Surgical treatment should be prioritized for patients who are indicated for surgeries",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For recurrent or metastatic RAIR-DTC lesions that invade critical structures and cannot be surgically resected, palliative ablation can be considered",
+   "grade": "weak recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For unresectable recurrent or metastatic RAIR-DTC lesions, especially for those who may not be amenable to surgical resection, external irradiation, ablation, radioactive ¹²⁵I seed implantation could be considered",
+   "grade": "weak recommendation, low-quality evidence"
+  },
+  {
+   "text": "Systemic therapy is indicated for patients with symptomatic or rapidly progressive RAIR-DTC with multi-organ involvement or those whose lesions who cannot be salvaged by local treatment",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Chemotherapy is only recommended when other systemic therapies are not applicable",
+   "grade": "weak recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Comprehensive evaluation should be performed for patients with RAIR-DTC before targeted therapy, including assessments of the general condition, comorbidities, symptoms and signs, tumor location and burden, and progression rate, etc.",
+   "grade": "strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "Targeted therapy should be considered in patients with rapidly radiographic progressive (within 1 year) disease.",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Genetic testing can be considered to identify the presence of specific genetic mutations or fusions to guide the selection of targeted agents",
+   "grade": "weak recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For patients with RAIR-DTC who present with symptoms or exhibit rapid disease progression, multi-targeted TKIs are recommended as the first-line treatment",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "For symptomatic or rapidly progressing patients with RET or NTRK gene fusion-positive tumors, corresponding specific targeted kinase inhibitors are recommended",
+   "grade": "strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Apart from efficacy and safety profiles, other factors such as accessibility, socioeconomic considerations, patients’ comorbidities and preference should also be considered to develop an individualized treatment plan",
+   "grade": "weak recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For patients with RAIR-DTC who have disease progression on first-line TKI therapy, drugs of the same class that have not been exposed previously can be considered",
+   "grade": "weak recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For patients harboring specific genetic alterations such as RET, corresponding specific targeted agents can be applied as subsequent options after disease progression on first-line TKI therapy",
+   "grade": "weak recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Participating in clinical trials can be an additional option for patients with RAIR-DTC if no standard of care is available after the failure of first-line TKIs",
+   "grade": "weak recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "When no superior treatment options are available, combined pharmacological regimens, PRRT, RLT and traditional Chinese medicine may be considered on the basis of a thorough evaluation by clinicians",
+   "grade": "weak recommendation, low-quality evidence"
+  },
+  {
+   "text": "Clinical trials are recommended to address questions related to this treatment strategy",
+   "grade": "strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "RECIST 1.1 is recommended to evaluate therapeutic efficacy in RAIR-DTC",
+   "grade": "strong recommendation, high-quality evidence"
+  }
+ ]
+}

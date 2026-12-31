@@ -1,0 +1,100 @@
+{
+ "pmid": "33782108",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8009216/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "HIV-1-infected individuals with tumor types that are candidates for immunotherapy must be considered for cancer treatment",
+   "grade": "level of evidence III, grade of recommendation A"
+  },
+  {
+   "text": "Immunotherapy should be administered when pVL is undetectable",
+   "grade": "level of evidence III, grade of recommendation A"
+  },
+  {
+   "text": "Anti-PD-1/PD-L1 treatment should be delayed until viral suppression is achieved",
+   "grade": "level of evidence IV, grade of recommendation C"
+  },
+  {
+   "text": "In cases where anticancer treatment is an emergency, a simultaneous initiation of immunotherapy with cART could be considered, evaluating risk and benefits of every case, although there is no evidence of the safety of this procedure",
+   "grade": "level of evidence V, grade of recommendation C"
+  },
+  {
+   "text": "For starting anti-PD-1/PD-L1 therapy, pretreatment CD4⁺ T cell counts should preferably be above 200 cells per mm",
+   "grade": "level of evidence III, grade of recommendation B"
+  },
+  {
+   "text": "There are no prospective data on the safety and activity of other checkpoint inhibitors or combinations in PLHIV, but case reports and series of patients treated with ipilimumab or the combination of ipilimumab plus nivolumab suggest their safety",
+   "grade": "level of evidence IV, grade of recommendation C"
+  },
+  {
+   "text": "Plasma viremia and CD4⁺ and CD8⁺ T cell counts must be periodically monitored (every 2 or 3 months) during immunotherapy",
+   "grade": "level of evidence III, grade of recommendation B"
+  },
+  {
+   "text": "All patients should be screened for hepatitis viral infection before starting immunotherapy",
+   "grade": "level of evidence III, grade of recommendation B"
+  },
+  {
+   "text": "Patients with HBV infection with positive HBsAg or were HBsAg-negative, and anti-HBc-positive with detectable HBV DNA, should be treated with NUCs before starting cancer immunotherapy",
+   "grade": "level of evidence III, grade of recommendation A"
+  },
+  {
+   "text": "In case of patients with negative HBsAg and undetectable HBV DNA in plasma, but positive anti-HBc, a close monitoring of alanine aminotransferase blood levels (ALT) levels, HBsAg and HBV DNA should be performed every 6 months during cancer immunotherapy",
+   "grade": "level of evidence III, grade of recommendation B"
+  },
+  {
+   "text": "The panel recommends no prophylactic HBV vaccination immunotherapy in persons without high risk of infection."
+  },
+  {
+   "text": "In patients with HCV diagnosis, DAAs are indicated, delaying anti-PD-1/PD-L1 treatment until viral suppression is achieved",
+   "grade": "level of evidence III, grade of recommendation B"
+  },
+  {
+   "text": "Mantoux tuberculin skin test (TST) or interferon gamma release assay (IGRA) is recommended before to immune checkpoint blockade administration",
+   "grade": "level of evidence V, grade of recommendation C"
+  },
+  {
+   "text": "All positive patients must be evaluated to rule out active TB",
+   "grade": "level of evidence IV, grade of recommendation A"
+  },
+  {
+   "text": "Patients with an IGRA positive test without diagnosis of active TB could be considered for TB chemoprophylaxis before starting immunotherapy",
+   "grade": "level of evidence V, grade of recommendation C"
+  },
+  {
+   "text": "Chemoprophylaxis could be mainly considered for young patients before adjuvant treatment, but in patients with advanced tumors, mainly older persons, delaying immunotherapy or assuming a high risk of toxicity starting chemoprophylaxis in combination with immunotherapy is not justified",
+   "grade": "level of evidence V, grade of recommendation C"
+  },
+  {
+   "text": "Patients who have initiated chemoprophylaxis should be monitored for clinical signs of hepatitis during TB chemoprophylaxis",
+   "grade": "level of evidence II, grade of recommendation A"
+  },
+  {
+   "text": "In case of active TB or TB reactivation during immunotherapy, immunotherapy must be withheld due to the possibility of an exaggerated inflammatory response",
+   "grade": "level of evidence IV, grade of recommendation A"
+  },
+  {
+   "text": "In case of immunotherapy for advanced cancer, a short course of TB therapy of at least 2 weeks is recommended before restarting cancer immunotherapy",
+   "grade": "level of evidence V, grade of recommendation C"
+  },
+  {
+   "text": "Patients’ characteristics, the probability of achieving long-term survival, and alternative anticancer therapies should be considered",
+   "grade": "level of evidence V, grade of recommendation A"
+  },
+  {
+   "text": "Cancer immunotherapy must be withheld in these cases until full recovery",
+   "grade": "level of evidence V, grade of recommendation A"
+  },
+  {
+   "text": "Pregnancy during treatment with immunotherapy must be avoided",
+   "grade": "level of evidence V, grade of recommendation A"
+  },
+  {
+   "text": "In patients with a pre-existing autoimmunity, immunotherapy is not an absolute contraindication, but every case must be individually evaluated",
+   "grade": "level of evidence V, grade of recommendation A"
+  }
+ ]
+}

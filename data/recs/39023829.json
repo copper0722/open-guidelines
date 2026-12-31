@@ -1,0 +1,46 @@
+{
+ "pmid": "39023829",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11467061/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Routine splenectomy should not be performed in patients undergoing total gastrectomy for proximal gastric cancer, unless the spleen is involved or extensive hilar adenopathy is noted, as it increases operative morbidity without improving survival when compared to spleen-sparing surgery",
+   "grade": "I, A"
+  },
+  {
+   "text": "The recommended approach for resectable GC is gastrectomy with D2 lymph node dissection performed by experienced surgeons in high-volume centers.",
+   "grade": "I, A"
+  },
+  {
+   "text": "Based on these data, perioperative FLOT has been established as the standard of care for patients eligible for radical treatment. [I, A] For those unfit patients, other options considering a platinum- and fluoropyrimidine-based doublet or a modified dose of the FLOT schema can be considered. [II, B]."
+  },
+  {
+   "text": "Data from the Nordic CRITICS trial confirms the lack of benefit on post-operative radiotherapy, and approach that should be individualized only in those patients that had infratherapeutic lymphadenectomies (III, B) and R1 resections (III,C)."
+  },
+  {
+   "text": "Despite this, a follow-up suggestion is shown in Table 2.",
+   "grade": "Level III, Grade C"
+  },
+  {
+   "text": "The addition of nivolumab to an oxaliplatin and fluorouracil-based CT doublet to treat gastric and GEJ Ac is recommended in patients with a CPS ≥ 5",
+   "grade": "I, A"
+  },
+  {
+   "text": "Incorporating pembrolizumab to a platin and fluorouracil doublet is recommended in subjects with gastric and GEJ Ac and a CPS ≥ 1 [II, A], albeit the benefit is greatest in the CPS ≥ 10 subgroup [I, A]."
+  },
+  {
+   "text": "The addition of pembrolizumab in monotherapy or the combination of CT and nivolumab can be contemplated in individuals with MSI-H or dMMR",
+   "grade": "II, B"
+  },
+  {
+   "text": "Other targeted therapies contingent on availability, such as NTRK inhibitors for fusions (e.g., entrectinib, larotrectinib), may be of interest in certain cases, subject to individual assessment.",
+   "grade": "II, B"
+  },
+  {
+   "text": "Considering that such results have never been previously reported, pembrolizumab is the preferred treatment option in this setting.",
+   "grade": "II, A"
+  }
+ ]
+}

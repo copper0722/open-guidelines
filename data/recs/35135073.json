@@ -1,0 +1,56 @@
+{
+ "pmid": "35135073",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8829490/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Aspirin should not be taken within 24 hours of thrombolysis",
+   "grade": "LOE: Ia, GOR: A"
+  },
+  {
+   "text": "Intravenous injection of the glycoprotein IIb/IIIa receptor antagonists, including abciximab, is not recommended in patients with AIS",
+   "grade": "LOE: Ib, GOR: A"
+  },
+  {
+   "text": "Low molecular weight heparin or heparinoids is not recommended as an early treatment of cerebral infarction",
+   "grade": "LOE: Ia, GOR: A"
+  },
+  {
+   "text": "Use of anticoagulants within 24 hours of recombinant tissue plasminogen activator administration is not recommended",
+   "grade": "LOE: IIa, GOR: B"
+  },
+  {
+   "text": "For patients treated with intravenous (IV) alteplase, aspirin administration is generally delayed until 24 hours later, but might be considered in the presence of concomitant conditions for which such treatment given in the absence of IV alteplase is known to provide substantial benefit or withholding such treatment is known to cause substantial risk",
+   "grade": "class of recommendation: I, LOE: A"
+  },
+  {
+   "text": "1. In the hemorrhage-excluded, acute ischemic stroke patients, the oral administration of aspirin should start within 24 to 48 hours of onset (the loading dose 160–300 mg)",
+   "grade": "LOE: Ia, GOR: A"
+  },
+  {
+   "text": "3. For patients treated with intravenous thrombolysis, it is generally recommended to delay antithrombotic therapy up to 24 hours. However, when the benefit is expected to outweigh the risk, antithrombotic therapy may be initiated within 24 hours after intravenous tPA",
+   "grade": "LOE: III, GOR: B"
+  },
+  {
+   "text": "4. In general, intravenous glycoprotein IIb/IIIa receptor antagonists is not recommended in patients with acute ischemic stroke (LOE: Ib, GOR: A). However, intravenous and/or intra-arterial use of glycoprotein IIb/IIIa receptor antagonists can be considered in highly selected patients who require rescue therapy during mechanical thrombectomy or emergent angioplasty/stenting, taking into account benefit and risk (LOE: IV, GOR: C)."
+  },
+  {
+   "text": "5. In patients presenting with acute minor ischemic stroke (NIHSS score 0–3) or high-risk TIA (ABCD2 score ≥4), dual antiplatelet therapy with aspirin and clopidogrel initiated within 24 hours from the onset and maintained for up to 21–30 days is recommended to further reduce the risk of early recurrent stroke and major ischemic event",
+   "grade": "LOE: Ia, GOR: A"
+  },
+  {
+   "text": "2. LMWH or heparinoids is not recommended as an early treatment of cerebral infarction",
+   "grade": "LOE: Ia, GOR: A"
+  },
+  {
+   "text": "3. Use of anticoagulants within 24 hours of intravenous tPA administration is not recommended",
+   "grade": "LOE: IIa, GOR: B"
+  },
+  {
+   "text": "4. For patients with acute ischemic stroke and atrial fibrillation, it is recommended to start oral anticoagulation when the risk of hemorrhagic transformation is expected to be low. It may be reasonable to start oral anticoagulation between 4 and 14 days after stroke onset. However, in patients with a high risk of recurrent stroke and low risk of hemorrhagic transformation, oral anticoagulation might be initiated within 5 days from stroke onset",
+   "grade": "LOE: III, GOR: B"
+  }
+ ]
+}

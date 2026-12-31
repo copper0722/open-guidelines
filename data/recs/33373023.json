@@ -1,0 +1,37 @@
+{
+ "pmid": "33373023",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7973393/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For CD, samples should preferably be obtained from both diseased and uninvolved areas",
+   "grade": "EL 1a–2a"
+  },
+  {
+   "text": "It should be noted, however, that the presence of granulomas is helpful but occurs in only 9–14.6% of upper GI biopsies",
+   "grade": "EL 1b–3a"
+  },
+  {
+   "text": "For clinical trials, scoring is typically performed on the sample exhibiting the highest activity as this may be the most important factor in the further evolution of the disease",
+   "grade": "EL 1a"
+  },
+  {
+   "text": "It is preferable to use alternative terms such as “continous between sites”, “discontinous between sites” or “segmental” (anatomically non-continuous)",
+   "grade": "EL 2a"
+  },
+  {
+   "text": "Due to a lack of reproducibility and only moderate interobserver agreement, the ECCO recommended that eosinophils alone should not be used as a marker of histological activity in UC",
+   "grade": "EL 2a"
+  },
+  {
+   "text": "Whilst some question the significance and reproducibility of histologic activity, the presence of acute inflammatory infiltrates is actually associated with a twofold to threefold increased risk of relapse within 12 months of follow-up and an increased use of systemic corticosteroids, colectomy and hospitalization within 3 years of follow-up",
+   "grade": "EL 2b"
+  },
+  {
+   "text": "To reach the intestinal lumen, neutrophils must first exit the blood vessels, migrate across the lamina propria and finally cross the epithelial barrier in that order",
+   "grade": "EL 2a"
+  }
+ ]
+}

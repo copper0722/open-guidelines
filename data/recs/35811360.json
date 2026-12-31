@@ -1,0 +1,34 @@
+{
+ "pmid": "35811360",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9271711/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that whether and when to start HD be decided through a careful discussion between the patient and the healthcare provider about the benefits/harms of the treatment and the patient’s values and preferences about HD initiation because an early start of HD, as determined by the glomerular filtration rate (GFR), in patients with chronic kidney disease (CKD) stage G5 does not produce any differences in clinical outcomes from a late start."
+  },
+  {
+   "text": "We recommend maintaining a dialysis at a frequency of at least three sessions per week and for four hours or more for patients with minimal residual renal function."
+  },
+  {
+   "text": "We recommend a target dose of 1.4 single-pool Kt/V for patients receiving thrice-weekly HD."
+  },
+  {
+   "text": "We recommend the use of high-flux dialysis membranes in adult HD patients."
+  },
+  {
+   "text": "We recommend using unfractionated heparin (UFH) as the standard for systemic anticoagulation in HD patients without an increased bleeding risk because no differences could be found in the bleeding outcomes or circuit thrombosis between UFH and low-molecular-weight heparin (LMWH)."
+  },
+  {
+   "text": "We suggest that the change of conventional dialysate sodium (138 to 140 mEq/L) to low dialysate sodium (< 138 mEq/L) to maintain adequate volume status."
+  },
+  {
+   "text": "We suggest lowering the dialysate temperature to reduce intradialytic hypotension."
+  },
+  {
+   "text": "The UK Renal Association CPG published in 2019, recommends measuring and monitoring dialysis doses on a monthly base for the majority of center-based dialysis patients",
+   "grade": "1B"
+  }
+ ]
+}

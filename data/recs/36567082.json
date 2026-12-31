@@ -1,0 +1,133 @@
+{
+ "pmid": "36567082",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9808465/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Classification should be carried out according to the WHO Classification of Head and Neck Tumours",
+   "grade": "I, A"
+  },
+  {
+   "text": "FNA should be used for screening; if inadequate, core needle biopsy can be a next step",
+   "grade": "III, A"
+  },
+  {
+   "text": "FNA results should be reported according to the Milan classification, including a defined ROM and suggested therapeutic approaches",
+   "grade": "IV, A"
+  },
+  {
+   "text": "For minor salivary gland tumours, an experienced surgeon should take a biopsy of the tumour and surrounding stroma. For submucosally extending tumours, an incisional biopsy, and for ulcerating lesions an incisional or forceps biopsy should be taken",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Regardless of the imaging technique used, the study should be extended to include the ipsilateral and contralateral neck levels or integrated with ultrasound examination of neck lymph nodes",
+   "grade": "III, A"
+  },
+  {
+   "text": "FDG–PET–CT is recommended in high-grade SGC for the detection of distant metastases",
+   "grade": "III, A"
+  },
+  {
+   "text": "IHC and molecular testing should be used as supplementary tools when appropriate [IV, A]. Confirmation of androgen receptor and human epidermal growth factor receptor 2 (HER2) status is mandatory in salivary duct carcinoma and adenocarcinoma not otherwise specified (NOS) with distant metastases [III, A; ESCAT score: II-B]."
+  },
+  {
+   "text": "NGS or whole genome sequencing (or whole exome sequencing) is suggested in recurrent or metastatic (R/M) disease for all tumour subtypes, as actionable mutations or fusion genes can be identified in 40%-50% of patients",
+   "grade": "V, C"
+  },
+  {
+   "text": "Clinical classification should be carried out before treatment and pTNM should be carried out after surgical resection using the UICC eighth edition staging classification",
+   "grade": "I, A"
+  },
+  {
+   "text": "Intra-operative frozen sections can be indicated to evaluate margins of resection, perineural invasion and lymph nodes, but only if the result is expected to alter management at the time of surgery",
+   "grade": "IV, B"
+  },
+  {
+   "text": "The pathological report should follow the International Collaboration on Cancer Reporting guidelines",
+   "grade": "III, A"
+  },
+  {
+   "text": "For low-grade tumours, especially post-operatively discovered, a superficial parotidectomy can be considered sufficient",
+   "grade": "IV, A"
+  },
+  {
+   "text": "If the nVII is not infiltrated or grossly encased by tumour, the nerve should be preserved",
+   "grade": "IV, A"
+  },
+  {
+   "text": "In case of high-grade malignancy without clinical evidence of cervical lymph node involvement, including the gland in a selective neck dissection involving levels I, II and III is indicated",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Patients with positive lymph nodes (clinical or radiological) should undergo a comprehensive lymph node dissection involving levels I-V",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Patients with risk factors for cN0 pN+ discovered post-operatively should undergo ENI (cN0 at least levels II and III unilaterally; pN+ levels I-V)",
+   "grade": "IV, B"
+  },
+  {
+   "text": "As a general rule, END should be carried out when the neck is entered as an approach to the primary or for reconstruction",
+   "grade": "IV, B"
+  },
+  {
+   "text": "For oral cavity, oropharynx, T3-T4 and high-grade tumours, END or ENI should be carried out. Levels depend on tumour location and are comparable with treatment for cN0 head and neck SCC",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Including the gland in a selective neck dissection involving levels I, II and III is indicated, unless the tumour is intraglandular and if low-grade histology is proven (in which case resection of the gland and level Ib lymph nodes may suffice) [IV, B]."
+  },
+  {
+   "text": "Post-operative local RT is recommended for T3-T4 and intermediate/high-grade tumours and in cases with close resection margins (1-5 mm; 30 × 2 Gy), incomplete resection margins (33 × 2 Gy) or perineural growth",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Post-operative regional RT is recommended for cases with pN+ (30 × 2 Gy) and extranodal extension (33 × 2 Gy). Unilateral ENI (25 × 2 Gy) is recommended based on the same inclusion criteria as for END",
+   "grade": "IV, A"
+  },
+  {
+   "text": "Curative primary RT is indicated for patients with functionally unresectable disease or who are unsuitable for surgery due to comorbidities",
+   "grade": "IV, B"
+  },
+  {
+   "text": "Re-irradiation with C12 can be considered [IV, B]. Evidence is lacking to support the added value of proton treatment [V, C]."
+  },
+  {
+   "text": "In case of R/M disease, consider sequencing (NGS) of the tumour",
+   "grade": "V, C"
+  },
+  {
+   "text": "Participation in clinical trials is strongly recommended",
+   "grade": "V, C"
+  },
+  {
+   "text": "In case of activated NOTCH mutation, participation in a NOTCH inhibitor clinical study is recommended, if possible",
+   "grade": "V, B"
+  },
+  {
+   "text": "In case of only lung metastases without local recurrence, a watch-and-wait strategy is recommended until complaints or rapid growth (local treatment of lung metastases could be considered in selected cases)",
+   "grade": "III, B"
+  },
+  {
+   "text": "When starting systemic treatment, consider angiogenesis inhibitors [III, C] or platinum-based ChT (i.e. CAP or doxorubicin–cisplatin) [III, B]."
+  },
+  {
+   "text": "In case of androgen receptor positivity (>70% by IHC) consider ADT (combined antihormonal or antiandrogen as a single agent)",
+   "grade": "III, B; ESCAT score: II-B"
+  },
+  {
+   "text": "For systemic ChT, carboplatin–paclitaxel should be considered",
+   "grade": "III, B"
+  },
+  {
+   "text": "Follow-up may include the use of MRI for locoregional recurrence and chest CT for lung metastases",
+   "grade": "V, C"
+  },
+  {
+   "text": "For other patients with SGC who do not have any evidence of disease activity, regular scans 1-2 times per year are suggested for the first 1-2 years, before moving to less frequent scans. Patients with residual/recurrent or metastatic disease should be scanned more regularly (i.e. 2-4 times per year), but when a low growth rate is present, the imaging frequency can be decreased",
+   "grade": "V, C"
+  }
+ ]
+}

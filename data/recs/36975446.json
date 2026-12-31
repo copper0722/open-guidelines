@@ -1,0 +1,24 @@
+{
+ "pmid": "36975446",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10047249/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The task force recommends participation in upcoming calibration and technical validation initiatives."
+  },
+  {
+   "text": "The task force recommends using IKWG’s global assessment method to reflect an average score across the tumor."
+  },
+  {
+   "text": "The task force recommends reporting as a continuous variable rather than categorical, as Ki67 is likely to have a continuous biologic effect."
+  },
+  {
+   "text": "It is recommended that testing upon medical oncologist request only is indicated."
+  },
+  {
+   "text": "The task force recommends that the results are best expressed as a continuous variable and reported in a synoptic format using the CAP checklist or the suggested format (Appendix A)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "pmid": "38429251",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12150670/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Robotic platform training is essential to patient safety and therefore should be used in a structured colorectal robotic training curriculum.",
+   "grade": "Expert opinion only"
+  },
+  {
+   "text": "Simulation should be used as part of the colorectal robotic training curriculum.",
+   "grade": "Very low level of evidence and expert opinion, upgraded by the guideline working group; strong recommendation"
+  },
+  {
+   "text": "In‐person intraoperative mentoring should be used for surgeons performing their initial colorectal robotic cases.",
+   "grade": "Expert opinion only"
+  },
+  {
+   "text": "Telementoring could be considered to support mentoring in training colorectal robotic surgery in selected cases.",
+   "grade": "Very low level of evidence; conditional recommendation"
+  },
+  {
+   "text": "A modular approach to procedural training in the operating room could be considered in robotic colorectal surgery training.",
+   "grade": "Very low level of evidence and expert opinion; conditional recommendation"
+  },
+  {
+   "text": "A structured train‐the‐trainer (TTT) course could be considered for robotic colorectal surgery.",
+   "grade": "Very low level of evidence and based on expert opinion; conditional recommendation"
+  },
+  {
+   "text": "Nontechnical skills training could be considered as part of a colorectal training curriculum.",
+   "grade": "Very low level of evidence; conditional recommendation"
+  },
+  {
+   "text": "Credentialing could be considered for defining requirements in commencement and maintenance of robotic colorectal surgical practice.",
+   "grade": "Very low level of evidence and based on expert opinion; conditional recommendation"
+  },
+  {
+   "text": "Registering clinical outcome data could be considered in a structured colorectal robotic training curriculum.",
+   "grade": "Expert opinion only"
+  },
+  {
+   "text": "A structured TTT course could be considered for robotic colorectal surgery.",
+   "grade": "Very low level of evidence and based on expert opinion; conditional recommendation"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "pmid": "41321225",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12993901/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For older adults with newly diagnosed AML considered candidates for intensive ALT, the ASH guideline panel suggests conventional induction and postremission therapy over HMA or LDAC monotherapy induction and postremission therapy",
+   "grade": "conditional recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML considered candidates for intensive ALT, the ASH guideline panel suggests using either conventional induction and postremission therapy or HMA- or LDAC-based induction and postremission therapy in combination with venetoclax",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For older adults with AML who achieve remission after at least a single cycle of conventional induction therapy and who are not candidates for allogeneic hematopoietic stem cell transplantation (allo-HCT), the ASH guideline panel recommends postremission therapy over no additional therapy",
+   "grade": "strong recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML considered appropriate for ALT but not for conventional induction and postremission therapy or for HMA-based combination therapy, the ASH guideline panel suggests azacitidine monotherapy over LDAC monotherapy",
+   "grade": "conditional recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML considered appropriate for ALT but not for conventional induction and postremission therapy or for HMA-based combination therapy, the ASH guideline panel suggests 5-day decitabine monotherapy over 10-day decitabine monotherapy",
+   "grade": "conditional recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML considered appropriate for ALT but not for conventional induction and postremission therapy, the ASH guideline panel suggests HMA in combination with venetoclax over HMA alone",
+   "grade": "conditional recommendation based on moderate certainty in the evidence of effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML considered appropriate for ALT but not for conventional induction and postremission therapy or for HMA-based combination therapy, the ASH guideline panel suggests LDAC in combination with venetoclax over LDAC monotherapy",
+   "grade": "conditional recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML and an isocitrate dehydrogenase 1 (IDH1) mutation considered appropriate for ALT but not for conventional induction and postremission therapy, the ASH guideline panel suggests azacitidine in combination with ivosidenib over azacitidine monotherapy",
+   "grade": "conditional recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML and an IDH1 mutation considered appropriate for ALT but not for conventional induction and postremission therapy, the ASH guideline panel suggests using either HMA in combination with ivosidenib or HMA in combination with venetoclax",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML and an IDH2 mutation considered appropriate for ALT but not for conventional induction and postremission therapy, the ASH guideline panel suggests azacitidine monotherapy over azacitidine in combination with enasidenib",
+   "grade": "conditional recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML and an IDH2 mutation considered appropriate for ALT but not for conventional induction and postremission therapy, the ASH guideline panel suggests HMA in combination with venetoclax over HMA in combination with enasidenib",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For older adults with AML who achieve a response after receiving HMA- or LDAC-based induction and postremission therapy, the ASH guideline panel suggests continuing therapy indefinitely until progression or unacceptable toxicity over stopping therapy after a finite number of cycles",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML who have an FMS-like tyrosine kinase 3 (FLT3) mutation, the ASH guideline panel suggests ALT in combination with an FLT3 inhibitor over ALT alone",
+   "grade": "conditional recommendation based on low certainty in the evidence of effects ⨁⨁◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML who have responded to initial ALT, who are candidates for an allo-HCT during first remission, and who have nonfavorable prognosis based on karyotypic and molecular characteristics, the ASH guideline panel suggests an allo-HCT over no transplantation",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For older adults with AML who are no longer receiving ALT (including those receiving end-of-life care or hospice care), the ASH guideline panel suggests having red blood cell (RBC) transfusions be available over not having transfusions be available",
+   "grade": "conditional recommendation based on very low certainty in the evidence of effects ⨁◯◯◯"
+  },
+  {
+   "text": "For older adults with newly diagnosed AML who are candidates for ALT, the ASH guideline panel recommends offering ALT over best supportive care",
+   "grade": "strong recommendation based on moderate certainty in the evidence of effects ⨁⨁⨁◯"
+  },
+  {
+   "text": "The evidence from 1 RCT comparing enasidenib combined with azacitidine with azacitidine alone, suggests that azacitidine in combination with enasidenib probably increases CR/CRi at the longest follow-up (RR, 2.09; 95% CI, 1.21-3.61; median, 15 months follow-up; moderate-certainty evidence)."
+  },
+  {
+   "text": "It suggests that azacitidine combined with ivosidenib may have trivial to no effect on differentiation syndrome",
+   "grade": "very low-certainty evidence"
+  },
+  {
+   "text": "The estimates about the potential harms of azacitidine in combination with enasidenib, when compared with azacitidine monotherapy, suggest that the combination may increase mortality at the longest follow-up and may also increase the risk of severe toxicity differentiation syndrome",
+   "grade": "low-certainty evidence"
+  }
+ ]
+}

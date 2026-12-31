@@ -1,0 +1,31 @@
+{
+ "pmid": "40693952",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11755361/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation: In people aged 12 years or older with drug-susceptible pulmonary tuberculosis, we conditionally recommend the use of a 4-month regimen of isoniazid, rifapentine, moxifloxacin, and pyrazinamide",
+   "grade": "conditional recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation: In children and adolescents between 3 months and 16 years of age with nonsevere TB (without suspicion or evidence of multidrug-resistant [MDR]/rifampin-resistant [RR]-TB), we recommend the use of a 4-month treatment regimen of 2HRZ(E)/2HR rather than the 6-month drug-susceptible TB regimen of 2HRZ(E)/4HR",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation: In adolescents aged 14 and older and adults with rifampin-resistant pulmonary TB with resistance or patient intolerance to fluoroquinolones, who either have had no previous exposure to bedaquiline and linezolid or have been exposed for less than 1 month, we recommend the use of the 6-month treatment BPaL regimen, rather than more than 15-month regimens",
+   "grade": "strong recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation: In adolescents aged 14 and older and adults with rifampin-resistant, fluoroquinolone-susceptible pulmonary TB, we recommend the use of a 6-month BPaLM treatment regimen, rather than the 15-month or longer regimens in patients with MDR/RR-TB",
+   "grade": "strong recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In adolescents aged 14 years and older and adults with rifampin-resistant, fluoroquinolone-susceptible pulmonary TB, we recommend the use of a 6-month treatment regimen, composed of bedaquiline, pretomanid, linezolid, and moxifloxacin (BPaLM), rather than the 15-month or longer regimens in patients with MDR/RR-TB (strong recommendation, very low certainty of evidence; Table E4)."
+  },
+  {
+   "text": "We recommend BPaLM as the first line for MDR/RR-TB without fluoroquinolone resistance or intolerance."
+  }
+ ]
+}

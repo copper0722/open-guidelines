@@ -1,0 +1,61 @@
+{
+ "pmid": "35297395",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For patients on warfarin who are hospitalized or under observation with acute GI bleeding, we suggest against fresh frozen plasma (FFP) administration",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "3. For patients on warfarin who are hospitalized or under observation with acute GI bleeding, we suggest prothrombin complex concentrate administration compared with FFP administration",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "4. For patients on warfarin who are hospitalized or under observation with acute GI bleeding, we suggest against the use of vitamin K",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "5. For patients on dabigatran who are hospitalized or under observation with acute GI bleeding, we suggest against the administration of idarucizumab",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "7. For patients on direct oral anticoagulants who are hospitalized or under observation with acute GI bleeding, we suggest against prothrombin complex concentrate administration",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "8. For patients on antiplatelet agents who are hospitalized or under observation with acute GI bleeding, we suggest against platelet transfusions",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "9. For patients with GI bleeding on cardiac ASA for secondary cardiovascular prevention, we suggest against holding the ASA",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "10. For patients with GI bleeding on ASA for secondary cardiovascular prevention whose ASA was interrupted, we suggest the ASA be resumed on the day hemostasis is endoscopically confirmed",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "11. For patients on warfarin undergoing elective/planned endoscopic GI procedures, we suggest warfarin be continued, as opposed to temporarily interrupted (1–7 days)",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "12. For patients on warfarin, who hold warfarin in the periprocedural period for elective/planned endoscopic GI procedures, we suggest against bridging anticoagulation",
+   "grade": "conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "13. For patients on direct oral anticoagulants (DOACs) who are undergoing elective/planned endoscopic GI procedures, we suggest temporarily interrupting DOACs rather than continuing DOACs",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "14A. For patients on dual antiplatelet therapy for secondary cardiovascular prevention who are undergoing elective endoscopic GI procedures, we suggest temporary interruption of the P2Y12 inhibitor while continuing ASA",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "15. For patients on ASA 81–325 mg/d (monotherapy) for secondary cardiovascular prevention, we suggest against interruption of ASA",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  }
+ ]
+}

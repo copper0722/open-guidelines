@@ -1,0 +1,39 @@
+{
+ "pmid": "41400491",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12818022/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "It is recommended that endoscopists should have acquired sufficient proficiency in basic pancreatobiliary endoscopic procedures under the supervision of an experienced mentor."
+  },
+  {
+   "text": "It is recommended to perform imaging studies such as computed tomography (CT), magnetic resonance cholangiopancreatography (MRCP), and ERCP to assess the overall anatomy of the biliary tract."
+  },
+  {
+   "text": "Papillary procedure is recommended when performing POCS.",
+   "grade": "Weak recommendation, evidence quality: C"
+  },
+  {
+   "text": "Administration of prophylactic antibiotics is suggested for patients undergoing POCS.",
+   "grade": "Weak recommendation, evidence quality: D"
+  },
+  {
+   "text": "Biliary drainage after cholangioscopy is suggested in cases of impaired bile outflow, such as residual bile duct stones or biliary strictures.",
+   "grade": "Weak recommendation, evidence quality: D"
+  },
+  {
+   "text": "Post‐POCS cholangitis should be diagnosed and graded in accordance with the American Society for Gastrointestinal Endoscopy (ASGE) lexicon (2010) and Tokyo Guidelines 2018. In cases of post‐POCS cholangitis, appropriate treatment, including biliary drainage, is suggested.",
+   "grade": "Weak recommendation, evidence quality: C"
+  },
+  {
+   "text": "POCS‐guided lithotripsy is considered effective for the management of difficult CBD stones.",
+   "grade": "Weak recommendation, evidence quality: B"
+  },
+  {
+   "text": "POCS‐guided lithotripsy may be considered as a treatment option for intrahepatic stones.",
+   "grade": "Weak recommendation, evidence quality: C"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "pmid": "32634818",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7577838/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In children with COVID-19 infection and hypoxemia, begin supplemental oxygen therapy by low-flow nasal cannula when oxygen saturations (SpO2) are <90%. If the patient continues with hypoxemia, oxygen delivery via a face mask with reservoir bag should be initiated",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Children with COVID-19 that remain with increased work of breathing and hypoxemia should be escalated to High Flow Nasal Cannula (HFNC) if available. Patients with progressive respiratory distress, or where HFNC is unavailable, can be escalated to noninvasive positive pressure ventilation (NIPPV), bubble continuous positive airway pressure (bCPAP) or bi-level positive airway pressure (BiPAP)",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "WHO recommends the use of bubble CPAP for treatment of COVID-19-infected children with hypoxemia, severe pneumonia and/or ARDS based on trials in Bangladesh and Ghana.⁻ These studies demonstrate improved outcomes in pediatric patients treated with locally developed bCPAP devices."
+  },
+  {
+   "text": "Children with COVID-19 failing NIPPV should be escalated to invasive mechanical ventilation",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "In children with COVID-19 requiring intubation, the procedure should be done by a trained and skilled health-care provider",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Children with COVID-19 requiring intubation should be intubated with a cuffed endotracheal tube",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "For children with COVID-19 requiring intubation, use of video laryngoscopy should be considered for intubation",
+   "grade": "Weak recommendation"
+  },
+  {
+   "text": "Personal protective equipment (PPE) should be worn for intubation and extubation of all children with COVID-19",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "For children with COVID-19 requiring mechanical ventilation, tidal volumes should be limited to 6 ml/kg",
+   "grade": "Weak recommendation"
+  },
+  {
+   "text": "For children with COVID-19 requiring mechanical ventilation, positive end expiratory pressure (PEEP) titration should be individualized to each patient and their phase of ARDS",
+   "grade": "Weak recommendation"
+  },
+  {
+   "text": "For children with COVID-19 requiring mechanical ventilation, prone position should be considered in patients with ARDS and severe hypoxemia",
+   "grade": "Weak recommendation"
+  },
+  {
+   "text": "Patients without hypotension, no fluid bolus should be administered and maintenance fluids should be initiated",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "In children with COVID-19 and shock, crystalloid solutions should be administered, instead of colloids, for the initial fluid resuscitation. Specifically, we recommend use of balanced solutions over 0.9% saline",
+   "grade": "Weak recommendation"
+  },
+  {
+   "text": "In children with COVID-19 and shock, age-appropriate mean arterial pressure (MAP) should be targeted. In settings where accurate MAPs cannot be easily obtained, systolic blood pressure is an acceptable option",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "In children with COVID-19 and shock, consider the use of advanced hemodynamic variables, when available (measurements of cardiac index, systemic vascular resistance, and central venous oxygen saturation); these along with clinical variables at the bedside can guide resuscitation",
+   "grade": "Weak recommendation"
+  },
+  {
+   "text": "In a pediatric patient with COVID-19 and severe disease, a thorough cardiac evaluation should be conducted including an EKG, echocardiography, and cardiac biomarker levels (troponin, CK and CK MB)",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "In critically ill children with COVID-19, thrombocytopenia-associated multiple organ failure (TAMOF: platelet counts of less than 100 × 10⁹/l and two or more failing organs), and acquired ADAMTS-13 deficiency could indicate a thrombotic microangiopathic process. For such patients, therapeutic plasma exchange may be beneficial in controlling the hyperinflammatory and thrombotic state and reversing organ dysfunction,",
+   "grade": "Weak recommendation"
+  },
+  {
+   "text": "For children with COVID-19 admitted to the PICU, initiate enteral nutrition for patients with no contraindications, but parenteral nutrition should not be initiated in the first 7 days of PICU admission",
+   "grade": "Weak recommendation"
+  },
+  {
+   "text": "For children with COVID-19 that develop fluid overload or renal dysfunction and are unresponsive to diuretic therapy consider renal replacement therapy",
+   "grade": "Weak recommendation"
+  },
+  {
+   "text": "ECMO should be considered in COVID-19-infected pediatric patients to manage ARDS and/or cardiac failure (myocarditis, arrhythmias, pulmonary embolism)",
+   "grade": "Strong recommendation"
+  },
+  {
+   "text": "Strict selection criteria for both Veno-Arterial (VA) and Veno-Venous (VV) ECMO should be applied in order to utilize ECMO for those patients most likely to benefit from the procedure",
+   "grade": "Strong recommendation"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "pmid": "42869454",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13661133/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Decisions about the clinical management of PMR should be shared between the treating clinician and the person with PMR, incorporating individual preferences and clinical risk profile.",
+   "grade": "GRADE 1C, SoA 96%"
+  },
+  {
+   "text": "Care for people with PMR should be individualized: adjusted to disease course, comorbidities and treatment side effects.",
+   "grade": "GRADE 1C, SoA 97%"
+  },
+  {
+   "text": "The clinical management of people with PMR across their disease course should be delivered by individuals within a clinical team with appropriate knowledge and experience, striving for continuity of care where possible.",
+   "grade": "GRADE 1C, SoA 95%"
+  },
+  {
+   "text": "People with PMR should be managed in primary care with support from secondary care where clinically indicated by clinical complexity, diagnostic uncertainty or suboptimal treatment response.",
+   "grade": "GRADE 1C, SoA 95%"
+  },
+  {
+   "text": "Consider discussing with rheumatology after any relapse of PMR using established liaison pathways like NHS Advice and Guidance. In the event of a second relapse, refer to rheumatology.",
+   "grade": "GRADE 1C, SoA 96%"
+  },
+  {
+   "text": "All people with PMR must receive clear and accessible education about their condition and management plan, including potential benefits, risks and side effects of treatments.",
+   "grade": "GRADE 1C, SoA 96%"
+  },
+  {
+   "text": "People with PMR should have access to educational material and support including information on self-care such as diet, physical activity and pacing.",
+   "grade": "GRADE 1C, SoA 97%"
+  },
+  {
+   "text": "People with PMR should be supported to recognize and report anything that might relate to relapses of PMR, treatment toxicities or indicate other conditions including GCA.",
+   "grade": "GRADE 1C, SoA 96%"
+  },
+  {
+   "text": "In people with PMR who are at high risk of glucocorticoid toxicity, consider a faster glucocorticoid taper once disease activity is controlled; for example, reducing by 1 mg every 2–3 weeks, aiming for glucocorticoid discontinuation within 6 months of initial disease control.",
+   "grade": "GRADE 2B, SoA 92%"
+  },
+  {
+   "text": "If PMR relapses, return to the last effective dose for 2–4 weeks, and then consider slowing the glucocorticoid taper accounting for individual patient factors.",
+   "grade": "GRADE 1C, SoA 96%"
+  },
+  {
+   "text": "Discuss with people recently diagnosed with PMR the option of referral to rheumatology to consider adding methotrexate to glucocorticoids, with the aim of reducing symptoms and stopping steroids sooner.",
+   "grade": "GRADE 2B, SoA 93%"
+  },
+  {
+   "text": "Consider adding methotrexate alongside glucocorticoids in people with PMR who have relapsed or are at higher risk of glucocorticoid toxicity.",
+   "grade": "GRADE 2C, SoA 94%"
+  },
+  {
+   "text": "Consider adding an IL-6R antagonist alongside glucocorticoids in people with PMR who have had an inadequate response to glucocorticoids or are unable to tolerate a taper of their glucocorticoids.",
+   "grade": "GRADE 2B, SoA 93%"
+  },
+  {
+   "text": "Recommendation 1: Treat newly diagnosed PMR with 12.5–15 mg prednisolone daily, increasing to a maximum of 25 mg daily if necessary for symptom control. After symptoms have been controlled for 2–4 weeks, begin to taper the dose.",
+   "grade": "GRADE 2C, SoA 94%"
+  },
+  {
+   "text": "Recommendation 2: Prescribe bisphosphonates for people with PMR starting glucocorticoid therapy unless contraindicated.",
+   "grade": "Graded from external evidence—GRADE 1B, SoA 94%"
+  },
+  {
+   "text": "Recommendation 3: When PMR disease activity is judged to be sufficiently controlled, taper prednisolone dose by 2.5 mg every 2–4 weeks until reaching 10 mg daily and then by 1 mg every 4–8 weeks.",
+   "grade": "GRADE 2C, SoA 95%"
+  }
+ ]
+}

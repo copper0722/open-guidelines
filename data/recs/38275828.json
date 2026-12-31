@@ -1,0 +1,91 @@
+{
+ "pmid": "38275828",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10814960/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "An opthalmologist trained in all aspects of care (i.e., medical, oncologic, surgical, radiation and laser therapy) should evaluate all intraocular malignancies and indeterminate lesions to determine appropriate follow-up and/or treatment.",
+   "grade": "Level of evidence: V, Strength of recommendation: B"
+  },
+  {
+   "text": "Small choroidal melanomas/indeterminate melanocytic lesions (<3 mm thick) (i.e., nevi, indeterminate melanocytic lesions, and melanomas) should be evaluated based on risk factors for growth and the associated risk of visual loss with treatment. Most tumours without risk factors should be observed until growth is documented. Once growth is documented, the lesion is labeled a melanoma and should be treated",
+   "grade": "Level of evidence: III IV, Strength of recommendation: B"
+  },
+  {
+   "text": "Medium (3–12 mm thick and <16 mm in maximal basal dimension) melanocytic choroid tumours should be offered definitive treatment such as ocular brachytherapy",
+   "grade": "Level of evidence: I, Strength of recommendation: A"
+  },
+  {
+   "text": "Large (>12 mm thick) melanocytic choroid tumours are offered enucleation (Level of evidence: I, Strength of recommendation: B) or brachytherapy (Level of evidence: III IV, Strength of recommendation: C) if adequate dosing can be achieved. Neo-adjuvant pre-enucleation radiation is not recommended (Level of evidence: I, Strength of recommendation: E)."
+  },
+  {
+   "text": "Ciliary body lesions < 12 mm thick without extensive circumferential growth pattern should be treated with brachytherapy",
+   "grade": "Level of evidence: brachytherapy IV, Strength of recommendation: C"
+  },
+  {
+   "text": "Iris lesions should be observed for growth before offering treatment.",
+   "grade": "Level of evidence: IV, Strength of recommendation: C"
+  },
+  {
+   "text": "If margins are positive or indeterminate after resection, adjunctive plaque brachytherapy of the surgical margins may be offered.",
+   "grade": "Level of evidence: IV, Strength of Recommendation: C"
+  },
+  {
+   "text": "Transpupillary thermotherapy (TTT), diode laser hyperthermia, may be offered to patients with choridal lesions following brachytherapy to reduce the risk of local recurrence (LR).",
+   "grade": "Level of evidence: III IV, Strength of Recommendation: C"
+  },
+  {
+   "text": "Intravitreal anti-vascular endothelial growth factor (VEGF) agents can be offered to prevent and/or reduce the severity of radiation retinopathy and its associated visual loss.",
+   "grade": "Level of evidence: ranibizumab II bevacizumab III, Strength of Recommendation: C"
+  },
+  {
+   "text": "All patients should be offered a fine needle aspiration prior to treatment/at the time of treatment to obtain tumour genetic material for GEP or monosomy 3 and 8 testing to provide information on survival prognosis.",
+   "grade": "Level of evidence: III IV, Strength of recommendation: B"
+  },
+  {
+   "text": "In patients who are currently disease-free but who would qualify for treatment should metastases develop, surveillance should be offered that may consist of history and physical examination, chemistry, and imaging based on patient risk factors.",
+   "grade": "Level of evidence: V, Strength of recommendation: B"
+  },
+  {
+   "text": "For lower-risk patients, including those with GEP class 1 or disomy 3 (monosomy 3 negative or undetected) or patients with no genetic assessment and tumour ≤ 9 mm thick/12 mm in maximal basal dimension should have a physical examination and liver US once a year, for up to 10 years. Follow-up may be transitioned to a family physician at 5 years.",
+   "grade": "Level of evidence: V, Strength of recommendation: B"
+  },
+  {
+   "text": "For higher-risk patients, including those with GEP class 2, monosomy 3 (monosomy 3 positive or detected), or tumours >9 mm thick/12 mm largest basal dimension without a genetic assessment should have a physical examination once a year, and imaging every 6 months alternating between liver US and liver MRI for 10 years. If limited by body habitus, consideration for other imaging modalities should be given. Follow-up care may be transitioned to a general practitioner at 5–10 years. As improvements in our ability to predict late metastasis evolve, and treatments of metastasis become more effective, follow-up recommendations are likely to change.",
+   "grade": "Level of evidence: V, Strength of recommendation: B"
+  },
+  {
+   "text": "Long-term ocular evaluations to rule out local treatment failure and treatable radiation complications are recommended.",
+   "grade": "Level of evidence: V, Strength of recommendation: B"
+  },
+  {
+   "text": "High-risk patients (based on tumour size and molecular testing) should be considered for clinical trials investigating the safety and efficacy of systemic therapy as adjuvant treatment to local therapies where possible.",
+   "grade": "Level of evidence: IV, Strength of recommendation: C"
+  },
+  {
+   "text": "All patients should have genotyping assay on whole blood for the presence of human leukocyte antigen (HLA)-A*02:01. Tebentafusp may be considered in the first-line setting for HLA-A*02:01-positive patients with unresectable or metastatic disease.",
+   "grade": "Level of evidence: I, Strength of recommendation: A"
+  },
+  {
+   "text": "When possible, enrollment in a clinical trial is recommended.",
+   "grade": "Level of evidence: V, Strength of recommendation: B"
+  },
+  {
+   "text": "Combined immunotherapy with ipilimumab/nivolumab or single-agent immunotherapy with nivolumab or pembrolizumab may be offered to patients with metastatic disease after discussion about lower effectiveness compared to patients with cutaneous melanoma.",
+   "grade": "Level of evidence: ipilimumab/nivolumab II, nivolumab II, pembrolizumab III, Strength of recommendation: B"
+  },
+  {
+   "text": "Outside of a clinical trial, the routine use of palliative cytotoxic chemotherapy is not recommended.",
+   "grade": "Level of evidence: I II, Strength of recommendation: D"
+  },
+  {
+   "text": "Surgical resection of solitary/oligo liver metastasis may offer benefit in highly selected patients.",
+   "grade": "Level of evidence: IV, Strength of recommendation: C"
+  },
+  {
+   "text": "This evidence-based clinical practice guideline includes two strongly recommended practices (Grade A), fourteen generally recommended practices (Grade B), eight optional practices (Grade C), one generally not recommended practice (Grade D), and one never-recommended practice (Grade E)."
+  }
+ ]
+}

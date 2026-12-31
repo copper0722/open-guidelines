@@ -1,0 +1,21 @@
+{
+ "pmid": "25649230",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5724658/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that ART should be initiated as early as possible, apart from in the context of cryptococcal meningitis, where evidence in adults has shown that delaying ART may be associated with reduced mortality."
+  },
+  {
+   "text": "We recommend referring to http://www.hiv‐druginteractions.org to assess potential drug interactions with ART, and that a pharmacist is included in the multidisciplinary team."
+  },
+  {
+   "text": "We recommend that two active drugs against HBV (TDF/3TC or TDF/FTC) should be given, unless this is not possible because of prior treatment that has selected for resistant HBV strains."
+  },
+  {
+   "text": "We recommend that all HIV‐infected children exposed to an individual with infectious TB and all those with evidence of latent TB infection (positive TST or IGRA) and no clinical or radiological signs suggestive of TB disease should have preventive TB treatment."
+  }
+ ]
+}

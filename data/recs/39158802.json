@@ -1,0 +1,64 @@
+{
+ "pmid": "39158802",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11914306/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Persistent, localized bone pain (96% of cases), especially if asymmetric and causing the patient to wake at night, or a prolonged and unjustified limp, should raise suspicions and warrant further evaluation",
+   "grade": "evidence level grade: IV,A"
+  },
+  {
+   "text": "Because skip lesions can be expected, MRI protocols must include proximal and distal joints to the affected bone",
+   "grade": "V,A"
+  },
+  {
+   "text": "Percutaneous core needle biopsy using the coaxial trocar system, is the standard outpatient procedure, although an incisional biopsy may be necessary in a small minority of patients",
+   "grade": "III,A"
+  },
+  {
+   "text": "Biopsy must be directed to selected areas with cellularity or metabolic activity, as detected by CE-MRI, Doppler ultrasound (US), diffusion-MRI or positron emission tomography PET/CT",
+   "grade": "IV,A"
+  },
+  {
+   "text": "Definitive ES diagnosis should be performed (or reviewed) at a reference sarcoma center and based on sufficient biopsy material for conventional histology, immunohistochemistry, and molecular pathology",
+   "grade": "I,A"
+  },
+  {
+   "text": "Thus, a PET-/CT study is recommended for early neoadjuvant response assessment in ES",
+   "grade": "IV,A"
+  },
+  {
+   "text": "Patients and their treatment should be discussed by a multidisciplinary tumor board",
+   "grade": "I,A"
+  },
+  {
+   "text": "Neither higher alkylator doses nor HD-CTh with SCT have shown any benefit for metastatic ES, so their use is not advisable except in clinical trials",
+   "grade": "I,C"
+  },
+  {
+   "text": "Bilateral WLI is recommended at the end of systemic treatment for good responders, specifically, 15–18 Gy in daily doses of 1.8–2 Gy plus a focal boost to 40–50 Gy for gross residual metastases",
+   "grade": "II,B"
+  },
+  {
+   "text": "While several retrospective studies have suggested a potential survival benefit for HD-CTh followed by SCT, as yet no randomized trial data support this as standard practice",
+   "grade": "IV,C"
+  },
+  {
+   "text": "However, a structured local imaging protocol may benefit survival (IV,B), and local magnetic resonance imaging (MRI) is recommended every quarter during the first two years (IV,B)."
+  },
+  {
+   "text": "A metabolic study using FDG-PET/-CT, which has 92% sensitivity and 93% specificity for the detection of recurring bone sarcoma, is indicated in two main scenarios: when radiological images are inconclusive for local recurrence, and when prosthetic or osteosynthetic material is present in the patient",
+   "grade": "III,A"
+  },
+  {
+   "text": "For both bone and nodal surveillance, whole-body PET/-CT offers superior sensitivity, and is especially recommended in the case of new symptoms, abnormal imaging (primary tumors positive prior PET), and before any surgical decision-making",
+   "grade": "IV,B"
+  },
+  {
+   "text": "A radiological suspicion of malignant primary tumor in patients with a bone or soft tissue lesion should be referred to a networked sarcoma center with specialized and multidisciplinary expertise",
+   "grade": "IV,A"
+  }
+ ]
+}

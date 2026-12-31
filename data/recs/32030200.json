@@ -1,0 +1,131 @@
+{
+ "pmid": "32030200",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6979866/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Acute onset of severe headache is one of the initial and major symptoms. The Ottawa headache tool may be useful to differentiate the diagnoses",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "Non-contrast head CT should be the initial imaging study for patients with suspected spontaneous SAH; if non-diagnostic, lumbar puncture should be considered",
+   "grade": "class Ⅱa, level of evidence B"
+  },
+  {
+   "text": "CT angiography (CTA) is essential for finding the aetiology of SAH; therefore, each stroke centre can perform CTA 24 hours/7 days (class I, level of evidence B). Contrast magnetic resonance angiography (MRA) and three-dimensional time-of-flight MRA are optional choices for patients who are ineligible to have a CTA. For suspected arteriovenous malformation that causes SAH, susceptibility-weighted imaging (SWI) should be performed (class IIa, level of evidence B)."
+  },
+  {
+   "text": "MRI (with fluid-attenuated inversion recovery, diffusion-weighted imaging (DWI), SWI or T2*) is a reasonable tool to explore the aetiology of SAH. Lumbar puncture should be performed in patients with a negative CT of the head",
+   "grade": "class IIa, level of evidence C"
+  },
+  {
+   "text": "DSA can be used as a standard reference for discovering the aetiology of SAH and a tool to further evaluate the treatment, such as interventional therapy or surgery (class IIa, level of evidence B). If the initial DSA is negative, DSA might not be essential to repeat within 1–6 weeks, if CTA is available (class IIb, level of evidence C)."
+  },
+  {
+   "text": "The initial clinical severity and prognosis of SAH should be evaluated by the use of a clinical grading system such as the Hunt and Hess Scale or the World Federation of Neurosurgical Societies (WNFS) scale",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "The risk of delayed cerebral infarction (DCI) and cerebral vasospasm (CVS) in SAH should be evaluated by the use of a relatively simple radiographical grading scale, such as the Fisher Grading Scale or the modified Fisher Grading Scale",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Patients with severe SAH should be transferred to an experienced comprehensive hospital for further intervention in order to reduce mortality. Severe SAH is defined as having an aneurysm, more than 3 points on the Hess-Hunt Scale or a grade of 4~5 on the WFNS scale",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "1.1 All stroke centres should operate a CT scanner 24 hours/7 days. A comprehensive stroke centre should have a team of neurosurgeons, neurointerventionalists and neurointensivists, which is essential to provide high quality of care",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Intensive blood pressure (BP) management in the early phase of SAH is recommended. Systolic blood pressure (SBP) is reasonable to be kept below 160 mm Hg and to reduce variations (class IIa, level of evidence B). However, dropping SBP too low (<130 mm Hg) or having high variability might be harmful (class III, level of evidence B)."
+  },
+  {
+   "text": "A BP-lowering agent should be administrated intravenously during the acute phase. Calcium channel blockers such as nicardipine or beta-blockers such as labetalol are appropriate agents to reach and maintain the target BP range (class I, level of evidence B). However, hypotension can be induced from continuous intra-arterial nimodipine infusion (class IIb, level of evidence B)."
+  },
+  {
+   "text": "Patients with SAH should be kept calm and should avoid nervous conditions or stress. Constipation should be prevented. Bathing alone should be avoided",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "Hyperglycaemia in patients with SAH is associated with poor prognosis and increased mortality (class IIb, level of evidence A). However, aggressive control of hyperglycaemia may not change the clinical outcome. Hypoglycaemia should be avoided (class IIb, level of evidence B)."
+  },
+  {
+   "text": "Treatment should focus on vasospasm and rebleeding prevention. For patients with severe headache, comprehensive management, including headache relief, needs to be considered",
+   "grade": "class I, level of evidence C"
+  },
+  {
+   "text": "For most patients with SAH with a ruptured aneurysm, endovascular or surgical treatment should be considered as soon as possible (less than 72 hours) in order to reduce the risk of rebleeding",
+   "grade": "class I, level of evidence B"
+  },
+  {
+   "text": "The interventional or surgical treatment plan should be discussed and determined by the multidisciplinary team, experienced neurosurgeons and neurointerventionalists",
+   "grade": "class I, level of Evidence C"
+  },
+  {
+   "text": "For patients with an aneurysm suitable for either interventional or microsurgical treatment, interventional therapy is preferred (class I, level of evidence A). For patients with SAH older than 70 and with a Hunt-Hess Scale score between 4 and 5, endovascular treatment is preferred (class IIa, level of evidence B)."
+  },
+  {
+   "text": "Antifibrinolytic drugs may help reduce the risk of rebleeding after SAH in a short term, but these are unable to improve the long-term clinical outcomes. If the patient still has a significant risk of rebleeding before intervention and there is no absolute contraindication, tranexamic acid can be used for a short term (<72 hours) (class IIb, level of evidence B). However, it should not be used in patients during postsurgical or endovascular therapy (class III, level of evidence C)."
+  },
+  {
+   "text": "Patients with clinical symptoms of increased intracranial pressure (ICP) can be treated with hypertonic saline or mannitol",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "For patients with elevated ICP or a massive effect, cerebrospinal fluid (CSF) drainage via ventriculostomy is recommended (class I, level of evidence A). The additional use of intravenous tirofiban and nimodipine therapy in patients with ventricular drainage or neurapheresis therapy might be helpful (class IIb, level of evidence C)."
+  },
+  {
+   "text": "Oral or intravenous nimodipine after SAH onset is recommended",
+   "grade": "class I, level of evidence A"
+  },
+  {
+   "text": "Statins have no additional benefit for DCI or functional outcome and should not be used routinely in patients with aneurysmal SAH (aSAH)",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Fasudil may be superior to nimodipine to prevent CVS",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Clazosentan might reduce aSAH vasospasm-related morbidity/all-cause mortality in a dose-dependent manner; however, there might be no significant improvement on outcome. Considering it is associated with complications such as anaemia, pulmonary oedema, low BP and other adverse reactions, it could be selectively used for patients with aSAH",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Intravenous magnesium sulfate does not improve clinical outcome after aSAH; therefore, routine administration of magnesium might not be recommended",
+   "grade": "class IIb, level of evidence A"
+  },
+  {
+   "text": "Higher haemoglobin levels at baseline indicates better outcome. However, packed red blood cell transfusion is not recommended",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "For patients with SAH with severe CVS, endovascular treatment with balloon angioplasty may be considered",
+   "grade": "class IIb, level of evidence B"
+  },
+  {
+   "text": "Routine prophylactic antiepileptic drug use is not recommended. Such practice might increase the risk of CVS and DCI",
+   "grade": "class III, level of evidence A"
+  },
+  {
+   "text": "For treating secondary epilepsy in patients with SAH, long-term use of antiepileptic drugs is recommended",
+   "grade": "class IIa, level of evidence B"
+  },
+  {
+   "text": "Patients with SAH who are older, developed status epilepticus, with severe SAH and are ventilator dependent have a higher risk of developing pneumonia (class IIb, level of evidence B). If not contraindicated, prophylactic treatment with antibiotics and early use of tracheostomy might be beneficial (class IIb, level of evidence C)."
+  },
+  {
+   "text": "The risk of DVT is relatively high in male patients postaneurysmal surgery who are bedridden and with severe SAH (class IIa, level of evidence B). Subcutaneous or intravenous heparin may be effective to prevent DVT if not contraindicated (class IIb, level of evidence B)."
+  },
+  {
+   "text": "Routine 3-hour therapy is not recommended in patients with SAH. It may benefit some patients with hypovolaemia",
+   "grade": "class III, level of evidence B"
+  },
+  {
+   "text": "For patients with refractory hyponatraemia, syndrome of inappropriate antidiuretic hormone secretion or cerebral salt wasting syndrome, sodium correction with restriction of fluids may be indicated and close monitoring of central venous pressure may be helpful",
+   "grade": "class IIb, level of evidence C"
+  }
+ ]
+}

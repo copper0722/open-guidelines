@@ -1,0 +1,62 @@
+{
+ "pmid": "34305047",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8444102/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "It is recommended that a naso-cystic tube be inserted only when the size of the PFC is larger than 10 cm or when the PFC is infected."
+  },
+  {
+   "text": "It is recommended that the inserted stent be removed when the complete resolution of the PFC is confirmed by the follow-up imaging."
+  },
+  {
+   "text": "It is recommended that endoscopic treatment for PFCs be performed in an institution capable of radiological intervention and emergency surgery in order to manage complications."
+  },
+  {
+   "text": "Recommendation 1: There are four different types of PFCs: acute PFC, pancreatic pseudocyst, acute necrotic collection, and walled-off necrosis.",
+   "grade": "Recommendation grade: strong, evidence level: high"
+  },
+  {
+   "text": "Recommendation 2: For pseudocysts and walled-off necrosis with symptoms or accompanied by infection, drainage, rather than conservative treatment, is strongly recommended.",
+   "grade": "Recommendation grade: strong, evidence level: moderate"
+  },
+  {
+   "text": "Recommendation 3: For an accurate diagnosis of the PFCs before the procedure, it is recommended that CT and magnetic resonance cholangiopancreatography are performed to verify the location and size of the fluid collections, the surrounding blood vessels, and the anatomy of the surrounding organs.",
+   "grade": "Recommendations grade: strong, evidence level: moderate"
+  },
+  {
+   "text": "Recommendation 5: Endoscopic treatment for PFCs includes transmural and transpapillary drainage. EUS is recommended when performing transmural drainage.",
+   "grade": "Recommendation grade: strong, evidence level: moderate"
+  },
+  {
+   "text": "Recommendation 6: Both plastic and metal stents are used for the endoscopic drainage of PFCs. The most commonly used plastic stents are double-pigtail stents, whereas the most commonly used metal stents are tube-shaped, self-expandable stents that are specialized for drainage.",
+   "grade": "Recommendation grade: strong, evidence level: low"
+  },
+  {
+   "text": "Recommendation 7: Plastic stents are more widely used because they are inexpensive and easy to remove, even after a long period of time. However, metal stents have the advantage of more efficient drainage and less stent obstruction due to their larger diameters. In addition, when a metal stent is inserted, fewer accessories are required, resulting in a shorter duration for the procedure.",
+   "grade": "Recommendation grade: weak, evidence level: low"
+  },
+  {
+   "text": "Recommendation 8: For EUS-TD, a needle for the EUS-guided fine needle aspiration, guidewire, bougie, needle knife, cystotome, and balloon dilatator are used. These instruments are recommended for use in an appropriate combination depending on the preference, experience, and ability of the practitioner.",
+   "grade": "Recommendation grade: weak, evidence level: low"
+  },
+  {
+   "text": "Recommendation 10: Inserting a PD stent using ERCP is recommended in the treatment of PFCs when there is leakage of pancreatic fluid and partial rupture of the PD.",
+   "grade": "Recommendation grade: weak, evidence level: low"
+  },
+  {
+   "text": "Recommendation 11: CT is recommended as a follow-up imaging method after the endoscopic drainage of PFCs. If there are no specific complications after the procedure, imaging tests to verify the resolution of the PFC are performed 4 to 8 weeks after drainage; however, with only partial improvement, follow-up examinations every 2 to 4 weeks are recommended.",
+   "grade": "Recommendation grade: strong, evidence level: moderate"
+  },
+  {
+   "text": "Recommendation 13: Clinicians should be fully aware of the risks of infection, bleeding, perforation, stent migration, and complications related to the use of sedatives in the endoscopic treatment of PFCs.",
+   "grade": "Recommendation grade: strong, evidence level: moderate"
+  },
+  {
+   "text": "Recommendation 14: The ability to perform appropriate endoscopic treatment for PFCs requires many observations of the procedure, and it is recommended that the procedure be performed at least 5 to 10 times under the supervision of an experienced endoscopist.",
+   "grade": "Recommendation grade: weak, evidence level: low"
+  }
+ ]
+}

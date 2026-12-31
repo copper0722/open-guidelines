@@ -1,0 +1,47 @@
+{
+ "pmid": "33768441",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057996/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Patients with solid tumours and symptomatic anaemia under treatment with chemotherapy (level of evidence I, grade of recommendation A) or chemoradiotherapy (level of evidence II, grade of recommendation B)."
+  },
+  {
+   "text": "In patients with Hgb < 7–8 g/dl and/or symptomatic anaemia, red blood cell transfusion should be considered before ESAs",
+   "grade": "level of evidence II, grade of recommendation B"
+  },
+  {
+   "text": "After analysing these studies, and on the assumption that ESAs are used in patients with symptomatic anaemia and Hgb < 10 g/dl, various agencies and scientific societies have maintained their recommendation for use of ESAs, adding that they should be avoided in patients receiving therapy for curative intent and in patients with advanced tumours but long-term survival expectations, even if they develop anaemia secondary to treatment.",
+   "grade": "Level of evidence IV, grade of recommendation C"
+  },
+  {
+   "text": "Patients with solid tumours and symptomatic anaemia under treatment with chemotherapy (level of evidence I, grade of recommendation A) or chemoradiotherapy (level of evidence II, grade of recommendation B) who present Hgb levels < 10 g/dl or asymptomatic anaemia with Hgb levels < 8 g/dl, after correction of iron levels or other underlying causes (level of evidence I, grade of recommendation A)."
+  },
+  {
+   "text": "ESAs should not be used in patients who are not receiving chemotherapy",
+   "grade": "level of evidence I, grade of recommendation A"
+  },
+  {
+   "text": "Administer until stable Hgb values that avoid or reduce the need for red blood cell transfusion have been achieved, without exceeding 12 g/dl",
+   "grade": "level of evidence IV, grade of recommendation B"
+  },
+  {
+   "text": "Increasing the dose or switching drugs after 6–8 weeks of treatment in non-responders is not recommended, except in the case of epoetin theta; instead, treatment should be suspended",
+   "grade": "level of evidence II, grade of recommendation B"
+  },
+  {
+   "text": "ESAs should not be used in patients with poorly controlled hypertension.",
+   "grade": "Level of evidence I, grade of recommendation A"
+  },
+  {
+   "text": "IV iron should be administered before or after chemotherapy or at the end of a treatment cycle",
+   "grade": "level of evidence III, grade of recommendation C"
+  },
+  {
+   "text": "Consider red blood cell transfusion in patients with Hb < 7–8 g/dl (and < 9 g/dl if cardiovascular risk factors are present) and/or severe symptoms of anaemia that need rapid correction of Hgb or symptoms",
+   "grade": "level of evidence II, grade of recommendation B"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "pmid": "37156553",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10166624/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend against screening females aged 40–64 years and males aged 40 years and older to prevent fragility fractures",
+   "grade": "strong recommendation, very low-certainty evidence"
+  },
+  {
+   "text": "We recommend against screening females aged 40–64 years and males aged ≥ 40 years to prevent fragility fractures",
+   "grade": "strong recommendation; very low-certainty evidence"
+  },
+  {
+   "text": "Clinical FRAX (without BMD) may be well calibrated (threshold 0.8–1.2) to predict 10-year hip fractures (1.13, 95% CI 0.74–1.72) (low-certainty evidence) and is probably well calibrated for clinical fragility fractures (1.10, 95% CI 1.01–1.20) (moderate-certainty evidence)."
+  },
+  {
+   "text": "FRAX with BMD is probably well calibrated to predict 10-year clinical fragility fractures (1.16, 95% CI 1.12–1.20) (moderate-certainty evidence) but may be poorly calibrated (1.31, 95% CI 0.91–2.13) to predict 10-year hip fractures (low-certainty evidence)."
+  },
+  {
+   "text": "We recommend risk assessment–first screening, based on methods used in the RCTs, accuracy of Canadian FRAX and reported patient values."
+  },
+  {
+   "text": "We recommend shared decision-making, based on patient acceptability and varying clinical FRAX thresholds for BMD access in the trials.,, This allows patients to consider preventive pharmacotherapy within their individual risk context (before BMD)."
+  },
+  {
+   "text": "We recommend against screening males aged 40 years and older, whereas Osteoporosis Canada recommends BMD testing–first screening for males aged 65–70 years and older, and the US Preventive Services Task Force in 2018 found insufficient evidence to make recommendations for males."
+  },
+  {
+   "text": "All adults aged ≥ 65 yr should be screened for increased fracture risk by clinical evaluation and BMD assessment. Community-based screening in older females may be effective in reducing the incidence of hip fracture",
+   "grade": "conditional, moderate"
+  },
+  {
+   "text": "A FRAX assessment should be performed in any postmenopausal female, or male aged ≥ 50 yr, with a clinical risk factor for fragility fracture, to guide BMD measurement and prompt timely referral or drug treatment or both, where indicated",
+   "grade": "strong recommendation"
+  },
+  {
+   "text": "Males and females with intermediate fracture risk (i.e., between the upper and lower assessment thresholds) should be referred for BMD measurement, if practical. Thereafter, fracture probability should be reassessed using FRAX",
+   "grade": "strong recommendation"
+  },
+  {
+   "text": "Vertebral fracture assessment is indicated in postmenopausal females, and males aged ≥ 50 yr, if there is a history of ≥ 4 cm height loss, kyphosis, recent or current long-term oral glucocorticoid therapy, a BMD T-score ≤ −2.5 at either the spine or hip, or in cases of acute-onset back pain with risk factors for osteoporosis",
+   "grade": "strong recommendation"
+  },
+  {
+   "text": "Screening for osteoporosis is recommended in postmenopausal patients ≥ 65 yr with BMD testing to prevent osteoporotic fractures",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "Screening for osteoporosis with BMD testing is recommended to prevent osteoporotic fractures in postmenopausal patients < 65 yr who are at increased risk of osteoporosis, as determined by a formal clinical risk assessment tool",
+   "grade": "strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "A detailed history, physical examination and clinical fracture risk assessment with FRAX or other fracture risk assessment tool should be included in the initial evaluation for osteoporosis",
+   "grade": "grade B; BEL 1"
+  },
+  {
+   "text": "Height should be measured annually, and the presence of vertebral fractures should be assessed",
+   "grade": "grade A"
+  },
+  {
+   "text": "History of falls in the past year should be assessed. If there has been such a fall, a multifactorial risk assessment should be conducted, including the ability to get out of a chair without using arms",
+   "grade": "grade A"
+  },
+  {
+   "text": "We recommend risk assessment–first screening for females aged 65 years and older with the Canadian clinical FRAX (without BMD) to facilitate shared decision-making about possible benefits and harms of preventive pharmacotherapy."
+  },
+  {
+   "text": "If pharmacotherapy is being considered, we recommend adding BMD to FRAX to re-estimate risk",
+   "grade": "conditional recommendation, low-certainty evidence"
+  },
+  {
+   "text": "We recommend against screening females aged 40–64 years and males aged 40 years and older because of a lack of evidence establishing a benefit, potential harms, and increased health care resource use",
+   "grade": "strong recommendation, very low-certainty evidence"
+  }
+ ]
+}

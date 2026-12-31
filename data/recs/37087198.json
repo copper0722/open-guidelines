@@ -1,0 +1,72 @@
+{
+ "pmid": "37087198",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10242351/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Clinicians should use their experience to predict the survival of patients with advanced incurable cancer (i.e. a prognosis of a few months or less), but should be aware of their limitations and understand that, in general, there is a tendency to overestimate survival",
+   "grade": "III, A"
+  },
+  {
+   "text": "It is suggested that clinicians might use estimates of survival based on input from multiple professionals to supplement their own clinical judgement",
+   "grade": "III, C"
+  },
+  {
+   "text": "Clinicians should use PS and/or measures of systemic inflammatory response as prognostic factors to discriminate between groups of patients with advanced cancer and differing survival prospects",
+   "grade": "III, A"
+  },
+  {
+   "text": "It is suggested that clinicians use PS and/or measures of systemic inflammatory response to inform decisions and discussions regarding the goals of care",
+   "grade": "V, C"
+  },
+  {
+   "text": "Optionally, clinicians might consider using multivariable individual risk prediction models to discriminate between patients with differing survival prospects",
+   "grade": "III, C"
+  },
+  {
+   "text": "Clinicians should use PPS or other measures of PS as a prognostic factor to distinguish between patients with advanced cancer and an expected survival of weeks to months, with varying survival prospects",
+   "grade": "III, A"
+  },
+  {
+   "text": "It is suggested that clinicians could preferentially use validated prognostic models (e.g. PaP, PiPS-B, FPN), which have been shown to be as accurate as predictions of survival by expert clinicians, to calculate individualised levels of risk",
+   "grade": "III, C"
+  },
+  {
+   "text": "The use of other prognostic tools may be considered in certain circumstances (e.g. when expert CPS is not available, when scores can be calculated using routinely available data or for research purposes)",
+   "grade": "V, C"
+  },
+  {
+   "text": "It is suggested that the choice of prognostic model should be influenced by the type of prognostic estimate desired (e.g. how long or how likely), the availability of required data (e.g. blood test results) and timeframe being predicted",
+   "grade": "III, C"
+  },
+  {
+   "text": "The authors conditionally advise against the use of individualised risk prediction models in isolation unaccompanied by clinician judgement of prognosis [V, D], and models should not be used by patients without guidance from an oncology or palliative care clinician [V, D]."
+  },
+  {
+   "text": "Clinician predictions should be used to identify patients in whom death is imminent",
+   "grade": "III, B"
+  },
+  {
+   "text": "Late signs of impending death (e.g. pulselessness of the radial artery, hyperextension of the neck, respiration with mandibular movement, ‘death rattle’, drooping of the nasolabial fold) might be considered to aid the identification of impending death within 3 days",
+   "grade": "III, B"
+  },
+  {
+   "text": "Clinicians should not use individualised risk prediction models in isolation unaccompanied by clinician judgement of prognosis",
+   "grade": "V, E"
+  },
+  {
+   "text": "It is suggested that clinicians should clarify patients’ understanding of their condition",
+   "grade": "V, B"
+  },
+  {
+   "text": "Clinicians might start by asking patients about the type of information they want to learn about and how it should be presented to them",
+   "grade": "V, B"
+  },
+  {
+   "text": "It is suggested that clinicians should allow room for silence during the conversation, control verbal flow and develop self-awareness",
+   "grade": "V, B"
+  }
+ ]
+}

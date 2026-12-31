@@ -1,0 +1,307 @@
+{
+ "pmid": "39653517",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11706600/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "An SBP of ≥140 mmHg and/or a DBP of ≥90 mmHg is recommended to define hypertension",
+   "grade": "1B"
+  },
+  {
+   "text": "An SBP of 130–139 mmHg and/or a DBP of 80–89 mmHg is recommended as prehypertension",
+   "grade": "1B"
+  },
+  {
+   "text": "Hypertension can be diagnosed based on OBPM, ABPM, or HBPM, with ABPM preferred if available",
+   "grade": "2C"
+  },
+  {
+   "text": "If this is not possible, combining OBPM with ABPM for management is recommended",
+   "grade": "2C"
+  },
+  {
+   "text": "It is advised to measure BP before medication intake or breakfast and after emptying the bladder",
+   "grade": "1B"
+  },
+  {
+   "text": "Evening BP measurements should ideally be taken before dinner; if not feasible, it is suggested to measure within an hour before bedtime",
+   "grade": "2D"
+  },
+  {
+   "text": "For those newly diagnosed with hypertension or whose BP is uncontrolled, HBPM on at least three consecutive days weekly is recommended",
+   "grade": "1B"
+  },
+  {
+   "text": "For individuals with well-regulated BP, HBPM can be performed once or twice a week",
+   "grade": "2D"
+  },
+  {
+   "text": "Lifestyle interventions, including healthy diet, exercise, stress reduction, weight loss, alcohol restriction and smoking cessation, and comprehensive lifestyle interventions, are recommended for all patients with hypertension",
+   "grade": "2B"
+  },
+  {
+   "text": "In Chinese patients with hypertension, using a low-sodium salt instead of common salt is recommended",
+   "grade": "1B"
+  },
+  {
+   "text": "Reducing the intake of sodium to <2000 mg/day (about 5 g sodium chloride) is recommended",
+   "grade": "1B"
+  },
+  {
+   "text": "Targeting potassium intake between 3500 mg/day and 4700 mg/day is recommended",
+   "grade": "2B"
+  },
+  {
+   "text": "Patients with high BP (SBP <160 mmHg and DBP <100 mmHg) should engage in 5–7 days (30–60 min/time) per week of moderate-to-high intensity aerobic exercise and 2–3 times/week of resistance exercise",
+   "grade": "1B"
+  },
+  {
+   "text": "Patients with high BP who cannot reach the above recommendation are suggested to increase physical activities as much as possible",
+   "grade": "1B"
+  },
+  {
+   "text": "Patients with hypertension aged 18–65 years with body mass index (BMI) ≥28 kg/m² may consider using drugs validated in clinical trials to control weight if comprehensive lifestyle interventions fail",
+   "grade": "2B"
+  },
+  {
+   "text": "Metabolic surgery can be considered in hypertensive patients aged 18–65 years with BMI ≥35.0 kg/m² to control weight if non-operative intervention fails",
+   "grade": "2B"
+  },
+  {
+   "text": "Initiation of pharmacological anti-hypertensive treatment in patients with high risk of CVD, detailed in the following three scenarios: (1) an SBP ≥140 mmHg and/or a DBP ≥90 mmHg, immediate initiation of anti-hypertensive drug therapy is recommended (1B); (2) an SBP of 130–139 mmHg and/or a DBP of 80–89 mmHg with clinical comorbidities, it is recommended to initiate anti-hypertensive medication treatment (1B); (3) an SBP of 130–139 mmHg and/or a DBP of 80–89 mmHg with target organ damage (GPS) or ≥3 cardiovascular risk factors, anti-hypertensive medication can be initiated (2C)."
+  },
+  {
+   "text": "If SBP remains ≥130 mmHg and/or DBP ≥80 mmHg, consider initiating anti-hypertensive medication",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend that anti-hypertensive drug treatment should be considered individually for these patients."
+  },
+  {
+   "text": "It is recommended that the blood pressure (BP) target value for hypertensive patients without clinical comorbidities and aged <65 years be <130/80 mmHg",
+   "grade": "2B"
+  },
+  {
+   "text": "For patients with hypertension combined with AF, the target BP is recommended to be <130/80 mmHg",
+   "grade": "2C"
+  },
+  {
+   "text": "For hypertensive patients combined with CHD, a BP target of <130/80 mmHg is recommended",
+   "grade": "2B"
+  },
+  {
+   "text": "A target BP control value of <130/80 mmHg is recommended for hypertensive patients with reduced ejection fraction as well as preserved ejection fraction in cardiac failure",
+   "grade": "2B"
+  },
+  {
+   "text": "In older patients (aged 65–79 years) with hypertension, a BP target of <130/80 mmHg is recommended",
+   "grade": "2B"
+  },
+  {
+   "text": "For hypertensive patients with acute hemorrhagic stroke, BP is recommended to be lowered in the acute phase and the SBP should be maintained at 130–140 mmHg",
+   "grade": "2C"
+  },
+  {
+   "text": "In AIS patients not receiving intravenous thrombolysis or endovascular treatment (EVT), antihypertensive treatment is recommended to be initiated with SBP ≥220 mmHg and/or DBP ≥120 mmHg",
+   "grade": "2C"
+  },
+  {
+   "text": "For patients with AIS who are scheduled for intravenous thrombolysis and EVT, BP should be controlled within ≤185/110 mmHg before treatment",
+   "grade": "2C"
+  },
+  {
+   "text": "For patients with AIS who have undergone EVT and achieved successful recanalization, early intensive antihypertensive therapy should be avoided",
+   "grade": "1B"
+  },
+  {
+   "text": "For hypertensive patients with stable stroke, a BP target of <130/80 mmHg is recommended to prevent stroke recurrence",
+   "grade": "1A"
+  },
+  {
+   "text": "Non-dialysis CKD patients with urinary protein >300 mg/day whose office BP is consistently ≥140 mmHg systolic or ≥90 mmHg diastolic should be treated with a target BP of <130/80 mmHg, and a further reduced SBP of 120 mmHg, if tolerated",
+   "grade": "2B"
+  },
+  {
+   "text": "Non-dialysis CKD patients with urinary protein ≤300 mg/day whose office BP is consistently ≥140 mmHg systolic or ≥90 mmHg diastolic should be treated with a target of <140/90 mmHg, and a further reduced SBP of 130 mmHg, if tolerated",
+   "grade": "2B"
+  },
+  {
+   "text": "Hypertensive patients without clinical comorbidities and aged <65 years are recommended to achieve BP targets within 4 weeks",
+   "grade": "2D"
+  },
+  {
+   "text": "Angiotensin-converting enzyme (ACE) inhibitors, angiotensin-receptor blockers (ARBs), calcium-channel blockers (CCBs), and diuretics are recommended as first-line therapy in hypertensive patients without clinical complications",
+   "grade": "1B"
+  },
+  {
+   "text": "For hypertensive patients with BP ≥140/90 mmHg, a combination of antihypertensive drugs is initially recommended",
+   "grade": "1B"
+  },
+  {
+   "text": "For hypertensive patients requiring combination therapy, an SPC is recommended as a priority",
+   "grade": "2C"
+  },
+  {
+   "text": "As an SPC, the use of a renin–angiotensin system inhibitor (RASI) + CCB or RASI + diuretic combination is preferably recommended",
+   "grade": "2C"
+  },
+  {
+   "text": "In hypertensive patients with CHD who manifest angina pectoris, β-blocker and CCB are recommended",
+   "grade": "1C"
+  },
+  {
+   "text": "In hypertensive patients with CHD and prior myocardial infarction, β-blocker and ACEI/ARB are recommended",
+   "grade": "1C"
+  },
+  {
+   "text": "Angiotensin-receptor neprilysin inhibitor (ARNI) is recommended to replace ACEI/ARB as the first choice in patients with hypertension and HFrEF",
+   "grade": "2B"
+  },
+  {
+   "text": "ARNI/ARB/ACEI can be used as the first choice in patients with hypertension and HFpEF",
+   "grade": "2C"
+  },
+  {
+   "text": "For hypertensive patients with a history of stroke or TIA, β-blockers are not recommended as first-line antihypertensive agents",
+   "grade": "1A"
+  },
+  {
+   "text": "In patients with hypertension and type 2 diabetes, ACEI/ARB is recommended for BP control",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend that a RASI be used in CKD patients with microalbuminuria and proteinuria",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest that a RASI may be used in CKD patients without microalbuminuria and proteinuria",
+   "grade": "2B"
+  },
+  {
+   "text": "For hypertensive patients with CHD, ischemic stroke, or peripheral vascular disease, it is recommended to take 75–100 mg/day of aspirin for long-term secondary prevention",
+   "grade": "1A"
+  },
+  {
+   "text": "For those aged 40–65 years with hypertension and cardiovascular risk, if the risk of bleeding is not high, low-dose aspirin (75–100 mg/day) can be considered for primary prevention",
+   "grade": "2B"
+  },
+  {
+   "text": "For high-risk groups for bleeding (e.g., history of gastrointestinal bleeding, recent cerebral hemorrhage, use of drugs that increase bleeding risk, uncontrolled hypertension), aspirin for primary prevention is not recommended",
+   "grade": "2C"
+  },
+  {
+   "text": "Multifaceted management models involving community and village doctors are recommended",
+   "grade": "1A"
+  },
+  {
+   "text": "A low dose of spironolactone (20–40 mg/day) is recommended as the fourth-line medication for patients with resistant hypertension whose serum potassium is <4.5 mmol/L and eGFR is ≥45 mL·min⁻¹·1.73 m⁻²",
+   "grade": "1B"
+  },
+  {
+   "text": "RDN can be used as a BP-lowering strategy in hypertensive patients with resistant hypertension, intolerance to antihypertensive therapy, and clinical features consistent with sympathetic hyperactivity",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend screening for PA in all patients with hypertension, especially in those with newly diagnosed hypertension, resistant hypertension, or hypokalemia",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend an ARR of 2.0 ng·dL⁻¹/mU·L⁻¹ as the cutoff if ARR is calculated by plasma aldosterone concentration (PAC)/plasma renin concentration (PRC), and 30 ng·dL⁻¹/ng·mL⁻¹·h⁻¹ as the cutoff if ARR is calculated by PAC/plasma renin activity (PRA)",
+   "grade": "2C"
+  },
+  {
+   "text": "We suggest drawing blood after the patient has been in a non-recumbent position (sitting, standing, or walking) for at least 2 h to calculate the ratio of PAC to renin concentration (or renin activity)."
+  },
+  {
+   "text": "We suggest the captopril challenge test (CCT) or seated saline infusion test (SIT) as the confirmatory test for PA",
+   "grade": "2C"
+  },
+  {
+   "text": "We recommend screening for PA without stopping interfering medications, though PA screening results should be carefully interpreted if these medications cannot be discontinued",
+   "grade": "2D"
+  },
+  {
+   "text": "The Japan Hypertension Association also recommends PA screening ideally without interfering antihypertensive medications."
+  },
+  {
+   "text": "We recommend screening for Cushing’s syndrome among adult hypertensive patients with the following characteristics (2C): (1) features that best discriminate Cushing’s syndrome: easy bruising, facial plethora, proximal muscle weakness, and purple striae. (2) Other common clinical features: menstrual abnormalities, acne, weight gain, and central obesity. (3) Refractory hypertension. (4) Unusual osteoporosis for age. (5) Adrenal incidentaloma. (6) Type 2 diabetic patients who need insulin treatment or are on two or more anti-hypertensive drugs."
+  },
+  {
+   "text": "For initial screening, we recommend one of the following tests for patients clinically suspected of Cushing’s syndrome: (1) 1-mg overnight dexamethasone suppression test (2D). (2) 24-h urinary free cortisol (2C). (3) Late-night salivary cortisol (2C)."
+  },
+  {
+   "text": "The following patients should be considered for PPGL screening: (1) Patients with paroxysmal hypertension and triad symptoms (headaches, palpitations, and sweating) (1C). (2) Patients with symptoms of PPGL triggered by adrenergic drugs, changes in abdominal pressure, anesthesia, or surgery (1C). (3) Patients with an incidentally discovered adrenal mass (1C). (4) Patients with a predisposition to hereditary causes (1C). (5) Patients with myocardial damage of unknown causes and stress-induced cardiomyopathy (2D)."
+  },
+  {
+   "text": "We recommend plasma-free or urinary fractionated metanephrine (MN) and normetanephrine (NMN) as the first choice for biochemical testing of PPGL",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend computed tomography (CT) as the first choice of imaging modality to locate PPGL",
+   "grade": "1B"
+  },
+  {
+   "text": "We recommend magnetic resonance imaging (MRI) to detect skull base and neck paragangliomas (1C) in patients with metastatic PPGL."
+  },
+  {
+   "text": "We suggest the use of metaiodobenzylguanidine (MIBG) scintigraphy (1C), ⁶⁸Ga-Dotatate PET/CT scanning (2B), and somatostatin receptor imaging (2C) as functional imaging modalities in patients with metastatic PPGL."
+  },
+  {
+   "text": "We recommend that all patients with PPGLs should be engaged in shared decision-making for genetic testing, especially those with multifocal, metastatic, bilateral disease, a positive family history, or family syndromic features",
+   "grade": "2C"
+  },
+  {
+   "text": "Captopril renal scintigraphy may be considered in those without obvious renal dysfunction (eGFR ≥60 mL·min⁻¹·1.73 m⁻²)",
+   "grade": "2C"
+  },
+  {
+   "text": "RASI is recommended for the treatment of hypertension associated with unilateral RAS, under close monitoring of urine output, serum electrolytes, and serum creatinine",
+   "grade": "1C"
+  },
+  {
+   "text": "RASI should be considered in RAS patients after successful revascularization",
+   "grade": "2C"
+  },
+  {
+   "text": "RASI may be cautiously initiated at a low dose under close monitoring of renal function in patients with bilateral RAS, solitary kidney, or single functioning kidney when other indications for RASI are present",
+   "grade": "2D"
+  },
+  {
+   "text": "Medical therapy is primarily recommended in patients with ARAS",
+   "grade": "1B"
+  },
+  {
+   "text": "In ARAS patients with resistant hypertension, renal dysfunction, flash pulmonary edema, or refractory HF, interventional therapy may be considered",
+   "grade": "2D"
+  },
+  {
+   "text": "CPAP during sleep is suggested for hypertensive patients with moderate to severe OSA",
+   "grade": "2C"
+  },
+  {
+   "text": "Mineral corticoid receptor antagonists are suggested for patients with moderate to severe OSA complicated with resistant hypertension",
+   "grade": "2C"
+  },
+  {
+   "text": "Hypertensive patients with onset age ≤35 years, abnormal blood potassium, a low plasma renin level, and common secondary hypertension excluded are recommended for genetic testing to screen for monogenic hypertension",
+   "grade": "2D"
+  },
+  {
+   "text": "The patient health questionnaire-9 (PHQ-9) is recommended for the screening of depressive symptoms in patients with hypertension",
+   "grade": "2B"
+  },
+  {
+   "text": "The generalized anxiety disorder-7 (GAD-7) is recommended for the screening of anxiety symptoms in patients with hypertension",
+   "grade": "2B"
+  },
+  {
+   "text": "We recommend joint screening of depression and anxiety."
+  },
+  {
+   "text": "For hypertensive patients with comorbid depression or anxiety, a combination of antihypertensive medication and antidepressants/anxiolytics is recommended",
+   "grade": "2C"
+  }
+ ]
+}

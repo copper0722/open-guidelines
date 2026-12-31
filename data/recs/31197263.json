@@ -1,0 +1,94 @@
+{
+ "pmid": "31197263",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136166/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest that all paediatric patients who are being considered for GH therapy undergo a fundoscopic examination to rule out pre-existing papilledema, which could be suggestive of intracranial hypertension that might progress during GH therapy."
+  },
+  {
+   "text": "We recommend that height (or supine length for patients below 2 years of age) is regularly measured depending on age and chronic kidney disease (CKD) stage (TABLE 1). Height velocity should be calculated over a minimum period of 6 months, and both height and height velocity should be compared with standardized growth charts",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We recommend that growth potential is assessed by calculation of genetic target height on the basis of parental height and the extent to which the epiphysis of the left wrist is open on radiography (grade A, strong recommendation). We do not recommend application of adult height prediction methods for children with CKD (grade C, weak recommendation)."
+  },
+  {
+   "text": "Age, primary renal disease, systemic disorders, stage of CKD, dialysis adequacy (for patients on dialysis) and graft function and glucocorticoid therapy (in children post-transplantation) should be taken into account when considering growth hormone (GH) therapy",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "CKD-associated growth-limiting factors such as protein-calorie malnutrition, metabolic acidosis, electrolyte disturbances (hyponatraemia), dehydration and mineral dysregulation, including secondary hyperparathyroidism, should be adequately controlled before considering GH therapy",
+   "grade": "grade A, strong recommendation"
+  },
+  {
+   "text": "We therefore recommend that GH therapy is considered for paediatric renal transplant recipients for whom expected catch-up growth cannot be achieved by steroid minimization or for patients in whom steroid withdrawal is not feasible owing to high immunological risk, particularly in children with suboptimal graft function (estimated GFR (eGFR) <50 ml/min/1.73 m²)."
+  },
+  {
+   "text": "We recommend that growth is monitored for at least 1 year post-transplantation before GH therapy is considered in order to allow for spontaneous catch-up growth."
+  },
+  {
+   "text": "We recommend that pros and cons of growth hormone (GH) treatment are discussed with individual patients and their families before GH treatment is initiated. Such discussion is of particular importance for immobilized patients, and those with syndromic kidney diseases",
+   "grade": "grade X, moderate recommendation"
+  },
+  {
+   "text": "We recommend that children with stage 3–5 chronic kidney disease (CKD) or on dialysis aged above 6 months should be candidates for GH therapy if they have persistent growth failure, defined as a height below the third percentile for age and sex and a height velocity below the twenty-fifth percentile, once other potentially treatable risk factors for growth failure have been adequately addressed and provided the child has growth potential",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We recommend that GH therapy is considered for children with stage 3–5 CKD or on dialysis aged above 6 months who present with a height between the third and tenth percentile but persistent low height velocity (below the twenty-fifth percentile) once other potentially treatable risk factors for growth failure have been adequately addressed",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "In children who have received a kidney transplant and have persistent growth failure, defined as a height below the third percentile for age and sex and a height velocity below the twenty-fifth percentile, we recommend initiating GH therapy 1 year after transplantation if spontaneous catch-up growth does not occur and steroid-free immunosuppression is not a feasible option",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "In children with CKD due to nephropathic cystinosis who have persistent growth failure, defined as a height below the third percentile for age and sex and a height velocity below the twenty-fifth percentile, we recommend that GH therapy is considered at all stages of CKD",
+   "grade": "grade C, moderate recommendation"
+  },
+  {
+   "text": "We therefore recommend that the cost–benefit ratio is considered before initiating GH therapy in short children with CKD (Box 4)."
+  },
+  {
+   "text": "We suggest considering the cost–benefit ratio before initiating growth hormone treatment in short children with chronic kidney disease",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We therefore recommend obtaining bone radiographs if symptoms occur and to discontinuing GH therapy if a diagnosis of slipped capital femoral epiphysis is confirmed."
+  },
+  {
+   "text": "We recommend that growth hormone (GH) is given at a dose of 0.045–0.05 mg/kg body weight per day by subcutaneous injections in the evening",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest that parents and physicians encourage children from about 8–10 years of age to do the GH injections on their own if adequate training and adherence is ensured",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "We recommend both GH reference and GH biosimilar products for use in short children with chronic kidney disease (CKD)",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "We suggest clinic visits every 3–6 months or more frequently for young patients and those with advanced CKD to monitor stature, height velocity, pubertal development, skeletal maturation on wrist radiography, renal function, thyroid hormone levels (TSH and free T3), serum glucose, calcium, phosphate, bicarbonate and parathyroid hormone levels",
+   "grade": "grade D, weak recommendation"
+  },
+  {
+   "text": "If height velocity in the first year of GH treatment is less than 2 cm per year over baseline, we recommend assessment of patient adherence to GH therapy, including measurement of serum insulin-like growth factor 1 levels, weight-adjusted GH dosage and assessment of nutritional and metabolic factors, as recommended before initiation of GH therapy",
+   "grade": "grade B, moderate recommendation"
+  },
+  {
+   "text": "In patients with persistent severe secondary hyperparathyroidism (parathyroid hormone (PTH) >500 pg/ml). GH may be reinstituted when levels return to the desired PTH target range",
+   "grade": "grade X, moderate recommendation"
+  },
+  {
+   "text": "We suggest that cessation of GH treatment is considered"
+  },
+  {
+   "text": "When the patient reaches his or her genetic target height percentile. GH may be reinstituted if catch-down growth occurs",
+   "grade": "grade X, moderate recommendation"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "pmid": "33331431",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7747489/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The endoscopic examination report must contain precise information regarding location (s) of the lesion (s), approximate size, extent, infiltration, distance from the esophageal-gastric transition and the pylorus, detailing the places where the biopsies were performed. 100% Agreement",
+   "grade": "level of evidence B; degree of recommendation 1"
+  },
+  {
+   "text": "In case of high suspicion of gastric cancer and repeatedly negative biopsies collected by upper gastrointestinal endoscopy (including macrobiopsies), the diagnosis can be made through endoscopic resection or surgery. 94% Agreement",
+   "grade": "level of evidence C; degree of recommendation 2a"
+  },
+  {
+   "text": "Positron emission tomography (PET-CT) and nuclear magnetic resonance (MRI) should be used only in selected cases. 100% Agreement",
+   "grade": "level of evidence C; degree of recommendation 2b"
+  },
+  {
+   "text": "PET-CT can be used in well-differentiated tumors or in the proximal third. 74% Agreement",
+   "grade": "level of evidence C; degree of recommendation 2b"
+  },
+  {
+   "text": "Staging laparoscopy should be performed in cases where there is uncertainty in computed tomography regarding the presence of peritoneal carcinomatosis or when multidisciplinary treatment is planned. 98% Agreement",
+   "grade": "level of evidence C; degree of recommendation 2a"
+  },
+  {
+   "text": "It may be omitted if there is frank peritoneal carcinomatosis. 96% Agreement",
+   "grade": "level of evidence B; degree of recommendation 2a"
+  },
+  {
+   "text": "Analysis of serum tumor markers (CA19.9, CEA, CA 72.4) should be performed in all cases of gastric cancer. 56% Agreement",
+   "grade": "level of evidence B; degree of recommendation 2a"
+  },
+  {
+   "text": "Multidisciplinary therapeutic planning (surgeon, endoscopist, general clinician, oncologist, radiologist and pathologist) is recommended before starting any type of treatment. 90% Agreement",
+   "grade": "level of evidence B; degree of recommendation 1"
+  },
+  {
+   "text": "Patients who had weight lost greater than 10% of their usual weight in the past 6 months should receive some form of nutritional therapy before starting any treatment. 100% Agreement",
+   "grade": "level of evidence A; degree of recommendation 1"
+  },
+  {
+   "text": "Currently, the staging that must be adopted is the UICC/AJCC TNM 8th edition. 100% Agreement",
+   "grade": "level of evidence A; degree of recommendation 2a"
+  },
+  {
+   "text": "The UICC / AJCC recommends a minimum of 15 harvested lymph nodes to allow correct staging. 92% Agreement",
+   "grade": "level of evidence B; degree of recommendation 2b"
+  },
+  {
+   "text": "D2 lymphadenectomy recommends at least 25 harvested lymph nodes. 76% Agreement",
+   "grade": "level of evidence B; degree of recommendation 2b"
+  },
+  {
+   "text": "It is recommended at the end of each operation that a member of the surgical team send the surgical specimen for the pathological analysis with all the separate and identified lymph node stations. 90% Agreement",
+   "grade": "level of evidence C; degree of recommendation 2b"
+  },
+  {
+   "text": "Endoscopic resection is indicated in well-differentiated adenocarcinoma tumors, restricted to the mucosa (T1a), less than 2 cm in its longest axis and not ulcerated. 100% Agreement",
+   "grade": "level of evidence B; degree of recommendation 1"
+  },
+  {
+   "text": "Early lesions with invasion of the submucosal layer, ulcerated, diffuse type and larger than 2 cm are exception criteria for endoscopic resection and should be adopted only in patients at high surgical risk. 92% Agreement",
+   "grade": "level of evidence B; degree of recommendation 2b"
+  },
+  {
+   "text": "Endoscopic submucosal dissection (ESD) is recommended as the treatment of choice for most superficial gastric tumors. 76% Agreement",
+   "grade": "level of evidence B; degree of recommendation 2a"
+  },
+  {
+   "text": "Patients with metastatic gastric cancer who have not responded to palliative chemotherapy or in poor clinical conditions, should receive only palliative care with best support of care. 96% Agreement",
+   "grade": "level of evidence C; degree of recommendation 1"
+  },
+  {
+   "text": "Patients undergoing radical surgery or after adjuvant therapy should not be followed due to the high cost and because there is no evidence that the follow-up improves survival. 18% Agreement",
+   "grade": "level of evidence C; degree of recommendation 3"
+  },
+  {
+   "text": "Patients submitted to radical surgery can be followed through abdominal ultrasound, due to its accessibility and low cost. 38% Agreement",
+   "grade": "Level of Evidence C; degree of recommendation 3"
+  },
+  {
+   "text": "In the postoperative period of patients submitted to radical surgery, the upper endoscopy is indicated when there is clinical suspicion of recurrence and digestive symptoms. 78% Agreement",
+   "grade": "level of evidence C; degree of recommendation 2a"
+  },
+  {
+   "text": "The long-term follow-up should be offered to patients undergoing radical surgery or after the end of adjuvant therapy for nutritional and psychological control and support, early detection of recurrence, treatment of complications and data collection. 100% Agreement",
+   "grade": "level of evidence B; degree of recommendation 2b"
+  },
+  {
+   "text": "The attempt of surgical resection in patients with single local recurrence and low surgical risk can be considered in selected cases. 98% Agreement",
+   "grade": "level of evidence C; degree of recommendation 3"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "pmid": "42297411",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277418/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "(1) In the out-of-hospital cardiac arrest (OHCA) setting, as a method of ventilation for pediatric patients, it is suggested to use bag-mask ventilation (BMV) rather than endotracheal intubation or a supraglottic airway (SGA) device",
+   "grade": "weak recommendation, very low certainty"
+  },
+  {
+   "text": "(3) If the resuscitation team has sufficient expertise and necessary resources to perform endotracheal intubation or SGA insertion while minimizing interruptions in chest compressions, or if BMV does not provide adequate ventilation, it is recommended to consider transitioning to an advanced airway",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "(1) For pediatric patients in IHCA undergoing invasive arterial blood pressure measurement, it is suggested that the target diastolic arterial blood pressure should be at least 25 mmHg for infants under 1 year of age and at least 30 mmHg for children aged 1 year or older",
+   "grade": "weak recommendation, very low certainty"
+  },
+  {
+   "text": "(1) For pediatric patients with return of spontaneous circulation (ROSC) after cardiac arrest, it is suggested to set the target blood pressure to achieve an age-specific systolic blood pressure (SBP) above the 10th percentile within the first 6 hours",
+   "grade": "weak recommendation, very low certainty"
+  },
+  {
+   "text": "It is suggested not to routinely use prophylactic anticonvulsants in pediatric patients with ROSC after cardiac arrest",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "It is recommended to initiate seizure treatment in pediatric patients who develop seizures after ROSC",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "(1) Because resuscitation using extracorporeal CPR (ECPR) requires substantial resources and multidisciplinary collaboration, the application of ECPR should be limited to hospitals with appropriate facilities",
+   "grade": "weak recommendation, low certainty"
+  },
+  {
+   "text": "(2) In pediatric patients with IHCA who are unresponsive to conventional CPR, ECPR may be considered for a selected patient population (e.g., cardiac disease) if a facility capable of providing extracorporeal membrane oxygenation (ECMO)-facilitated CPR is available (e.g., an established ECPR protocol, trained personnel, and appropriate equipment)",
+   "grade": "weak recommendation, very low certainty"
+  },
+  {
+   "text": "Repeated neurologic examinations, hematologic tests, electroencephalography (EEG), and imaging studies such as computed tomography (CT) or magnetic resonance imaging (MRI) should be performed and considered in combination",
+   "grade": "strong recommendation, low certainty"
+  },
+  {
+   "text": "(2) After ROSC, it is recommended to repeatedly assess the pupillary light reflex and to use the results as an indicator for predicting favorable or unfavorable neurologic outcomes",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Because CPR using ECPR requires substantial resources and multidisciplinary collaboration, the application of ECPR should be limited to hospitals with appropriate facilities",
+   "grade": "weak recommendation, low certainty"
+  },
+  {
+   "text": "Therefore, in pediatric patients with IHCA who are unresponsive to conventional CPR, ECPR may be considered for a selected patient population (e.g., cardiac disease) if a facility capable of providing ECMO-facilitated CPR is available (e.g., an established ECPR protocol, trained personnel, and appropriate equipment)",
+   "grade": "weak recommendation, very low certainty"
+  },
+  {
+   "text": "In summary, for infants and children with suspected septic shock, 10–20 mL/kg boluses should be administered over 10 minutes, with the total volume not exceeding 40–60 mL/kg",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Conversely, routine rapid fluid boluses are not suggested for infants and children with febrile illness in the absence of hypotension",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "As it is clinically challenging to distinguish volume-responsive shock from cardiogenic shock in infants and children, patients must be assessed for signs of fluid responsiveness and fluid overload after each bolus",
+   "grade": "strong recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "In summary, balanced crystalloid solutions are recommended as the first-line agent for rapid bolus therapy; however, normal saline and colloid solutions, such as albumin, may be used as alternatives",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Considering that successful resuscitation is extremely challenging in these patients, early transfer to a center capable of providing extracorporeal life support, such as extracorporeal CPR or ventricular assist device support, is suggested",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Therefore, in pediatric patients with preexisting arterial access during cardiac arrest, it is suggested to maintain DBP above 25 mmHg for infants under 1 year and above 30 mmHg for children 1 year and older",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "When TTM is applied, setting the target temperature within either 32 to 34 or 36 to 37.5 °C is suggested",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Therefore, it is recommended to maintain normoxia and normocapnia in pediatric patients after ROSC unless there are specific contraindications",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "In pediatric patients with ROSC, SBP should be maintained at or above the 10th percentile for age during the first 6 hours; to achieve this outcome, the administration of IV fluids or inotropes is recommended",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "It is recommended that prophylactic anticonvulsants not be used routinely after resuscitation",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Therefore, treatment of clinical seizures is recommended when present",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Repeated neurologic examinations, serum biomarkers, EEG, and imaging tests such as CT or MRI should be performed and considered in combination",
+   "grade": "strong recommendation, low certainty"
+  },
+  {
+   "text": "After ROSC, repeated assessment of pupillary reflexes is recommended, and the results should be used as indicators for predicting favorable or poor neurologic outcomes",
+   "grade": "good practice statement"
+  }
+ ]
+}

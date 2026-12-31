@@ -1,0 +1,165 @@
+{
+ "pmid": "42813300",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13624913/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "It is strongly recommended to use a combination of multiple immunosuppressive agents to prevent acute rejection, initiated prior to or during the kidney transplantation surgery",
+   "grade": "++, I, A"
+  },
+  {
+   "text": "It is strongly recommended to use methylprednisolone as one component of induction therapy [++, IIa, B]."
+  },
+  {
+   "text": "It is strongly recommended to use an interleukin‐2 receptor antagonist (IL‐2RA) as the first‐line drug for induction therapy",
+   "grade": "++, I, B"
+  },
+  {
+   "text": "It is recommended to use lymphocyte‐depleting agents in patients at high or very high risk for rejection [+, IIb, B]."
+  },
+  {
+   "text": "It is strongly recommended to perform desensitization prior to transplantation in patients at very high risk for rejection, depending on antibody levels and physician discretion",
+   "grade": "++, I, B"
+  },
+  {
+   "text": "It is strongly recommended to use tacrolimus, mycophenolic acid (MPA), and corticosteroids as the standard immunosuppressive regimen for kidney transplantation",
+   "grade": "++, I, A"
+  },
+  {
+   "text": "It is recommended to use an mTOR inhibitor in combination with tacrolimus and corticosteroids as an alternative regimen in patients with low to moderate risk of rejection [+, IIa, B]."
+  },
+  {
+   "text": "It is recommended to monitor tacrolimus blood concentrations using the trough (C0) level. [++, IIa, B]"
+  },
+  {
+   "text": "It is recommended to monitor cyclosporine blood concentrations using the trough (C0) level [++, IIb, C] or the 2‐h post‐dose (C2) level. [++, IIa, C]"
+  },
+  {
+   "text": "It is strongly recommended to monitor mTOR inhibitor blood concentrations using the trough (C0) level. [++, IIa, B]."
+  },
+  {
+   "text": "It is strongly recommended to monitor the C0 level at least 4–6 days for everolimus, and 5–7 days for sirolimus after initiation or dosage adjustment. [++, IIa, C]."
+  },
+  {
+   "text": "It is recommended to adjust or reduce immunosuppressants in cases of infection, based on the type and severity of the disease in each individual patient [+, IIa, C]."
+  },
+  {
+   "text": "It is recommended to use mTOR inhibitors combined with a reduction in other immunosuppressants, particularly in patients with Kaposi's sarcoma or non‐melanoma skin cancer [+, IIa, B]."
+  },
+  {
+   "text": "It is recommended that patients can become pregnant at least 1 year after kidney transplantation, provided the patient has stable kidney function (serum creatinine < 1.5 mg/dL), proteinuria less than 1 g/day, and no organ rejection in the 6 months prior to pregnancy [++, IIb, C]."
+  },
+  {
+   "text": "It is recommended to switch drugs in the MPA group to other immunosuppressants safe for pregnancy at least 6 weeks prior to planning pregnancy [+, IIa, A]."
+  },
+  {
+   "text": "It is recommended to switch drugs in the mTOR inhibitor group to other immunosuppressants safe for pregnancy at least 12 weeks prior to planning pregnancy [+, IIa, B]."
+  },
+  {
+   "text": "It is recommended to switch mTOR inhibitors to other drugs that do not affect fertility in male patients desiring children",
+   "grade": "+, I, B"
+  },
+  {
+   "text": "It is strongly recommended to switch CNI drugs from oral form to intravenous injection in cases where the patient must refrain from food and water (NPO). The starting intravenous dose for tacrolimus is 1 in 4 of the oral dose, and for cyclosporine is 1 in 3 of the oral dose",
+   "grade": "++, I, C"
+  },
+  {
+   "text": "It is recommended to monitor drug concentration levels until steady‐state concentration (Csteady) is reached, which generally takes 3 to 5 times the drug's half‐life (approximately 48 h after starting or adjusting the dose). However, blood can be drawn to check drug levels before this time to assess the trend of drug level changes",
+   "grade": "+, II, C"
+  },
+  {
+   "text": "Target levels of Csteady for CNI drugs can be calculated from the formula: Target tacrolimus Csteady = Target C0 × 1.4, Target cyclosporine Csteady = Target C0 × 2.55. Or calculated based on target AUC(0–12) of each drug, then calculating Target Csteady from the formula: Target Csteady = Target AUC(0–12) ÷ 12",
+   "grade": "+, II, C"
+  },
+  {
+   "text": "It is recommended to use corticosteroids in intravenous injection form, adjusting the dose appropriately",
+   "grade": "+, II, C"
+  },
+  {
+   "text": "It is strongly recommended to perform a kidney allograft biopsy to confirm the diagnosis of allograft rejection before treatment.",
+   "grade": "++, I, B"
+  },
+  {
+   "text": "It is suggested to test for donor‐specific antibody, together with a kidney allograft biopsy, to diagnose ABMR. [+, IIa, B]"
+  },
+  {
+   "text": "It is strongly recommended to treat clinical allograft rejection. [++, IIb, C]"
+  },
+  {
+   "text": "It is recommended to treat subclinical allograft rejection. [+, IIb, C]"
+  },
+  {
+   "text": "It is recommended to adjust immunosuppressive medication to the standard regimen (tacrolimus + mycophenolic acid + corticosteroids) and/or intensify dosage as proper. [++, IIa, B]"
+  },
+  {
+   "text": "It is strongly recommended to inform the patients about drug adherence, especially in the case of allograft rejection.",
+   "grade": "++, I, A"
+  },
+  {
+   "text": "It is recommended to treat acute TCMR with high‐dose corticosteroids: intravenous methylprednisolone 500–1000 mg/d or 10–15 mg/kg/d for 3–5 days, then followed by oral corticosteroids.",
+   "grade": "++, I, B"
+  },
+  {
+   "text": "After treatment of TCMR, corticosteroids may be considered to increase the dosage, or restore in patients with a steroid‐free regimen.",
+   "grade": "+, I, B"
+  },
+  {
+   "text": "It is recommended to use non‐dihydropyridine calcium channel blockers (non‐DHP CCBs); diltiazem (60–240 mg/day) or verapamil (80–120 mg/day), together with calcineurin inhibitor (CNI) to reduce the dosage of CNI by 20%–50%. [+, IIb, B]"
+  },
+  {
+   "text": "It is not recommended to use gemfibrozil or fenofibrate together with CNIs to reduce the dosage of CNI due to increased risk of rhabdomyolysis.",
+   "grade": "−, III, B"
+  },
+  {
+   "text": "It is recommended to use prednisolone in the long term to prevent allograft rejection. [+, IIa, A]"
+  },
+  {
+   "text": "It is recommended to use generic immunosuppressive drugs with proven evidence of bioequivalence to the original drugs, and qualified by the US Food and Drug Administration (FDA), European Medicines Agency (EMA), or Thai FDA. [+, IIa, C]"
+  },
+  {
+   "text": "It is not recommended to use generic immunosuppressive drugs without a manufacturing quality pass.",
+   "grade": "−, III, C"
+  },
+  {
+   "text": "It is recommended to use generic immunosuppressive drugs with proven evidence of bioavailability and efficacy in the Thai population, if available. [+, IIa, C]"
+  },
+  {
+   "text": "It is recommended to closely monitor the drug level until it reaches the target and steady state in case of switching from the original to the generic immunosuppressive drugs. [+, IIa, C]"
+  },
+  {
+   "text": "It is recommended that switching from the original to the generic immunosuppressive drugs should be done under the expertise. [+, IIb, C]"
+  },
+  {
+   "text": "It is recommended that the transplant physician, healthcare provider, and patients should be informed when the immunosuppressive drug brand is changed. [+, IIb, C]"
+  },
+  {
+   "text": "It is not recommended to shuffle the immunosuppressive drug brand according to the hospital procurement policy because of drug exposure variability and increased risk of rejection.",
+   "grade": "−, III, C"
+  },
+  {
+   "text": "It is recommended to start considering the reduction of immunosuppressant levels by assessing patient risk and drug side effects in cases where eGFR < 20 mL/min/1.73 m², provided the patient has normal urine volume [+, IIb, C]."
+  },
+  {
+   "text": "The main immunosuppressive regimen used in liver and kidney transplantation includes tacrolimus, MPA, and prednisolone. It has been found that the use of the CNI group and steroids in the immunosuppressive regimen is associated with better patient and graft survival rates",
+   "grade": "++, II, B"
+  },
+  {
+   "text": "Consider selecting induction therapy and desensitization according to the guidelines of each institution",
+   "grade": "+, II, C"
+  },
+  {
+   "text": "Consider maintenance therapy administration by emphasizing the organ that requires higher levels of immunosuppression",
+   "grade": "+, II, B"
+  },
+  {
+   "text": "Consider using induction therapy in the lymphocyte‐depleting agents group, such as ATG",
+   "grade": "+, II, B"
+  },
+  {
+   "text": "Consider using tacrolimus combined with MPA and corticosteroids, adhering to the principle of administering based on the organ that requires higher levels of immunosuppression",
+   "grade": "+, II, B"
+  }
+ ]
+}

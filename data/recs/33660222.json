@@ -1,0 +1,76 @@
+{
+ "pmid": "33660222",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8058005/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "EUS-FNA should be done before biliary stent placing",
+   "grade": "III, A"
+  },
+  {
+   "text": "Pathological specimen should be evaluated with standardized pathological procedures based on the Leeds Pathology protocol",
+   "grade": "III, A"
+  },
+  {
+   "text": "In patients < 70 years and ECOG PS 0–1 and fit patients between 70 and 80 years adjuvant therapy with mFOLFIRINOX could be considered standard treatment",
+   "grade": "I, A"
+  },
+  {
+   "text": "Unfit patients can be treated with 5-fluorouracil in monotherapy",
+   "grade": "category 2B"
+  },
+  {
+   "text": "In selected patients with ECOG 2 or older than 75 years old, gemcitabine and gemcitabine in combination with albumin-bound paclitaxel can be considered",
+   "grade": "II, B"
+  },
+  {
+   "text": "Obstructive jaundice and gastric outlet obstruction should be managed with stent placement",
+   "grade": "I, A"
+  },
+  {
+   "text": "Patients should be screened with elastase-1 stool test to diagnose PEI and receive enzyme replacement in case of insufficiency",
+   "grade": "I, A"
+  },
+  {
+   "text": "The initial workup for those patients with suspicion of a BTC should include a blood test with liver function parameters (CEA and Ca 19.9 blood levels could be considered but not for diagnostic purposes) and a MDCT, with or without contrast, of the chest, abdomen, and pelvis",
+   "grade": "II, A"
+  },
+  {
+   "text": "The role of PET scan has not been well established although may be useful for the detection of regional lymph node and distant metastases",
+   "grade": "III, C"
+  },
+  {
+   "text": "Assessment of hepatic reserve is mandatory in GBC and ICC when surgical resection is indicated. There are no pathognomonic imaging or pathologic features definitely associated with ICC. Nonetheless, LI-RADS can be useful in distinguishing between ICC and hepatocellular carcinoma (HCC)",
+   "grade": "II, A"
+  },
+  {
+   "text": "In ECC endoscopic retrograde cholangiopancreatography (ERCP) can be performed for complete imaging of the duct, brush cytology and stenting of obstruction when required",
+   "grade": "II, A"
+  },
+  {
+   "text": "For patients with MMR/MSI-H tumors and BRCA 1/2 mutations consider referral to genetic counseling and germline testing",
+   "grade": "III, B"
+  },
+  {
+   "text": "After curative resection of BTC, all patients should receive adjuvant therapy with capecitabine for 6 months",
+   "grade": "I, B"
+  },
+  {
+   "text": "Chemoradiotherapy may be considered in eCCC or GBC with R1 resection or BTC with node-positive disease",
+   "grade": "II, B"
+  },
+  {
+   "text": "Locoregional therapy can be considered only after an initial period of at least 3–4 months of systemic chemotherapy",
+   "grade": "II, B"
+  },
+  {
+   "text": "Oxaliplatin may be an alternative to cisplatin in patients with impaired renal function, and monotherapy with gemcitabine or fluoropyrimidines may be considered in frail patients",
+   "grade": "II, B"
+  },
+  {
+   "text": "mFOLFOX is the preferred treatment regimen in the second-line setting for fit patients with advanced BTC and no severe residual neurotoxicity from prior therapy (I, A). Fluoropyrimidines may be used as monotherapy in this setting in patients with significant cumulative neurotoxicity (III, C)."
+  }
+ ]
+}

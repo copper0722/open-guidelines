@@ -1,0 +1,48 @@
+{
+ "pmid": "34772861",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12755700/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "A 1.1: In adults with AKI, we suggest that serum albumin, protein intake, and nitrogen balance be used as predictors of mortality, with higher levels/intake associated with lower risks",
+   "grade": "1C"
+  },
+  {
+   "text": "A 1.2: In adults with AKI, we suggest that energy intake, and the BMI be used as predictors of mortality, with lower levels/intake associated with higher risks",
+   "grade": "2D"
+  },
+  {
+   "text": "A 2-1: We suggest that the goal of total energy intake is to achieve 20–30 kcal/kg BW/day for all stages of AKI",
+   "grade": "1B"
+  },
+  {
+   "text": "We suggest prescribing a dietary protein intake of 0.8–1.0 g/kg BW/day for noncatabolic AKI patients (e.g., dehydration, obstructive uropathy, medication-induced nephrotoxicity, etc)."
+  },
+  {
+   "text": "Protein intake should be increased when patients undergo dialysis",
+   "grade": "2C"
+  },
+  {
+   "text": "A 3-2: We suggest administering at least 1.5 g/kg BW/day of protein and up to 2.5 g/kg BW/day in patients receiving CRRT",
+   "grade": "2C"
+  },
+  {
+   "text": "A 4-0 a: Early enteral nutrition should be given within 48 hour",
+   "grade": "2C"
+  },
+  {
+   "text": "After the acute phase, 72 hour later, energy can be stepwise increased to meet 80%–100% of the feeding goal",
+   "grade": "2C"
+  },
+  {
+   "text": "A 4-0 c: For patients who cannot eat by mouth, early enteral nutrition should be given instead of parenteral nutrition",
+   "grade": "1B"
+  },
+  {
+   "text": "A 5-1: Delayed parenteral nutrition support is recommended when AKI patients are receiving enteral nutrition",
+   "grade": "2C"
+  }
+ ]
+}

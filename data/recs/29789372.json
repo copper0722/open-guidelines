@@ -1,0 +1,21 @@
+{
+ "pmid": "29789372",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6364256/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Use of atraumatic needles meaningfully decreases the risk of postdural puncture headache (both severe and mild), any headache, hearing disturbance, nerve root irritation, return to hospital for intravenous fluids and controlled analgesia or need for epidural blood patch",
+   "grade": "GRADE high to moderate quality evidence"
+  },
+  {
+   "text": "Use of atraumatic needles has little or no effect on the risk of backache",
+   "grade": "GRADE high quality evidence"
+  },
+  {
+   "text": "Use of atraumatic needles has little or no effect on the incidence of traumatic tap, failed lumbar puncture, and probability of success on first attempt",
+   "grade": "GRADE high to moderate quality evidence"
+  }
+ ]
+}

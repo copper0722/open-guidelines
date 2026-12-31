@@ -1,0 +1,120 @@
+{
+ "pmid": "37072152",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10331054/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "[Statement 1-a] RFA is indicated for patients with symptomatic benign thyroid nodules or with cosmetic concerns.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "[Statement 1-c] In instances of highly suggested benignity on US prior to RFA (isoechoic spongiform or partially cystic lesions with intranodular comet tail artifact) or low risk of malignancy (EU-TIRADS or ACR-TIRADS ≤3), a single benign diagnosis by FNA or CNB may be sufficient prior to RFA.",
+   "grade": "Strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "[Statement 1-d] Radiofrequency ablation is indicated for autonomously functioning thyroid nodules.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "[Statement 2-a] RFA is indicated for patients with locally recurrent thyroid cancers or neck lymph node metastases after thyroidectomy, especially for those who present with high surgical risk or refuse surgery.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "[Statement 3-a] RFA may be indicated for patients with papillary thyroid microcarcinoma without lymph node metastasis.",
+   "grade": "Weak recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "[Statement 3-b] Thorough pre-RFA neck LN imaging studies (often including US, computed tomography, or positron emission tomography) should be performed prior to RFA for thyroid cancer, to confirm the existence of LN or distant metastasis.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "[Statement 5-a] Prior to RFA, a comprehensive survey using a pre-procedural checklist should be performed.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "A specialist consultation and blood test with prothrombin time and activated partial thromboplastin time may be required prior to RFA, according to individual circumstances.",
+   "grade": "Strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "[Statement 7-a] Perithyroidal/perilesional lidocaine injection is recommended for local anesthesia, instead of general anesthesia or deep sedation.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "[Statement 7-b] The trans-isthmic approach and moving-shot technique are recommended as standard procedures for thyroid RFA.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "[Statement 8-a] After RFA, clinical and laboratory findings, including thyroid function tests and imaging, should be evaluated.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "[Statement 9-a] For patients with thyroid cancer, laboratory tests, including serum Tg and anti-Tg antibody levels, should be added to post-RFA evaluations.",
+   "grade": "Strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "[Statement 10-a] Additional treatment may be considered with marginal regrowth or unsolved symptomatic problems after RFA.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "[Statement 12-b] Some unexpected complications, including bleeding, hematoma, voice change, vocal cord palsy, and goiter rupture, should be considered.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Radiofrequency ablation (RFA) is indicated for patients with symptomatic benign thyroid nodules or with cosmetic concerns.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "In instances of highly suggested benignity on US prior to RFA (isoechoic spongiform or partially cystic lesions with intranodular comet tail artifact) or low risk of malignancy (EU-TIRADS or ACR-TIRADS ≤3), a single benign diagnosis by FNA or CNB may be sufficient prior to RFA.",
+   "grade": "Strong recommendation, high-quality evidence"
+  },
+  {
+   "text": "Radiofrequency ablation is indicated for autonomously functioning thyroid nodules (AFTNs).",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "RFA is indicated for patients with locally recurrent thyroid cancers or neck lymph node (LN) metastases after thyroidectomy, especially for those who present with high surgical risk or refuse surgery.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "RFA may be indicated for patients with papillary thyroid microcarcinoma without LN metastasis.",
+   "grade": "Weak recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Thorough pre-RFA neck LN imaging studies (often including US, computed tomography, or positron emission tomography) should be performed prior to RFA for thyroid cancer, to confirm the existence of LN or distant metastasis.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "RFA for follicular neoplasms (FNs) has a lack of evidence for treatment benefits. (Strong recommendation, low-quality evidence) 5-a Prior to RFA, a comprehensive survey using a pre-procedural checklist should be performed. (Strong recommendation, moderate-quality evidence)"
+  },
+  {
+   "text": "The benefits and potential harm related to the interruption of antiplatelets and/or anticoagulants prior to RFA should be evaluated. A specialist consultation and blood test with prothrombin time and activated partial thromboplastin time may be required prior to RFA, according to individual circumstances.",
+   "grade": "Strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "Perithyroidal/perilesional lidocaine injection is recommended for local anesthesia, instead of general anesthesia or deep sedation.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "The trans-isthmic approach and moving-shot technique are recommended as standard procedures for thyroid RFA.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "After RFA, and laboratory findings, including thyroid function tests and imaging, should be evaluated.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "For patients with thyroid cancer, laboratory tests, including serum thyroglobulin (Tg) and anti-Tg antibody levels should be added to post-RFA evaluations.",
+   "grade": "Strong recommendation, low-quality evidence"
+  },
+  {
+   "text": "Additional treatment may be considered with marginal regrowth or unsolved symptomatic problems after RFA.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  },
+  {
+   "text": "Some unexpected complications, including bleeding, hematoma, voice change, vocal cord palsy, and goiter rupture, should be considered.",
+   "grade": "Strong recommendation, moderate-quality evidence"
+  }
+ ]
+}

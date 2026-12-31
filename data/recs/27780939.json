@@ -1,0 +1,33 @@
+{
+ "pmid": "27780939",
+ "licence": "CC BY 3.0",
+ "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5352449/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Surgery is the preferred treatment in patients with Child-Pugh A, PVTT type I/II, and ECOG PS 0-1 (Evidence level IIb, Recommendation A); type III PVTT patients can undergo surgery directly or after tumor downstaging using radiotherapy and/or TACE (Evidence level IIb, Recommendation B)."
+  },
+  {
+   "text": "Patients with non-resectable primary tumor, type I/II PVTT, and Child-Pugh A liver function may receive TACE (Evidence level IIb, Recommendation B) alone or in combination with radiotherapy (Evidence level IIb, Recommendation A)."
+  },
+  {
+   "text": "Patients with Child-Pugh B liver function or type III/IV PVTT are not recommended to receive TACE",
+   "grade": "Evidence level IIb, Recommendation C"
+  },
+  {
+   "text": "Patients with nonresectable HCC with all types of PVTT, with Child-Pugh A or B liver function, are recommended to receive RT with the target region containing both the primary tumors and PVTT - 3DCRT or IMRT 95% PTV 40-60 Gy/2-3 Gy (Evidence level IIb, Recommendation B) or SBRT 36-40 Gy/5-6 Gy (Evidence level IIb, Recommendation A)."
+  },
+  {
+   "text": "Patients with nonresectable primary tumors; type I, II, and III PVTT; and Child-Pugh A liver function should be treated with TARE (Evidence level IIb, Recommendation B) or portal veins I¹²⁵ seed implantation (Evidence level IIb, Recommendation B)."
+  },
+  {
+   "text": "Sorafenib is recommended as the basic drug for PVTT patients",
+   "grade": "Evidence level Ib, Recommendation A"
+  },
+  {
+   "text": "Symptomatic and supportive treatment is recommended in patients with Child-Pugh C liver function, with massive ascites or gastrointestinal bleeding due to esophageal varices and hepatic encephalopathy",
+   "grade": "Evidence level Ia, Recommendation A"
+  }
+ ]
+}

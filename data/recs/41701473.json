@@ -1,0 +1,59 @@
+{
+ "pmid": "41701473",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009139/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We suggest obtaining pretreatment plasma EBV DNA levels as part of the diagnostic and staging evaluation."
+  },
+  {
+   "text": "Therefore, the use of this method is only recommended for detecting early asymptomatic NPC in endemic regions in higher risk individuals (i.e., males aged 40–62 years)",
+   "grade": "III, A"
+  },
+  {
+   "text": "The dose should be 70 Gy in 33–35 fractions (2.0–2.12 Gy per fraction) delivered over 7 weeks (once daily, five fractions per week) in the primary tumor and affected lymph node areas and 50–60 Gy for the treatment of potential at-risk sites",
+   "grade": "I, A"
+  },
+  {
+   "text": "Both sequential boost and simultaneous integrated boost radiotherapy may be offered",
+   "grade": "II, B"
+  },
+  {
+   "text": "The use of CRT with cisplatin 30 mg/m² weekly + conventional RT demonstrated benefit versus RT alone in OS, PFS, and distant metastases-free survival, but not in locoregional relapse-free survival",
+   "grade": "II, B"
+  },
+  {
+   "text": "Considering that specific subgroups of patients with stage II disease have differing risks of distant metastases, use of CRT may be considered in patients with N1 or bulky T2 disease, or in those with high EBV DNA levels (> 4000 copies per mL)",
+   "grade": "II, B"
+  },
+  {
+   "text": "Lymphatic recurrences in the neck can be treated with radical or selective neck dissection",
+   "grade": "III, A"
+  },
+  {
+   "text": "Based on recent phase III randomized trials, the combination of cisplatin–gemcitabine plus an anti-programmed cell death protein 1 (PD-1) antibody is currently considered the standard of care in the first-line treatment of recurrent or metastatic NPC",
+   "grade": "I, A"
+  },
+  {
+   "text": "Oligometastatic patients may benefit from local treatment of the metastatic sites after a favorable course with chemotherapy",
+   "grade": "II, B"
+  },
+  {
+   "text": "For T2–T4 tumors, 6-monthly MRI can be used for evaluation of the nasopharynx and the base of the skull for the first few years after treatment",
+   "grade": "V, B"
+  },
+  {
+   "text": "Since plasma EBV DNA has been shown to be a promising marker for the diagnosis of recurrence [II, B], annual testing (at minimum) is recommended [V, B]."
+  },
+  {
+   "text": "Also, annual evaluation of thyroid function (in patients who have received RT to the neck) and annual thoracic imaging are recommended",
+   "grade": "V, B"
+  },
+  {
+   "text": "Patients with NPC have a lower risk of second neoplasms than other tobacco-related head and neck cancers; therefore, long-term follow-up should not overly focus on the detection of second neoplasms",
+   "grade": "III, B"
+  }
+ ]
+}

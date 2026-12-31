@@ -1,0 +1,153 @@
+{
+ "pmid": "41681868",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12896512/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In addition to standard tests, it is recommended to perform PET-CT for both FL staging and response evaluation",
+   "grade": "1A"
+  },
+  {
+   "text": "Lower radiotherapy doses (4 Gy) offer less durable efficacy but may be beneficial in specific anatomical locations (e.g., lacrimal gland, parotid glands) to minimize adverse effects",
+   "grade": "2B"
+  },
+  {
+   "text": "These patients may be managed with observation, including regular clinical and laboratory monitoring",
+   "grade": "1A"
+  },
+  {
+   "text": "Therefore, for this patient group, both watchful waiting and rituximab monotherapy are considered appropriate options",
+   "grade": "1A"
+  },
+  {
+   "text": "Rituximab monotherapy (at least 1 weekly dose of 375 mg/m² for 4 weeks) has also been utilized in selected high tumor burden patients, offering lower efficacy than immunochemotherapy but with minimal toxicity, making it suitable for cases such as those with significant comorbidities or advanced age",
+   "grade": "2B"
+  },
+  {
+   "text": "In patients with localized FL (contiguous, non-bulky stage I or II), local radiotherapy with curative potential is recommended",
+   "grade": "1A"
+  },
+  {
+   "text": "The addition of rituximab to radiotherapy in patients with localized FL may be considered as a strategy to prolong PFS",
+   "grade": "2B"
+  },
+  {
+   "text": "For advanced stages with low tumor burden, observation is recommended (1A); however, rituximab monotherapy is also a valid option (1A)."
+  },
+  {
+   "text": "For advanced stages with high tumor burden, immunochemotherapy (R-CHOP, R-CVP, or R-bendamustine) is recommended (1A). Obinutuzumab-based immunochemotherapy may be considered for high-risk patients (1B). Rituximab monotherapy should be reserved for selected cases, such as elderly patients or those with comorbidities (2B)."
+  },
+  {
+   "text": "If relapse or progression is suspected, a new excisional biopsy is recommended to rule out transformation to a high-grade lymphoma",
+   "grade": "1A"
+  },
+  {
+   "text": "Treatment selection requires careful weighing of associated risks and benefits, considering factors such as age, comorbidities, tumor burden (or disease stage), associated symptoms, prior treatments and corresponding durations of response, treatment-related toxicities, therapeutic objectives, and patient preferences",
+   "grade": "1A"
+  },
+  {
+   "text": "Localized relapse, using PET staging, can be treated with ISRT at a dose of 24 Gy, although a dose of 4 Gy may be a useful alternative for sustained local control and minimized toxicity",
+   "grade": "2B"
+  },
+  {
+   "text": "Patients experiencing early relapse should be treated if they have a high tumor burden",
+   "grade": "1B"
+  },
+  {
+   "text": "The combination of rituximab and lenalidomide (R²) can also be considered as a rescue option",
+   "grade": "1B"
+  },
+  {
+   "text": "Obinutuzumab may be considered in patients refractory to rituximab",
+   "grade": "1B"
+  },
+  {
+   "text": "In transplant-eligible patients, consolidation with high-dose chemotherapy followed by ASCT can be considered as a therapeutic option, particularly in those with chemosensitive disease",
+   "grade": "1B"
+  },
+  {
+   "text": "In patients are not eligible for transplant candidates, maintenance treatment with rituximab may be administered every 3 months for 2 years, provided they have not been previously refractory",
+   "grade": "1B"
+  },
+  {
+   "text": "Patients with early relapse (POD24) should be treated if they have a high tumor burden",
+   "grade": "1B"
+  },
+  {
+   "text": "A different immunochemotherapy regimen from that used in the first line is recommended (1C) such as R-CHOP, R-B, platinum-based regimens for ASCT candidates, or the combination of rituximab with lenalidomide (R²) (1B)."
+  },
+  {
+   "text": "Obinutuzumab may be considered as an alternative in patients refractory to rituximab",
+   "grade": "1B"
+  },
+  {
+   "text": "Whenever possible, these patients should be considered for inclusion in clinical trials",
+   "grade": "1C"
+  },
+  {
+   "text": "POD24 patients who respond to rescue therapy (achieving at least PR) may benefit from intensification with ASCT, if eligible based on age and general health status",
+   "grade": "1B"
+  },
+  {
+   "text": "For patients not eligible for transplantation, maintenance treatment with rituximab every 3 months for 2 years may be considered (if not previously refractory)",
+   "grade": "1B"
+  },
+  {
+   "text": "It is recommended to use a regimen different from that used in the first or previous lines, ideally without cross-resistance or with a distinct mechanism of action",
+   "grade": "1C"
+  },
+  {
+   "text": "Rescue therapy should include an anti-CD20 monoclonal antibody, rituximab or obinutuzumab",
+   "grade": "1B"
+  },
+  {
+   "text": "This approach can also be considered for patients without access to CAR T-cell therapy or bispecific antibodies",
+   "grade": "2C"
+  },
+  {
+   "text": "In cases of suspected relapse or progression, obtaining a new biopsy is recommended to rule out histological transformation",
+   "grade": "1A"
+  },
+  {
+   "text": "Localized relapses, without other risk factors, can be treated with involved-site radiotherapy (ISRT) even at low doses",
+   "grade": "2B"
+  },
+  {
+   "text": "Asymptomatic patients with non-localized relapse and low tumor burden can be managed with observation (1B) or rituximab monotherapy (1B)."
+  },
+  {
+   "text": "Allogeneic transplantation can be considered in young patients with good functional status and without relevant comorbidities, who have relapsed after ASCT, CAR T-cell therapy, and bispecific antibodies, and who have achieved at least a partial response (PR) after rescue treatment",
+   "grade": "2C"
+  },
+  {
+   "text": "R-CHOP is recommended for anthracycline-naïve tFL patients, largely based on extrapolation from de novo DLBCL data",
+   "grade": "1B"
+  },
+  {
+   "text": "Patients who are HBsAg-positive and viral-DNA-positive should undergo specific antiviral treatment)",
+   "grade": "1A"
+  },
+  {
+   "text": "During bendamustine induction and maintenance, prolonged anti-infective prophylaxis against Pneumocystis jirovecii and antiviral therapy should be administered until a CD4 count >200 cells/µL is achieved on two occasions",
+   "grade": "1B"
+  },
+  {
+   "text": "Recommended vaccines include those against influenza, pneumococcus (VNP23), Haemophilus influenzae type b (Hib), and meningococcus",
+   "grade": "1A"
+  },
+  {
+   "text": "Patients with chronic hepatitis B (HBsAg-positive and viral-DNA-negative) as well as carriers (HBcAb-positive, HBsAg-negative and viral-DNA-negative) should receive antiviral prophylaxis and load monitoring. Patients with HBsAg-positive and viral-DNA-positive should undergo specific antiviral treatment",
+   "grade": "1A"
+  },
+  {
+   "text": "Following bendamustine administration, anti-infective prophylaxis against Pneumocystis jirovecii is recommended according to local guidelines throughout immunosuppressive treatment and until a CD4 count >200 cells/µL is achieved on two occasions",
+   "grade": "1B"
+  },
+  {
+   "text": "Vaccination is recommended for patients diagnosed with FL",
+   "grade": "1A"
+  }
+ ]
+}

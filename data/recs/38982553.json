@@ -1,0 +1,33 @@
+{
+ "pmid": "38982553",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13488840/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Cutaneous vasculitis (palpable or nonpalpable purpura in the lower extremities and urticarial vasculitis) is associated with a higher risk of developing other extraglandular manifestations and lymphoma, especially in the presence of cryoglobulinemia and hypocomplementemia. In such cases, follow-up at smaller, regular intervals is recommended.",
+   "grade": "100% of agreement; Strength of Recommendation: Strong"
+  },
+  {
+   "text": "A biopsy can be performed for the differential diagnosis of skin manifestations. However, when the skin lesion is purpura, vasculitis can be clinically diagnosed.",
+   "grade": "93.4% of agreement; Strength of Recommendation: Strong"
+  },
+  {
+   "text": "Blood counts should be assessed at least every 3–6 months (or earlier if necessary) in patients with SjD, since manifestations such as anemia, thrombocytopenia, and leukopenia (neutropenia and lymphopenia) are common. Before being attributed to disease activity, a broad evaluation of other causes should be performed.",
+   "grade": "100% agreement; Strength of Recommendation: Strong"
+  },
+  {
+   "text": "Complement C3 and C4 fractions and protein electrophoresis should be performed regularly as an additional step in assessing disease activity.",
+   "grade": "100% agreement; Strength of Recommendation: Strong"
+  },
+  {
+   "text": "Cryoglobulins should be measured at least once during follow-up (and regularly if the result is positive) and in the presence of manifestations suggestive of vasculitis (mainly peripheral neuropathy, glomerulonephritis, and purpura).",
+   "grade": "93.4% agreement; Strength of Recommendation: Conditional"
+  },
+  {
+   "text": "A systematized evaluation of lymphoma signs and symptoms must be performed in every follow-up consultation, especially in those presenting with risk factors. It should involve directed anamnesis (fever, night sweats, weight loss) and physical examination (palpation of the spleen, lymph nodes, and salivary glands). The presence of any suggestive findings in this evaluation merits prompt assessment for lymphomatous transformation, with those related to enlargement of the parotid glands or other salivary glands (chronic and/or asymmetrical enlargement and/or hardening/adherence and/or refractory to clinical measures) being of particular importance, as they are the most common site of lymphoma in patients with Sjögren’s.",
+   "grade": "100% agreement; Strength of Recommendation: Strong"
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "pmid": "32792457",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7548516/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For patients with rare genetic causes of stroke (such as cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy, Fabry disease, COL4A1-related intracerebral haemorrhage, autosomal-dominant polycystic kidney disease, Ehlers-Danlos type IV), referral for genetic counselling may be considered (Class IIb; level of evidence C). In general population routine genetic screening for the prevention of a first stroke is not recommended (class III; level of evidence C)."
+  },
+  {
+   "text": "For patients with ≥2 first-degree relatives with SAH or intracranial aneurysms, non-invasive screening such as CT Angiography (CTA) or MR Angiography (MRA) of brain for detecting any unruptured intracranial aneurysm (UIA) may be reasonable",
+   "grade": "class IIb; level of evidence C"
+  },
+  {
+   "text": "For patients with autosomal-dominant polycystic kidney disease, ≥1 relatives with autosomal-dominant polycystic kidney disease and subarachnoid hemorrhage (SAH) or ≥1 relatives with autosomal-dominant polycystic kidney disease and intracranial aneurysms, non-invasive screening such as CTA or MRA of brain for detecting any UIAs may be considered",
+   "grade": "class IIb; level of evidence C"
+  },
+  {
+   "text": "For patients with (cervical) fibromuscular dysplasia, non-invasive screening such as CTA or MRA brain for detecting any UIAs may be considered",
+   "grade": "class IIb; level of evidence C"
+  },
+  {
+   "text": "Patients with hypertension are suggested to check their blood pressure (BP) regularly. Treatments including lifestyle changes and pharmacological therapies are recommended",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "For prehypertensive patients (SBP 120–139 mm Hg or DBP 80–89 mm Hg), annual BP screening and hypertension-related health check are recommended",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "Patients with hypertension should be treated with antihypertensive drugs to a target BP of 140/90 mm Hg or lower (class I; level of evidence A); patients with diabetes or renal dysfunction can set lower targets depending on their BP tolerance (class I; level of evidence B)."
+  },
+  {
+   "text": "Choosing appropriate drugs to successfully reduce BP is important. Doctors should individualise treatment and use drugs according to patients’ characteristics",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "Self-monitoring of BP is recommended in order to improve compliance and BP control. Ambulatory BP monitoring is effective to differentiate white-coat hypertension and masked hypertension",
+   "grade": "class I; level of evidence B"
+  },
+  {
+   "text": "Diabetes and pre-diabetes are risk factors of stroke. Patients with stroke risk factors should monitor blood glucose regularly, and HbA1c or oral glucose tolerance test if need, in order to discover diabetes and pre-diabetes as early as possible",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "Health-promoting lifestyle modification is important. Patients should first obtain a healthy diet and increase physical activity, then add pharmacological treatment if needed. Targeting Hemoglobin A1c (HbA1c) to lower than 7.0% is recommended",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "Patients with both diabetes and hypertension should control their BP to a goal of lower than 130/80 mm Hg",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "With glucose and BP under control, patients are recommended to be treated with a statin to lower the risk of stroke",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "For patients at high or very high risk of atherosclerotic cerebrovascular disease, in addition to therapeutic lifestyle changes, statin treatment is recommended for the primary prevention of stroke",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "Patients need to set goals for lipid-lowering treatments. Low-density lipoprotein cholesterol (LDL-C) is recommended to be the primary treating target",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "Target LDL-C is rated according to the rating scales of cerebrovascular disease. LDL-C <1.4 mmol/L (55 mg/dL) for very-high-risk patients (class IIb; level of evidence B), and those with high bleeding risk should be treated with extra care: LDL-C <1.8 mmol/L (70 mg/dL) for high-risk patients (class IIb; level of evidence B). LDL-C <2.6 mmol/L (100 mg/dL) for middle-risk patients, LDL-C <3.0 mmol/L (116 mg/dL) for low-risk patients (class IIb; level of evidence B)."
+  },
+  {
+   "text": "Treatment for high-risk or very-high-risk patients can be started with moderate-intensity statin, and modify treatment intensity according to their therapeutic effect and tolerance. Other lipid-lowering drugs can be added if target cholesterol levels cannot be reached",
+   "grade": "class I; level of evidence B"
+  },
+  {
+   "text": "Niacin can be taken into consideration for patients with low HDL cholesterol or high lipoprotein (a) (Lp(a)), but the efficacy in primary prevention of stroke is still lack of evidence",
+   "grade": "class IIb; level of evidence B"
+  },
+  {
+   "text": "For patients who cannot tolerate statins or reach their cholesterol targets, non-statin lipid-lowering drugs like fibric acid derivatives and bile acid sequestrants, or ezetimibe and PCSK9 inhibitors can be added, but their efficacy in preventing stroke is not evidenced",
+   "grade": "class IIb; level of evidence C"
+  },
+  {
+   "text": "For patients ≥65 years of age, active screening for atrial fibrillation (AF) in community health centres or primary carehospitals by checking pulses combined with electrocardiogram (ECG) is recommended (class I; level of evidence B). For high-risk patients, long-term ECG monitoring can increase the detection of undiagnosed AF, which is cost-effective (class IIa; level of evidence A)."
+  },
+  {
+   "text": "For patients with non-valvular AF, a CHA2DS2-VASc score of ≥2 (table 1), and low risk of haemorrhage, anticoagulant therapy is recommended. Options include warfarin (INR2.0–INR3.0), or New Oral Anticoagulants (NOACs) such as dabigatran, rivaroxaban, apixaban (class I; level of evidence A), and edoxaban (class I; level of evidence B). The evidence on effective adjustment of warfarin dosage by genotypes is not sufficient (class IIb; level of evidence C)."
+  },
+  {
+   "text": "For patients with non-valvular AF and severe renal impairment (Ccr <15 mL/min), certain NOACs (dabigatran and rivaroxaban) should not be used",
+   "grade": "class III; level of evidence C"
+  },
+  {
+   "text": "For patients with non-valvular AF and a CHA2DS2-VASc score of 0, antithrombotic therapy is not recommended",
+   "grade": "class III; level of evidence B"
+  },
+  {
+   "text": "For patients with non-valvular AF, a CHA2DS2-VASc score of 1, low risk of haemorrhage, and no previous antithrombotic therapy, anticoagulant therapy or aspirin therapy may be considered. The selection of antithrombotics should be determined on an individual basis",
+   "grade": "class IIb; level of evidence C"
+  },
+  {
+   "text": "For high-risk patients with AF who are unsuitable for anticoagulation, closure of the left atrial appendage (LAA) may be considered when performed at a centre with low rates of periprocedural complications and the patient can tolerate the risk of at least 45 days of postprocedural anticoagulant therapy",
+   "grade": "class IIb; level of evidence B"
+  },
+  {
+   "text": "For patients with ST-elevation myocardial infarction (STEMI) and asymptomatic left ventricular mural thrombi, vitamin K antagonist therapy can be used",
+   "grade": "class IIa; level of evidence C"
+  },
+  {
+   "text": "For patients with STEMI and anterior apical akinesis or dyskinesis, anticoagulant therapy may be considered",
+   "grade": "class IIb; level of evidence C"
+  },
+  {
+   "text": "For patients with heart failure in sinus rhythm and no other indications for anticoagulation, vitamin K antagonist therapy is not recommended",
+   "grade": "class III; level of evidence B"
+  },
+  {
+   "text": "For patients with mitral stenosis who have a previous thromboembolic event or left atrial thrombi, vitamin K antagonist therapy is recommended",
+   "grade": "class I; level of evidence B"
+  },
+  {
+   "text": "Patients after valve replacement should visit the cardiovascular disease clinic and receive specific stroke prevention programmes based on the valve condition and other risk factors",
+   "grade": "class I"
+  },
+  {
+   "text": "For patients with infective endocarditis, anticoagulant therapy is not recommended unless there is a specific indication. Antibiotic therapy is the most important way to reduce the incidence of thromboembolic event in patients with endocarditis. For patients with non-bacterial thrombotic endocarditis, the key principle of treatment is to control the underlying diseases",
+   "grade": "class I; level of evidence C"
+  },
+  {
+   "text": "For patients with Patent foramen ovale (PFO), antithrombotic therapy or percutaneous closure is not recommended for the primary prevention of stroke",
+   "grade": "class III; level of evidence C"
+  },
+  {
+   "text": "Patients with asymptomatic carotid stenosis are recommended to take aspirin and statin on a daily basis",
+   "grade": "class IIa; level of evidence C"
+  },
+  {
+   "text": "Patients with carotid stenosis >50% should be screened for other treatable risk factors of stroke. Appropriate medical therapies and a healthy lifestyle should be implimented, such as smoke-quitting, healthy diet and proper physical exercise",
+   "grade": "class I; level of evidence C"
+  },
+  {
+   "text": "In patients with carotid stenosis of 60%–99% and expected lifetime over 5 years, it is reasonable to consider performing carotid endarterectomy (CEA) and be done in qualified hospitals if the risk of perioperative stroke and death is low (<3%) (class IIa; level of evidence B). Unless contraindicated, patients are recommended to take aspirin perioperatively and postoperatively (class I; level of evidence C)."
+  },
+  {
+   "text": "Prophylactic carotid artery stenting (CAS) might be considered in patients with carotid stenosis of 69%–99% but unsuitable for CEA. CAS can be conducted in qualified hospitals if the risk of perioperative stroke and death is low (<3%), but the effectiveness compared with medical therapy has not been well established",
+   "grade": "class IIb; level of evidence B"
+  },
+  {
+   "text": "Screening and following-up with ultrasound in qualified hospitals are recommended in patients with more than two risk factors, in order to better evaluate the progress of stenosis as well as the risk of stroke",
+   "grade": "class IIa; level of evidence C"
+  },
+  {
+   "text": "For patients with asymptomatic intracerebral stenosis, it is reasonable to consider antiplatelet and statin treatment",
+   "grade": "class IIa; level of evidence C"
+  },
+  {
+   "text": "Smoking can increase the risk of UIA formation. Patients should be counselled the importance of smoking cessation",
+   "grade": "class I; level of evidence B"
+  },
+  {
+   "text": "Hypertension may be involved in the growth and rupture of intracranial aneurysms. Patients should monitor BP and receive BP lowering treatment",
+   "grade": "class I; level of evidence B"
+  },
+  {
+   "text": "Aneurysmal SAH (aSAH) can be regarded as a risk factor for the rupture of other coexistent UIAs. Patients with a history of aneurysmal SAH are probably recommended to proper treatment",
+   "grade": "class IIa; level of evidence B"
+  },
+  {
+   "text": "Patients with single anterior circulation aneurysms (size <5 mm) can be managed conservatively. For posterior circulation aneurysms, or size of aneurysm of >5 mm, with a history of aneurysmal rupture, symptomatic aneurysms, image-based risk factors (including the enlargement, increased number of daughter sacs and blebs, blood blister-like aneurysms), individualised treatment should be considered. Age, neurological function, overall condition, medical comorbidities and the risk of rupture should be considered in the decision making process",
+   "grade": "class IIa; level of evidence B"
+  },
+  {
+   "text": "Radiographic follow-up is indicated regularly for patients with UIAs managed non-invasively. For those with detected enlargement of the aneurysms during the follow-up, unless contraindicated, proper treatment is recommended",
+   "grade": "class I; level of evidence B"
+  },
+  {
+   "text": "Radiographic screening for follow-up of UIA can be conducted with CTA or MRA (classI; level of evidence B). For patients without contraindications to MRI, it is reasonable to consider MRA for long-term follow-up. DSA can be conducted if needed. It is reasonable to consider a first follow-up at 6–12 months after initial discovery of UIA, and follow-up every 1–2 years (class IIa; level of evidence C)."
+  },
+  {
+   "text": "Publicity and education should continue to be strengthened to raise public awareness of the harm of active and passive smoking. Local government should legislate against smoking in public places as soon as possible, such as smoking bans in offices, meeting rooms, airplanes or trains, to reduce the harm of smoking",
+   "grade": "class IIa; level of evidence B"
+  },
+  {
+   "text": "Drinkers should reduce or eliminate alcohol consumption",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "Drinking only in moderation should be recommended among individuals who choose to consume alcohol. Moderate alcohol consumption of ≤25 g/day for men and half for women is reasonable",
+   "grade": "class IIb; level of evidence B"
+  },
+  {
+   "text": "For overweight and obese individuals, weight reduction is recommended to help control BP (class I; level of evidence A), and reduce the risk of stroke (class I; level of evidence B)."
+  },
+  {
+   "text": "Daily diet should be diverse to make the intake of energy and nutrition more reasonable; a balanced diet including whole grains, legumes, tubers, fruits, vegetables, dairy product and a low intake of total fat and saturated fat is recommended",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "Reducing the intake of salt and increasing the intake of potassium are recommended to reduce the risk of stroke by lowing BP. A salt intake of ≤6 g/day is recommended",
+   "grade": "class I; level of evidence A"
+  },
+  {
+   "text": "Healthy adults should perform at least moderate-to-vigorous-intensity aerobic physical activity (such as brisk walking, jogging, cycling or other aerobics) for at least 40 min per day for 3–4 days per week",
+   "grade": "class I; level of evidence B"
+  },
+  {
+   "text": "Standing up and moving limbs around for a few minutes after an hour of sitting still is recommended for people who are sedentary in their daily work, including those who have already had enough regular exercise weekly is recommended",
+   "grade": "class I; level of evidence C"
+  },
+  {
+   "text": "Screening for patients with sleep apnoea requires a detailed history. The screening methods include structured questionnaires such as the Epworth Sleepiness Scale, Berlin Questionnaire, physical examination. And polysomnography may be considered depending on the patients’ condition",
+   "grade": "class IIb; level of evidence C"
+  },
+  {
+   "text": "For women and geriatric patients with migraine with aura, smoking cessation is recommended",
+   "grade": "class I; level of evidence B"
+  },
+  {
+   "text": "For women with active migraine with aura, withdrawal of oral contraceptives (OCs), especially those containing oestrogen, should be considered",
+   "grade": "class IIa; level of evidence B"
+  },
+  {
+   "text": "Hyperhomocysteinaemia is a risk factor of stroke (level of evidence A). For patients with hyperhomocysteinaemia, the use of folic acid or folic acid in combination with cobalamin (B12) and pyridoxine (B6) might be effective in the prevention of stroke (class IIa; level of evidence B)."
+  },
+  {
+   "text": "For patients who are antiphospholipid antibody (aPL) positive, low-dose aspirin is not recommended for the primary prevention of stroke",
+   "grade": "class III; level of evidence B"
+  },
+  {
+   "text": "For high-risk pregnant individuals, low-molecular-weight heparin is not recommended for the prevention of cerebrovascular disease",
+   "grade": "class III; level of evidence A"
+  },
+  {
+   "text": "Treatment with antibiotics for chronic infections for the prevention of stroke is not recommended",
+   "grade": "class III; level of evidence A"
+  },
+  {
+   "text": "Drugs of abuse include khat, cocaine, amphetamines. Drug users should be recommended to a drug-rehabilitation programme, for whom an appropriate detoxification therapy may be effective in primary stroke prevention",
+   "grade": "class IIa; level of evidence C"
+  },
+  {
+   "text": "Before using OCs, women should have their BP measured and their risk factors of stroke such as hypertension, diabetes mellitus, hyperlipidaemia, obesity and migraine fully assessed",
+   "grade": "class I; level of evidence B"
+  },
+  {
+   "text": "For women ≥35 years of age, OCs are not recommended",
+   "grade": "class III; level of evidence B"
+  },
+  {
+   "text": "For women with risk factors such as cigarette smoking, hypertension, diabetes mellitus, migraine, hypercoagulability, OCs are not recommended",
+   "grade": "class III; level of evidence B"
+  },
+  {
+   "text": "Genetic screening for mutations associated with hypercoagulability before first administration of oral contraceptives is not recommended",
+   "grade": "class III; level of evidence B"
+  },
+  {
+   "text": "For postmenopausal women, hormone replacement therapy is not recommended for the primary prevention of stroke",
+   "grade": "class III; level of evidence A"
+  },
+  {
+   "text": "Selective estrin receptor modulators such as raloxifen, tamoxifen, tibolone is not recommended for the primary prevention of stroke",
+   "grade": "class III; level of evidence A"
+  },
+  {
+   "text": "For women who need HRT for other reasons, transdermal or intravaginal drug delivery can be used instead of oral HRT",
+   "grade": "class IIa; level of evidence B"
+  },
+  {
+   "text": "For people aged 40–70 with sufficiently high risk of cardiovascular and cerebrovascular disease (10-year risk ≥10%), the use of aspirin for primary prevention may be considered",
+   "grade": "class IIb; level of evidence A"
+  },
+  {
+   "text": "For women with high risks but a relatively low risk of bleeding, the use of aspirin for stroke prevention might be considered",
+   "grade": "class IIb; level of evidence B"
+  },
+  {
+   "text": "Aspirin is not recommended for preventing a first ever stroke in low-risk individuals whose 10 year risk is less than 10%",
+   "grade": "class III; level of evidence A"
+  },
+  {
+   "text": "Aspirin is not recommended for preventing a first-ever stroke in people over 70 years old",
+   "grade": "class III; level of evidence B"
+  },
+  {
+   "text": "For high-risk individuals, treatment decisions should be individualised according to the overall risk profile of the patient",
+   "grade": "class IIa; level of evidence B"
+  },
+  {
+   "text": "Revised Framingham stroke profile, Pooled Cohort Equations, Stroke Riskometer, PREDICT Scaling, the 10-year risk of ICVD scaling in Chinese, China Multiprovincial Cohort Study (CMCS) Scaling, scales from CMCS, Cerebral Vascular Scaling, China-PAR model and other tools can be used to evaluate the risk of first stroke",
+   "grade": "class IIa; level of evidence B"
+  }
+ ]
+}

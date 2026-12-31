@@ -1,0 +1,68 @@
+{
+ "pmid": "42723449",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13579131/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation: We suggest providing structured early rehabilitation soon after ICU admission in critically ill patients, provided that hemodynamic instability or other major contraindications are absent.",
+   "grade": "Conditional recommendation for; moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We recommend that institutions establish and consistently apply predefined criteria for withholding or stopping physical rehabilitation in critically ill patients.",
+   "grade": "Strong recommendation for; very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest using NMES or in-bed cycle ergometry as adjunctive rehabilitation modalities in critically ill patients admitted to the ICU.",
+   "grade": "Conditional recommendation for; very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest providing rehabilitation sessions at least twice daily for medically stable critically ill adults at high risk of functional decline who can tolerate repeated sessions.",
+   "grade": "Conditional recommendation for; very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest applying IMT in mechanically ventilated critically ill patients.",
+   "grade": "Conditional recommendation for; moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest not diagnosing dysphagia based solely on bedside swallowing screening after extubation in critically ill patients.",
+   "grade": "Conditional recommendation against; very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We recommend providing swallowing rehabilitation for critically ill patients with dysphagia after extubation.",
+   "grade": "Strong recommendation for; moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest considering cognitive rehabilitation for critically ill patients admitted to the ICU.",
+   "grade": "Conditional recommendation for; low certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest providing occupational therapy as part of multidisciplinary rehabilitation for critically ill patients admitted to the ICU.",
+   "grade": "Conditional recommendation for; moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest providing developmentally focused physical rehabilitation for neonates admitted to the NICU when clinically appropriate.",
+   "grade": "Conditional recommendation for; moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest providing feeding and swallowing rehabilitation for neonates admitted to the NICU who have feeding or swallowing difficulties or are expected to have delayed feeding or swallowing development.",
+   "grade": "Conditional recommendation for; moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest considering early physical rehabilitation selectively for critically ill pediatric ICU patients who meet predefined safety criteria, guided by clinical judgment and patient-specific characteristics.",
+   "grade": "Conditional recommendation for; low certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest providing early swallowing evaluation and intervention for pediatric ICU patients when dysphagia is suspected.",
+   "grade": "Conditional recommendation for; very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation: We suggest post-ICU follow-up care for critical illness survivors, considering available clinical resources and individual patient circumstances.",
+   "grade": "Conditional recommendation for; low certainty of evidence"
+  },
+  {
+   "text": "We suggest not routinely providing high-dose protein supplementation during ICU rehabilitation in critically ill patients at this time."
+  }
+ ]
+}

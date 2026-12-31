@@ -1,0 +1,97 @@
+{
+ "pmid": "42239921",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13227424/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For patients undergoing cardiovascular surgery, we advise using standard guidelines rather than not using them to improve patient outcomes, reduce complications, and enhance care quality",
+   "grade": "Good practice statement"
+  },
+  {
+   "text": "For patients undergoing CPB, we advise using either the transfusion trigger protocol or customary sound judgment",
+   "grade": "Good Practice statement"
+  },
+  {
+   "text": "For patients undergoing CPB, we suggest using continuous glucose monitoring over Standard glucose management to improve glucose control and reduce postoperative complications. (Table S1)",
+   "grade": "conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "For patients undergoing CPB who present for elective cardiac surgery, we strongly advise perioperative glycemic management over routine post-operative care",
+   "grade": "Good practice statement"
+  },
+  {
+   "text": "For patients undergoing CPB, we suggest against using liraglutide compared to other perioperative management of hyperglycemia by other forms of therapy (Table S2)",
+   "grade": "Conditional recommendation, moderate certainty evidence"
+  },
+  {
+   "text": "Recommendation: For patients undergoing CPB, we suggest using either roller or CP to reduce hemolysis and improve clinical outcomes (Table S3)",
+   "grade": "Conditional recommendation, high certainty evidence"
+  },
+  {
+   "text": "For patients undergoing CPB, we suggest using biocompatible oxygenators and circuits over standard oxygenators to reduce the inflammatory response and organ dysfunction (Table S4)",
+   "grade": "Conditional recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "For patients undergoing CPB, we suggest using biocompatible tubing, such as heparin-coated tubing, instead of non-heparin-coated ones to reduce the inflammatory response and organ dysfunction (Table S5)",
+   "grade": "conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "For pediatrics with CPB circuits in pediatric cardiac surgery, we suggest using either SEC-1 coat™ Circuit or heparin-coated Circuit (Table S6)",
+   "grade": "conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "For patients undergoing CPB, we suggest using priming with colloid solutions over priming with crystalloid solutions to improve fluid balance and reduce postoperative edema (Table S7)",
+   "grade": "Conditional recommendation, low certainty evidence"
+  },
+  {
+   "text": "For patients undergoing CPB, we strongly advise using a standardized pre-bypass checklist over no checklist for reducing the incidence of air embolism and improving safety",
+   "grade": "Good Practice statement"
+  },
+  {
+   "text": "For patients undergoing CPB, we suggest using continuous cerebral oxygenation monitoring using NIRS over standard monitoring without NIRS to reduce neurological complications and improve cognitive function (Table S8)",
+   "grade": "conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "Bivalirudin as an anticoagulant vs. Heparin as an anticoagulant should be used for patients undergoing CPB to reduce the incidence of HIT and improve coagulation control (Table S9)",
+   "grade": "Conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "For patients undergoing CPB, we suggest using the Del Nido cardioplegia solution or standard blood cardioplegia solution to improve myocardial protection and reduce ischemic damage (Table S10)",
+   "grade": "Conditional recommendation, moderate certainty evidence"
+  },
+  {
+   "text": "For myocardial protection in cardiac surgeries, we suggest using either HTK solution or multi-dose cardioplegia (Table S11)",
+   "grade": "Conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "For patients undergoing cardiac surgery with CPB, we suggest either cell saver usage/or not for autologous blood salvage to reduce the need for allogeneic blood transfusions and improve postoperative recovery (Table S12)",
+   "grade": "Conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "For Patients undergoing CPB, we advise the implementation of emergency protocols for oxygenator failure to reduce mortality and improve the management of oxygenator failure",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "For patients undergoing CPB who developed post-cardiotomy hemodynamic compromise, we advise using either VA-ECMO with and without IABP or no VA-ECMO with and without IABP",
+   "grade": "Good Practice statement"
+  },
+  {
+   "text": "For patients requiring prolonged mechanical circulatory support, we suggest using VA-ECMO over VV-ECMO to improve survival rates and reduce complications",
+   "grade": "Conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "For patients undergoing minimally invasive cardiac surgery, we suggest using either MiECC or CECC to reduce postoperative recovery time and complications (Table S13)",
+   "grade": "Conditional recommendation, moderate certainty evidence"
+  },
+  {
+   "text": "For perioperative safety and efficacy in patients undergoing CABG, we suggest using either on-pump CPB or off-pump CPB (Table S14)",
+   "grade": "Conditional recommendation, very low certainty evidence"
+  },
+  {
+   "text": "For neonates and infants undergoing cardiac surgery, we suggest using NIRS over Standard monitoring without NIRS to reduce the incidence of brain injury and improve neuroprotective outcomes",
+   "grade": "Conditional recommendation, very low certainty evidence"
+  }
+ ]
+}

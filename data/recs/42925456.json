@@ -1,0 +1,85 @@
+{
+ "pmid": "42925456",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13695634/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 1: In adults with SWD with excessive sleepiness, the AASM suggests the use of armodafinil or modafinil over no armodafinil or modafinil.",
+   "grade": "Conditional recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Recommendation 2: In adults with SWD with excessive sleepiness, the AASM suggests the use of bright light over no bright light during the night shift.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 3: In adults with SWD with excessive sleepiness, the AASM suggests the use of caffeine over no caffeine.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 4: In adults with SWD with excessive sleepiness, the AASM suggests the use of a clockwise rotating shift schedule over a counterclockwise rotating shift schedule.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 5: In adults with SWD with excessive sleepiness, the AASM suggests taking a nap over no nap prior to the night shift.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 6: In adults with SWD with excessive sleepiness, the AASM suggests not eating or eating a snack rather than eating a full meal during the night shift.",
+   "grade": "Conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 7: In adults with SWD with excessive sleepiness, the AASM suggests the combination of caffeine and bright light over the combination of no caffeine and no bright light.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 8: In adults with SWD with excessive sleepiness, the AASM suggests the combination of taking a nap and caffeine over the combination of no nap and no caffeine prior to the night shift.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 9: In adults with SWD with daytime sleep disturbance/insomnia, the AASM suggests the use of CBT-I over no CBT-I.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 10: In adults with SWD with daytime sleep disturbance/insomnia following the night shift, the AASM suggests the use of melatonin over no melatonin.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 11: In adults with SWD with sleep disturbance/insomnia, when transitioning from daytime to nighttime sleep, the AASM suggests the use of melatonin over no melatonin for night sleep following shift work.",
+   "grade": "Conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 12: In adults with SWD who have difficulty taking a nap prior to the first night shift, the AASM suggests the use of melatonin over no melatonin prior to the nap.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 13: In adults with SWD with daytime sleep disturbance/insomnia symptoms, the AASM suggests the use of ramelteon and other melatonin receptor agonists over no melatonin receptor agonist.",
+   "grade": "Conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 14: In adults with SWD with daytime sleep disturbance/insomnia symptoms, the AASM suggests the use of suvorexant and other dual orexin receptor antagonists over no dual orexin receptor antagonist.",
+   "grade": "Conditional recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 15: In adults with SWD with daytime sleep disturbance/insomnia, the AASM suggests against the use of triazolam and other benzodiazepines.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 16: In adults with SWD seeking circadian adaptation to the night shift, the AASM suggests the use of bright light over no bright light during the night shift.",
+   "grade": "Conditional recommendation, very low certainty"
+  },
+  {
+   "text": "Recommendation 17: In adults with SWD seeking circadian adaptation to the night shift, the AASM suggests the combination of bright light at night and fixed daytime sleep timing over the combination of no bright light and no fixed sleep timing.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 18: In adults with SWD seeking circadian adaptation to the night shift, the AASM suggests the combination of bright light at night, fixed daytime sleep timing, and reduced light-transmittance glasses in the morning over the combination of no bright light, no fixed sleep timing, and no reduced light-transmittance glasses.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Recommendation 19: In adults with SWD who are working either an 8-h or 12-h night shift, the AASM does not suggest working one shift duration over the other.",
+   "grade": "Conditional recommendation, very low certainty of evidence"
+  }
+ ]
+}

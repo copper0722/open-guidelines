@@ -1,0 +1,21 @@
+{
+ "pmid": "34342124",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8425907/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "We recommend that a treatment plan report should include the dose prescription, beam parameters, and dose distributions."
+  },
+  {
+   "text": "We also recommend organ and tumor volume names follow the standard nomenclature established by TG 263."
+  },
+  {
+   "text": "We recommend that the planner conduct a self‐check during planning or after the plan is completed following Table 5."
+  },
+  {
+   "text": "We recommend the medical physicist verify that the initial isocenter (or reference point) matches the isocenter recorded in the simulation."
+  }
+ ]
+}

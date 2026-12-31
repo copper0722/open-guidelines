@@ -1,0 +1,491 @@
+{
+ "pmid": "38748847",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11759048/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The recommendations (R) are worded as recommend (strong recommendation) and suggest (weak recommendation)."
+  },
+  {
+   "text": "R 1.1 We recommend considering a diagnosis of Turner syndrome (TS) in individuals with female phenotype with a karyotype containing one X chromosome and complete or partial absence of the second sex chromosome, associated with one or more typical clinical manifestations of TS (⨁⨁⨁⨁)."
+  },
+  {
+   "text": "R 1.2 We recommend against considering a diagnosis of TS in individuals with one X chromosome and a deletion distal to Xq24 on the other X chromosome, and in women over the age of 50 years with less than 5% 45,X mosaicism (⨁⨁○○)."
+  },
+  {
+   "text": "R 1.3 We recommend that the new general surveillance management guideline applies to TS individuals with any karyotype (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 1.4 We recommend that the surveillance guidelines also apply to individuals with 45,X/46,XY mosaicism with either ambiguous or male external genitalia, regardless of sex of rearing (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 1.5 We recommend testing for TS in a female individual with typical signs of TS (⨁⨁⨁⨁)."
+  },
+  {
+   "text": "R 1.7 We recommend that fetal echocardiography be performed in case of prenatal diagnosis of TS (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 1.8 We recommend that prenatal diagnosis of TS should be confirmed by postnatal karyotyping on blood (⨁⨁⨁⨁)."
+  },
+  {
+   "text": "R 1.9 We recommend that when sex chromosomes are included as part of noninvasive prenatal testing (NIPT), counseling should include information about the clinical validity/performance (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 1.13 We recommend that preimplantation testing be offered to individuals with TS who want to use their own oocytes for pregnancies."
+  },
+  {
+   "text": "R 1.14 We recommend screening for Y chromosomal material by PCR or other molecular method in TS individuals with a 45,X karyotype and signs of virilization (⨁⨁○○)."
+  },
+  {
+   "text": "R 1.15 We suggest that ethical issues, phenotypic variability, methodological limitations, and feasibility of appropriate genetic counseling be considered prior to adopting newborn screening platforms that identify TS (⨁○○○)."
+  },
+  {
+   "text": "R 2.1 We recommend offering growth hormone (GH) treatment early, because growth failure in TS starts before birth and is rapid during the first years of life, and early GH treatment can prevent further loss of height potential."
+  },
+  {
+   "text": "R 2.2 We suggest that GH treatment may be continued until little growth potential remains (bone age ≥14 years and/or height velocity <2 cm year⁻¹)."
+  },
+  {
+   "text": "R 2.3 We recommend a starting GH dose of 45-50 μg kg⁻¹ day⁻¹ or (1.3-1.5 mg m⁻² day⁻¹) in most instances, increasing to a maximum of 68 μg kg⁻¹ day⁻¹ (2.0 mg m⁻² day⁻¹) if response is suboptimal and/or adult height potential remains substantially compromised (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 2.4 We recommend monitoring the response to growth-promoting treatment by measurement of height at a minimum every 6 months and plotting on a standard (reference female population) and/or TS-specific height chart."
+  },
+  {
+   "text": "R 2.5 We recommend monitoring GH therapy by measurement of IGF-I at least annually."
+  },
+  {
+   "text": "R 2.6 We suggest not to routinely add very low-dose estrogen supplementation in the prepubertal years to further promote growth (⨁⨁○○)."
+  },
+  {
+   "text": "R 3.1 We recommend measuring luteinizing hormone (LH), follicle stimulating hormone (FSH) and anti-Müllerian hormone (AMH) at 8-9 years and yearly until 11-12 years to enable timely referral for fertility preservation if appropriate (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 3.2 We recommend initiation of low dose estrogen replacement between 11 and 12 years of age, if FSH is elevated on at least two sequential measurements."
+  },
+  {
+   "text": "R 3.4 We suggest E2 transdermal (TD) route when possible, with oral E2 as second choice."
+  },
+  {
+   "text": "R 3.5 We recommend adding cyclic progesterone once breakthrough bleeding occurs (mostly this will be after about 18-24 months of unopposed estrogen exposure but this can occur later based on pubertal stage, serum E2 and uterine growth, endometrial thickness, and estrogen dose)."
+  },
+  {
+   "text": "R 3.6 We suggest combined sequential E2 and progesterone dosing in young women to avoid experiencing abnormal uterine bleeding."
+  },
+  {
+   "text": "R 3.8 We suggest using measurements of endometrial thickness and serum E2 concentrations in adolescents or women experiencing abnormal uterine bleeding to inform adjustments to E2 and/or progesterone doses (⨁○○○)."
+  },
+  {
+   "text": "R 3.9 We recommend continuing cyclic estrogen and progesterone treatment until the usual age of menopause (approximately 50-55 years old) and then re-evaluate for possible continued lower dose of E2 and progesterone (⨁⨁○○)."
+  },
+  {
+   "text": "R 3.10 We recommend individualized E2 + progesterone replacement, taking account of patient preference, to aid adherence with their management plans (⨁⨁○○)."
+  },
+  {
+   "text": "R 4.1 We recommend that if TS is highly suspected or has been confirmed prenatally, a fetal echocardiogram should be performed (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 4.2 We recommend that diagnosis of left-sided congenital heart disease (CHD) in a female fetus or child should prompt a genetic evaluation that includes testing for TS (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 4.3 We recommend that a pediatric cardiologist should be included in the multidisciplinary care team when CHD is detected prenatally in a fetus with TS to provide counseling regarding the anatomy and physiology of the specific defect, the recommended site and mode of delivery, and postnatal cardiovascular management (⨁⨁○○)."
+  },
+  {
+   "text": "R 4.4 We recommend that a newborn with prenatally diagnosed or suspected TS be examined with transthoracic echocardiography (TTE) at day 2 to day 3 of life, sooner if CHD is suspected, even if the fetal echocardiogram or postnatal clinical examination was normal (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 4.6 We recommend that visualization of the origin and proximal course of coronary arteries to identify potential coronary anomalies should be included in the cardiovascular assessment of all individuals with TS (⨁⨁○○)."
+  },
+  {
+   "text": "R 4.7 We recommend that TTE should be performed at the time of diagnosis in all children and adults with TS, even when a fetal echocardiogram or postnatal clinical examination was normal (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 4.8 We recommend that in the absence of significant cardiovascular disease (hypoplastic left heart syndrome, Shone's complex, aortic coarctation, bicuspid aortic valve (BAV), aortic dilation, or cardiac shunt) at the initial comprehensive screening, TTE should be performed at age 9-11 years, after growth completion or at transition to adult care, and at least every 5-10 years in adults. (⨁⨁○○)."
+  },
+  {
+   "text": "R 4.12 We recommend that individuals with TS, especially with aortic dilation or BAV, should be counseled to seek prompt evaluation if they experience acute symptoms consistent with aortic dissection, such as chest, neck, shoulder, back, or flank discomfort, particularly if it is sudden in onset and severe (⨁⨁○○)."
+  },
+  {
+   "text": "R 4.17 We recommend annual assessment of blood pressure, preferably using ambulatory blood pressure monitoring (ABPM), and initiation of medical therapies if hypertension is confirmed, for all individuals with TS (⨁⨁○○)."
+  },
+  {
+   "text": "R 4.18 We recommend treatment with a beta-blocker, an angiotensin receptor blocker, or both for individuals with TS who have hypertension and have a dilated aorta (age < 15 years: Z ≥ 2.5; age ≥ 15 years: AHI ≥ 20 mm m⁻¹, ASI > 2.0 cm m⁻², or Z > 2.5) (⨁⨁○○)."
+  },
+  {
+   "text": "R 4.19 We suggest that treatment with a beta-blocker, an angiotensin receptor blocker, or both should be considered for individuals with TS who have a dilated aorta (age < 15 years: Z ≥ 2.5; age ≥ 15 years: AHI ≥ 20 mm m⁻¹, ASI > 2.0 cm m⁻², or Z > 2.5), even if they are not hypertensive (⨁○○○)."
+  },
+  {
+   "text": "R 4.20 We recommend that medical treatment of hypertension for all individuals with TS who do not have a dilated aorta (age < 15 years: Z < 2.5; age ≥ 15 years: AHI < 20 mm m⁻¹, ASI < 2.0 cm m⁻², or Z < 2.5) should be based on the appropriate pediatric or adult guidelines for medical management of hypertension (⨁⨁○○)."
+  },
+  {
+   "text": "R 4.22 We recommend that an initial lipid profile should be obtained no later than the age of initial screening recommended by country-specific guidelines or at transition and repeated every 3 years."
+  },
+  {
+   "text": "R 4.23 We recommend that new onset chest pain, regardless of age, should be assessed by a cardiologist."
+  },
+  {
+   "text": "R 4.24 We recommend that a resting ECG should be performed at the time of diagnosis to assess for findings consistent with CHD, an arrhythmia, or conduction abnormality."
+  },
+  {
+   "text": "R 4.25 We suggest, given prior concern for QTc prolongation in persons with TS, that the QTc should be routinely calculated, ideally using Hodges formula, whenever an ECG is performed on a patient with TS."
+  },
+  {
+   "text": "R 4.26 We recommend that standard guidelines for the general population should apply to individuals with TS if QTc prolongation >480 ms by Hodges formula has been detected on at least two serial ECGs."
+  },
+  {
+   "text": "R 4.27 We recommend regular aerobic physical activities as part of a heart healthy lifestyle for all individuals with TS (⨁○○○)."
+  },
+  {
+   "text": "R 4.28 We recommend that the function of the aortic valve, the presence of any other congenital heart lesions, and hypertension should be considered in determining athletic participation recommendations for the individuals with TS and aortic dilation (⨁○○○)."
+  },
+  {
+   "text": "R 4.29 We suggest that for individuals with normal aortic size (age < 15 years: Z < 2.5; age ≥ 15 years: AHI < 20 mm m⁻¹, ASI < 2.0 cm m⁻², or Z < 2.5), it is reasonable to participate in all sports (⨁○○○)."
+  },
+  {
+   "text": "R 4.30 We suggest that for individuals with a mild to moderately dilated aorta (age < 15 years: Z 2.5-3.5; age ≥ 15 years: AHI 20-23 mm m⁻¹, ASI 2.0-2.3 cm m⁻², or Z 2.5-3.5), participation in low and moderate static and dynamic competitive sports may be acceptable but intense weight-training should be avoided (⨁○○○)."
+  },
+  {
+   "text": "R 4.31 We suggest that individuals with a moderately to severely dilated aorta (age < 15 years: Z > 3.5; age ≥ 15 years: AHI > 23 mm m⁻¹, ASI > 2.3 cm m⁻², or Z > 3.5) should be advised not to participate in any competitive sports, intense weight-training, or physical activities with risk of contact injury to the chest (⨁○○○)."
+  },
+  {
+   "text": "R 4.32 We recommend that cardiovascular imaging, ideally CMR or CT, should be performed at least once within 2 years before planned pregnancy or assisted reproductive methods and repeated closer to pregnancy if recommended by a cardiovascular specialist (⨁⨁○○)."
+  },
+  {
+   "text": "R 4.35 We recommend tight blood pressure control to a target of less than 130/80 mm Hg during the peripartum period."
+  },
+  {
+   "text": "R 4.36 We recommend obtaining a TTE at least once during pregnancies in low-risk women (AHI < 20 mm m⁻¹, Z < 2.5, ASI < 2.0 cm m⁻² and no BAV, aortic coarctation, hypertension, or rapid aortic diameter increase), ideally around 20 weeks of gestation (⨁⨁○○)."
+  },
+  {
+   "text": "R 4.38 We recommend that CMR (without contrast medium) should be performed during pregnancy when TTE raises suspicion of rapid aortic dilation."
+  },
+  {
+   "text": "R 4.39 We suggest that rapid aortic diameter increase (>3 mm compared to pre-conception imaging) should lead to renewed risk assessment and discussion in an expert center with a multidisciplinary team to determine potential modifications of maternal risk factors for aortic dissection, delivery, and postpartum planning, including consideration of prophylactic aortic replacement (⨁○○○)."
+  },
+  {
+   "text": "R 4.40 We recommend the mode of infant delivery should be based on the safest method to prevent aortic and obstetric complications, individual preferences, and local professional expertise."
+  },
+  {
+   "text": "R 4.41 We recommend postpartum cardiac imaging and cardiology consultation due to the continued risk of aortic dissection."
+  },
+  {
+   "text": "R 4.42 We recommend that individuals who can become pregnant and have left-sided obstructive lesions (subaortic stenosis, aortic valve stenosis, or coarctation) should have regular aortic imaging and cardiovascular follow up with consideration for intervention before pregnancy (⨁○○○)."
+  },
+  {
+   "text": "R 4.43 We recommend that individuals with severe subaortic or aortic valve stenosis or significant valve disease and reduced cardiac function should be advised against pregnancy (⨁○○○)."
+  },
+  {
+   "text": "R 5.1 We recommend an intentional, defined, individualized pathway to transition from pediatric to adult care for adolescents with TS beginning in early adolescence (⨁⨁○○)."
+  },
+  {
+   "text": "R 5.2 We suggest a formal assessment of transition readiness at multiple timepoints of the individual and/or caregiver/support person to identify specific needs and barriers to successful transition (⨁○○○)."
+  },
+  {
+   "text": "R 5.3 We suggest that developmentally appropriate, organ systems-based assessment and counseling occurs during transition, ensuring that these elements are documented upon transfer (⨁⨁○○)."
+  },
+  {
+   "text": "R 5.4 We suggest that pediatric health care teams transition individuals with TS to adult providers with expertise to manage TS comorbidities (⨁⨁○○)."
+  },
+  {
+   "text": "R 6.1 We recommend developmentally appropriate disclosure of the potential for reduced fertility in individuals with TS."
+  },
+  {
+   "text": "R 6.2 We recommend counselling of TS girls and parents, as early as possible after diagnosis, by the primary care provider, pediatric endocrinologist, or gynecologist, as appropriate, regarding family building options such as fertility preservation, foster care, adoption, surrogacy, egg or embryo donation or the choice to remain childless (⨁⨁○○)."
+  },
+  {
+   "text": "R 6.3 We recommend offering a referral to a fertility specialist with specific expertise in TS care to all individuals with TS (or their parents/guardians), when developmentally appropriate, at the time of diagnosis and intermittently over time (⨁⨁○○)."
+  },
+  {
+   "text": "R 6.4 We recommend offering AMH measurements to all individuals with TS from diagnosis."
+  },
+  {
+   "text": "R 6.5 We recommend thorough cardiac screening and appropriate counselling by a maternal–fetal medicine specialists and cardiologists with expertise in managing women with TS prior to planning a pregnancy, especially if oocyte or embryo donation is considered. (⨁⨁⨁⨁)"
+  },
+  {
+   "text": "R 6.6 We recommend controlled ovarian stimulation and oocyte cryopreservation, in females with a fertility potential, as the primary fertility preservation option in post-menarche individuals of appropriate psychological maturity, in centers with sufficient expertise in managing women with TS and the availability of psychosocial support (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 6.7 We recommend that controlled ovarian stimulation and oocyte cryopreservation not be offered to premenarcheal children or individuals not mature enough to understand and undergo the procedure (⨁○○○)."
+  },
+  {
+   "text": "R 6.8 We recommend in all TS, including minors who cannot make their own decision, that ovarian tissue cryopreservation only be offered in the context of an institutional/ethics board approved research study or with clinical ethics board approval (⨁○○○)."
+  },
+  {
+   "text": "R 6.9 We suggest shared decision-making when addressing fertility preservation and fertility treatment for individuals with TS",
+   "grade": "Good Practice Statement"
+  },
+  {
+   "text": "R 7.1 We recommend delivery of a fetus with known or suspected TS occur in a facility equipped to provide neonatal care (⨁○○○)."
+  },
+  {
+   "text": "R 7.2 We recommend a comprehensive physical examination with particular attention to hip stability and lymphedema, echocardiography, and renal ultrasonography be obtained regardless of prenatal imaging results, ideally prior to discharge (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.3 We recommend monitoring pre-feeding blood glucose levels in the first 48 h of life and ensure that the infant is euglycemic prior to discharge."
+  },
+  {
+   "text": "R 7.4 We recommend counseling on, and monitoring for, feeding difficulties and poor weight gain in the first year of life, with collaborative evaluation and treatment by the primary care provider and/or specialists based on the concern and available resources (⨁○○○)."
+  },
+  {
+   "text": "R 7.5 We recommend expectant and new parents/caregivers be offered genetic counseling, referred to specialists in TS care, and be provided resources for local support and advocacy groups (⨁○○○)."
+  },
+  {
+   "text": "R 7.6 We recommend a comprehensive ophthalmologic examination between 6 and 12 months of age, or at the time of diagnosis if older (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.7 We recommend follow-up ophthalmologic examinations if the initial examination is abnormal or if new visual or ocular concerns arise (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.8 We recommend otoscopy evaluation for detection of middle ear disease, including effusion and cholesteatoma, annually in childhood and with symptoms (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.9 We recommend newborn hearing screening be completed, and if this is normal, age-appropriate behavioral audiometric evaluation be conducted every 2-3 years in childhood and adolescence starting as soon as developmentally able (1-2 years of age), every 5 years in adults, and any time decreased hearing is suspected (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 7.10 We recommend annual tympanometry up to 5 years of age where clinically available (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.11 We recommend antibiotic treatment should be administered for acute bacterial otitis media per local treatment guidelines (as for a high-risk population) and a repeat examination should be done to ensure resolution (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.12 We suggest placement of tympanostomy tubes at the early stages of chronic or recurrent middle ear disease in childhood (as for a high-risk population) (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.13 We recommend rapid intervention with tympanostomy tube insertion or hearing aids for conductive hearing loss due to middle ear disease in childhood (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.14 We recommend rehabilitation with hearing aids or cochlear implantation for sensorineural hearing loss (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.15 We recommend counseling on, and monitoring for, balance and vestibular problems in adults with sensorineural hearing loss, and referral to appropriate specialists for vestibular testing and compensatory training if concerns are identified (⨁○○○)."
+  },
+  {
+   "text": "R 7.16 We recommend at least annual dental care from first tooth eruption throughout the lifespan, with particular attention to periodontal health (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 7.17 We suggest orthodontic evaluation after permanent tooth eruption for initial consultation and anticipatory management (⨁○○○)."
+  },
+  {
+   "text": "R 7.18 We suggest screening for obstructive sleep-disordered breathing through history and/or validated instruments throughout the lifespan (⨁○○○)."
+  },
+  {
+   "text": "R 7.19 We recommend annual skin assessment (⨁○○○)."
+  },
+  {
+   "text": "R 7.20 We suggest use of compression garments, lymphatic massage, and referral to specialists in lymphedema care for any compromising lymphedema (⨁○○○)."
+  },
+  {
+   "text": "R 7.21 We recommend a renal ultrasound at time of diagnosis to identify congenital anomalies of the kidney and urinary tract (⨁⨁⨁⨁)."
+  },
+  {
+   "text": "R 7.22 We recommend performing laboratory testing or repeat imaging if there are new renal or urinary concerns, such as urinary tract infections and hypertension."
+  },
+  {
+   "text": "R 7.23 We recommend promotion of healthy lifestyles including exercise to address modifiable risk factors of cardiovascular disease (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.24 We recommend screening for diabetes with measurement of hemoglobin A1c or fasting glucose every 1-2 years starting at age 10-12 years or sooner with symptoms of diabetes (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.25 We recommend assessment of diabetes autoantibodies at diagnosis of diabetes in girls and women with TS to determine the type of diabetes as it is not easy to differentiate Type 1 and Type 2 diabetes in this population (⨁⨁⨁⨁)."
+  },
+  {
+   "text": "R 7.26 We recommend measuring liver enzymes (alanine aminotransferase (ALT) at minimum) in childhood and every 1-2 years starting at the age of 10 and continuing throughout the lifespan."
+  },
+  {
+   "text": "R 7.27 We suggest that if liver enzymes are elevated at least twice the normal upper limit, reassessment is recommended as fluctuation is common."
+  },
+  {
+   "text": "R 7.28 We suggest that in adults with LFA, the fibrosis-4 (FIB-4) score and/or liver elastography is useful for evaluating the severity of liver damage (⨁○○○)."
+  },
+  {
+   "text": "R 7.29 We recommend that HRT should be continued in the presence of LFA (⨁⨁⨁⨁)."
+  },
+  {
+   "text": "R 7.30 We recommend screening for celiac disease by measuring tissue transglutaminase antibodies (TTG IgA with total IgA) in asymptomatic individuals starting at age 2 years, and subsequently every 2-5 years (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.31 We recommend screening for celiac disease if there are gastrointestinal symptoms, poor growth, weight loss, osteoporosis, skin changes, anemia and/or other symptoms present at any age (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.32 We suggest measurement of complete blood count to evaluate for anemia every 1-2 years in adolescents and adults (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.33 We recommend that all individuals should be counseled on healthy lifestyle measures including dietary intake of calcium and vitamin D, weight-bearing activity, and the role of estrogen replacement for bone health (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.34 We recommend routine screening for vitamin D deficiency using a serum 25 (OH) vitamin D level concentration between 9 and 11 years of age and every 2-3 years ongoing and treating with standard vitamin D supplement as necessary (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.35 We recommend obtaining a dual energy X-ray absorptiometry (DXA) scan after completion of growth but prior to 21 years of age and every 5-10 years throughout adulthood (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.36 We recommend using serial DXA scans to monitor BMD in high-risk women (fractures, inadequate hormone replacement, celiac disease, and other comorbidities) and once reaching menopause or discontinuing estrogen therapy (simulating menopause) (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.37 We recommend physical examination to identify scoliosis at diagnosis and then at least annually until skeletal maturation (⨁○○○)."
+  },
+  {
+   "text": "R 7.38 We suggest screening for orthopedic anomalies (such as scoliosis, genu valgum, Madelung deformity) which in severe cases, may lead to pain and improve with intervention (⨁○○○)."
+  },
+  {
+   "text": "R 7.39 We recommend adhering to generally accepted population screening guidelines for cancer surveillance in TS (⨁⨁⨁⨁)."
+  },
+  {
+   "text": "R 7.40 We recommend individualized decision-making about gonadectomy/salpingo-oophrectomy in girls and women with TS and Y chromosome material identified on standard karyotyping or FISH analysis."
+  },
+  {
+   "text": "R 7.41 We recommend screening for hypothyroidism with measurement of TSH every 1-2 years starting at 2 years of age and continuing through adulthood, and with new symptoms."
+  },
+  {
+   "text": "R 7.42 We recommend counseling on and screening for symptoms of other autoimmune conditions, such as vitamin B12 deficiency, celiac disease, psoriasis, vitiligo, and inflammatory bowel diseases (⨁○○○)."
+  },
+  {
+   "text": "R 7.43 We recommend the clinical care recommendations herein be implemented on an individual basis with consideration of both patient- and system-level factors",
+   "grade": "Good Practice Statement"
+  },
+  {
+   "text": "R 7.44 We recommend all individuals with TS receive care from specialists with expertise in genetics (and/or genetic counseling), cardiology, endocrinology, reproductive medicine, audiology/otolaryngology, ophthalmology, neurodevelopment and mental health."
+  },
+  {
+   "text": "R 7.46 We suggest that the TS care team provide resources for additional education, self-advocacy, and connecting with other affected individuals such as through TS support and advocacy organizations (⨁⨁○○)."
+  },
+  {
+   "text": "R 7.47 We suggest telehealth may supplement medical and/or psychosocial care if it is available and improves access to TS specialists (⨁○○○)."
+  },
+  {
+   "text": "R 8.1 We recommend that cognitive/neuropsychological evaluations and behavioral/social/emotional screenings be integrated into the care of individuals with TS across the lifespan (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 8.2 We recommend surveillance of generic risk factors associated with chronic medical conditions that can threaten well-being and quality of life (QoL)",
+   "grade": "Ungraded Good Practice Statement"
+  },
+  {
+   "text": "R 8.3 We recommend that evidence-based interventions for cognitive or psychosocial problems in the general population be adapted to meet the needs of girls/women with TS (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 8.4 We recommend that a “support plan” be prepared by the patient's specialist providers as a tool to empower individuals and their caregivers in advocating for all necessary supports, outside the medical environment (eg, schools, community), to achieve optimal educational and socioemotional development",
+   "grade": "Ungraded Good Practice Statement"
+  },
+  {
+   "text": "R 8.5 We recommend counseling regarding TS that emphasizes personal understanding and meaning of the features associated with TS",
+   "grade": "Ungraded Good Practice Statement"
+  },
+  {
+   "text": "R 8.6 We recommend that girls and women with TS receive counseling regarding sexual health and sexual well-being",
+   "grade": "Ungraded Good Practice Statement"
+  },
+  {
+   "text": "R 8.7 We suggest that individuals with TS and their caregivers be encouraged to network with local/regional/national TS peer support organizations (⨁○○○)."
+  },
+  {
+   "text": "R 1.1 We recommend considering a diagnosis of TS in individuals with female phenotype with a karyotype containing one X chromosome and complete or partial absence of the second sex chromosome, associated with one or more typical clinical manifestations of TS (⨁⨁⨁⨁)."
+  },
+  {
+   "text": "We recommend that a minimum of 30 metaphases be counted on a chromosome analysis as the first-line test which can detect approximately 10% mosaicism with 95% confidence limits, consistent with the original 2010 ACMG (American College of Medical Genetics and Genomics) laboratory guideline and the European guidelines for constitutional cytogenomic analysis (2019)."
+  },
+  {
+   "text": "R 1.9 We recommend that when sex chromosomes are included as part of NIPT, counseling should include information about the clinical validity/performance (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 1.13 We recommend that preimplantation testing can be offered to individuals with TS who want to use their own oocytes for pregnancies."
+  },
+  {
+   "text": "R 2.1 We recommend offering GH treatment early, because growth failure in TS starts before birth and is rapid during the first years of life, and early GH treatment can prevent further loss of height potential."
+  },
+  {
+   "text": "We therefore recommend that the initiation of GH be individualized, and the potential advantages, disadvantages and burdens of treatment be discussed to allow shared decision-making."
+  },
+  {
+   "text": "R 2.3 We recommend a starting GH dose of 45-50 µg kg⁻¹ day⁻¹ or (1.3-1.5 mg m⁻² day⁻¹) in most instances, increasing up to a maximum of 68 µg kg⁻¹ day⁻¹ (2.0 mg m⁻² day⁻¹) if response is suboptimal and/or adult height potential remains substantially compromised (⨁⨁⨁○)."
+  },
+  {
+   "text": "R 2.4 We recommend monitoring the response to growth-promoting treatment by measurement of height approximately every 6 months and plotting on a standard (reference female population) and/or TS-specific height chart."
+  },
+  {
+   "text": "We recommend measuring FSH and LH at 8-9 years old to have time to track changes and allow timely referral for fertility preservation if appropriate."
+  },
+  {
+   "text": "R 3.6 We suggest combined sequential E2 and progesterone dosing in young women since they are more likely to experience abnormal uterine bleeding."
+  },
+  {
+   "text": "We suggest multiple assessments for monitoring, all of which are based on limited data but years of expert experience and common pathophysiology."
+  },
+  {
+   "text": "We suggest measuring E2 concentrations when a highly sensitive assay is available."
+  },
+  {
+   "text": "We recommend a starting dose of 7 mcg TD E2 or 0.25 mg oral E2, and increasing the dosing every 6-12 months."
+  },
+  {
+   "text": "We advise a sequential regimen of E2 and progesterone to allow cyclical endometrial development and avoid abnormal uterine bleeding in younger women (Table 8)."
+  },
+  {
+   "text": "We recommend ultrasound of uterus at first bleeding if there has been E2 treatment for less than 2 years or if breast development has not reached stage 3."
+  },
+  {
+   "text": "R 4.4 We recommend that a newborn with prenatally diagnosed or suspected TS be examined with TTE at day 2 to 3 of life, sooner if CHD is suspected, even if the fetal echocardiogram or postnatal clinical examination was normal (⨁⨁⨁○)."
+  },
+  {
+   "text": "We recommend a pragmatic approach to managing individuals with aortic dilation, recognizing the absence of clinical trials in TS cohorts that might provide guidance."
+  },
+  {
+   "text": "We therefore advise ABPM for surveillance of hypertension for adults and for children beginning around age 10 years."
+  },
+  {
+   "text": "R 4.32 We recommend that cardiovascular imaging, ideally CMR or CT, should be performed at least within 2 years before planned pregnancy or assisted reproductive methods and repeated closer to pregnancy if recommended by a cardiovascular specialist (⨁⨁○○)."
+  },
+  {
+   "text": "R 6.2 We recommend counselling by the primary care provider, pediatric endocrinologist, or gynecologist as early as possible after diagnosis of TS, as appropriate, regarding family building options such as fertility preservation, foster care, adoption, surrogacy, egg or embryo donation, or the choice to remain childless (⨁⨁○○)."
+  },
+  {
+   "text": "R 6.3 We recommend offering a referral to a fertility specialist with knowledge of TS-specific care to all individuals with TS (or their parents/guardians, when developmentally appropriate), at the time of diagnosis and intermittently over time (⨁⨁○○)."
+  },
+  {
+   "text": "R 6.9 We suggest that clinical teams employ shared decision-making when addressing fertility preservation and treatment for individuals with TS",
+   "grade": "Ungraded Good Practice Statement"
+  },
+  {
+   "text": "R 7.3 We recommend monitoring pre-feeding blood glucose levels in the first 48 hours of life and ensure that the infant is euglycemic prior to discharge."
+  },
+  {
+   "text": "R 7.19 We recommend annual skin assessment to identify compromising lymphedema, dermatitis, infections, autoimmune skin conditions, and skin neoplasms, with appropriate evaluation and treatment by a dermatologist if indicated (⨁○○○)."
+  },
+  {
+   "text": "R 7.22 We recommend performing additional laboratory testing or repeat imaging if there are new renal or urinary concerns, such as urinary tract infections and hypertension."
+  },
+  {
+   "text": "R 7.25 We recommend assessment of diabetes autoantibodies at diagnosis of diabetes in women with TS to determine the type of diabetes as it is not easy to differentiate type 1 and type 2 diabetes in this population (⨁⨁⨁⨁)."
+  },
+  {
+   "text": "R 7.27 We suggest that if liver enzymes are elevated at least twice the upper limit of the normal, reassessment is recommended as fluctuation is common."
+  },
+  {
+   "text": "R 7.28 We suggest that in adults with LFA, the FIB-4 score and/or liver elastography is useful for evaluating the severity of liver damage (⨁○○○)."
+  },
+  {
+   "text": "R 7.34 We recommend routine screening for vitamin D deficiency using a serum 25 (OH) vitamin D level concentration between 9 and 11 years of age and every 2-3 years ongoing and treating with inactive vitamin D supplement as necessary (⨁⨁○○)."
+  },
+  {
+   "text": "We recommend that girls and women with TS be evaluated by an orthopedist if there is back, wrist, elbow, knee, or ankle/foot pain."
+  },
+  {
+   "text": "R 7.40 We recommend individualized decision-making about gonadectomy/salpingo-oophorectomy in girls and women with TS and Y chromosome material identified on standard karyotyping or FISH analysis."
+  },
+  {
+   "text": "R 7.45 We recommend that girls and women with TS attend specialist interdisciplinary or multidisciplinary clinics for health surveillance in addition to their primary care provider (⨁⨁○○)."
+  },
+  {
+   "text": "R 8.2 We recommend surveillance of generic risk factors associated with chronic medical conditions that can threaten well-being and QoL",
+   "grade": "Ungraded Good Practice Statement"
+  },
+  {
+   "text": "We recommend that healthcare/specialist providers prepare a “support plan” in collaboration with the individual, the family, and relevant school staff to enhance communication and understanding regarding TS and associated features."
+  },
+  {
+   "text": "R 8.7 We suggest that individuals with TS and their parents be encouraged to network with local/regional/national TS peer support organizations (⨁○○○)."
+  }
+ ]
+}

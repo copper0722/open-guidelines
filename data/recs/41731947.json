@@ -1,0 +1,99 @@
+{
+ "pmid": "41731947",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13222391/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Validated scales should be used to identify people at risk for severe or complicated AWS as well as for active responsive monitoring of symptoms",
+   "grade": "Level D"
+  },
+  {
+   "text": "Therefore, the confidence with which the findings for specific drugs in preventing those complications may be extrapolated across patient groups and settings is low, and it may be more accurate to consider the prevention of seizures and DTs as a primary outcome in the treatment of severe AWS rather than as a separate treatment target",
+   "grade": "Level D"
+  },
+  {
+   "text": "Benzodiazepines should be discontinued following AWS treatment because of the risk of misuse/dependence",
+   "grade": "Level D"
+  },
+  {
+   "text": "This is recommended primarily for people at risk of severe AWS closely monitored in inpatient settings",
+   "grade": "Level D"
+  },
+  {
+   "text": "Fixed-dose schedule benzodiazepines are recommended for routine use, particularly in general medical settings, as they are both effective in reducing signs and symptoms of AWS and the risk of seizures and DT; however, given the significant interpersonal variability in response, this may need to be combined with additional symptom triggered medication for at least the first 48-72 hours",
+   "grade": "Level A"
+  },
+  {
+   "text": "It may be useful in cases where benzodiazepines are contraindicated (e.g. concurrent respiratory failure) or in (rare) cases of allergy to benzodiazepines",
+   "grade": "Level B"
+  },
+  {
+   "text": "Wernicke encephalopathy and Korsakoff syndrome (see section below) are medical emergencies and should immediately be treated with parenteral thiamine",
+   "grade": "Level D"
+  },
+  {
+   "text": "Benzodiazepines (often at high doses) are recommended as first-line treatment of AWS for the management of symptoms and prevention of complications",
+   "grade": "Level A"
+  },
+  {
+   "text": "Thiamine is recommended for all people with AWS; orally for those in ambulatory settings at low risk of WKS (Level D), but parenterally (i.m./ i.v.) for those with at-risk factors for developing WKS (Level A)."
+  },
+  {
+   "text": "Ethanol (oral or i.v.) should not be prescribed for AWS where access to evidence-based pharmacotherapy is available",
+   "grade": "Level A"
+  },
+  {
+   "text": "The evidence is based on early initiation after alcohol withdrawal, but in those who intend abstinence, it can be initiated during (or before) alcohol withdrawal, in conjunction with benzodiazepines",
+   "grade": "Level D"
+  },
+  {
+   "text": "The concerns that naltrexone may be hepatotoxic have been challenged, and as with acamprosate, naltrexone may be used in patients with alcohol-associated liver disease",
+   "grade": "Level A"
+  },
+  {
+   "text": "However, caution should be used in those with Child-Pugh B and C cirrhosis or acute alcoholic hepatitis due to the risk of accumulation of naltrexone’s active metabolites",
+   "grade": "Level C"
+  },
+  {
+   "text": "There is less data for pregabalin, but given its effectiveness in people with generalised anxiety disorder (GAD) (Level A) may be of benefit in those with comorbid anxiety (Level D)."
+  },
+  {
+   "text": "However, the risks of non-prescribed use for both need to be considered before prescribing",
+   "grade": "Level D"
+  },
+  {
+   "text": "Baclofen should be started at a low dose (5 mg t.i.d.) and slowly titrated upwards (e.g. 5–10 mg/day, every 3 days) to minimise possible side-effects, including sedation and overdose, and slowly discontinued to avoid withdrawal symptoms",
+   "grade": "Level D"
+  },
+  {
+   "text": "In those with psychiatric co-morbidity, baclofen should be used with caution in patients with affective disorders due to the concerns regarding overdose; in patients with bipolar disorder, naltrexone (given its effectiveness for preventing relapse back to heavy drinking rather than maintaining abstinence) has been recommended as first line treatment",
+   "grade": "Level D"
+  },
+  {
+   "text": "After medically assisted alcohol withdrawal, pharmacotherapy should be offered as part of relapse prevention",
+   "grade": "Level A"
+  },
+  {
+   "text": "Acamprosate should be preferred for those who have already achieved abstinence (e.g. after hospitalisation or alcohol-specific inpatient treatment), as its most consistent results and beneficial effects are on maintaining abstinence",
+   "grade": "Level A"
+  },
+  {
+   "text": "Naltrexone and possibly nalmefene should be preferred for people experiencing high levels of craving, those who have frequent lapses, or are still actively drinking and wishing to reduce their drinking",
+   "grade": "Level A"
+  },
+  {
+   "text": "Baclofen should be considered for relapse prevention in patients with ARLD and for those for whom other licensed medications are contraindicated or have proven ineffective",
+   "grade": "Level A"
+  },
+  {
+   "text": "There is insufficient evidence to support the use of alternative medications (e.g. antidepressants (including buspirone), anticonvulsants (especially sodium valproate), β-blockers, gabapentinoids, flumazenil, anaesthetics) for benzodiazepine withdrawal",
+   "grade": "Ia IV,IV; Level A"
+  },
+  {
+   "text": "There is a suggestion that people suffering toxicity from high-potency synthetic opioids may need higher initial and/or cumulative doses of naloxone for reversal",
+   "grade": "III,1b"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "pmid": "42851210",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650609/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The presence or absence of specific clinical features should not be relied upon to guide management of patients with suspected infectious encephalitis",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "A carefully taken history can reveal clues as to the cause of infectious encephalitis. Table 4 provides some risk factors suggestive of some specific aetiological agents of infectious encephalitis",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "All patients with suspected encephalitis should have an LP as soon as possible after admission, unless contraindicated (good practice statement; Table 5)."
+  },
+  {
+   "text": "If there are clinical symptoms or signs of raised intracranial pressure with potential brain shift, a CT or MRI scan should be performed as soon as possible to evaluate for contraindications and potential features of the disease process (good practice statement; Table 5)."
+  },
+  {
+   "text": "There should be no delay in performing an LP following imaging unless contraindications are present. If imaging is not needed before LP, imaging (CT or MRI) should be performed after the LP (good practice statement; Table 5)."
+  },
+  {
+   "text": "There are absolute and relative contraindications for performing LP in patients receiving anticoagulant or antiplatelet therapy. Reversal, if needed, can be performed according to local guidelines (good practice statement; Table 5)."
+  },
+  {
+   "text": "If an initial LP is non‐diagnostic and the LP was performed within the first 3 days after onset of the neurological features, a second LP should be performed 2–3 days later if there is an ongoing suspicion of encephalitis",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "We conditionally recommend against replacing pathogen‐specific PCR testing of CSF with multiplex CSF PCR panels for diagnosis of adults with suspected infectious encephalitis",
+   "grade": "conditional recommendation, low certainty in the evidence"
+  },
+  {
+   "text": "Biopsy may inform diagnosis and can influence management when there is no aetiological diagnosis despite extensive investigation, but the potential benefits should be balanced against the potential risks for the individual patient",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Where possible, focal abnormalities on imaging should guide sampling using targeted stereotactic techniques",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "If imaging shows no focal abnormality, a blind biopsy may be considered",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "It can be helpful to identify specific patterns of involvement of the brain on MRI to support suspicion of a particular pathogen pending PCR results",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "MRI (including contrast‐enhanced diffusion‐weighted imaging) is the preferred modality and should be performed as soon as possible in suspected infectious encephalitis; ideally within 24 h of hospital admission, certainly within 48 h",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "For patients with uncertainty whether there is a psychiatric or organic cause, an EEG should be performed to seek encephalopathic changes, as this may influence management",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "EEG should also be performed if subtle motor, or nonconvulsive seizures are suspected",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "IV aciclovir should be started as soon as possible after suspicion of encephalitis (ideally within 6 h from presentation to hospital). In some situations, other antimicrobial treatments should be considered alongside aciclovir",
+   "grade": "strong recommendation, low certainty in the evidence"
+  },
+  {
+   "text": "If there is a low clinical suspicion of HSV encephalitis, or a confirmed alternative diagnosis, aciclovir can be stopped if ALL of the following apply: (1) negative CSF PCR for HSV (if LP was > 72 h after onset of neurological illness), (2) normal CSF white blood cell count (ignore if an alternative diagnosis would explain a raised count) and (3) no temporal lobe abnormality on MRI of the brain. If there is a high clinical suspicion of HSV encephalitis, aciclovir may be continued despite negative HSV PCR on CSF, absence of temporal lobe encephalitis on MRI brain, and despite an alternative diagnosis being made. In such cases, re‐evaluation should be performed in consultation with an infection specialist and/or neurologist, including repeat CSF examination and brain imaging",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "In patients with proven HSV encephalitis, a minimum of 14 days of therapy with IV aciclovir should be administered",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "In patients who have not improved, are clinically worse, or who are immunocompromised, extension of therapy to 21 days or even 28 days, can be considered. In this case, repeat CSF examination for leukocyte count and HSV PCR may be of benefit, with continuation of aciclovir until results are available",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Aciclovir resistance in encephalitis is very rare and should not be assumed to be the cause of progressive disease",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "In a patient with progressive disease despite 14 days of IV aciclovir therapy, assessment of the likelihood of aciclovir resistance must be performed alongside exclusion of alternative causes of deterioration. Switching therapy to foscarnet and testing for aciclovir resistance may be considered, in consultation with a neurologist or infection specialist",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "In patients who are immunosuppressed, and/or taking long‐term aciclovir prophylaxis, there may be a lower threshold for considering aciclovir resistance, though it is still considered to be rare in the context of encephalitis",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Patients with proven VZV encephalitis should be treated with a standard dose of 10 mg/kg aciclovir three times daily (if renal function is normal). If an associated vasculitis is confirmed, corticosteroid therapy should be added; in the absence of evidence of vasculitis, empirical corticosteroids should not be started for this indication",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "From the available indirect evidence, the balance between benefit and potential harm is against starting primary prophylaxis (without seizures as part of the illness). Management of seizures in the acute phase should be as per existing guidelines. A decision to continue the antiseizure medication after the acute hospital admission should be individualised based on various factors, including extent and location of abnormalities on brain imaging and number and timing of seizures, in discussion with the patient and the multidisciplinary team",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "In a patient with recent HSV encephalitis with recurrent or worsening symptoms, CSF should be tested for anti‐NMDA receptor antibodies. Testing for other autoantibodies should also be considered",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "All patients with encephalitis should receive periodic assessment and rehabilitation at each stage of their encephalitis journey. This should be tailored to each patient, in terms of stage and severity of illness, its impact and to their goals, values and preferences",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "Patients (when conscious level permits) and their caregivers should be made aware of the support provided by the health and social care system of their country of residence, and also by non‐governmental organisations such as Encephalitis International (www.encephalitis.info) (good practice statement)."
+  },
+  {
+   "text": "Patients (and caregivers) should not be discharged from hospital without communication about their diagnosis and its potential impact on their life. Arrangements for outpatient follow‐up and plans for on‐going therapy and rehabilitation should be formulated prior to hospital discharge",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "All patients should be given access to assessment for rehabilitation",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "We conditionally recommend against replacing pathogen‐specific PCR testing of CSF with multiplex CSF PCR panels for diagnosis of adult patients with suspected infectious encephalitis",
+   "grade": "Conditional recommendation; low certainty in the evidence"
+  },
+  {
+   "text": "Upon suspicion of encephalitis, we recommend initiation of IV aciclovir as soon as possible (ideally within 6 h from presentation to hospital)",
+   "grade": "Strong recommendation; low certainty in the evidence"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "pmid": "38640091",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579811/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "In individuals with CP and generalized dystonia causing interference, we suggest the use of oral/enteral baclofen",
+   "grade": "conditional recommendation, very low‐certainty evidence"
+  },
+  {
+   "text": "In individuals with CP and generalized dystonia causing interference, we suggest against the routine use of oral/enteral trihexyphenidyl",
+   "grade": "conditional recommendation, very low‐certainty evidence"
+  },
+  {
+   "text": "In individuals with CP and generalized dystonia causing interference, we suggest against the routine use of oral/enteral benzodiazepines",
+   "grade": "conditional recommendation, very low‐certainty evidence"
+  },
+  {
+   "text": "In individuals with CP and severe generalized dystonia, we suggest the use of oral/enteral/transdermal clonidine",
+   "grade": "conditional recommendation, very low‐certainty evidence"
+  },
+  {
+   "text": "In individuals with CP and severe generalized dystonia, we suggest the use of oral/enteral gabapentin",
+   "grade": "conditional recommendation, very low‐certainty evidence"
+  },
+  {
+   "text": "In individuals with CP and generalized dystonia causing interference, we suggest against the use of medical cannabis",
+   "grade": "conditional recommendation, very low‐certainty evidence"
+  },
+  {
+   "text": "In individuals with CP and generalized dystonia causing interference, we suggest against the use of levodopa",
+   "grade": "conditional recommendation, very low‐certainty evidence"
+  },
+  {
+   "text": "In individuals with CP and focal or segmental dystonia causing interference, we suggest the use of BoNT‐A",
+   "grade": "conditional recommendation, low‐certainty evidence"
+  },
+  {
+   "text": "In individuals with CP and severe generalized dystonia, who are not responsive to oral/enteral/transdermal dystonia medications, we suggest the use of ITB",
+   "grade": "conditional recommendation, very low‐certainty evidence"
+  },
+  {
+   "text": "In individuals with CP and severe generalized dystonia, who are not responsive to oral/enteral/transdermal dystonia medications, we suggest the use of DBS",
+   "grade": "conditional recommendation, very low‐certainty evidence"
+  }
+ ]
+}

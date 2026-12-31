@@ -1,0 +1,57 @@
+{
+ "pmid": "40598903",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12230266/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "A fixed dose of RAI (10–15 mCi) sufficient to induce hypothyroidism is recommended when determining the appropriate RAI dose.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "A low-iodine diet is not routinely recommended before RAI therapy for hyperthyroidism; but iodine-rich foods should be avoided for at least 1 week prior to treatment.",
+   "grade": "Recommendation level 3"
+  },
+  {
+   "text": "Discontinuation of ATD for 3 to 7 days before RAI therapy is recommended.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "Resumption of ATD within 3–7 days after RAI therapy may be considered in patients who received ATD prior to treatment or are at high risk of clinical deterioration due to worsening hyperthyroidism.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "RAI therapy is not recommended in patients with active moderate-to-severe TED.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "Prophylactic corticosteroid therapy is recommended when RAI therapy is administered to patients with active mild TED.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "In patients with inactive moderate-to-severe TED, prophylactic corticosteroid therapy may be considered during RAI treatment when additional risk factors—such as high TSH receptor antibody levels or smoking—are present.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "Prophylactic corticosteroid therapy is not recommended during RAI treatment in patients with inactive mild TED when additional risk factors—such as high TSH receptor antibody levels or smoking—are not present.",
+   "grade": "Recommendation level 1"
+  },
+  {
+   "text": "Thyroid function test, including TSH and free T4, may be considered within 4 to 6 weeks after RAI therapy.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "Thyroid function can be monitored every 2 to 3 months for up to 6 months after RAI therapy or until TSH levels normalize.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "Thyroid function test may be repeated every 6 to 12 months, once thyroid function has been confirmed to be stable and within the normal range on at least two consecutive assessments.",
+   "grade": "Recommendation level 2"
+  },
+  {
+   "text": "Thyroid function test is recommended when symptoms of hyperthyroidism or hypothyroidism are suspected.",
+   "grade": "Recommendation level 2"
+  }
+ ]
+}

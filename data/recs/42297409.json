@@ -1,0 +1,157 @@
+{
+ "pmid": "42297409",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13285305/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "It is strongly recommended that a 12-lead electrocardiogram (ECG) be performed in adult patients who achieve return of spontaneous circulation (ROSC) after cardiac arrest",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Whole-body computed tomography (CT) may be considered in adult patients who achieve ROSC after cardiac arrest",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Echocardiography may be considered in adult patients who achieve ROSC after cardiac arrest",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Avoiding hypoxemia is strongly recommended for adult patients after ROSC after cardiac arrest",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "To avoid hyperoxemia, titration of the fraction of inspired oxygen to maintain an arterial oxygen saturation of 94% to 98% may be considered in adult patients after ROSC",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Maintenance of PaCO2 within the normal range of 35 to 45 mmHg is recommended in adult patients after ROSC",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "In out-of-hospital cardiac arrest (OHCA) survivors, maintenance of a mean arterial pressure of at least 60 to 65 mmHg is recommended",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "In in-hospital cardiac arrest survivors, maintenance of a mean arterial pressure of at least 60 to 65 mmHg is recommended",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "A delayed approach after stabilization or neurological recovery may be considered",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Emergency coronary angiography is recommended for comatose adult patients who achieve ROSC after cardiac arrest and have ST-segment elevation or evidence of cardiogenic shock",
+   "grade": "strong recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Targeted temperature management (TTM) is recommended for comatose patients who achieve ROSC after cardiac arrest",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "A target temperature between 33 and 37.5 °C is recommended in comatose patients after ROSC",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Maintenance of the selected target temperature for at least 24 hours should be considered",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "TTM with a target of 33 °C may be considered in patients with OHCA exhibiting an initial nonshockable rhythm",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Active rewarming to normothermia has not been suggested in comatose patients who are hypothermic after achieving ROSC",
+   "grade": "good practice statement"
+  },
+  {
+   "text": "The routine use of prehospital cooling by rapid intravenous infusion of large volumes of cold fluids after ROSC is not recommended",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "A target blood glucose range of 144 to 180 mg/dL may be considered for patients who achieve ROSC",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Immediate correction with intravenous glucose is recommended when hypoglycemia occurs",
+   "grade": "strong recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "The prophylactic use of antiepileptic drugs is not recommended in adult patients resuscitated after cardiac arrest",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Treatment may be considered in comatose adult patients when rhythmic or periodic electroencephalography (EEG) patterns consistent with the ictal-interictal continuum are observed",
+   "grade": "weak recommendation and low certainty of evidence"
+  },
+  {
+   "text": "The routine use of prophylactic antibiotics is not recommended for comatose patients after cardiac arrest",
+   "grade": "weak recommendation, moderate certainty of evidence"
+  },
+  {
+   "text": "Routine administration of steroids is not recommended for comatose patients after cardiac arrest",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "Bilateral absence of the pupillary light reflex at ≥72 hours after ROSC may be considered to predict poor neurological outcome in comatose patients",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Bilateral absence of the corneal reflex at ≥72 hours after ROSC may be considered to predict poor neurological outcome in comatose patients",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Quantitative pupillometry at ≥72 hours after ROSC may be considered to predict poor neurological outcome",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "EEG is recommended to identify the associated epileptiform activity when myoclonus is observed",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Bilateral absence of the N20 response on somatosensory evoked potentials at ≥24 hours after ROSC, in combination with other predictors, may be considered to predict poor neurological outcome",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Loss of EEG reactivity should not be used alone to predict poor neurological outcomes in comatose patients after cardiac arrest",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Burst suppression may be considered a predictor of poor neurological outcomes in comatose adult patients after the discontinuation of sedatives",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "The absence of normal amplitude-integrated EEG patterns within 36 hours may be considered a predictor of poor neurological outcomes",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "Neuron-specific enolase (NSE) levels within 72 hours after ROSC, in combination with other tests, may be considered to predict neurological outcomes in comatose adult patients",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "The use of S100B protein has not been suggested for the prediction of neurological outcomes",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "The use of serum glial fibrillary acidic protein (GFAP), serum tau protein, or neurofilament protein has not been suggested for predicting poor neurological outcomes",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "The gray to white matter ratio (GWR) on brain CT may be considered a predictor of poor neurological outcomes in comatose adult patients after cardiac arrest",
+   "grade": "weak recommendation, very low certainty of evidence"
+  },
+  {
+   "text": "A motor score ≥4 on the Glasgow Coma Scale (GCS) within 4 days after ROSC may be associated with a good neurological outcome",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "The absence of diffusion restriction on brain MRI performed between 2 and 7 days after ROSC may be associated with good neurological outcomes",
+   "grade": "weak recommendation, low certainty of evidence"
+  },
+  {
+   "text": "An EEG showing a continuous or nearly continuous normal-voltage background without periodic discharges or seizures within 72 hours after ROSC may suggest good neurological outcomes",
+   "grade": "weak recommendation, low certainty of evidence"
+  }
+ ]
+}

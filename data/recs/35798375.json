@@ -1,0 +1,153 @@
+{
+ "pmid": "35798375",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9380508/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Clinicians should be aware that most patients with dyspepsia will have functional dyspepsia (FD) as the underlying cause of their symptoms after investigation",
+   "grade": "recommendation: strong, quality of evidence: low"
+  },
+  {
+   "text": "We recommend that, in the absence of upper gastrointestinal alarm symptoms or signs, clinicians should diagnose FD in the presence of bothersome epigastric pain or burning, early satiation and/or postprandial fullness of greater than 8 weeks duration",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  },
+  {
+   "text": "We recommend that the diagnosis of FD, its underlying pathophysiology and the natural history of the condition, including common symptom triggers, should be explained to the patient. FD should be introduced as a disorder of gut–brain interaction (DGBI), together with a simple account of the gut–brain axis and how this is impacted by diet, stress, cognitive, behavioural and emotional responses to symptoms and postinfective changes",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  },
+  {
+   "text": "We recommend that a full blood count is performed in patients aged ≥55 years with dyspepsia and coeliac serology in all patients with FD and overlapping irritable bowel syndrome (IBS)-type symptoms",
+   "grade": "recommendation: strong, quality of evidence: low"
+  },
+  {
+   "text": "We recommend that if no other upper gastrointestinal alarm symptoms or signs are reported, urgent endoscopy is only warranted in patients aged ≥55 years with dyspepsia with weight loss, or those aged >40 years from an area at an increased risk of gastric cancer or with a family history of gastro-oesophageal cancer",
+   "grade": "recommendation: strong; quality of evidence: very low"
+  },
+  {
+   "text": "We recommend that non-urgent endoscopy is considered in patients aged ≥55 years with treatment-resistant dyspepsia or dyspepsia with either a raised platelet count or nausea or vomiting",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  },
+  {
+   "text": "We recommend that urgent abdominal CT scanning is considered in patients aged ≥60 years with abdominal pain and weight loss to exclude pancreatic cancer",
+   "grade": "recommendation: strong; quality of evidence: very low"
+  },
+  {
+   "text": "We recommend that all other patients with dyspepsia are offered non-invasive testing for Helicobacter pylori (‘test and treat’) and, if infected, given eradication therapy",
+   "grade": "recommendation: strong; quality of evidence: high"
+  },
+  {
+   "text": "We recommend that successful eradication of H. pylori after ‘test and treat’ is only confirmed in patients with an increased risk of gastric cancer",
+   "grade": "recommendation: strong; quality of evidence: low"
+  },
+  {
+   "text": "We recommend that patients without H. pylori infection are offered empirical acid suppression therapy",
+   "grade": "recommendation: strong; quality of evidence: high"
+  },
+  {
+   "text": "We recommend that gastric emptying testing or 24-hour pH monitoring should not be undertaken routinely in patients with typical symptoms of FD",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  },
+  {
+   "text": "We recommend that, ideally, patients with FD referred to secondary care are managed in a specialist clinic, with access to an interested clinician, dietetic and lifestyle support, with access to efficacious drugs and gut–brain behavioural therapies. Rates of H. pylori ‘test and treat’ prior to endoscopy, prevalence of H. pylori infection and use of endoscopy should be audited",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  },
+  {
+   "text": "We recommend that all patients with FD are advised to take regular aerobic exercise",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  },
+  {
+   "text": "Histamine-2-receptor antagonists may be an efficacious treatment for FD. These drugs are well tolerated",
+   "grade": "recommendation: weak, quality of evidence: low"
+  },
+  {
+   "text": "Proton pump inhibitors (PPIs) are an efficacious treatment for FD. There does not appear to be a dose response, so the lowest dose that controls symptoms should be used. These drugs are well tolerated",
+   "grade": "recommendation: strong, quality of evidence: high"
+  },
+  {
+   "text": "Tricyclic antidepressants (TCAs) used as gut–brain neuromodulators are an efficacious second-line treatment for FD. They can be initiated in primary or secondary care, but careful explanation as to the rationale for their use is required, and patients should be counselled about their side effect profile. They should be commenced at a low dose (eg, 10 mg amitriptyline once daily) and titrated slowly to a maximum of 30–50 mg once daily",
+   "grade": "recommendation: strong, quality of evidence: moderate"
+  },
+  {
+   "text": "Antipsychotics, such as sulpiride 100 mg four times a day or levosulpiride 25 mg three times a day, may be efficacious as a second-line treatment for FD. There should be careful explanation as to the rationale for their use and patients should be counselled on their side effect profile",
+   "grade": "recommendation: weak, quality of evidence: low"
+  },
+  {
+   "text": "Pregabalin 75 mg once daily may be an efficacious second-line treatment for FD but further randomised controlled trials (RCTs) are needed and given its controlled drug status we advise this drug is only used in specialist settings",
+   "grade": "recommendation: weak, quality of evidence: low"
+  },
+  {
+   "text": "Mirtazapine 15 mg once daily may be an efficacious second-line treatment for patients with FD with early satiation and weight loss, but further RCTs are needed",
+   "grade": "recommendation: weak, quality of evidence: very low"
+  },
+  {
+   "text": "Interpersonal psychodynamic informed psychotherapy may be an efficacious treatment for global symptoms in FD",
+   "grade": "recommendation: weak, quality of evidence: very low"
+  },
+  {
+   "text": "Cognitive–behavioural therapy (CBT) and metacognitive therapy may be an efficacious treatment for global symptoms in FD",
+   "grade": "recommendation: weak, quality of evidence: very low"
+  },
+  {
+   "text": "Stress management approaches may be an efficacious treatment for global symptoms in FD",
+   "grade": "recommendation: weak, quality of evidence: very low"
+  },
+  {
+   "text": "Hypnotherapy may be an efficacious treatment for global symptoms in FD",
+   "grade": "recommendation: weak, quality of evidence: very low"
+  },
+  {
+   "text": "We recommend a multidisciplinary support team should be involved for patients with severe or refractory FD",
+   "grade": "recommendation: strong, quality of evidence: low"
+  },
+  {
+   "text": "We recommend opioids and surgery should be avoided in patients with severe or refractory FD to minimise iatrogenic harm",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  },
+  {
+   "text": "We recommend patients with severe or refractory FD presenting with weight loss and food restriction are assessed for eating disorders and disordered eating, including avoidant restrictive food intake disorder (ARFID)",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  },
+  {
+   "text": "We recommend early dietitian involvement in patients with severe or refractory FD to avoid an overly restrictive diet",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  },
+  {
+   "text": "Clinicians should be aware that most patients with dyspepsia will have FD as the underlying cause of their symptoms after investigation",
+   "grade": "recommendation: strong, quality of evidence: low"
+  },
+  {
+   "text": "We recommend that the diagnosis of FD, its underlying pathophysiology, and the natural history of the condition, including common symptom triggers, should be explained to the patient. FD should be introduced as a DGBI, together with a simple account of the gut–brain axis and how this is impacted by diet, stress, cognitive, behavioural, and emotional responses to symptoms, and postinfective changes",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  },
+  {
+   "text": "We recommend that a full blood count is performed in patients aged ≥55 years with dyspepsia and coeliac serology in all patients with FD and overlapping IBS-type symptoms",
+   "grade": "recommendation: strong, quality of evidence: low"
+  },
+  {
+   "text": "We recommend that all other patients with dyspepsia are offered non-invasive testing for H. pylori (‘test and treat’) and, if infected, given eradication therapy",
+   "grade": "recommendation: strong; quality of evidence: high"
+  },
+  {
+   "text": "PPIs are an efficacious treatment for FD. There does not appear to be a dose response, so the lowest dose that controls symptoms should be used. These drugs are well-tolerated",
+   "grade": "recommendation: strong, quality of evidence: high"
+  },
+  {
+   "text": "TCAs used as gut–brain neuromodulators are an efficacious second-line treatment for FD. They can be initiated in primary or secondary care, but careful explanation as to the rationale for their use is required, and patients should be counselled about their side effect profile. They should be commenced at a low dose (eg, 10 mg amitriptyline once daily) and titrated slowly to a maximum of 30–50 mg once daily",
+   "grade": "recommendation: strong, quality of evidence: moderate"
+  },
+  {
+   "text": "Pregabalin 75 mg once daily may be an efficacious second-line treatment for FD but further RCTs are needed and given its controlled drug status we advise this drug is only used in specialist settings",
+   "grade": "recommendation: weak, quality of evidence: low"
+  },
+  {
+   "text": "CBT and metacognitive therapy may be an efficacious treatment for global symptoms in FD",
+   "grade": "recommendation: weak, quality of evidence: very low"
+  },
+  {
+   "text": "We recommend patients with severe or refractory FD presenting with weight loss and food restriction are assessed for eating disorders and disordered eating, including ARFID",
+   "grade": "recommendation: strong, quality of evidence: very low"
+  }
+ ]
+}

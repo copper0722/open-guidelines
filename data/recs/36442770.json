@@ -1,0 +1,21 @@
+{
+ "pmid": "36442770",
+ "licence": "CC BY-NC-ND 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10119629/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "TA-TMA can be diagnosed via histology (renal or intestinal) or clinically using modified Jodele criteria",
+   "grade": "Category 2B"
+  },
+  {
+   "text": "The following features are associated with increased NRM in patients with TA-TMA and are considered high-risk features: elevated sC5b-9 (>ULN), rUPCR (≥1 mg/mg), elevated LDH (≥2 times ULN), grade II-IV acute GVHD, infections (viral or bacterial), and organ dysfunction",
+   "grade": "Category 2A"
+  },
+  {
+   "text": "All allogeneic and pediatric autologous HCT recipients with neuroblastoma should be routinely screened for TA-TMA through day 100",
+   "grade": "Category 2B"
+  }
+ ]
+}

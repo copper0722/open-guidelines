@@ -1,0 +1,120 @@
+{
+ "pmid": "28989804",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5628383/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "For AIS patients with onset time <3 hours, intravenous thrombolysis should be offered if there are no contraindications (Class I, Level of Evidence A). Intravenous alteplase within the 3–4.5 hour window is also recommended for those patients who are <80 years old, without a history of both diabetes and prior stroke, NIHSS <25, not taking any oral anticoagulants and without imaging evidence of ischaemic injury involving more than one-third of the MCA territory (Class I, Level of Evidence B)."
+  },
+  {
+   "text": "When considering intravenous tPA, the sooner the treatment, the greater the benefit and the less the risk (Class I, Level of Evidence A). The dosage of intravenous tPA is 0.9 mg/kg (maximum 90 mg), of which 10% is given as an intravenous bolus in 1 min, the remaining given as intravenous continuous infusion over 1 hour (Class I, Level of Evidence A)."
+  },
+  {
+   "text": "Lower dose of tPA (0.6 mg/kg, maximum 60 mg, of which 15% is given as an intravenous bolus in 1 min, the remaining given as intravenous continuous infusion over 1 hour) could be considered in AIS patients with high risk of developing haemorrhage",
+   "grade": "Class IIB, Level of Evidence C"
+  },
+  {
+   "text": "If there is no tPA available or it is unaffordable, AIS patients within 6 hours of onset can be considered to receive IV UK. The dosage of UK is 100 million to 1.5 million IU, dissolved in 100–200 mL of saline and given as a continuous intravenous infusion over 30 min",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "Older patients may have an overall poor prognosis post stroke with increased risk of mortality and haemorrhage comparing with younger patients. However, older age does not change the potential benefit of thrombolytic treatment. In AIS patients who are >80 years and with onset time of <3 hours, intravenous tPA is recommended (Class I, Level of Evidence A). The benefit of full-dose intravenous tPA for AIS patients >80 years and within 3–4.5 hour of onset is unclear (Class IIb, Level of Evidence B)."
+  },
+  {
+   "text": "For AIS patients with severe stroke symptoms, intravenous tPA is recommended within 3 hours of symptom onset. Although risk of haemorrhagic transformation may increase, there is still proven clinical benefit (Class I, Level of Evidence A). For patients with mild but disabling stroke, intravenous tPA is indicated within 3 hours of onset (Class I, Level of Evidence A)."
+  },
+  {
+   "text": "For patients with mild but non-disabling stroke within 3 hours of onset, intravenous tPA might be administrated (Class IIb, Level of Evidence C). For AIS patients with moderate or severe stroke however clinically improving but still have neurological deficit, intravenous tPA is recommended (Class IIa, Level of Evidence A)."
+  },
+  {
+   "text": "Onset to treatment time is a main factor predicting the outcome; therefore, continuing to observe patient and delay the treatment with intravenous tPA is not recommended",
+   "grade": "Class III, Level of Evidence C"
+  },
+  {
+   "text": "Intravenous tPA treatment is indicated in patients with early ischaemic changes on CT stroke and within the tPA time treatment window",
+   "grade": "Class I, Level of Evidence A"
+  },
+  {
+   "text": "Intravenous tPA is not recommended to patients with extensive hypodense lesion on CT scan. Extensive hypodense lesions may predict that the damage of brain is irreversible",
+   "grade": "Class III, Level of Evidence A"
+  },
+  {
+   "text": "Intravenous tPA is indicated for patients with AIS of all subtypes. There is no need to delay the treatment in order to rule out a possible cardiac source of emboli, such as in patients with atrial fibrillation",
+   "grade": "Class II, Level of Evidence A"
+  },
+  {
+   "text": "Intravenous tPA is indicated in patients who are on aspirin, clopidogrel, dual antiplatelet therapy or warfarin with an INR ≤1.7",
+   "grade": "Class IIb, Level of Evidence B"
+  },
+  {
+   "text": "The use of intravenous tPA in patients on direct thrombin inhibitors or direct factor Xa inhibitors is not recommended",
+   "grade": "Class III, Level of Evidence C"
+  },
+  {
+   "text": "Intravenous tPA is not recommended in AIS patients with platelet count of <100 000/mm³, INR >1.7, aPTT >40 s or PT >15 s",
+   "grade": "Class III, Level of Evidence C"
+  },
+  {
+   "text": "Given the low risk of having thrombocytopaenia or coagulopathy in general population, there is no need to wait for the results of coagulation studies before considering intravenous tPA unless patient has history of coagulopathy",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "Intravenous tPA may be considered in patients with ESRD and on haemodialysis and other potential bleeding disorder if their coagulation studies are normal",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "Intravenous tPA is recommended in otherwise eligible patients with an initial glucose levels of >50 mg/dL",
+   "grade": "Class I, Level of Evidence A"
+  },
+  {
+   "text": "If baseline blood glucose level is >400 mg/dL in patients with AIS, hyperglycaemia should be corrected first and then if neurological deficits are still present, intravenous tPA should be considered",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "Intravenous tPA is indicated after treatment of hypertension to the goal of <185/110 mm Hg. Clinicians should stabilise blood pressure before starting intravenous tPA",
+   "grade": "Class I, Level of Evidence B"
+  },
+  {
+   "text": "Clinicians should lower blood pressure to the goal of <180/105 mm Hg after intravenous tPA has been given and maintained blood pressure at this level for at least 24 hours",
+   "grade": "Class I, Level of Evidence B"
+  },
+  {
+   "text": "In patients with history of potential haemorrhage diathesis or coagulopathy, the efficacy and safety of IV tPA are unknown. In these patients, intravenous tPA should be considered on an individual basis",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "Intravenous tPA therapy should be avoided in patients who have had lumbar puncture within last 7 days, although it can still be considered",
+   "grade": "Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "Use of intravenous tPA in patients presenting with AIS and a prior history of ischaemic stroke <3 months may be harmful",
+   "grade": "Class IIb, Level of Evidence B"
+  },
+  {
+   "text": "Intravenous tPA is indicated in patients with diabetes with haemorrhagic retinopathy or other history of intraocular haemorrhage. However, the risk of developing blindness from haemorrhage is real. The balance of benefit and risk of intravenous tPA should be discussed before treatment",
+   "grade": "Class IIa, Level of Evidence B"
+  },
+  {
+   "text": "Recommend education and certification of qualified EMS personnel on the recognition of stroke signs and symptoms, establish priority transfer of stroke patients to a stroke centre that has established care protocol and can offer intravenous tPA. Provide EMS personnel with training on stroke screening tools (the FAST/LAPSS/the CPSS/Stroke 120), shorten any prehospital delay",
+   "grade": "Class I, Level of Evidence B; Stroke 120: Class IIb, Level of Evidence C"
+  },
+  {
+   "text": "Optimising stroke triage in ER and shorten the delay. Recommend clinical quality improvement process by using these key performance indicators: door to CT time, DTN, door to puncture time and door to reperfusion time.",
+   "grade": "Class I, Level of Evidence B"
+  },
+  {
+   "text": "At stroke centres with ample resources, thrombolysis should be given in a room with monitors. Recommend performing laboratory tests, imaging studies and signing of consent simultaneously so to avoid the delay of treatment",
+   "grade": "Class IIb, Level of Evidence B"
+  },
+  {
+   "text": "Emergent stroke care can be completed at a primary stroke centre that offers intravenous tPA. Initial non-invasive vascular imaging should be completed quickly. Select those AIS patients eligible for endovascular therapy and transfer them to the nearest comprehensive stroke centre as soon as possible",
+   "grade": "Class IIb, Level of Evidence B"
+  },
+  {
+   "text": "Endovascular treatment should be performed in experienced stroke centres that can complete neurovascular imaging studies quickly and by experienced and certified interventional physicians. Conduct quality measures on the diagnostic and treatment process and patients treated should be followed up",
+   "grade": "Class I, Level of Evidence C"
+  }
+ ]
+}

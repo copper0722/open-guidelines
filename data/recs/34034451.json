@@ -1,0 +1,41 @@
+{
+ "pmid": "34034451",
+ "licence": "CC BY-NC 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171177/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "The first defibrillator dose of 2 J/kg is recommended for shockable rhythms in pediatric cardiac arrest",
+   "grade": "Class I, Level B-NR"
+  },
+  {
+   "text": "In case of pediatric in-hospital cardiac arrest (IHCA) with no responsiveness to conventional CPR, resuscitation using extracorporeal membrane oxygenation (ECMO) can be considered depending on the availability of resources in the hospital",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "For children with impending or occurring cardiac arrest due to myocarditis or dilated cardiomyopathy, early transfer to a hospital where mechanical circulatory support, such as ECMO and ventricular assist device, is available should be considered",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "In case of IHCA with non-shockable rhythm, epinephrine should be administered within 5 min after the initiation of chest compressions",
+   "grade": "Class I, Level C-LD"
+  },
+  {
+   "text": "Waveform capnography monitoring in pediatric IHCA may be considered for predicting a return of spontaneous circulation (ROSC)",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "In the absence of special consideration, it is reasonable to maintain normal levels of oxygen and CO2",
+   "grade": "Class IIa, Level C-LD"
+  },
+  {
+   "text": "For neurological prognosis after ROSC in children, it may be necessary to monitor the occurrence of convulsions, examine biochemical markers (neuron specific enolase, S100 protein, lactate, delta neutrophil index [DNI]), or perform diffusion-weighted magnetic resonance image",
+   "grade": "Class IIb, Level C-LD"
+  },
+  {
+   "text": "Blood pressure monitoring and DNI test can be useful to predict discharge and short-term survival in children who have ROSC after IHCA and out-of-hospital cardiac arrests (OHCA)",
+   "grade": "Class IIb, Level C-LD"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "pmid": "41678706",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13124176/",
+ "checked": "2026-12-31",
+ "items": [
+  {
+   "text": "Recommendation 01: Clinicians should perform a structured evaluation of the HPG axis, considering primary, secondary, and functional causes of hypogonadism",
+   "grade": "Class: I, Level of Evidence: B"
+  },
+  {
+   "text": "Recommendation 02: All men should be asked during medical consultations about possible signs and clinical symptoms associated with low testosterone levels",
+   "grade": "Class: I, Level of Evidence: A"
+  },
+  {
+   "text": "Recommendation 03: We recommend against routine screening of men in the general population for hypogonadism.",
+   "grade": "Class: III, Level of Evidence: A"
+  },
+  {
+   "text": "Attention should also be given to the identification of syndromic features suggestive of underlying genetic or developmental disorders",
+   "grade": "Class: I, Level of Evidence: A"
+  },
+  {
+   "text": "The Endocrine Society recommends 264 ng/dL as the cutoff for low TT, whereas the American Urological Association adopts 300 ng/dL, and European and sexual medicine societies (EAU, EAA, ISSM) generally use values around 350 ng/dL."
+  },
+  {
+   "text": "Recommendation 05: The diagnosis of hypogonadism should be confirmed by measurement of TT with a validated assay on fasting morning blood samples obtained on two different days",
+   "grade": "Class: I, Level of Evidence: C"
+  },
+  {
+   "text": "Recommendation 06: Under conditions that alter SHBG or borderline values of TT, measuring or calculating FT is recommended if clinical suspicion of hypogonadism is strong",
+   "grade": "Class: I, Level of Evidence: C"
+  },
+  {
+   "text": "Recommendation 07: FSH and LH concentrations should be obtained for distinguishing between primary and secondary causes, with further evaluation to identify the etiology of hypothalamic, pituitary, e/or testicular disfunction",
+   "grade": "Class: I, Level of Evidence: C"
+  },
+  {
+   "text": "Recommendation 08: Men with overweight or obesity and Male Obesity Secondary Hypogonadism, lifestyle modifications and weight reduction should be recommended",
+   "grade": "Class: I, Level of Evidence: A"
+  },
+  {
+   "text": "Recommendation 09: Medications with the potential to suppress testosterone levels—including glucocorticoids, opioids, and anabolic steroids—should be carefully reviewed, and withdrawal or modification should be considered based on the clinical context",
+   "grade": "Class: II, Level of Evidence: B"
+  },
+  {
+   "text": "Recommendation 10: Karyotype should be considered in primary hypogonadism, especially in men with low testicular volume",
+   "grade": "Class: I, Level of Evidence: B"
+  },
+  {
+   "text": "Recommendation 11: MRI of the sella turcica should be considered in men with suspected organic secondary hypogonadism, particularly in younger individuals with testosterone levels ≤150 ng/dL, coexisting pituitary hormone deficiencies, hyperprolactinemia, or symptoms of pituitary mass effect",
+   "grade": "Class: I, Level of Evidence: B"
+  },
+  {
+   "text": "Recommendation 12: DXA scanning is recommended for men at increased fracture risk, especially those over 50 years of age with hypogonadism",
+   "grade": "Class: I, Level of Evidence: B"
+  },
+  {
+   "text": "Recommendation 13: Testosterone replacement therapy should be initiated only in men with persistent clinical symptoms of testosterone deficiency and unequivocally low serum testosterone levels, after exclusion of contraindications",
+   "grade": "Class: I, Level of Evidence: A"
+  },
+  {
+   "text": "Recommendation 14: Intramuscular testosterone formulations should be considered an option for TRT in men with hypogonadism.",
+   "grade": "Class: I, Level of Evidence: A"
+  },
+  {
+   "text": "Recommendation 15: Long-acting preparations are preferred rather than shorter-acting due to more stable serum levels, reduced fluctuations and lower injection frequency",
+   "grade": "Class: I, Level of Evidence: A"
+  },
+  {
+   "text": "Recommendation 16: Transdermal testosterone gel is recommended as an effective and safe option for the treatment of male hypogonadism, particularly in patients preferring non-invasive therapy and requiring steady testosterone levels",
+   "grade": "Class: I, Level of Evidence: A"
+  },
+  {
+   "text": "Recommendation 17: Oral testosterone formulations, subcutaneous testosterone pellets (compounded implants and manipulated gel formulations are not recommended for the treatment of male hypogonadism in Brazil, given the absence of approved formulations with validated and consistent pharmacokinetics.",
+   "grade": "Class: III, Level of Evidence: B"
+  },
+  {
+   "text": "TRT should be avoided or used with extreme caution in patients with decompensation or severe heart failure (NYHA Class III or IV)."
+  },
+  {
+   "text": "Recommendation 21: Men with testosterone deficiency who are interested in fertility should have a reproductive health evaluation performed prior to treatment",
+   "grade": "Class: I, Level of Evidence: B"
+  },
+  {
+   "text": "Recommendation 22: Use of selective estrogen receptor modulators, human chorionic gonadotropin, aromatase inhibitors, alone or in combination may be offered to selected men with testosterone deficiency desiring to maintain fertility",
+   "grade": "Class: I, Level of Evidence: C"
+  },
+  {
+   "text": "Recommendation 23: Lifestyle changes (weight loss, exercise) should be strongly recommended as first-line therapy for men with overweight and obesity and functional hypogonadism",
+   "grade": "Class: I, Level of Evidence: A"
+  },
+  {
+   "text": "Recommendation 24: TRT for the sole purposes of glycemic control, weight loss and cardiovascular risk reduction is not recommended",
+   "grade": "Class: III, Level of Evidence: C"
+  },
+  {
+   "text": "Recommendation 25: Routine supplementation with nutraceuticals or antioxidants is not recommended for the treatment of male hypogonadism",
+   "grade": "Class: III, Level of Evidence: C"
+  },
+  {
+   "text": "Recommendation 26: Patients considering or using adjuvant and alternative therapies should be informed about the limited evidence base, product variability, and potential risks, and should be appropriately monitored",
+   "grade": "Class: I, Level of Evidence: C"
+  },
+  {
+   "text": "Recommendation 27: During testosterone replacement therapy, clinicians should perform regular clinical evaluations to assess symptomatic improvement in libido, sexual function, vitality, mood, and body composition, using structured interviews and validated tools where appropriate",
+   "grade": "Class: I, Level of Evidence: A"
+  },
+  {
+   "text": "Recommendation 28: Serum testosterone levels should be monitored at 3, 6, and 12 months after starting TRT, and every 6–12 months thereafter, with dose adjustments to achieve levels within the mid-tertile reference range",
+   "grade": "Class: I, Level of Evidence: A"
+  },
+  {
+   "text": "Recommendation 29: Transitioning between different testosterone formulations is a valid strategy in cases of inadequate response, adverse effects, or patient preference",
+   "grade": "Class: I, Level of Evidence: C"
+  },
+  {
+   "text": "Recommendation 31: A digital rectal examination and PSA test should be performed at 3 and 12 months after starting TRT, and subsequently according to local guidelines for prostate cancer screening in the general population",
+   "grade": "Class: II, Level of Evidence: C"
+  },
+  {
+   "text": "Recommendation 32: Further evaluation should be considered if there is an increase in serum PSA levels > 1.4 ng/mL within 12 months of TRT, a confirmed PSA > 4 ng/mL at any time, a detection of a prostatic abnormality on digital rectal examination, or a significant worsening of LUTS",
+   "grade": "Class: II, Level of Evidence: C"
+  }
+ ]
+}
