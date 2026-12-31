@@ -45,9 +45,9 @@ def flat(e):
 def clean(s):
     s=unicodedata.normalize('NFC',s).replace('\u00a0',' ').replace('\u2009',' ').replace('\u202f',' ').replace('\u200b','')
     s=re.sub(r'\s+',' ',s); s=re.sub(r'\s*[\[(](?:[\s,;–-]|refs?\.?)*[\])]','',s); s=re.sub(r'\s+([.,;:)])',r'\1',s); s=re.sub(r'(?:[,–-]\s*)+([.;])',r'\1',s)
-    return s.strip()
+    return re.sub(r'(?<=[.\w)\]])[,;–\s]+$','',s.strip())
 START=_S()
-SP=re.compile(r'(?<=[.;?!])\s+(?=[A-Z(])')
+SP=re.compile(r'(?<=[.?!])\s+(?=[A-Z(])')
 def sents(p):
     out=[]
     for s in SP.split(p):

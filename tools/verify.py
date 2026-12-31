@@ -78,6 +78,17 @@ def squash(s):
     return re.sub(r"\s", "", norm(s))
 
 
+def cut(text):
+    """True if the text stops before its sentence does: an open bracket, a dangling word, or a choice with one option."""
+    t = text.strip()
+    if re.search(r"(?i)(\b(or|and|with|of|the|to|in|for|by|than|either|a|as)|[:,;(\[–])$", t) and not re.search(r"(?i)(vitamin|type|group|class|grade|hepatitis|influenza|toxin) a$", t):
+        return True
+    if any(t.count(a) > t.count(b) for a, b in ("()", "[]")):
+        return True
+    m = re.search(r"(?i)\beither\b[^\n]{0,3}\n(.*)", t, re.S)
+    return bool(m) and "\n" not in m.group(1) and not re.search(r"(?i)\bor\b", m.group(1))
+
+
 def find(src, loose, want):
     """(start, end) of want in src with nothing but loose characters left out, or None."""
     n, m = len(src), len(want)
@@ -100,13 +111,15 @@ def find(src, loose, want):
 
 
 def check(art):
-    """A function that compares one item with this article: "same", "grade" (only the grade differs) or "text"."""
+    """A function that compares one item with this article: "same", "grade" (only the grade differs), "cut" (it stops mid-sentence) or "text"."""
     src, loose = stream(art)
 
     def verdict(item):
         text, grade = squash(item["text"]), squash(item.get("grade", ""))
         if not text or not find(src, loose, text):
             return "text"
+        if cut(item["text"] ):
+            return "cut"
         if not grade or any(find(src, loose, text + a + grade + b) for a, b in (("(", ")"), ("[", "]"))):
             return "same"
         # a grade set in a table cell or label beside the text; every part of it must be there
@@ -143,7 +156,7 @@ def main():
                 n[v] += 1
                 if v != "same":
                     bad.append({"pmid": d["pmid"], "differs": v, **x})
-                if v != "text":
+                if v in ("same", "grade"):
                     keep.append(x if v == "same" else {"text": x["text"]})
             n["guidelines"] += 1
             if o.fix and keep != d["items"]:
