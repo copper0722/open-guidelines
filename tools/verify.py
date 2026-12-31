@@ -68,7 +68,7 @@ def squash(s):
 
 
 def find(src, loose, want):
-    """True if want is in src with nothing but loose characters left out."""
+    """(start, end) of want in src with nothing but loose characters left out, or None."""
     n, m = len(src), len(want)
     at = src.find(want[0])
     while at >= 0:
@@ -76,7 +76,7 @@ def find(src, loose, want):
         while todo:
             i, k = todo.pop()
             if k == m:
-                return True
+                return at, i
             if i >= n or (i, k) in seen:
                 continue
             seen.add((i, k))
@@ -85,19 +85,21 @@ def find(src, loose, want):
             if src[i] == want[k]:
                 todo.append((i + 1, k + 1))
         at = src.find(want[0], at + 1)
-    return False
+    return None
 
 
 def check(art):
-    """A function that says whether one item is a true quotation from this article."""
+    """A function that compares one item with this article: "same", "grade" (only the grade differs) or "text"."""
     src, loose = stream(art)
 
-    def ok(item):
+    def verdict(item):
         text, grade = squash(item["text"]), squash(item.get("grade", ""))
-        if not grade:
-            return find(src, loose, text)
-        return any(find(src, loose, text + a + grade + b) for a, b in (("(", ")"), ("[", "]")))
-    return ok
+        if not text or not find(src, loose, text):
+            return "text"
+        if not grade or any(find(src, loose, text + a + grade + b) for a, b in (("(", ")"), ("[", "]"))):
+            return "same"
+        return "grade"
+    return verdict
 
 
 def main():
